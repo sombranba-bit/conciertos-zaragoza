@@ -71,6 +71,22 @@ assert [e["title"] for e in g] == ["Bunbury", "Drugos"], g  # cancelado fuera, p
 assert g[0]["genres"] == ["Rock", "Pop"] and g[0]["price"] == "desde 55 €" and g[0]["time"] == "20:30"
 assert g[1]["genres"] == ["Rock", "Indie"] and g[1]["price"] == "" and g[1]["tags"] == ["Rock", "Indie Rock"]
 
+# pasada la última página La Ganzúa responde 404: fin del listado, no fallo; en la página 1 sí es fallo
+import urllib.error
+def get_404(url, as_json=True):
+    if "pagina-2" in url or ("laganzua" in url and url.endswith("/zaragoza") and get_404.p1):
+        raise urllib.error.HTTPError(url, 404, "Not Found", {}, None)
+    return fake_get(url, as_json)
+get_404.p1 = False
+scraper.get = get_404
+assert [e["title"] for e in scraper.ganzua()] == ["Bunbury", "Drugos"]
+get_404.p1 = True
+try:
+    scraper.ganzua(); raise AssertionError("un 404 en la página 1 debe ser error")
+except urllib.error.HTTPError:
+    pass
+scraper.get = fake_get
+
 t = scraper.ticketmaster("k")
 assert len(t) == 1 and t[0]["genres"] == ["Urbano y rap"] and t[0]["tags"] == ["Hip-Hop/Rap"]
 assert t[0]["artists"] == ["Rapero X"] and t[0]["price"] == "desde 25 €"

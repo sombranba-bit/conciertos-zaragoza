@@ -6,7 +6,7 @@ Fuentes:
   - Ticketmaster Discovery API (opcional, secret TM_KEY).
 Solo librería estándar. Escribe new.txt con los conciertos nuevos de esta pasada.
 """
-import datetime as dt, html, json, os, re, sys, unicodedata, urllib.parse, urllib.request
+import datetime as dt, html, json, os, re, sys, unicodedata, urllib.error, urllib.parse, urllib.request
 
 HOY = dt.date.today().isoformat()
 UA = "Mozilla/5.0 (compatible; conciertos-zaragoza/2.0; +https://github.com)"
@@ -150,7 +150,12 @@ def ganzua():
     out = []
     for n in range(1, 11):  # el listado tiene ~4 páginas; 10 de tope
         url = "https://www.laganzua.net/conciertos/zaragoza" + (f"-pagina-{n}" if n > 1 else "")
-        pagina = ganzua_pagina(get(url, as_json=False))
+        try:
+            pagina = ganzua_pagina(get(url, as_json=False))
+        except urllib.error.HTTPError as ex:
+            if ex.code == 404 and n > 1:  # pasada la última página responde 404, no una página vacía
+                break
+            raise
         if not pagina:
             break
         out += pagina
