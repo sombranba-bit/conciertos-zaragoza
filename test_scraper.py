@@ -129,6 +129,8 @@ scraper.main()
 d2 = json.load(open("events.json", encoding="utf-8"))
 assert sum(e["first_seen"] == "2000-01-01" for e in d2["events"]) == 3
 assert "Nuevo" in open("new.txt", encoding="utf-8").read()
+scraper.main()  # otra pasada el mismo día sin cambios: nada nuevo
+assert open("new.txt", encoding="utf-8").read() == ""
 
 # si una fuente cae, sus conciertos conocidos se conservan sin duplicarse
 scraper.get = lambda url, as_json=True: (_ for _ in ()).throw(OSError("caído")) if "laganzua" in url else fake_get(url)

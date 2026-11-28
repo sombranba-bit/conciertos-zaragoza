@@ -275,7 +275,11 @@ def main():
     with open("events.json", "w", encoding="utf-8") as f:
         json.dump({"updated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"),
                    "sources": resumen, "events": eventos}, f, ensure_ascii=False, indent=1)
-    nuevos = [] if primera else [e for e in eventos if e["first_seen"] == HOY]
+    vistos = {e["id"] for e in viejos} | {x["url"] for e in viejos for x in e.get("also", [])} | {e.get("url") for e in viejos}
+    vistos -= {"", None}
+    # nuevo = no estaba en la pasada anterior (ni como fuente principal ni como duplicado), aunque haya dos pasadas el mismo día
+    nuevos = [] if primera else [e for e in eventos if e["id"] not in vistos and e["url"] not in vistos
+                                 and not any(x["url"] in vistos for x in e.get("also", []))]
     with open("new.txt", "w", encoding="utf-8") as f:
         for e in nuevos:
             f.write(f"- **{e['date']}** {e['title']} · {e['venue']} · {', '.join(e['genres'])} ([info]({e['url']}))\n")
