@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-28T19:43+00:00",
+ "updated": "2026-11-28T19:46+00:00",
  "sources": {
   "Agenda Zaragoza": 200,
-  "La Ganzúa": null
+  "La Ganzúa": 84
  },
  "events": [
   {
@@ -81,6 +81,28 @@
    "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/final_1080x1920.png",
    "first_seen": "2026-11-28",
    "tags": []
+  },
+  {
+   "id": "gz-1016527",
+   "src": "La Ganzúa",
+   "title": "Fito Y Fitipaldis",
+   "artists": [
+    "Fito Y Fitipaldis"
+   ],
+   "genres": [
+    "Rock",
+    "Pop"
+   ],
+   "tags": [
+    "Pop Rock"
+   ],
+   "date": "2026-11-28",
+   "time": "21:00",
+   "venue": "Auditorio Princesa Leonor",
+   "price": "",
+   "url": "https://www.laganzua.net/conciertos/fito-y-fitipaldis-segunda-fecha-zaragoza-zaragoza-1016527",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/fito-fitipaldis-teatros-2027.jpg",
+   "first_seen": "2026-11-28"
   },
   {
    "id": "zgz-317529-317288",
@@ -177,6 +199,27 @@
    "img": "https://www.zaragoza.es/cont/paginas/actividades/icon/musica.png",
    "first_seen": "2026-11-28",
    "tags": []
+  },
+  {
+   "id": "gz-1017897",
+   "src": "La Ganzúa",
+   "title": "Parquesvr",
+   "artists": [
+    "Parquesvr"
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "tags": [
+    "Rock"
+   ],
+   "date": "2026-11-28",
+   "time": "22:00",
+   "venue": "Sala Oasis",
+   "price": "desde 24 €",
+   "url": "https://www.laganzua.net/conciertos/parquesvr-zaragoza-1017897",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/parquesvr-2026.jpg",
+   "first_seen": "2026-11-28"
   },
   {
    "id": "zgz-316650-316222",
@@ -581,6 +624,28 @@
    "tags": []
   },
   {
+   "id": "gz-1015964",
+   "src": "La Ganzúa",
+   "title": "Raul Clyde",
+   "artists": [
+    "Raul Clyde"
+   ],
+   "genres": [
+    "Urbano y rap"
+   ],
+   "tags": [
+    "Urbana",
+    "Reggaetón"
+   ],
+   "date": "2026-12-05",
+   "time": "21:00",
+   "venue": "Sala Oasis",
+   "price": "",
+   "url": "https://www.laganzua.net/conciertos/raul-clyde-zaragoza-1015964",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/raul-clyde-2026.jpg",
+   "first_seen": "2026-11-28"
+  },
+  {
    "id": "zgz-317581-317353",
    "src": "Agenda Zaragoza",
    "title": "WARG",
@@ -693,6 +758,27 @@
    "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
    "first_seen": "2026-11-28",
    "tags": []
+  },
+  {
+   "id": "gz-1016517",
+   "src": "La Ganzúa",
+   "title": "Rebrote",
+   "artists": [
+    "Rebrote"
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "tags": [
+    "Rock"
+   ],
+   "date": "2026-12-06",
+   "time": "20:30",
+   "venue": "Sala Oasis",
+   "price": "desde 27.5 €",
+   "url": "https://www.laganzua.net/conciertos/rebrote-zaragoza-1016517",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/rebrote-2026.jpg",
+   "first_seen": "2026-11-28"
   },
   {
    "id": "zgz-317532-317291",
@@ -1060,23 +1146,32 @@
    "tags": []
   },
   {
-   "id": "zgz-308165-306358",
-   "src": "Agenda Zaragoza",
-   "title": "Nuevas Mutaciones Tour 2026. Enrique Bunbury",
+   "id": "gz-1014963",
+   "src": "La Ganzúa",
+   "title": "Bunbury",
    "artists": [
-    "Nuevas Mutaciones Tour 2026"
+    "Bunbury"
    ],
    "genres": [
-    "Otros"
+    "Rock",
+    "Pop"
+   ],
+   "tags": [
+    "Pop Rock"
    ],
    "date": "2026-12-12",
    "time": "20:30",
    "venue": "Pabellón Príncipe Felipe",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/308165",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/enrique_bumburyh.png",
+   "price": "desde 55 €",
+   "url": "https://www.laganzua.net/conciertos/bunbury-zaragoza-1014963",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/bunbury-2026.jpg",
    "first_seen": "2026-11-28",
-   "tags": []
+   "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/308165"
+    }
+   ]
   },
   {
    "id": "zgz-317587-317359",
@@ -1734,23 +1829,32 @@
    "tags": []
   },
   {
-   "id": "zgz-304387-317378",
-   "src": "Agenda Zaragoza",
+   "id": "gz-1015770",
+   "src": "La Ganzúa",
    "title": "Fernandocosta",
    "artists": [
     "Fernandocosta"
    ],
    "genres": [
-    "Otros"
+    "Urbano y rap"
+   ],
+   "tags": [
+    "Urbana",
+    "HipHop Rap"
    ],
    "date": "2026-12-18",
    "time": "21:00",
-   "venue": "Teatro de las Esquinas",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/304387",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/9igxtm08.png",
+   "venue": "Sala Multiusos Auditorio De Zaragoza",
+   "price": "desde 38.5 €",
+   "url": "https://www.laganzua.net/conciertos/fernandocosta-zaragoza-1015770",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/fernandocosta-2025.jpg",
    "first_seen": "2026-11-28",
-   "tags": []
+   "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/304387"
+    }
+   ]
   },
   {
    "id": "zgz-317583-317355",
@@ -1865,6 +1969,28 @@
    "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
    "first_seen": "2026-11-28",
    "tags": []
+  },
+  {
+   "id": "gz-1015250",
+   "src": "La Ganzúa",
+   "title": "Delacueva",
+   "artists": [
+    "Delacueva"
+   ],
+   "genres": [
+    "Rock",
+    "Pop"
+   ],
+   "tags": [
+    "Pop Rock"
+   ],
+   "date": "2026-12-19",
+   "time": "20:00",
+   "venue": "Sala López",
+   "price": "desde 16.5 €",
+   "url": "https://www.laganzua.net/conciertos/delacueva-zaragoza-1015250",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/delacueva-2025.jpg",
+   "first_seen": "2026-11-28"
   },
   {
    "id": "zgz-317575-317347",
@@ -3056,23 +3182,57 @@
    "tags": []
   },
   {
-   "id": "zgz-317607-317380",
-   "src": "Agenda Zaragoza",
-   "title": "DRUGOS. Inverfest",
+   "id": "gz-1018167",
+   "src": "La Ganzúa",
+   "title": "Drugos",
    "artists": [
-    "DRUGOS"
+    "Drugos"
    ],
    "genres": [
-    "Rock"
+    "Rock",
+    "Indie"
+   ],
+   "tags": [
+    "Rock",
+    "Indie Rock"
    ],
    "date": "2027-01-09",
    "time": "20:00",
    "venue": "Sala López",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317607",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/drugos.png",
+   "price": "desde 17.5 €",
+   "url": "https://www.laganzua.net/conciertos/drugos-zaragoza-1018167",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/drugos-2026.jpg",
    "first_seen": "2026-11-28",
-   "tags": []
+   "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317607"
+    }
+   ]
+  },
+  {
+   "id": "gz-1016056",
+   "src": "La Ganzúa",
+   "title": "Modelo",
+   "artists": [
+    "Modelo"
+   ],
+   "genres": [
+    "Rock",
+    "Pop",
+    "Electrónica"
+   ],
+   "tags": [
+    "Pop Rock",
+    "Pop Electrónico"
+   ],
+   "date": "2027-01-09",
+   "time": "21:00",
+   "venue": "Sala Multiusos Auditorio De Zaragoza",
+   "price": "desde 29.7 €",
+   "url": "https://www.laganzua.net/conciertos/modelo-zaragoza-1016056",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/modelo-band-2026.jpg",
+   "first_seen": "2026-11-28"
   },
   {
    "id": "zgz-317608-317381",
@@ -3094,80 +3254,140 @@
    "tags": []
   },
   {
-   "id": "zgz-317609-317382",
-   "src": "Agenda Zaragoza",
-   "title": "CARIÑO. Inverfest",
+   "id": "gz-1018577",
+   "src": "La Ganzúa",
+   "title": "Axolotes Mexicanos",
    "artists": [
-    "CARIÑO"
+    "Axolotes Mexicanos"
    ],
    "genres": [
-    "Pop"
+    "Pop",
+    "Indie"
+   ],
+   "tags": [
+    "Indie Pop"
+   ],
+   "date": "2027-01-15",
+   "time": "20:30",
+   "venue": "Sala La Lata de Bombillas",
+   "price": "desde 16.5 €",
+   "url": "https://www.laganzua.net/conciertos/axolotes-mexicanos-zaragoza-1018577",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/axolotes-mexicanos-2026.jpg",
+   "first_seen": "2026-11-28",
+   "also": []
+  },
+  {
+   "id": "gz-1018168",
+   "src": "La Ganzúa",
+   "title": "Cariño",
+   "artists": [
+    "Cariño"
+   ],
+   "genres": [
+    "Pop",
+    "Indie"
+   ],
+   "tags": [
+    "Indie Pop"
    ],
    "date": "2027-01-15",
    "time": "22:00",
    "venue": "Sala Oasis",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317609",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/cari_o.png",
+   "price": "desde 20 €",
+   "url": "https://www.laganzua.net/conciertos/carino-zaragoza-1018168",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/carino-2027.jpg",
    "first_seen": "2026-11-28",
-   "tags": []
+   "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317609"
+    }
+   ]
   },
   {
-   "id": "zgz-317610-317383",
-   "src": "Agenda Zaragoza",
-   "title": "SHO-HAI. Inverfest",
+   "id": "gz-1018130",
+   "src": "La Ganzúa",
+   "title": "Sho Hai",
    "artists": [
-    "SHO-HAI"
+    "Sho Hai"
    ],
    "genres": [
-    "Otros"
+    "Urbano y rap"
+   ],
+   "tags": [
+    "Urbana",
+    "HipHop Rap"
    ],
    "date": "2027-01-16",
    "time": "21:00",
-   "venue": "Auditorio de Zaragoza Princesa Leonor",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317610",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/sho_hai.png",
+   "venue": "Sala Multiusos Auditorio De Zaragoza",
+   "price": "desde 27.5 €",
+   "url": "https://www.laganzua.net/conciertos/sho-hai-zaragoza-1018130",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/sho-hai-2026.jpg",
    "first_seen": "2026-11-28",
-   "tags": []
+   "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317610"
+    }
+   ]
   },
   {
-   "id": "zgz-317611-317384",
-   "src": "Agenda Zaragoza",
-   "title": "LOS ENEMIGOS. Inverfest",
+   "id": "gz-1018169",
+   "src": "La Ganzúa",
+   "title": "Los Enemigos",
    "artists": [
-    "LOS ENEMIGOS"
+    "Los Enemigos"
    ],
    "genres": [
-    "Otros"
+    "Rock",
+    "Pop"
+   ],
+   "tags": [
+    "Rock",
+    "Pop Rock"
    ],
    "date": "2027-01-16",
    "time": "22:00",
    "venue": "Sala Oasis",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317611",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/los_enemigos_zgz_1.png",
+   "price": "desde 31 €",
+   "url": "https://www.laganzua.net/conciertos/los-enemigos-zaragoza-1018169",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/los-enemigos-2026.jpg",
    "first_seen": "2026-11-28",
-   "tags": []
+   "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317611"
+    }
+   ]
   },
   {
-   "id": "zgz-317614-317387",
-   "src": "Agenda Zaragoza",
-   "title": "FUNAMBULISTA. Inverfest",
+   "id": "gz-1018131",
+   "src": "La Ganzúa",
+   "title": "Funambulista",
    "artists": [
-    "FUNAMBULISTA"
+    "Funambulista"
    ],
    "genres": [
-    "Otros"
+    "Rock",
+    "Pop"
+   ],
+   "tags": [
+    "Pop Rock"
    ],
    "date": "2027-01-22",
    "time": "21:00",
-   "venue": "Teatro de las Esquinas",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317614",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/zg27funambulista1esquinas_web.png",
+   "venue": "Teatro De Las Esquinas",
+   "price": "desde 27.5 €",
+   "url": "https://www.laganzua.net/conciertos/funambulista-zaragoza-1018131",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/funambulista-2026.jpg",
    "first_seen": "2026-11-28",
-   "tags": []
+   "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317614"
+    }
+   ]
   },
   {
    "id": "zgz-317613-317386",
@@ -3189,61 +3409,142 @@
    "tags": []
   },
   {
-   "id": "zgz-317612-317385",
-   "src": "Agenda Zaragoza",
-   "title": "LA BIEN QUERIDA. Inverfest",
+   "id": "gz-1018174",
+   "src": "La Ganzúa",
+   "title": "La Bien Querida",
    "artists": [
-    "LA BIEN QUERIDA"
+    "La Bien Querida"
    ],
    "genres": [
-    "Otros"
+    "Rock",
+    "Pop",
+    "Folk y autor"
+   ],
+   "tags": [
+    "Pop Rock",
+    "Música de Autor"
    ],
    "date": "2027-01-22",
    "time": "22:00",
    "venue": "Sala Oasis",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317612",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/lbq_zgz_2.png",
+   "price": "desde 27.5 €",
+   "url": "https://www.laganzua.net/conciertos/la-bien-querida-zaragoza-1018174",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/la-bien-querida-2026.jpg",
    "first_seen": "2026-11-28",
-   "tags": []
+   "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317612"
+    }
+   ]
   },
   {
-   "id": "zgz-317616-317389",
-   "src": "Agenda Zaragoza",
-   "title": "YERAI CORTÉS. Inverfest",
+   "id": "gz-1018132",
+   "src": "La Ganzúa",
+   "title": "Yerai Cortés",
    "artists": [
-    "YERAI CORTÉS"
+    "Yerai Cortés"
    ],
    "genres": [
     "Flamenco"
    ],
+   "tags": [
+    "Flamenco"
+   ],
    "date": "2027-01-23",
    "time": "20:00",
-   "venue": "Auditorio de Zaragoza Princesa Leonor",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317616",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/yerai_zgz.png",
+   "venue": "Auditorio De Zaragoza - Sala Mozart",
+   "price": "desde 39 €",
+   "url": "https://www.laganzua.net/conciertos/yerai-cortes-zaragoza-1018132",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/yerai-cortes-2027.jpg",
    "first_seen": "2026-11-28",
-   "tags": []
+   "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317616"
+    }
+   ]
   },
   {
-   "id": "zgz-317618-317391",
-   "src": "Agenda Zaragoza",
-   "title": "XOEL LÓPEZ. Inverfest",
+   "id": "gz-1015677",
+   "src": "La Ganzúa",
+   "title": "Reality",
    "artists": [
-    "XOEL LÓPEZ"
+    "Reality"
    ],
    "genres": [
+    "Urbano y rap"
+   ],
+   "tags": [
+    "Urbana",
+    "HipHop Rap"
+   ],
+   "date": "2027-01-23",
+   "time": "20:30",
+   "venue": "Sala López",
+   "price": "desde 22 €",
+   "url": "https://www.laganzua.net/conciertos/reality-zaragoza-1015677",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/reality-2026.jpg",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "id": "gz-1018133",
+   "src": "La Ganzúa",
+   "title": "Xoel López",
+   "artists": [
+    "Xoel López"
+   ],
+   "genres": [
+    "Rock",
     "Pop"
+   ],
+   "tags": [
+    "Pop Rock"
    ],
    "date": "2027-01-23",
    "time": "21:00",
    "venue": "Teatro de las Esquinas",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317618",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/zg27xoel1esquinas_web.png",
+   "price": "desde 38 €",
+   "url": "https://www.laganzua.net/conciertos/xoel-lopez-zaragoza-1018133",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/xoel-lopez-2026.jpg",
    "first_seen": "2026-11-28",
-   "tags": []
+   "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317618"
+    }
+   ]
+  },
+  {
+   "id": "gz-1018134",
+   "src": "La Ganzúa",
+   "title": "Rubén Pozo",
+   "artists": [
+    "Rubén Pozo"
+   ],
+   "genres": [
+    "Rock",
+    "Pop",
+    "Folk y autor"
+   ],
+   "tags": [
+    "Pop Rock",
+    "Americana",
+    "Rock and Roll"
+   ],
+   "date": "2027-01-23",
+   "time": "22:00",
+   "venue": "Sala La Lata De Bombillas",
+   "price": "desde 22 €",
+   "url": "https://www.laganzua.net/conciertos/ruben-pozo-zaragoza-1018134",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/ruben-pozo-2026.jpg",
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317615"
+    }
+   ]
   },
   {
    "id": "zgz-317617-317390",
@@ -3265,23 +3566,97 @@
    "tags": []
   },
   {
-   "id": "zgz-317615-317388",
-   "src": "Agenda Zaragoza",
-   "title": "RUBÉN POZO. Inverfest",
+   "id": "gz-1016744",
+   "src": "La Ganzúa",
+   "title": "Cupido",
    "artists": [
-    "RUBÉN POZO"
+    "Cupido"
    ],
    "genres": [
-    "Otros"
+    "Pop",
+    "Indie",
+    "Urbano y rap"
    ],
-   "date": "2027-01-23",
+   "tags": [
+    "Indie Pop",
+    "Urbana"
+   ],
+   "date": "2027-01-29",
    "time": "22:00",
-   "venue": "Lata de Bombillas",
+   "venue": "Sala Oasis",
+   "price": "desde 27 €",
+   "url": "https://www.laganzua.net/conciertos/cupido-zaragoza-1016744",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/cupido-2027.jpg",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "id": "gz-1016647",
+   "src": "La Ganzúa",
+   "title": "Levitants",
+   "artists": [
+    "Levitants"
+   ],
+   "genres": [
+    "Rock",
+    "Metal y punk"
+   ],
+   "tags": [
+    "Dark Rock",
+    "Post Punk"
+   ],
+   "date": "2027-01-30",
+   "time": "21:00",
+   "venue": "Sala La Lata De Bombillas",
+   "price": "desde 17.6 €",
+   "url": "https://www.laganzua.net/conciertos/levitants-zaragoza-1016647",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/the-levitants-2026.jpg",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "id": "gz-1017840",
+   "src": "La Ganzúa",
+   "title": "Molan Los 90 Festival Zaragoza",
+   "artists": [
+    "Molan Los 90 Festival Zaragoza"
+   ],
+   "genres": [
+    "Electrónica"
+   ],
+   "tags": [
+    "Electrónica",
+    "Eurodance",
+    "Techno"
+   ],
+   "date": "2027-01-31",
+   "time": "20:00",
+   "venue": "Sala Multiusos Auditorio De Zaragoza",
+   "price": "desde 26 €",
+   "url": "https://www.laganzua.net/conciertos/molan-los-90-festival-zaragoza-zaragoza-1017840",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/molan-los-90-zaragoza-2027.jpg",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "id": "gz-1017875",
+   "src": "La Ganzúa",
+   "title": "Young Fresh Fellows",
+   "artists": [
+    "Young Fresh Fellows"
+   ],
+   "genres": [
+    "Rock",
+    "Indie",
+    "Jazz, blues y soul"
+   ],
+   "tags": [
+    "Indie Rock"
+   ],
+   "date": "2027-01-31",
+   "time": "21:00",
+   "venue": "Sala Rock & Blues Cafe",
    "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317615",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/zg27pozo1lata_web_1.png",
-   "first_seen": "2026-11-28",
-   "tags": []
+   "url": "https://www.laganzua.net/conciertos/young-fresh-fellows-zaragoza-1017875",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/young-fresh-fellows-2027.jpg",
+   "first_seen": "2026-11-28"
   },
   {
    "id": "zgz-317619-317392",
@@ -3360,44 +3735,60 @@
    "tags": []
   },
   {
-   "id": "zgz-317624-317397",
-   "src": "Agenda Zaragoza",
-   "title": "TANXUGUEIRAS. Inverfest",
+   "id": "gz-1018135",
+   "src": "La Ganzúa",
+   "title": "Tanxugueiras",
    "artists": [
-    "TANXUGUEIRAS"
+    "Tanxugueiras"
    ],
    "genres": [
-    "Otros"
+    "Folk y autor"
+   ],
+   "tags": [
+    "Folk",
+    "Música Celta"
    ],
    "date": "2027-02-05",
    "time": "21:00",
-   "venue": "Teatro de las Esquinas",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317624",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/tanxu_zgz.png",
+   "venue": "Teatro De Las Esquinas",
+   "price": "desde 26.5 €",
+   "url": "https://www.laganzua.net/conciertos/tanxugueiras-zaragoza-1018135",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/tanxugueiras-2026.jpg",
    "first_seen": "2026-11-28",
-   "tags": []
+   "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317624"
+    }
+   ]
   },
   {
-   "id": "zgz-317625-317398",
-   "src": "Agenda Zaragoza",
-   "title": "TU OTRA BONITA. Inverfest",
+   "id": "gz-1018210",
+   "src": "La Ganzúa",
+   "title": "Tu Otra Bonita",
    "artists": [
-    "TU OTRA BONITA"
+    "Tu Otra Bonita"
    ],
    "genres": [
-    "Rock",
     "Pop",
-    "Flamenco"
+    "Indie"
+   ],
+   "tags": [
+    "Indie Pop"
    ],
    "date": "2027-02-05",
    "time": "22:00",
    "venue": "Sala Oasis",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317625",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/zg27bonita1oasis_web.png",
+   "price": "desde 27.5 €",
+   "url": "https://www.laganzua.net/conciertos/tu-otra-bonita-zaragoza-1018210",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/tu-otra-bonita-2026.jpg",
    "first_seen": "2026-11-28",
-   "tags": []
+   "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317625"
+    }
+   ]
   },
   {
    "id": "zgz-317623-317396",
@@ -3438,42 +3829,83 @@
    "tags": []
   },
   {
-   "id": "zgz-317630-317403",
-   "src": "Agenda Zaragoza",
-   "title": "PUÑO DRAGÓN. Inverfest",
+   "id": "gz-1017664",
+   "src": "La Ganzúa",
+   "title": "The Steepwater Band",
    "artists": [
-    "PUÑO DRAGÓN"
+    "The Steepwater Band"
    ],
    "genres": [
-    "Rock"
+    "Rock",
+    "Jazz, blues y soul"
+   ],
+   "tags": [
+    "Blues Rock"
    ],
    "date": "2027-02-06",
-   "time": "21:00",
-   "venue": "Teatro de las Esquinas",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317630",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/puno.png",
-   "first_seen": "2026-11-28",
-   "tags": []
+   "time": "20:02",
+   "venue": "Sala Rock & Blues",
+   "price": "desde 15 €",
+   "url": "https://www.laganzua.net/conciertos/the-steepwater-band-zaragoza-1017664",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/steepwater-band-2027.jpg",
+   "first_seen": "2026-11-28"
   },
   {
-   "id": "zgz-317629-317402",
-   "src": "Agenda Zaragoza",
-   "title": "NIÑOS. Inverfest",
+   "id": "gz-1018136",
+   "src": "La Ganzúa",
+   "title": "Puño Dragón",
    "artists": [
-    "NIÑOS"
+    "Puño Dragón"
    ],
    "genres": [
-    "Otros"
+    "Rock",
+    "Indie"
+   ],
+   "tags": [
+    "Indie Rock"
    ],
    "date": "2027-02-06",
    "time": "21:00",
-   "venue": "Lata de Bombillas",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317629",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/zg27ninos1lata_web.png",
+   "venue": "Teatro De Las Esquinas",
+   "price": "desde 27.5 €",
+   "url": "https://www.laganzua.net/conciertos/puno-dragon-zaragoza-1018136",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/puno-dragon-2026.jpg",
    "first_seen": "2026-11-28",
-   "tags": []
+   "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317630"
+    }
+   ]
+  },
+  {
+   "id": "gz-1018443",
+   "src": "La Ganzúa",
+   "title": "Niños",
+   "artists": [
+    "Niños"
+   ],
+   "genres": [
+    "Rock",
+    "Pop"
+   ],
+   "tags": [
+    "Pop Rock",
+    "Garaje Pop"
+   ],
+   "date": "2027-02-06",
+   "time": "21:00",
+   "venue": "Sala La Lata De Bombillas",
+   "price": "desde 16.5 €",
+   "url": "https://www.laganzua.net/conciertos/ninos-zaragoza-1018443",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/ninos-2027.jpg",
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317629"
+    }
+   ]
   },
   {
    "id": "zgz-317631-317404",
@@ -3514,23 +3946,35 @@
    "tags": []
   },
   {
-   "id": "zgz-317633-317406",
-   "src": "Agenda Zaragoza",
-   "title": "KIKO VENENO. Inverfest",
+   "id": "gz-1018137",
+   "src": "La Ganzúa",
+   "title": "Kiko Veneno",
    "artists": [
-    "KIKO VENENO"
+    "Kiko Veneno"
    ],
    "genres": [
-    "Otros"
+    "Rock",
+    "Pop",
+    "Flamenco"
+   ],
+   "tags": [
+    "Pop Rock",
+    "Rumba",
+    "Flamenco Rock"
    ],
    "date": "2027-02-12",
    "time": "20:00",
-   "venue": "Auditorio de Zaragoza Princesa Leonor",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317633",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/kiko_veneno_zgz_1.png",
+   "venue": "Auditorio De Zaragoza - Sala Mozart",
+   "price": "desde 28 €",
+   "url": "https://www.laganzua.net/conciertos/kiko-veneno-zaragoza-1018137",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/kiko-veneno-2026.jpg",
    "first_seen": "2026-11-28",
-   "tags": []
+   "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317633"
+    }
+   ]
   },
   {
    "id": "zgz-317634-317407",
@@ -3552,23 +3996,32 @@
    "tags": []
   },
   {
-   "id": "zgz-317636-317414",
-   "src": "Agenda Zaragoza",
-   "title": "CARLANGAS. Inverfest",
+   "id": "gz-1018212",
+   "src": "La Ganzúa",
+   "title": "Carlangas",
    "artists": [
-    "CARLANGAS"
+    "Carlangas"
    ],
    "genres": [
-    "Otros"
+    "Rock",
+    "Indie",
+    "Electrónica",
+    "Jazz, blues y soul"
    ],
+   "tags": [],
    "date": "2027-02-12",
    "time": "22:00",
    "venue": "Sala Oasis",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317636",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/zg27carlangas1oasis_web.png",
+   "price": "desde 20 €",
+   "url": "https://www.laganzua.net/conciertos/carlangas-zaragoza-1018212",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/carlangas-2026.jpg",
    "first_seen": "2026-11-28",
-   "tags": []
+   "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317636"
+    }
+   ]
   },
   {
    "id": "zgz-317637-317415",
@@ -3590,42 +4043,107 @@
    "tags": []
   },
   {
-   "id": "zgz-317638-317416",
-   "src": "Agenda Zaragoza",
-   "title": "STANDSTILL. Inverfest",
+   "id": "gz-1018138",
+   "src": "La Ganzúa",
+   "title": "Standstill",
    "artists": [
-    "STANDSTILL"
+    "Standstill"
    ],
    "genres": [
-    "Otros"
+    "Rock",
+    "Indie"
+   ],
+   "tags": [
+    "Indie Rock"
    ],
    "date": "2027-02-13",
    "time": "21:00",
-   "venue": "Teatro de las Esquinas",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317638",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/zg27standstill1esquinas_web.png",
+   "venue": "Teatro De Las Esquinas",
+   "price": "desde 26.5 €",
+   "url": "https://www.laganzua.net/conciertos/standstill-zaragoza-1018138",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/standstill-2027.jpg",
    "first_seen": "2026-11-28",
-   "tags": []
+   "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317638"
+    }
+   ]
   },
   {
-   "id": "zgz-317639-317417",
-   "src": "Agenda Zaragoza",
-   "title": "BEGUT. Inverfest",
+   "id": "gz-1017489",
+   "src": "La Ganzúa",
+   "title": "Rupatrupa",
    "artists": [
-    "BEGUT"
+    "Rupatrupa"
    ],
    "genres": [
-    "Otros"
+    "Flamenco"
+   ],
+   "tags": [
+    "Reggae",
+    "Rumba"
+   ],
+   "date": "2027-02-18",
+   "time": "21:00",
+   "venue": "Sala La Casa Del Loco",
+   "price": "desde 24 €",
+   "url": "https://www.laganzua.net/conciertos/rupatrupa-zaragoza-1017489",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/rupatrupa-2027.jpg",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "id": "gz-1015792",
+   "src": "La Ganzúa",
+   "title": "Mujeres",
+   "artists": [
+    "Mujeres"
+   ],
+   "genres": [
+    "Pop",
+    "Indie"
+   ],
+   "tags": [
+    "Power Pop",
+    "Indie Pop"
+   ],
+   "date": "2027-02-18",
+   "time": "22:00",
+   "venue": "Sala Oasis",
+   "price": "desde 18 €",
+   "url": "https://www.laganzua.net/conciertos/mujeres-zaragoza-1015792",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/mujeres-2026.jpg",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "id": "gz-1018215",
+   "src": "La Ganzúa",
+   "title": "Begut",
+   "artists": [
+    "Begut"
+   ],
+   "genres": [
+    "Rock",
+    "Pop",
+    "Folk y autor"
+   ],
+   "tags": [
+    "Pop Rock",
+    "Música de Autor"
    ],
    "date": "2027-02-19",
    "time": "20:00",
    "venue": "Sala López",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317639",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/zg27begut1lopez_web_3_1.png",
+   "price": "desde 20 €",
+   "url": "https://www.laganzua.net/conciertos/begut-zaragoza-1018215",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/begut-2027.jpg",
    "first_seen": "2026-11-28",
-   "tags": []
+   "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317639"
+    }
+   ]
   },
   {
    "id": "zgz-317641-317419",
@@ -3666,6 +4184,58 @@
    "tags": []
   },
   {
+   "id": "gz-1017155",
+   "src": "La Ganzúa",
+   "title": "Kase O",
+   "artists": [
+    "Kase O"
+   ],
+   "genres": [
+    "Urbano y rap"
+   ],
+   "tags": [
+    "Urbana",
+    "HipHop Rap"
+   ],
+   "date": "2027-02-20",
+   "time": "21:00",
+   "venue": "Pabellón Príncipe Felipe",
+   "price": "desde 49 €",
+   "url": "https://www.laganzua.net/conciertos/kase-o-zaragoza-1017155",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/kase-o-2027.jpg",
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/315793"
+    }
+   ]
+  },
+  {
+   "id": "gz-1018482",
+   "src": "La Ganzúa",
+   "title": "Los Estanques",
+   "artists": [
+    "Los Estanques"
+   ],
+   "genres": [
+    "Rock",
+    "Jazz, blues y soul"
+   ],
+   "tags": [
+    "Rock",
+    "Psicodelia",
+    "Progresivo"
+   ],
+   "date": "2027-02-20",
+   "time": "21:00",
+   "venue": "Sala Rock & Blues",
+   "price": "desde 18 €",
+   "url": "https://www.laganzua.net/conciertos/los-estanques-zaragoza-1018482",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/los-estanques-2027.jpg",
+   "first_seen": "2026-11-28"
+  },
+  {
    "id": "zgz-317642-317420",
    "src": "Agenda Zaragoza",
    "title": "NEPAL NEPAL. Inverfest",
@@ -3685,81 +4255,457 @@
    "tags": []
   },
   {
-   "id": "zgz-315793-315285",
-   "src": "Agenda Zaragoza",
-   "title": "Kase.O. Gira Camisa de Fuerza 2027",
+   "id": "gz-1018139",
+   "src": "La Ganzúa",
+   "title": "Gara Durán",
    "artists": [
-    "Kase.O"
+    "Gara Durán"
    ],
    "genres": [
-    "Urbano y rap",
-    "Clásica"
+    "Pop",
+    "Indie"
    ],
-   "date": "2027-02-20",
-   "time": "21:00",
-   "venue": "Pabellón Príncipe Felipe",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/315793",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/kaseoh-1.png",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317643-317421",
-   "src": "Agenda Zaragoza",
-   "title": "GARA DURÁN. Inverfest",
-   "artists": [
-    "GARA DURÁN"
-   ],
-   "genres": [
-    "Pop"
+   "tags": [
+    "Indie Pop"
    ],
    "date": "2027-02-26",
    "time": "20:00",
    "venue": "Sala López",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317643",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/iv27gara1lopez_web.png",
+   "price": "desde 20 €",
+   "url": "https://www.laganzua.net/conciertos/gara-duran-zaragoza-1018139",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/gara-duran-2026.jpg",
    "first_seen": "2026-11-28",
-   "tags": []
+   "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317643"
+    }
+   ]
   },
   {
-   "id": "zgz-317644-317422",
-   "src": "Agenda Zaragoza",
-   "title": "D. VALENTINO. Inverfest",
+   "id": "gz-1018175",
+   "src": "La Ganzúa",
+   "title": "D.valentino",
    "artists": [
-    "D"
+    "D.valentino"
    ],
    "genres": [
-    "Otros"
+    "Urbano y rap",
+    "Jazz, blues y soul"
+   ],
+   "tags": [
+    "Urbana",
+    "Rhythm &amp; Blues"
    ],
    "date": "2027-02-26",
    "time": "21:00",
-   "venue": "Auditorio de Zaragoza Princesa Leonor",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317644",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/zg27valentino1multiusos_web.png",
+   "venue": "Sala Multiusos Auditorio De Zaragoza",
+   "price": "desde 31 €",
+   "url": "https://www.laganzua.net/conciertos/d-valentino-zaragoza-1018175",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/dvalentino-2027.jpg",
    "first_seen": "2026-11-28",
-   "tags": []
+   "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317644"
+    }
+   ]
   },
   {
-   "id": "zgz-317645-317423",
-   "src": "Agenda Zaragoza",
-   "title": "RODRIGO CUEVAS. Inverfest",
+   "id": "gz-1015980",
+   "src": "La Ganzúa",
+   "title": "Ginebras",
    "artists": [
-    "RODRIGO CUEVAS"
+    "Ginebras"
    ],
    "genres": [
-    "Otros"
+    "Rock",
+    "Pop",
+    "Indie",
+    "Metal y punk"
+   ],
+   "tags": [
+    "Punk Pop",
+    "Indie Pop",
+    "Indie Rock"
+   ],
+   "date": "2027-02-26",
+   "time": "21:00",
+   "venue": "Sala Oasis",
+   "price": "desde 27.5 €",
+   "url": "https://www.laganzua.net/conciertos/ginebras-zaragoza-1015980",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/ginebras-2027.jpg",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "id": "gz-1018140",
+   "src": "La Ganzúa",
+   "title": "Rodrigo Cuevas",
+   "artists": [
+    "Rodrigo Cuevas"
+   ],
+   "genres": [
+    "Electrónica",
+    "Folk y autor"
+   ],
+   "tags": [
+    "Folk",
+    "Electrónica"
    ],
    "date": "2027-02-27",
    "time": "21:00",
-   "venue": "Auditorio de Zaragoza Princesa Leonor",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317645",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/rodrigo_cuevas-1.png",
+   "venue": "Sala Multiusos Auditorio De Zaragoza",
+   "price": "desde 44 €",
+   "url": "https://www.laganzua.net/conciertos/rodrigo-cuevas-zaragoza-1018140",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/rodrigo-cuevas-2026.jpg",
    "first_seen": "2026-11-28",
-   "tags": []
+   "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317645"
+    }
+   ]
+  },
+  {
+   "id": "gz-1017032",
+   "src": "La Ganzúa",
+   "title": "Metrika",
+   "artists": [
+    "Metrika"
+   ],
+   "genres": [
+    "Urbano y rap"
+   ],
+   "tags": [
+    "Urbana",
+    "Reguetón",
+    "Trap"
+   ],
+   "date": "2027-02-27",
+   "time": "21:00",
+   "venue": "Sala Oasis",
+   "price": "desde 24 €",
+   "url": "https://www.laganzua.net/conciertos/metrika-zaragoza-1017032",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/metrika-2027.jpg",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "id": "gz-1016571",
+   "src": "La Ganzúa",
+   "title": "Balkan Paradise Orchestra",
+   "artists": [
+    "Balkan Paradise Orchestra"
+   ],
+   "genres": [
+    "Folk y autor"
+   ],
+   "tags": [
+    "World Music",
+    "Mestizaje"
+   ],
+   "date": "2027-03-04",
+   "time": "20:30",
+   "venue": "Sala López",
+   "price": "desde 18 €",
+   "url": "https://www.laganzua.net/conciertos/balkan-paradise-orchestra-zaragoza-1016571",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/balkan-paradise-orchestra-2026.jpg",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "id": "gz-1017390",
+   "src": "La Ganzúa",
+   "title": "Ill Pekeño & Ergo Pro",
+   "artists": [
+    "Ill Pekeño & Ergo Pro"
+   ],
+   "genres": [
+    "Urbano y rap"
+   ],
+   "tags": [
+    "Urbana",
+    "HipHop Rap"
+   ],
+   "date": "2027-03-05",
+   "time": "21:00",
+   "venue": "Sala Oasis",
+   "price": "",
+   "url": "https://www.laganzua.net/conciertos/ill-pekeno-ergo-pro-zaragoza-1017390",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/ill-pekeno-ergo-pro-2027.jpg",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "id": "gz-1017898",
+   "src": "La Ganzúa",
+   "title": "Iñigo Quintero",
+   "artists": [
+    "Iñigo Quintero"
+   ],
+   "genres": [
+    "Rock",
+    "Pop"
+   ],
+   "tags": [
+    "Pop Rock"
+   ],
+   "date": "2027-03-06",
+   "time": "20:00",
+   "venue": "Sala López",
+   "price": "desde 22 €",
+   "url": "https://www.laganzua.net/conciertos/inigo-quintero-zaragoza-1017898",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/inigo-quintero-2026.jpg",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "id": "gz-1017435",
+   "src": "La Ganzúa",
+   "title": "Anabel Lee",
+   "artists": [
+    "Anabel Lee"
+   ],
+   "genres": [
+    "Rock",
+    "Pop",
+    "Indie",
+    "Metal y punk"
+   ],
+   "tags": [
+    "Punk Pop",
+    "Indie Rock"
+   ],
+   "date": "2027-03-06",
+   "time": "20:30",
+   "venue": "Sala La Lata De Bombillas",
+   "price": "desde 17.61 €",
+   "url": "https://www.laganzua.net/conciertos/anabel-lee-zaragoza-1017435",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/anabel-lee-2026.jpg",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "id": "gz-1018283",
+   "src": "La Ganzúa",
+   "title": "Álvaro De Luna",
+   "artists": [
+    "Álvaro De Luna"
+   ],
+   "genres": [
+    "Rock",
+    "Pop"
+   ],
+   "tags": [
+    "Pop Rock"
+   ],
+   "date": "2027-03-12",
+   "time": "21:00",
+   "venue": "Sala Oasis",
+   "price": "",
+   "url": "https://www.laganzua.net/conciertos/alvaro de-luna-zaragoza-1018283",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/alvaro-de-luna-2026.jpg",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "id": "gz-1017855",
+   "src": "La Ganzúa",
+   "title": "Siempre Héroes",
+   "artists": [
+    "Siempre Héroes"
+   ],
+   "genres": [
+    "Rock",
+    "Pop",
+    "Tributos"
+   ],
+   "tags": [],
+   "date": "2027-03-19",
+   "time": "21:00",
+   "venue": "Sala Multiusos Auditorio de Zaragoza",
+   "price": "desde 38.5 €",
+   "url": "https://www.laganzua.net/conciertos/siempre-heroes-tributo-a-heroes-del-silencio-zaragoza-1017855",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/siempre-heroes-2027.jpg",
+   "first_seen": "2026-11-28",
+   "also": []
+  },
+  {
+   "id": "gz-1018452",
+   "src": "La Ganzúa",
+   "title": "Barry B",
+   "artists": [
+    "Barry B"
+   ],
+   "genres": [
+    "Urbano y rap"
+   ],
+   "tags": [
+    "HipHop Rap",
+    "Urbana",
+    "Varios"
+   ],
+   "date": "2027-03-31",
+   "time": "21:00",
+   "venue": "Sala Oasis",
+   "price": "desde 28 €",
+   "url": "https://www.laganzua.net/conciertos/barry-b-segunda-fecha-zaragoza-zaragoza-1018452",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/barry-b-2026.jpg",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "id": "gz-1017624",
+   "src": "La Ganzúa",
+   "title": "Barry B",
+   "artists": [
+    "Barry B"
+   ],
+   "genres": [
+    "Urbano y rap"
+   ],
+   "tags": [
+    "HipHop Rap",
+    "Urbana",
+    "Varios"
+   ],
+   "date": "2027-04-01",
+   "time": "21:00",
+   "venue": "Sala Oasis",
+   "price": "",
+   "url": "https://www.laganzua.net/conciertos/barry-b-zaragoza-1017624",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/barry-b-2026.jpg",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "id": "gz-1018248",
+   "src": "La Ganzúa",
+   "title": "Zetazen",
+   "artists": [
+    "Zetazen"
+   ],
+   "genres": [
+    "Urbano y rap"
+   ],
+   "tags": [
+    "Urbana",
+    "HipHop Rap"
+   ],
+   "date": "2027-04-02",
+   "time": "20:30",
+   "venue": "Sala López",
+   "price": "desde 19.8 €",
+   "url": "https://www.laganzua.net/conciertos/zetazen-zaragoza-1018248",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/zetazen-2027.jpg",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "id": "gz-1017974",
+   "src": "La Ganzúa",
+   "title": "Foyone",
+   "artists": [
+    "Foyone"
+   ],
+   "genres": [
+    "Urbano y rap"
+   ],
+   "tags": [
+    "Urbana",
+    "HipHop Rap"
+   ],
+   "date": "2027-04-03",
+   "time": "20:00",
+   "venue": "Sala López",
+   "price": "desde 24.2 €",
+   "url": "https://www.laganzua.net/conciertos/foyone-zaragoza-1017974",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/foyone-2027.jpg",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "id": "gz-1018516",
+   "src": "La Ganzúa",
+   "title": "Izaro",
+   "artists": [
+    "Izaro"
+   ],
+   "genres": [
+    "Rock",
+    "Pop",
+    "Folk y autor"
+   ],
+   "tags": [
+    "Pop Rock",
+    "Folk",
+    "Música de Autor"
+   ],
+   "date": "2027-04-10",
+   "time": "21:00",
+   "venue": "Sala López",
+   "price": "",
+   "url": "https://www.laganzua.net/conciertos/izaro-zaragoza-1018516",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/izaro-2027.jpg",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "id": "gz-1018551",
+   "src": "La Ganzúa",
+   "title": "Rulo Y La Contrabanda",
+   "artists": [
+    "Rulo Y La Contrabanda"
+   ],
+   "genres": [
+    "Rock",
+    "Pop"
+   ],
+   "tags": [
+    "Pop Rock"
+   ],
+   "date": "2027-04-16",
+   "time": "21:00",
+   "venue": "Sala Oasis",
+   "price": "",
+   "url": "https://www.laganzua.net/conciertos/rulo-y-la-contrabanda-zaragoza-1018551",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/rulo-y-la-contrabanda-2027b.jpg",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "id": "gz-1017181",
+   "src": "La Ganzúa",
+   "title": "Talco",
+   "artists": [
+    "Talco"
+   ],
+   "genres": [
+    "Rock",
+    "Metal y punk"
+   ],
+   "tags": [
+    "Punk Rock",
+    "Ska Punk"
+   ],
+   "date": "2027-04-22",
+   "time": "21:00",
+   "venue": "Teatro De Las Esquinas",
+   "price": "desde 25 €",
+   "url": "https://www.laganzua.net/conciertos/talco-zaragoza-1017181",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/talco-2027.jpg",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "id": "gz-1017815",
+   "src": "La Ganzúa",
+   "title": "Nerve Agent",
+   "artists": [
+    "Nerve Agent"
+   ],
+   "genres": [
+    "Metal y punk",
+    "Electrónica"
+   ],
+   "tags": [
+    "Electrónica",
+    "Punk"
+   ],
+   "date": "2027-04-30",
+   "time": "21:30",
+   "venue": "Sala La Casa Del Loco",
+   "price": "desde 19.8 €",
+   "url": "https://www.laganzua.net/conciertos/nerve-agent-zaragoza-1017815",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/nerve-agent-2026.jpg",
+   "first_seen": "2026-11-28"
   },
   {
    "id": "zgz-315794-315286",
@@ -3784,6 +4730,99 @@
    "tags": []
   },
   {
+   "id": "gz-1017888",
+   "src": "La Ganzúa",
+   "title": "Viva Belgrado",
+   "artists": [
+    "Viva Belgrado"
+   ],
+   "genres": [
+    "Rock",
+    "Pop",
+    "Metal y punk"
+   ],
+   "tags": [
+    "Post Rock",
+    "Punk Pop"
+   ],
+   "date": "2027-05-15",
+   "time": "22:00",
+   "venue": "Sala Oasis",
+   "price": "desde 20 €",
+   "url": "https://www.laganzua.net/conciertos/viva-belgrado-zaragoza-1017888",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/viva-belgrado-2027.jpg",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "id": "gz-1017886",
+   "src": "La Ganzúa",
+   "title": "Los Punsetes",
+   "artists": [
+    "Los Punsetes"
+   ],
+   "genres": [
+    "Pop",
+    "Indie"
+   ],
+   "tags": [
+    "Indie Pop"
+   ],
+   "date": "2027-05-21",
+   "time": "22:00",
+   "venue": "Sala Oasis",
+   "price": "desde 20 €",
+   "url": "https://www.laganzua.net/conciertos/los-punsetes-zaragoza-1017886",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/los-punsetes-2027.jpg",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "id": "gz-1018537",
+   "src": "La Ganzúa",
+   "title": "Stratovarius",
+   "artists": [
+    "Stratovarius"
+   ],
+   "genres": [
+    "Rock",
+    "Metal y punk"
+   ],
+   "tags": [
+    "Hard Rock",
+    "Metal"
+   ],
+   "date": "2027-05-22",
+   "time": "20:00",
+   "venue": "Sala Multiusos Auditorio De Zaragoza",
+   "price": "",
+   "url": "https://www.laganzua.net/conciertos/stratovarius-zaragoza-1018537",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/stratovarius-2027g.jpg",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "id": "gz-1017692",
+   "src": "La Ganzúa",
+   "title": "Mägo De Oz",
+   "artists": [
+    "Mägo De Oz"
+   ],
+   "genres": [
+    "Rock",
+    "Metal y punk"
+   ],
+   "tags": [
+    "Hard Rock",
+    "Metal",
+    "Heaqvy Metal"
+   ],
+   "date": "2027-05-22",
+   "time": "20:30",
+   "venue": "Sala Multiusos Auditorio De Zaragoza",
+   "price": "desde 49.5 €",
+   "url": "https://www.laganzua.net/conciertos/mago-de-oz-stratovarius-obus-zaragoza-1017692",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/certamen-pop-rock-zaragoza-2027.jpg",
+   "first_seen": "2026-11-28"
+  },
+  {
    "id": "zgz-315810-315303",
    "src": "Agenda Zaragoza",
    "title": "Federico Albanese. The Blue Hour",
@@ -3803,23 +4842,213 @@
    "tags": []
   },
   {
-   "id": "zgz-315795-315287",
-   "src": "Agenda Zaragoza",
-   "title": "Concierto de David Bisbal. Tour Eternos 2027",
+   "id": "gz-1017364",
+   "src": "La Ganzúa",
+   "title": "David Bisbal",
    "artists": [
     "David Bisbal"
    ],
    "genres": [
-    "Otros"
+    "Rock",
+    "Pop"
+   ],
+   "tags": [
+    "Pop Rock"
    ],
    "date": "2027-06-12",
-   "time": "21:30",
+   "time": "21:00",
    "venue": "Pabellón Príncipe Felipe",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/315795",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/davis_bisbalh.png",
+   "price": "desde 55 €",
+   "url": "https://www.laganzua.net/conciertos/david-bisbal-zaragoza-1017364",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/david-bisbal-2027.jpg",
    "first_seen": "2026-11-28",
-   "tags": []
+   "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/315795"
+    }
+   ]
+  },
+  {
+   "id": "gz-1018418",
+   "src": "La Ganzúa",
+   "title": "Alejandro Sanz",
+   "artists": [
+    "Alejandro Sanz"
+   ],
+   "genres": [
+    "Rock",
+    "Pop"
+   ],
+   "tags": [
+    "Pop Rock"
+   ],
+   "date": "2027-06-26",
+   "time": "21:00",
+   "venue": "Estadio Ibercaja",
+   "price": "desde 59.4 €",
+   "url": "https://www.laganzua.net/conciertos/alejandro-sanz-zaragoza-1018418",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/alejandro-sanz-2027.jpg",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "id": "gz-1018234",
+   "src": "La Ganzúa",
+   "title": "Dani Martín",
+   "artists": [
+    "Dani Martín"
+   ],
+   "genres": [
+    "Rock",
+    "Pop"
+   ],
+   "tags": [
+    "Pop Rock"
+   ],
+   "date": "2027-07-02",
+   "time": "22:00",
+   "venue": "Estadio Ibercaja",
+   "price": "desde 60 €",
+   "url": "https://www.laganzua.net/conciertos/dani-martin-zaragoza-1018234",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/dani-martin-2027.jpg",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "id": "gz-1017829",
+   "src": "La Ganzúa",
+   "title": "Arde Bogotá",
+   "artists": [
+    "Arde Bogotá"
+   ],
+   "genres": [
+    "Rock",
+    "Indie"
+   ],
+   "tags": [
+    "Indie Rock"
+   ],
+   "date": "2027-07-03",
+   "time": "21:00",
+   "venue": "Estadio Ibercaja",
+   "price": "desde 59 €",
+   "url": "https://www.laganzua.net/conciertos/arde-bogota-zaragoza-1017829",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/arde-bogota-2027.jpg",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "id": "gz-1016302",
+   "src": "La Ganzúa",
+   "title": "El Barrio",
+   "artists": [
+    "El Barrio"
+   ],
+   "genres": [
+    "Rock",
+    "Pop",
+    "Flamenco"
+   ],
+   "tags": [
+    "Pop Rock",
+    "Flamenco"
+   ],
+   "date": "2027-09-04",
+   "time": "21:00",
+   "venue": "Antiguo Campo De Fútbol",
+   "price": "",
+   "url": "https://www.laganzua.net/conciertos/el-barrio-ejea-de-los-caballeros-1016302",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/el-barrio-2027.jpg",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "id": "gz-1017715",
+   "src": "La Ganzúa",
+   "title": "Gotthard",
+   "artists": [
+    "Gotthard"
+   ],
+   "genres": [
+    "Rock",
+    "Metal y punk"
+   ],
+   "tags": [
+    "Hard Rock",
+    "Metal"
+   ],
+   "date": "2027-09-18",
+   "time": "20:00",
+   "venue": "Sala Multiusos Auditorio De Zaragoza",
+   "price": "desde 49.5 €",
+   "url": "https://www.laganzua.net/conciertos/gotthard-zaragoza-1017715",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/gotthard-2027.jpg",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "id": "gz-1017502",
+   "src": "La Ganzúa",
+   "title": "Tierra Santa",
+   "artists": [
+    "Tierra Santa"
+   ],
+   "genres": [
+    "Rock",
+    "Metal y punk"
+   ],
+   "tags": [
+    "Hard Rock",
+    "Metal",
+    "Heavy Metal"
+   ],
+   "date": "2027-11-12",
+   "time": "21:00",
+   "venue": "Sala La Casa Del Loco",
+   "price": "desde 27 €",
+   "url": "https://www.laganzua.net/conciertos/tierra-santa-zaragoza-1017502",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/tierra-santa-2027.jpg",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "id": "gz-1017018",
+   "src": "La Ganzúa",
+   "title": "Al Safir",
+   "artists": [
+    "Al Safir"
+   ],
+   "genres": [
+    "Urbano y rap"
+   ],
+   "tags": [
+    "Urbana",
+    "HipHop Rap",
+    "Trap"
+   ],
+   "date": "2027-11-12",
+   "time": "22:00",
+   "venue": "Sala Oasis",
+   "price": "desde 27.5 €",
+   "url": "https://www.laganzua.net/conciertos/al-safir-zaragoza-1017018",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/al-safir-2027.jpg",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "id": "gz-1018355",
+   "src": "La Ganzúa",
+   "title": "Pecos",
+   "artists": [
+    "Pecos"
+   ],
+   "genres": [
+    "Pop"
+   ],
+   "tags": [
+    "Pop Melódico"
+   ],
+   "date": "2027-11-20",
+   "time": "21:00",
+   "venue": "Pabellón Príncipe Felipe",
+   "price": "desde 49.5 €",
+   "url": "https://www.laganzua.net/conciertos/pecos-zaragoza-1018355",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/pecos-2027.jpg",
+   "first_seen": "2026-11-28"
   }
  ]
 }
