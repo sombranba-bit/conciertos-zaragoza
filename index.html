@@ -197,6 +197,8 @@ const TABS=[
 fetch('events.json?'+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
   const usos={};d.events.forEach(e=>e.img&&(usos[e.img]=(usos[e.img]||0)+1));
   d.events.forEach(e=>{if(usos[e.img]>3)e.img=''});
+  const alta=d.events.reduce((m,e)=>e.first_seen<m?e.first_seen:m,'9999'); // día de la carga inicial: no es novedad
+  d.events.forEach(e=>{if(e.first_seen===alta)e.first_seen='0000-00-00'});
   EV=d.events.filter(e=>e.date>=hoy).map(e=>({...e,artists:e.artists?.length?e.artists:[e.title],genres:e.genres?.length?e.genres:['Otros'],
     _q:norm([e.title,e.venue,...(e.artists||[]),...(e.genres||[]),...(e.tags||[])].join(' '))}));
   $('upd').textContent='Actualizado '+new Date(d.updated).toLocaleString('es-ES',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
