@@ -1,0 +1,126 @@
+"""Prueba sin red: python test_scraper.py"""
+import datetime as dt, json, os, tempfile
+import scraper
+
+hoy = dt.date.today()
+fut = (hoy + dt.timedelta(days=10)).isoformat()
+pas = (hoy - dt.timedelta(days=3)).isoformat()
+
+# --- Agenda Zaragoza: estructura real (category id 16 = Música, subEvent.location, openingHours, price)
+ZGZ = {"totalCount": 4, "result": [
+    {"id": 1, "title": "Nuevas Mutaciones Tour 2026. Enrique Bunbury", "type": "Otras", "category": [{"id": 16, "title": "Música"}],
+     "image": "//www.zaragoza.es/img.png", "price": [{"fareGroup": "General", "hasCurrencyValue": 30}],
+     "subEvent": [{"id": 9, "startDate": fut + "T00:00:00", "endDate": fut + "T00:00:00",
+                   "location": {"title": "Sala de Música. Rock and  Blues "}, "openingHours": [{"startTime": "21:00"}]}]},
+    {"id": 2, "title": "Curso de guitarra", "type": "Cursos y talleres", "category": [{"id": 16}],
+     "subEvent": [{"startDate": fut, "location": {"title": "CC Delicias"}}]},
+    {"id": 3, "title": "Exposición", "category": [{"id": 19}], "subEvent": [{"startDate": fut, "location": {}}]},
+    {"id": 4, "title": "Jazz pasado", "category": [{"id": 16}], "price": [{"hasCurrencyValue": 0}],
+     "subEvent": [{"startDate": pas, "endDate": pas, "location": {"title": "Ver descripción"}}]},
+]}
+
+# --- La Ganzúa: JSON-LD MusicEvent + tarjeta <li id="c-ID"> con géneros en p.datosp
+def ld(cid, nombre, fecha, sala, precio, estado="EventScheduled"):
+    return json.dumps({"@context": "https://schema.org", "@type": "MusicEvent", "name": nombre,
+                       "url": f"https://www.laganzua.net/conciertos/x-zaragoza-{cid}",
+                       "image": "https://www.laganzua.net/f.jpg", "startDate": f"{fecha}T20:30:00+01:00",
+                       "eventStatus": f"https://schema.org/{estado}", "offers": {"price": precio},
+                       "performer": {"@type": "MusicGroup", "name": nombre},
+                       "location": {"@type": "Place", "name": sala}})
+
+GZ1 = f"""<script type="application/ld+json">{{"@graph":[]}}</script>
+<script type="application/ld+json">{ld(101, "Bunbury", fut, "Pabellón Príncipe Felipe", 55)}</script>
+<script type="application/ld+json">{ld(102, "Drugos", fut, "Sala López", 0)}</script>
+<script type="application/ld+json">{ld(103, "Cancelados", fut, "X", 10, "EventCancelled")}</script>
+<ul><li id="c-101" data-date="x"><div class="card"><h2><a href="#">Bunbury</a></h2><p class="datosp"> | Pop Rock</p></div></li>
+<li id="c-102"><div class="card"><p class="datosp"> | Rock, Indie Rock</p></div></li></ul>"""
+
+TM = {"_embedded": {"events": [
+    {"id": "A", "name": "Gira grande", "dates": {"start": {"localDate": fut, "localTime": "21:00:00"}},
+     "classifications": [{"genre": {"name": "Hip-Hop/Rap"}, "subGenre": {"name": "Undefined"}}],
+     "_embedded": {"venues": [{"name": "Pabellón"}], "attractions": [{"name": "Rapero X"}]},
+     "url": "https://tm/a", "priceRanges": [{"min": 25}]},
+    {"id": "B", "name": "Cancelado", "dates": {"start": {"localDate": fut}, "status": {"code": "cancelled"}}, "url": "u"},
+]}}
+
+
+def fake_get(url, as_json=True):
+    if "ticketmaster" in url:
+        return TM
+    if "laganzua" in url:
+        return GZ1 if url.endswith("/zaragoza") else "<html></html>"
+    return ZGZ
+
+
+scraper.get = fake_get
+
+z = scraper.zaragoza()
+assert [e["title"] for e in z] == ["Nuevas Mutaciones Tour 2026. Enrique Bunbury"], z  # sin cursos, otras categorías ni pasados
+assert z[0]["venue"] == "Sala Rock and Blues" and z[0]["time"] == "21:00" and z[0]["price"] == "30 €"
+assert z[0]["img"].startswith("https://") and z[0]["artists"] == ["Nuevas Mutaciones Tour 2026"]
+assert scraper.artistas_de_titulo("Bunbury - Gira 2026") == ["Bunbury"]
+# fusión: artista dentro del título del otro, mismo día; distinto día no
+assert scraper.mismo({"date": "d", "artists": ["Bunbury"], "title": "Bunbury"}, {"date": "d", "artists": ["Nuevas"], "title": "Gira. Enrique Bunbury"})
+assert not scraper.mismo({"date": "d", "artists": ["Bunbury"], "title": "Bunbury"}, {"date": "e", "artists": ["Bunbury"], "title": "Bunbury"})
+assert not scraper.mismo({"date": "d", "artists": ["Navidad"], "title": "Concierto de Navidad"}, {"date": "d", "artists": ["X"], "title": "Ronda de Navidad"})
+assert not scraper.mismo({"date": "d", "time": "23:00", "artists": ["Shake-A-Round"], "title": "S"}, {"date": "d", "time": "21:00", "artists": ["Shake-A-Round Los Torontos"], "title": "S"})
+assert not scraper.mismo({"date": "d", "artists": ["Ira"], "title": "Ira"}, {"date": "d", "artists": ["Mirador"], "title": "Mirador"})  # nombres cortos no
+
+g = scraper.ganzua()
+assert [e["title"] for e in g] == ["Bunbury", "Drugos"], g  # cancelado fuera, para en la página vacía
+assert g[0]["genres"] == ["Rock", "Pop"] and g[0]["price"] == "desde 55 €" and g[0]["time"] == "20:30"
+assert g[1]["genres"] == ["Rock", "Indie"] and g[1]["price"] == "" and g[1]["tags"] == ["Rock", "Indie Rock"]
+
+t = scraper.ticketmaster("k")
+assert len(t) == 1 and t[0]["genres"] == ["Urbano y rap"] and t[0]["tags"] == ["Hip-Hop/Rap"]
+assert t[0]["artists"] == ["Rapero X"] and t[0]["price"] == "desde 25 €"
+
+# tarjeta sin género no roba el de la siguiente; precios como texto
+html2 = f'''<script defer type="application/ld+json">{ld(201, "Uno", fut, "S", "20")}</script>
+<script type="application/ld+json">{ld(202, "Dos", fut, "S", 0)}</script>
+<li id="c-201"><div class="card"><h2>Uno</h2></div></li><li id="c-202"><p class="datosp"> | Jazz</p></li>'''
+u, d2 = scraper.ganzua_pagina(html2)
+assert u["tags"] == [] and d2["tags"] == ["Jazz"] and u["price"] == "desde 20 €", (u, d2)
+assert scraper.euros("12,5") == "12.5 €" and scraper.euros(None) == "" and scraper.euros(0, gratis=True) == "Gratis"
+
+# clasificador: límites de palabra
+assert scraper.clasificar("Música popular") == ["Otros"] and scraper.clasificar("Rapsodia") == ["Otros"]
+assert scraper.artistas_de_titulo("Concierto espejo Willowisp + El Bosque") == ["Willowisp", "El Bosque"]
+
+os.chdir(tempfile.mkdtemp())
+os.environ["TM_KEY"] = "k"
+# events.json de la v1 (sin "sources"): no debe avisar de todo como nuevo
+json.dump({"updated": "x", "events": [{"id": "zgz-1-x", "src": "Agenda Zaragoza", "title": "Viejo", "date": fut, "first_seen": "2000-01-01"}]},
+          open("events.json", "w", encoding="utf-8"))
+scraper.main()
+assert open("new.txt", encoding="utf-8").read() == ""
+os.remove("events.json")
+scraper.main()
+d = json.load(open("events.json", encoding="utf-8"))
+titulos = [e["title"] for e in d["events"]]
+assert len(d["events"]) == 3, titulos  # Bunbury de Zaragoza y de La Ganzúa fusionados
+bun = next(e for e in d["events"] if e["artists"] == ["Bunbury"])
+assert bun["src"] == "La Ganzúa" and bun["also"][0]["src"] == "Agenda Zaragoza"
+assert d["sources"] == {"Agenda Zaragoza": 1, "La Ganzúa": 2, "Ticketmaster": 1}
+assert open("new.txt", encoding="utf-8").read() == ""  # primera pasada no avisa
+
+# segunda pasada: uno nuevo avisa; los conocidos conservan first_seen
+for e in d["events"]:
+    e["first_seen"] = "2000-01-01"
+json.dump(d, open("events.json", "w", encoding="utf-8"))
+TM["_embedded"]["events"].append({"id": "C", "name": "Nuevo", "dates": {"start": {"localDate": fut}}, "url": "u"})
+scraper.main()
+d2 = json.load(open("events.json", encoding="utf-8"))
+assert sum(e["first_seen"] == "2000-01-01" for e in d2["events"]) == 3
+assert "Nuevo" in open("new.txt", encoding="utf-8").read()
+
+# si una fuente cae, sus conciertos conocidos se conservan sin duplicarse
+scraper.get = lambda url, as_json=True: (_ for _ in ()).throw(OSError("caído")) if "laganzua" in url else fake_get(url)
+scraper.main()
+d3 = json.load(open("events.json", encoding="utf-8"))
+assert len(d3["events"]) == 4 and any(e["src"] == "La Ganzúa" for e in d3["events"]), [e["title"] for e in d3["events"]]
+assert d3["sources"]["La Ganzúa"] is None
+scraper.main()  # segundo día con la fuente caída: sin enlaces repetidos
+bun = next(e for e in json.load(open("events.json", encoding="utf-8"))["events"] if e["artists"] == ["Bunbury"])
+assert len(bun["also"]) == 1, bun["also"]
+print("OK")
