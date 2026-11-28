@@ -1,0 +1,46 @@
+name: Conciertos Zaragoza
+
+on:
+  schedule:
+    - cron: "41 6 * * *"   # cada día 07:41 (invierno) / 08:41 (verano) en Madrid
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:            # nunca dos pasadas a la vez (evita choques al hacer push)
+  group: conciertos
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - name: Probar el scraper
+        run: python3 test_scraper.py
+      - name: Recoger conciertos
+        env:
+          TM_KEY: ${{ secrets.TM_KEY }}
+        run: python3 scraper.py
+      - name: Guardar datos
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add events.json
+          git diff --cached --quiet || git commit -m "Actualizar conciertos $(date +%F)"
+          git push
+      - name: Avisar de novedades
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -s new.txt ] || exit 0
+          gh label create novedades --color 1d76db 2>/dev/null || true
+          n=$(gh issue list --label novedades --state open --json number -q '.[0].number')
+          if [ -z "$n" ]; then
+            n=$(gh issue create --title "Novedades de conciertos en Zaragoza" --label novedades \
+                 --body "Cada día que aparezcan conciertos nuevos se añade un comentario aquí. Suscríbete al issue para recibir el aviso." | grep -o '[0-9]*$')
+          fi
+          { echo "### Nuevos conciertos ($(date +%d/%m))"; head -n 300 new.txt; } | gh issue comment "$n" --body-file -
