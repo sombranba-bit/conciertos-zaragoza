@@ -1,322 +1,10 @@
 {
- "updated": "2026-11-28T19:48+00:00",
+ "updated": "2026-11-29T15:50+00:00",
  "sources": {
-  "Agenda Zaragoza": 200,
-  "La Ganzúa": 84
+  "Agenda Zaragoza": 191,
+  "La Ganzúa": 83
  },
  "events": [
-  {
-   "id": "zgz-317571-317343",
-   "src": "Agenda Zaragoza",
-   "title": "Super 8",
-   "artists": [
-    "Super 8"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-11-28",
-   "time": "12:00",
-   "venue": "",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317571",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-316768-316338",
-   "src": "Agenda Zaragoza",
-   "title": "III Festival Coros Gospel Aragón",
-   "artists": [
-    "III Festival Coros Gospel Aragón"
-   ],
-   "genres": [
-    "Jazz, blues y soul",
-    "Clásica"
-   ],
-   "date": "2026-11-28",
-   "time": "18:00",
-   "venue": "",
-   "price": "12.15 €",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/316768",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/726a6b69-e889-41fb-aa8f-35753df3fb90.jpg",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317001-316597",
-   "src": "Agenda Zaragoza",
-   "title": "Zoi. Magia Navideña.",
-   "artists": [
-    "Zoi"
-   ],
-   "genres": [
-    "Navidad"
-   ],
-   "date": "2026-11-28",
-   "time": "19:00",
-   "venue": "Plaza del Pilar",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317001",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317364-317048",
-   "src": "Agenda Zaragoza",
-   "title": "Final Popyrock 2026: Álvaro Moia, Mario Bailón y Sevendays",
-   "artists": [
-    "Final Popyrock 2026"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-11-28",
-   "time": "20:00",
-   "venue": "El Túnel. Centro de Artes Para Jóvenes",
-   "price": "Gratis",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317364",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/final_1080x1920.png",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "gz-1016527",
-   "src": "La Ganzúa",
-   "title": "Fito Y Fitipaldis",
-   "artists": [
-    "Fito Y Fitipaldis"
-   ],
-   "genres": [
-    "Rock",
-    "Pop"
-   ],
-   "tags": [
-    "Pop Rock"
-   ],
-   "date": "2026-11-28",
-   "time": "21:00",
-   "venue": "Auditorio Princesa Leonor",
-   "price": "",
-   "url": "https://www.laganzua.net/conciertos/fito-y-fitipaldis-segunda-fecha-zaragoza-zaragoza-1016527",
-   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/fito-fitipaldis-teatros-2027.jpg",
-   "first_seen": "2026-11-28"
-  },
-  {
-   "id": "zgz-317529-317288",
-   "src": "Agenda Zaragoza",
-   "title": "Contra el Viento + María Bonilla",
-   "artists": [
-    "Contra el Viento",
-    "María Bonilla"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-11-28",
-   "time": "21:00",
-   "venue": "Sala Creedence",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317529",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317514-317273",
-   "src": "Agenda Zaragoza",
-   "title": "Oasis Exist",
-   "artists": [
-    "Oasis Exist"
-   ],
-   "genres": [
-    "Tributos"
-   ],
-   "date": "2026-11-28",
-   "time": "21:00",
-   "venue": "Sala Zeta",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317514",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317506-317265",
-   "src": "Agenda Zaragoza",
-   "title": "Local Seis",
-   "artists": [
-    "Local Seis"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-11-28",
-   "time": "21:00",
-   "venue": "Sala La Ley Seca",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317506",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317485-317243",
-   "src": "Agenda Zaragoza",
-   "title": "The Kleejoss Band",
-   "artists": [
-    "The Kleejoss Band"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-11-28",
-   "time": "21:00",
-   "venue": "Sala Rock and Blues",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317485",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-316279-315846",
-   "src": "Agenda Zaragoza",
-   "title": "Sala Oasis - Programación de Conciertos",
-   "artists": [
-    "Sala Oasis"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-11-28",
-   "time": "21:00",
-   "venue": "Sala Oasis",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/316279",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/icon/musica.png",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "gz-1017897",
-   "src": "La Ganzúa",
-   "title": "Parquesvr",
-   "artists": [
-    "Parquesvr"
-   ],
-   "genres": [
-    "Rock"
-   ],
-   "tags": [
-    "Rock"
-   ],
-   "date": "2026-11-28",
-   "time": "22:00",
-   "venue": "Sala Oasis",
-   "price": "desde 24 €",
-   "url": "https://www.laganzua.net/conciertos/parquesvr-zaragoza-1017897",
-   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/parquesvr-2026.jpg",
-   "first_seen": "2026-11-28"
-  },
-  {
-   "id": "zgz-316650-316222",
-   "src": "Agenda Zaragoza",
-   "title": "Flow 2000 en Zaragoza - Sala López",
-   "artists": [
-    "Flow 2000"
-   ],
-   "genres": [
-    "Pop",
-    "Latina"
-   ],
-   "date": "2026-11-28",
-   "time": "",
-   "venue": "Sala López",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/316650",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/corazon___ruben_web-3.png",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-315242-314635",
-   "src": "Agenda Zaragoza",
-   "title": "Piano",
-   "artists": [
-    "Piano"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-11-28",
-   "time": "",
-   "venue": "I.E.S. Medina Albaida",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/315242",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/patricia_trasobares_piano-14.png",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-315246-314639",
-   "src": "Agenda Zaragoza",
-   "title": "Canto",
-   "artists": [
-    "Canto"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-11-28",
-   "time": "",
-   "venue": "I.E.S. Medina Albaida",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/315246",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/dj___ruben_web-3.png",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-315252-314645",
-   "src": "Agenda Zaragoza",
-   "title": "Guitarra",
-   "artists": [
-    "Guitarra"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-11-28",
-   "time": "",
-   "venue": "I.E.S. Medina Albaida",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/315252",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/judit_morales_guitarrista21-33.png",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-313664-312814",
-   "src": "Agenda Zaragoza",
-   "title": "Grupos Estables 2026/2027",
-   "artists": [
-    "Grupos Estables 2026/2027"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-11-28",
-   "time": "",
-   "venue": "Zona Joven San Pablo",
-   "price": "Gratis",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/313664",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/irene_pellicer_amigos-14.png",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
   {
    "id": "zgz-317572-317344",
    "src": "Agenda Zaragoza",
@@ -352,6 +40,121 @@
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317486",
    "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "first_seen": "2026-11-28",
+   "tags": []
+  },
+  {
+   "id": "zgz-316279-315846",
+   "src": "Agenda Zaragoza",
+   "title": "Sala Oasis - Programación de Conciertos",
+   "artists": [
+    "Sala Oasis"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "date": "2026-11-29",
+   "time": "21:00",
+   "venue": "Sala Oasis",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/316279",
+   "img": "https://www.zaragoza.es/cont/paginas/actividades/icon/musica.png",
+   "first_seen": "2026-11-28",
+   "tags": []
+  },
+  {
+   "id": "zgz-316650-316222",
+   "src": "Agenda Zaragoza",
+   "title": "Flow 2000 en Zaragoza - Sala López",
+   "artists": [
+    "Flow 2000"
+   ],
+   "genres": [
+    "Pop",
+    "Latina"
+   ],
+   "date": "2026-11-29",
+   "time": "",
+   "venue": "Sala López",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/316650",
+   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/corazon___ruben_web-3.png",
+   "first_seen": "2026-11-28",
+   "tags": []
+  },
+  {
+   "id": "zgz-315242-314635",
+   "src": "Agenda Zaragoza",
+   "title": "Piano",
+   "artists": [
+    "Piano"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "date": "2026-11-29",
+   "time": "",
+   "venue": "I.E.S. Medina Albaida",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/315242",
+   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/patricia_trasobares_piano-14.png",
+   "first_seen": "2026-11-28",
+   "tags": []
+  },
+  {
+   "id": "zgz-315246-314639",
+   "src": "Agenda Zaragoza",
+   "title": "Canto",
+   "artists": [
+    "Canto"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "date": "2026-11-29",
+   "time": "",
+   "venue": "I.E.S. Medina Albaida",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/315246",
+   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/dj___ruben_web-3.png",
+   "first_seen": "2026-11-28",
+   "tags": []
+  },
+  {
+   "id": "zgz-315252-314645",
+   "src": "Agenda Zaragoza",
+   "title": "Guitarra",
+   "artists": [
+    "Guitarra"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "date": "2026-11-29",
+   "time": "",
+   "venue": "I.E.S. Medina Albaida",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/315252",
+   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/judit_morales_guitarrista21-33.png",
+   "first_seen": "2026-11-28",
+   "tags": []
+  },
+  {
+   "id": "zgz-313664-312814",
+   "src": "Agenda Zaragoza",
+   "title": "Grupos Estables 2026/2027",
+   "artists": [
+    "Grupos Estables 2026/2027"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "date": "2026-11-29",
+   "time": "",
+   "venue": "Zona Joven San Pablo",
+   "price": "Gratis",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/313664",
+   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/irene_pellicer_amigos-14.png",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -1844,7 +1647,7 @@
    ],
    "date": "2026-12-18",
    "time": "21:00",
-   "venue": "Sala Multiusos Auditorio De Zaragoza",
+   "venue": "Sala Multiusos Auditorio de Zaragoza",
    "price": "desde 38.5 €",
    "url": "https://www.laganzua.net/conciertos/fernandocosta-zaragoza-1015770",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/fernandocosta-2025.jpg",
@@ -1948,25 +1751,6 @@
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/315446",
    "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/imagen_bailes_latinos.png",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317055-316652",
-   "src": "Agenda Zaragoza",
-   "title": "Maracaibo. Villancicos.",
-   "artists": [
-    "Maracaibo"
-   ],
-   "genres": [
-    "Navidad"
-   ],
-   "date": "2026-12-19",
-   "time": "19:00",
-   "venue": "Plaza del Pilar",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317055",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -3269,12 +3053,11 @@
    ],
    "date": "2027-01-15",
    "time": "20:30",
-   "venue": "Sala La Lata de Bombillas",
+   "venue": "Sala La Lata De Bombillas",
    "price": "desde 16.5 €",
    "url": "https://www.laganzua.net/conciertos/axolotes-mexicanos-zaragoza-1018577",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/axolotes-mexicanos-2026.jpg",
-   "first_seen": "2026-11-28",
-   "also": []
+   "first_seen": "2026-11-28"
   },
   {
    "id": "gz-1018168",
@@ -3377,7 +3160,7 @@
    ],
    "date": "2027-01-22",
    "time": "21:00",
-   "venue": "Teatro De Las Esquinas",
+   "venue": "Teatro de las Esquinas",
    "price": "desde 27.5 €",
    "url": "https://www.laganzua.net/conciertos/funambulista-zaragoza-1018131",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/funambulista-2026.jpg",
@@ -3485,7 +3268,8 @@
    "price": "desde 22 €",
    "url": "https://www.laganzua.net/conciertos/reality-zaragoza-1015677",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/reality-2026.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": []
   },
   {
    "id": "gz-1018133",
@@ -3503,7 +3287,7 @@
    ],
    "date": "2027-01-23",
    "time": "21:00",
-   "venue": "Teatro de las Esquinas",
+   "venue": "Teatro De Las Esquinas",
    "price": "desde 38 €",
    "url": "https://www.laganzua.net/conciertos/xoel-lopez-zaragoza-1018133",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/xoel-lopez-2026.jpg",
@@ -3773,9 +3557,7 @@
     "Pop",
     "Indie"
    ],
-   "tags": [
-    "Indie Pop"
-   ],
+   "tags": [],
    "date": "2027-02-05",
    "time": "22:00",
    "venue": "Sala Oasis",
@@ -4008,7 +3790,11 @@
     "Electrónica",
     "Jazz, blues y soul"
    ],
-   "tags": [],
+   "tags": [
+    "Indie Rock",
+    "Future Funk",
+    "Electrónica"
+   ],
    "date": "2027-02-12",
    "time": "22:00",
    "venue": "Sala Oasis",
@@ -4514,15 +4300,16 @@
     "Pop",
     "Tributos"
    ],
-   "tags": [],
+   "tags": [
+    "Pop Rock"
+   ],
    "date": "2027-03-19",
    "time": "21:00",
-   "venue": "Sala Multiusos Auditorio de Zaragoza",
+   "venue": "Sala Multiusos Auditorio De Zaragoza",
    "price": "desde 38.5 €",
    "url": "https://www.laganzua.net/conciertos/siempre-heroes-tributo-a-heroes-del-silencio-zaragoza-1017855",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/siempre-heroes-2027.jpg",
-   "first_seen": "2026-11-28",
-   "also": []
+   "first_seen": "2026-11-28"
   },
   {
    "id": "gz-1018452",
@@ -4868,6 +4655,30 @@
      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/315795"
     }
    ]
+  },
+  {
+   "id": "gz-1018600",
+   "src": "La Ganzúa",
+   "title": "Ultraligera",
+   "artists": [
+    "Ultraligera"
+   ],
+   "genres": [
+    "Rock",
+    "Indie",
+    "Metal y punk"
+   ],
+   "tags": [
+    "Indie Rock",
+    "Post Punk"
+   ],
+   "date": "2027-06-19",
+   "time": "21:00",
+   "venue": "Pabellón Príncipe Felipe",
+   "price": "",
+   "url": "https://www.laganzua.net/conciertos/ultraligera-zaragoza-1018600",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/ultraligera-2027.jpg",
+   "first_seen": "2026-11-29"
   },
   {
    "id": "gz-1018418",
