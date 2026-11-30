@@ -93,8 +93,46 @@
       const src = e.img.replace(/1000x1000/, `${tam}x${tam}`);
       return `<img class="foto ${cls}" src="${CZ.esc(CZ.safe(src))}" alt="${alt}" loading="lazy" decoding="async" referrerpolicy="no-referrer" data-cartel="${CZ.esc(cartel)}" onerror="this.outerHTML=this.dataset.cartel">`;
     },
+    // Titular corto: el artista; el título largo municipal ("X. Casa de...") queda como subtítulo
+    titular(e) {
+      const a = e.artists.join(' + '), ca = norm(a).replace(/[^a-z0-9]/g, ''), ct = norm(e.title).replace(/[^a-z0-9]/g, '');
+      return ca.length >= 3 && ct.includes(ca) && e.title.length > a.length + 6 ? { h: a, sub: e.title } : { h: e.title, sub: '' };
+    },
     credito(e) { return e.img_credit ? `Foto: <a href="${CZ.esc(CZ.safe(e.img_credit.url))}" target="_blank" rel="noopener">${CZ.esc(e.img_credit.src)}</a>` : ''; },
     fuentes(e) { return [{ src: e.src, url: e.url }, ...(e.also || [])].filter((x, i, a) => x.url && a.findIndex(y => y.url === x.url) === i); },
+    // Repo de GitHub a partir de la URL de Pages (usuario.github.io/repo)
+    repo() { const h = location.hostname, r = location.pathname.split('/')[1]; return h.endsWith('github.io') && r ? `${h.split('.')[0]}/${r}` : ''; },
+    // Alta del aviso: issue con la etiqueta "seguir" y el artista como título (GitHub pide confirmar)
+    avisoUrl(artista) {
+      const r = CZ.repo(); if (!r) return '';
+      return `https://github.com/${r}/issues/new?labels=seguir&title=${encodeURIComponent(artista)}&body=${encodeURIComponent('Avísame cuando ' + artista + ' toque en Zaragoza (correo de GitHub, y WhatsApp o push si están configurados).')}`;
+    },
+    async compartir(e) {
+      const url = location.href.split('#')[0] + '#' + encodeURIComponent(e.id);
+      const datos = { title: e.title, text: `${e.title} · ${CZ.fecha(e.date, { weekday: 'short', day: 'numeric', month: 'short' })}${e.venue ? ' · ' + e.venue : ''}`, url };
+      try { if (navigator.share) { await navigator.share(datos); return 'ok'; } } catch (x) { if (x.name === 'AbortError') return 'cancelado'; }
+      try { await navigator.clipboard.writeText(datos.text + ' ' + url); return 'copiado'; } catch { return 'error'; }
+    },
+    // Abre la ficha si la URL trae #id (enlaces compartidos)
+    abrirHash(ev, abrir) { const id = decodeURIComponent(location.hash.slice(1)); if (id && ev.some(e => e.id === id)) abrir(id); },
+    // Hoja inferior en móvil: arrastrar hacia abajo desde arriba la cierra
+    hoja(dlg) {
+      let y0 = null, dy = 0;
+      dlg.addEventListener('pointerdown', ev => { if (ev.pointerType !== 'touch' || dlg.scrollTop > 0 || ev.target.closest('a,button,input,select')) return; y0 = ev.clientY; dy = 0; });
+      dlg.addEventListener('pointermove', ev => { if (y0 == null) return; dy = Math.max(0, ev.clientY - y0); dlg.style.transform = dy ? `translateY(${dy}px)` : ''; }, { passive: true });
+      const fin = () => { if (y0 == null) return; y0 = null; dlg.style.transition = 'transform .2s ease-out'; if (dy > 110) dlg.close(); dlg.style.transform = ''; setTimeout(() => dlg.style.transition = '', 220); };
+      dlg.addEventListener('pointerup', fin); dlg.addEventListener('pointercancel', fin);
+      // "Atrás" (Android, gesto de iOS) cierra la ficha en vez de salir de la página
+      dlg.addEventListener('close', () => { if (history.state?.ficha) history.back(); else if (location.hash) history.replaceState(null, '', location.pathname + location.search); });
+      addEventListener('popstate', () => { if (dlg.open && !history.state?.ficha) dlg.close(); });
+      dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); }); // tocar fuera cierra
+    },
+    marcar(id) { // al abrir una ficha: entrada en el historial con #id (enlace compartible y botón atrás)
+      if (history.state?.ficha === id) return;
+      if (history.state?.ficha) history.replaceState({ ficha: id }, '', '#' + encodeURIComponent(id));
+      else history.pushState({ ficha: id }, '', '#' + encodeURIComponent(id));
+    },
+    vibra() { try { navigator.vibrate?.(12); } catch { } }, // Android; iOS lo ignora
     // Recuperar el foco tras repintar: busca el control equivalente por su data-*
     conFoco(pinta) {
       const a = document.activeElement, k = a?.dataset && Object.keys(a.dataset)[0], v = k && a.dataset[k];
@@ -105,6 +143,7 @@
   console.assert(CZ.calDates({ date: '2026-12-12', time: '23:00' }) === '20261212T230000/20261213T010000', 'calDates medianoche');
   console.assert(CZ.calDates({ date: '2026-12-12', time: '' }) === '20261212/20261213', 'calDates día completo');
   console.assert(tinta('#f2b705') === '#111' && tinta('#0a5bd8') === '#fff', 'tinta legible');
+  console.assert(CZ.titular({ artists: ['La Parranda Sentimiento Canario'], title: 'La Parranda Sentimiento Canario. Casa de Canarias en Aragón.' }).h === 'La Parranda Sentimiento Canario', 'titular corto');
   console.assert(CZ.finde().length === 3 && new Date(CZ.finde()[0] + 'T12:00').getDay() === 5, 'finde empieza en viernes');
   window.CZ = CZ;
 })();

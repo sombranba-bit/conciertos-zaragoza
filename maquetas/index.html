@@ -22,7 +22,8 @@ h1{font-size:clamp(36px,5vw,64px);font-weight:800;letter-spacing:-.04em;line-hei
 .audit div{background:var(--card);border-radius:18px;padding:22px}
 .audit b{display:block;font-size:34px;font-weight:800;letter-spacing:-.03em}
 .audit p{color:var(--mut);font-size:15px}
-main{max-width:1280px;margin:auto;padding:40px var(--m) 60px;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+main{max-width:1280px;margin:auto;padding:40px var(--m) 60px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media (max-width:1100px){main{grid-template-columns:1fr 1fr}}
 .op{background:var(--card);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
 .muestra{aspect-ratio:16/8;display:flex;flex-direction:column;justify-content:flex-end;padding:26px;text-decoration:none;position:relative}
 .muestra:hover .ir{transform:translateX(4px)}
@@ -47,12 +48,12 @@ main{max-width:1280px;margin:auto;padding:40px var(--m) 60px;display:grid;grid-t
 </head>
 <body>
 <header>
-  <h1>Cuatro direcciones para la agenda</h1>
-  <p class="lead">Las cuatro funcionan de verdad con los datos de hoy: buscar, filtrar por estilo, seguir artistas, ficha con entradas y calendario, en móvil y ordenador. Ábrelas, tócalas y dime cuál (o qué mezcla) te convence.</p>
+  <h1>Tres direcciones para la agenda</h1>
+  <p class="lead">Las tres funcionan con los datos reales de cada día: buscar, filtrar por estilo, seguir artistas y recibir avisos, ficha con entradas, calendario y compartir. Pensadas sobre todo para el móvil: ábrelas desde el teléfono.</p>
 </header>
 <section class="audit" aria-label="Qué ha cambiado">
-  <div><b id="n-total">232</b><p>conciertos en agenda, de la Agenda municipal y La Ganzúa, sin duplicados.</p></div>
-  <div><b id="n-foto">57 %</b><p>con foto real del artista o cartel propio. Antes era el 50 %: ahora el sistema busca en Deezer la foto de los que no la traen.</p></div>
+  <div><b id="n-total">232</b><p>conciertos y festivales en agenda (salas, auditorios, Inverfest…), sin actos culturales municipales ni duplicados.</p></div>
+  <div><b id="n-foto">57 %</b><p>con foto real del artista o cartel propio; los que no la traen se buscan cada día en Deezer.</p></div>
   <div><b>0 grises</b><p>Los que siguen sin foto salen como cartel tipográfico con el nombre en grande y un color fijo por estilo o por artista.</p></div>
 </section>
 <main>
@@ -71,13 +72,6 @@ main{max-width:1280px;margin:auto;padding:40px var(--m) 60px;display:grid;grid-t
       <a class="abrir" href="cartel.html">Abrir Cartel</a></div>
   </article>
   <article class="op">
-    <a class="muestra c" href="plan.html"><span class="ir">Abrir →</span><span class="t">¿Qué hacemos <b>el finde?</b></span></a>
-    <div class="txt"><h2>C · Plan del finde <span>· planificador</span></h2>
-      <p>Tres columnas, viernes, sábado y domingo, ordenadas por hora. Añades conciertos a «Mi plan» y te lo descargas al calendario de golpe o lo mandas por WhatsApp.</p>
-      <div class="pc"><div><h3>Va bien para</h3><ul><li>Decidir el finde con amigos</li><li>Ver choques de horario</li><li>La más práctica</li></ul></div><div><h3>Pega</h3><ul><li>Solo fines de semana</li><li>Menos para descubrir</li></ul></div></div>
-      <a class="abrir" href="plan.html">Abrir Plan del finde</a></div>
-  </article>
-  <article class="op">
     <a class="muestra d" href="descubre.html"><span class="ir">Abrir →</span><span class="t">Descubre <b>ZGZ</b></span></a>
     <div class="txt"><h2>D · Descubre <span>· un concierto por pantalla</span></h2>
       <p>Como un feed vertical: un concierto ocupa toda la pantalla con su foto. «Para ti» ordena por los artistas que sigues y sus estilos; «No me interesa» lo quita.</p>
@@ -85,12 +79,12 @@ main{max-width:1280px;margin:auto;padding:40px var(--m) 60px;display:grid;grid-t
       <a class="abrir" href="descubre.html">Abrir Descubre</a></div>
   </article>
 </main>
-<section class="nota" aria-labelledby="h-comb">
-  <h2 id="h-comb">Se pueden combinar</h2>
+<section class="nota" aria-labelledby="h-av">
+  <h2 id="h-av">Avisos de tus artistas</h2>
   <ul>
-    <li><b>A + C:</b> la Taquilla como portada y «Mi plan» como pestaña para el finde.</li>
-    <li><b>B + D:</b> el Cartel en ordenador y Descubre como modo móvil.</li>
-    <li>Seguir artistas, el plan y los descartes se guardan en tu navegador y se comparten entre las cuatro maquetas.</li>
+    <li>Pulsa <b>Seguir</b> en un concierto y luego <b>«Avisarme por correo o WhatsApp»</b>: se abre GitHub con el aviso ya escrito y solo tienes que confirmarlo.</li>
+    <li>Cada mañana, si ese artista anuncia fecha en Zaragoza, te llega un <b>correo</b> (y un <b>WhatsApp</b> o una <b>notificación</b> si los activas en el repo).</li>
+    <li>Para dejar de recibirlos, cierra el issue de ese artista.</li>
   </ul>
 </section>
 <script>window.CZ_DATOS="../events.json"</script>
