@@ -1,67 +1,10 @@
 {
- "updated": "2026-11-30T11:04+00:00",
+ "updated": "2026-11-30T11:37+00:00",
  "sources": {
-  "Agenda Zaragoza": 189,
+  "Agenda Zaragoza": 120,
   "La Ganzúa": 83
  },
  "events": [
-  {
-   "id": "zgz-317004-316601",
-   "src": "Agenda Zaragoza",
-   "title": "La Parranda Sentimiento Canario. Casa de Canarias en Aragón.",
-   "artists": [
-    "La Parranda Sentimiento Canario"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-11-30",
-   "time": "19:00",
-   "venue": "Plaza del Pilar",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317004",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317005-316602",
-   "src": "Agenda Zaragoza",
-   "title": "Grupo Rociero Aromas del Rocío.",
-   "artists": [
-    "Grupo Rociero Aromas del Rocío"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-01",
-   "time": "19:00",
-   "venue": "Plaza del Pilar",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317005",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317006-316603",
-   "src": "Agenda Zaragoza",
-   "title": "Asociación Cultural Ecuatoriana El Cóndor.",
-   "artists": [
-    "Asociación Cultural Ecuatoriana El Cóndor"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-02",
-   "time": "19:00",
-   "venue": "Plaza del Pilar",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317006",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
   {
    "id": "zgz-317530-317289",
    "src": "Agenda Zaragoza",
@@ -82,44 +25,6 @@
    "tags": []
   },
   {
-   "id": "zgz-317007-316604",
-   "src": "Agenda Zaragoza",
-   "title": "Grupo Tindaya",
-   "artists": [
-    "Grupo Tindaya"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-03",
-   "time": "18:00",
-   "venue": "Plaza del Pilar",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317007",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-316196-315759",
-   "src": "Agenda Zaragoza",
-   "title": "INÉS DE LIS (Madrid).",
-   "artists": [
-    "INÉS DE LIS"
-   ],
-   "genres": [
-    "Electrónica"
-   ],
-   "date": "2026-12-03",
-   "time": "19:30",
-   "venue": "Centro Cívico Delicias",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/316196",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/inesdelis_960x640.png",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
    "id": "zgz-317487-317245",
    "src": "Agenda Zaragoza",
    "title": "Laranna",
@@ -134,25 +39,6 @@
    "venue": "Sala Rock and Blues",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317487",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317008-316605",
-   "src": "Agenda Zaragoza",
-   "title": "Luz y Candela",
-   "artists": [
-    "Luz y Candela"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-04",
-   "time": "18:30",
-   "venue": "Plaza del Pilar",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317008",
    "img": "",
    "first_seen": "2026-11-28",
    "tags": []
@@ -229,49 +115,6 @@
    "venue": "Sala La Ley Seca",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317507",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317488-317246",
-   "src": "Agenda Zaragoza",
-   "title": "Los Coronas",
-   "artists": [
-    "Los Coronas"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-04",
-   "time": "21:00",
-   "venue": "Sala Rock and Blues",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317488",
-   "img": "https://cdn-images.dzcdn.net/images/artist/75bc114dc2ceb64c8cb9297cc7697c2c/1000x1000-000000-80-0-0.jpg",
-   "first_seen": "2026-11-28",
-   "tags": [],
-   "img_credit": {
-    "src": "Deezer",
-    "url": "https://www.deezer.com/artist/100474"
-   }
-  },
-  {
-   "id": "zgz-317011-316608",
-   "src": "Agenda Zaragoza",
-   "title": "Jose, Lord Beyron y el rock navideño.",
-   "artists": [
-    "Jose, Lord Beyron y el rock navideño"
-   ],
-   "genres": [
-    "Rock",
-    "Navidad"
-   ],
-   "date": "2026-12-05",
-   "time": "18:00",
-   "venue": "Plaza del Pilar",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317011",
    "img": "",
    "first_seen": "2026-11-28",
    "tags": []
@@ -379,25 +222,6 @@
    "tags": []
   },
   {
-   "id": "zgz-317017-316614",
-   "src": "Agenda Zaragoza",
-   "title": "Feliz Antinavidad",
-   "artists": [
-    "Feliz Antinavidad"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-06",
-   "time": "19:00",
-   "venue": "Plaza del Pilar",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317017",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
    "id": "zgz-317490-317248",
    "src": "Agenda Zaragoza",
    "title": "Billywood Crackers",
@@ -462,25 +286,6 @@
    "tags": []
   },
   {
-   "id": "zgz-317024-316621",
-   "src": "Agenda Zaragoza",
-   "title": "Erik Romero DJ + Animación. XMAS Party Show.",
-   "artists": [
-    "Erik Romero DJ"
-   ],
-   "genres": [
-    "Electrónica"
-   ],
-   "date": "2026-12-07",
-   "time": "18:00",
-   "venue": "Plaza del Pilar",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317024",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
    "id": "zgz-317533-317292",
    "src": "Agenda Zaragoza",
    "title": "Winston + Mario Bailón",
@@ -496,44 +301,6 @@
    "venue": "Sala Creedence",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317533",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317027-316624",
-   "src": "Agenda Zaragoza",
-   "title": "Asociación Gospel de Zaragoza, Concierto Gospel.",
-   "artists": [
-    "Asociación Gospel de Zaragoza, Concierto Gospel"
-   ],
-   "genres": [
-    "Jazz, blues y soul"
-   ],
-   "date": "2026-12-08",
-   "time": "18:00",
-   "venue": "Plaza del Pilar",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317027",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317031-316628",
-   "src": "Agenda Zaragoza",
-   "title": "Hogar Extremeño",
-   "artists": [
-    "Hogar Extremeño"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-09",
-   "time": "19:00",
-   "venue": "Plaza del Pilar",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317031",
    "img": "",
    "first_seen": "2026-11-28",
    "tags": []
@@ -577,25 +344,6 @@
    "tags": []
   },
   {
-   "id": "zgz-317228-316858",
-   "src": "Agenda Zaragoza",
-   "title": "Ronda Jotera",
-   "artists": [
-    "Ronda Jotera"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-11",
-   "time": "17:00",
-   "venue": "Varios lugares",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317228",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
    "id": "zgz-316668-316240",
    "src": "Agenda Zaragoza",
    "title": "La huella sonora de los cazadores recolectores",
@@ -611,82 +359,6 @@
    "price": "Gratis",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/316668",
    "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/rrss_1600x900_ficha.png",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317216-316846",
-   "src": "Agenda Zaragoza",
-   "title": "Coro Ixena",
-   "artists": [
-    "Coro Ixena"
-   ],
-   "genres": [
-    "Clásica"
-   ],
-   "date": "2026-12-11",
-   "time": "18:30",
-   "venue": "Centro de transeúntes Parroquia de Santa Mónica",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317216",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317034-316631",
-   "src": "Agenda Zaragoza",
-   "title": "Honoris Tuna de Aragón",
-   "artists": [
-    "Honoris Tuna de Aragón"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-11",
-   "time": "19:00",
-   "venue": "Plaza del Pilar",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317034",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317458-317196",
-   "src": "Agenda Zaragoza",
-   "title": "Concierto Swinging Christmas. Dubadú Big Band",
-   "artists": [
-    "Swinging Christmas"
-   ],
-   "genres": [
-    "Jazz, blues y soul"
-   ],
-   "date": "2026-12-11",
-   "time": "19:00",
-   "venue": "Centro Cívico Rio Ebro. Edificio Fernández Ordoñez",
-   "price": "5 €",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317458",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/agenda-5.png",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-316553-316123",
-   "src": "Agenda Zaragoza",
-   "title": "Gala Final Concurso Talento Gitano Zaragoza",
-   "artists": [
-    "Gala Final Concurso Talento Gitano Zaragoza"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-11",
-   "time": "19:30",
-   "venue": "Centro Cívico Delicias",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/316553",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/2026_12_11.png",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -935,25 +607,6 @@
    "tags": []
   },
   {
-   "id": "zgz-317479-317227",
-   "src": "Agenda Zaragoza",
-   "title": "Concierto En Clave de Invierno",
-   "artists": [
-    "En Clave de Invierno"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-13",
-   "time": "11:00",
-   "venue": "Centro Cívico Estación del Norte",
-   "price": "1 €",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317479",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/en_clave_de_invierno_canto.png",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
    "id": "zgz-317536-317295",
    "src": "Agenda Zaragoza",
    "title": "Vermuticº Swing Solidario",
@@ -996,84 +649,6 @@
    }
   },
   {
-   "id": "zgz-316478-316048",
-   "src": "Agenda Zaragoza",
-   "title": "Concierto Escuela de Gospel",
-   "artists": [
-    "Escuela de Gospel"
-   ],
-   "genres": [
-    "Jazz, blues y soul",
-    "Clásica",
-    "Navidad"
-   ],
-   "date": "2026-12-13",
-   "time": "18:00",
-   "venue": "Centro Cívico Valdefierro Pilar Adiego",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/316478",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/icon/musica.png",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-316345-315913",
-   "src": "Agenda Zaragoza",
-   "title": "Concierto benéfico de Coral Femenina Fermata",
-   "artists": [
-    "benéfico de Coral Femenina Fermata"
-   ],
-   "genres": [
-    "Clásica"
-   ],
-   "date": "2026-12-13",
-   "time": "18:30",
-   "venue": "Centro Cívico Salvador Allende (Las Fuentes)",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/316345",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/image_8ac33ec7.png",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-312911-312059",
-   "src": "Agenda Zaragoza",
-   "title": "Sesión de escucha de Folclore aragonés: rudeza y delicadeza, con Jorge Casasnovas",
-   "artists": [
-    "Sesión de escucha de Folclore aragonés"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-13",
-   "time": "18:30",
-   "venue": "El Túnel. Centro de Artes Para Jóvenes",
-   "price": "Gratis",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/312911",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/musica-4.png",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317044-316641",
-   "src": "Agenda Zaragoza",
-   "title": "Viki and the Christmas Jazz Band. Viki Lafuente.",
-   "artists": [
-    "Viki and the Christmas Jazz Band"
-   ],
-   "genres": [
-    "Jazz, blues y soul"
-   ],
-   "date": "2026-12-13",
-   "time": "19:00",
-   "venue": "Plaza del Pilar",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317044",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
    "id": "zgz-317723-317553",
    "src": "Agenda Zaragoza",
    "title": "Lina y Marco Mezquida",
@@ -1093,44 +668,6 @@
    "tags": []
   },
   {
-   "id": "zgz-317046-316643",
-   "src": "Agenda Zaragoza",
-   "title": "Tubancicos",
-   "artists": [
-    "Tubancicos"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-14",
-   "time": "19:00",
-   "venue": "Plaza del Pilar",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317046",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317091-316716",
-   "src": "Agenda Zaragoza",
-   "title": "Comenzamos la Navidad en la Zona Joven",
-   "artists": [
-    "Comenzamos la Navidad en la Zona Joven"
-   ],
-   "genres": [
-    "Navidad"
-   ],
-   "date": "2026-12-15",
-   "time": "18:00",
-   "venue": "Zona Joven Montañana",
-   "price": "Gratis",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317091",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/419c0cd2-fded-4edd-85e0-ef50f6d4ab96.png",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
    "id": "zgz-317256-316888",
    "src": "Agenda Zaragoza",
    "title": "Concierto de Navidad.",
@@ -1146,64 +683,7 @@
    "venue": "Auditorio de Zaragoza Princesa Leonor",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317256",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317460-317198",
-   "src": "Agenda Zaragoza",
-   "title": "Recital de Piano y Canto En clave de invierno.Zona Joven Valdespartera y Zona Joven Campoamor",
-   "artists": [
-    "Piano y Canto En clave de invierno"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-16",
-   "time": "17:30",
-   "venue": "Centro Cívico Rio Ebro. Edificio Fernández Ordoñez",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317460",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/agenda-7.png",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317047-316644",
-   "src": "Agenda Zaragoza",
-   "title": "D'Aragón. Jotas.",
-   "artists": [
-    "D'Aragón"
-   ],
-   "genres": [
-    "Folk y autor"
-   ],
-   "date": "2026-12-16",
-   "time": "18:00",
-   "venue": "Plaza del Pilar",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317047",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317258-316890",
-   "src": "Agenda Zaragoza",
-   "title": "Ronda de Navidad, Aguinaldos, Villancicos y Bailes.",
-   "artists": [
-    "Ronda de Navidad, Aguinaldos, Villancicos y Bailes"
-   ],
-   "genres": [
-    "Navidad"
-   ],
-   "date": "2026-12-16",
-   "time": "18:30",
-   "venue": "Plaza España",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317258",
-   "img": "",
+   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -1222,45 +702,7 @@
    "venue": "Auditorio de Zaragoza Princesa Leonor",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317259",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317049-316646",
-   "src": "Agenda Zaragoza",
-   "title": "Candela. Coro Rumano.",
-   "artists": [
-    "Candela"
-   ],
-   "genres": [
-    "Clásica"
-   ],
-   "date": "2026-12-16",
-   "time": "19:30",
-   "venue": "Plaza del Pilar",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317049",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317221-316851",
-   "src": "Agenda Zaragoza",
-   "title": "Giulio Mercati. Concierto de órgano.",
-   "artists": [
-    "Giulio Mercati"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-16",
-   "time": "19:30",
-   "venue": "Basílica de Santa Engracia",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317221",
-   "img": "",
+   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -1280,85 +722,6 @@
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317538",
    "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317260-316892",
-   "src": "Agenda Zaragoza",
-   "title": "Coro Musicalia. Encantos de la Navidad",
-   "artists": [
-    "Coro Musicalia"
-   ],
-   "genres": [
-    "Clásica",
-    "Navidad"
-   ],
-   "date": "2026-12-17",
-   "time": "18:00",
-   "venue": "Plaza San Pablo",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317260",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317257-316889",
-   "src": "Agenda Zaragoza",
-   "title": "Navidad Rock",
-   "artists": [
-    "Navidad Rock"
-   ],
-   "genres": [
-    "Rock",
-    "Navidad"
-   ],
-   "date": "2026-12-17",
-   "time": "18:00",
-   "venue": "Centro Socioeducativo las Armas",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317257",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317050-316647",
-   "src": "Agenda Zaragoza",
-   "title": "Coro Infantil Amici Musicae y Coral de San Mateo. FEDARCOR.",
-   "artists": [
-    "Coro Infantil Amici Musicae y Coral de San Mateo"
-   ],
-   "genres": [
-    "Clásica"
-   ],
-   "date": "2026-12-17",
-   "time": "19:00",
-   "venue": "Plaza del Pilar",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317050",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317462-317200",
-   "src": "Agenda Zaragoza",
-   "title": "Concierto Navideño. Coral Valle del Ebro",
-   "artists": [
-    "Navideño"
-   ],
-   "genres": [
-    "Clásica",
-    "Navidad"
-   ],
-   "date": "2026-12-17",
-   "time": "19:00",
-   "venue": "Centro Cívico Rio Ebro. Edificio Fernández Ordoñez",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317462",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/agenda-8.png",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -1397,101 +760,6 @@
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317493",
    "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-316999-316595",
-   "src": "Agenda Zaragoza",
-   "title": "Concierto del Coro de Zaragoza Joven en la Azucarera.",
-   "artists": [
-    "Coro de Zaragoza Joven en la Azucarera"
-   ],
-   "genres": [
-    "Clásica"
-   ],
-   "date": "2026-12-18",
-   "time": "18:00",
-   "venue": "La Azucarera",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/316999",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317052-316649",
-   "src": "Agenda Zaragoza",
-   "title": "Flamenco al-aire.",
-   "artists": [
-    "Flamenco al-aire"
-   ],
-   "genres": [
-    "Flamenco"
-   ],
-   "date": "2026-12-18",
-   "time": "19:00",
-   "venue": "Plaza del Pilar",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317052",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317217-316847",
-   "src": "Agenda Zaragoza",
-   "title": "Dúo Cumaños.",
-   "artists": [
-    "Dúo Cumaños"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-18",
-   "time": "19:00",
-   "venue": "Plaza San Francisco",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317217",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317261-316893",
-   "src": "Agenda Zaragoza",
-   "title": "Concierto de Navidad de Educación Zaragoza",
-   "artists": [
-    "Navidad de Educación Zaragoza"
-   ],
-   "genres": [
-    "Navidad"
-   ],
-   "date": "2026-12-18",
-   "time": "19:00",
-   "venue": "Grancasa",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317261",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317459-317197",
-   "src": "Agenda Zaragoza",
-   "title": "Concierto Christmas Blues. Malayer Band",
-   "artists": [
-    "Christmas Blues"
-   ],
-   "genres": [
-    "Jazz, blues y soul"
-   ],
-   "date": "2026-12-18",
-   "time": "19:00",
-   "venue": "Centro Cívico Rio Ebro. Edificio Fernández Ordoñez",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317459",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/agenda-6.png",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -1627,44 +895,6 @@
    }
   },
   {
-   "id": "zgz-315446-314883",
-   "src": "Agenda Zaragoza",
-   "title": "BAILES LATINOS",
-   "artists": [
-    "BAILES LATINOS"
-   ],
-   "genres": [
-    "Latina"
-   ],
-   "date": "2026-12-19",
-   "time": "18:00",
-   "venue": "Centro de Convivencia para Mayores Francisco de Goya",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/315446",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/imagen_bailes_latinos.png",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317055-316652",
-   "src": "Agenda Zaragoza",
-   "title": "Maracaibo. Villancicos.",
-   "artists": [
-    "Maracaibo"
-   ],
-   "genres": [
-    "Navidad"
-   ],
-   "date": "2026-12-19",
-   "time": "19:00",
-   "venue": "Plaza del Pilar",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317055",
-   "img": "",
-   "first_seen": "2026-11-30",
-   "tags": []
-  },
-  {
    "id": "gz-1015250",
    "src": "La Ganzúa",
    "title": "Delacueva",
@@ -1703,26 +933,6 @@
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317575",
    "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317537-317296",
-   "src": "Agenda Zaragoza",
-   "title": "Concierto espejo Willowisp + El Bosque",
-   "artists": [
-    "Willowisp",
-    "El Bosque"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-19",
-   "time": "20:00",
-   "venue": "El Túnel. Centro de Artes Para Jóvenes",
-   "price": "Gratis",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317537",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/cartel_willowisp___el_bosque.png",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -1881,38 +1091,6 @@
    "tags": []
   },
   {
-   "id": "zgz-316368-315938",
-   "src": "Agenda Zaragoza",
-   "title": "Open Mic ZGZ Junior Diciembre",
-   "artists": [
-    "Open Mic ZGZ Junior Diciembre"
-   ],
-   "genres": [
-    "Rock",
-    "Pop",
-    "Indie",
-    "Urbano y rap",
-    "Flamenco",
-    "Jazz, blues y soul",
-    "Clásica",
-    "Folk y autor"
-   ],
-   "date": "2026-12-20",
-   "time": "11:30",
-   "venue": "El Túnel. Centro de Artes Para Jóvenes",
-   "price": "Gratis",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/316368",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/cartel_openmicjunior_dic.png",
-   "first_seen": "2026-11-28",
-   "tags": [],
-   "also": [
-    {
-     "src": "Agenda Zaragoza",
-     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/312252"
-    }
-   ]
-  },
-  {
    "id": "zgz-317559-317329",
    "src": "Agenda Zaragoza",
    "title": "Vermú Solidario",
@@ -1930,90 +1108,6 @@
    "img": "",
    "first_seen": "2026-11-28",
    "tags": []
-  },
-  {
-   "id": "zgz-316634-316208",
-   "src": "Agenda Zaragoza",
-   "title": "The Christmas Jazz Band. Viki Lafuente",
-   "artists": [
-    "The Christmas Jazz Band"
-   ],
-   "genres": [
-    "Jazz, blues y soul",
-    "Clásica",
-    "Navidad"
-   ],
-   "date": "2026-12-20",
-   "time": "18:00",
-   "venue": "Centro Cívico La Almozara",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/316634",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/viki.png",
-   "first_seen": "2026-11-28",
-   "tags": [],
-   "also": []
-  },
-  {
-   "id": "zgz-316321-315889",
-   "src": "Agenda Zaragoza",
-   "title": "CONCIERTO NAVIDEÑO. COMBO BARRIO LA JOTA",
-   "artists": [
-    "NAVIDEÑO"
-   ],
-   "genres": [
-    "Folk y autor",
-    "Navidad"
-   ],
-   "date": "2026-12-20",
-   "time": "18:00",
-   "venue": "Centro Cívico Distrito 14 (La Jota)",
-   "price": "Gratis",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/316321",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/combo_insta.png",
-   "first_seen": "2026-11-28",
-   "tags": [],
-   "also": []
-  },
-  {
-   "id": "zgz-315438-314875",
-   "src": "Agenda Zaragoza",
-   "title": "SARA MONTERO",
-   "artists": [
-    "SARA MONTERO"
-   ],
-   "genres": [
-    "Flamenco"
-   ],
-   "date": "2026-12-20",
-   "time": "18:00",
-   "venue": "Centro de Convivencia para Mayores Rey Fernando - (Actur)",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/315438",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/sara_montero_1__foto_seleccionada_-4.png",
-   "first_seen": "2026-11-28",
-   "tags": [],
-   "also": []
-  },
-  {
-   "id": "zgz-316654-316226",
-   "src": "Agenda Zaragoza",
-   "title": "Bladimir Ros . Presentación disco Canciones de Invierno",
-   "artists": [
-    "Bladimir Ros"
-   ],
-   "genres": [
-    "Rock",
-    "Folk y autor"
-   ],
-   "date": "2026-12-20",
-   "time": "19:00",
-   "venue": "Centro Cívico Teodoro Sánchez Punter (San José)",
-   "price": "15 €",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/316654",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/bladimir_ros-2.png",
-   "first_seen": "2026-11-30",
-   "tags": [],
-   "also": []
   },
   {
    "id": "zgz-317496-317254",
@@ -2037,82 +1131,6 @@
     "src": "Deezer",
     "url": "https://www.deezer.com/artist/152789242"
    }
-  },
-  {
-   "id": "zgz-317226-316856",
-   "src": "Agenda Zaragoza",
-   "title": "Músicas de ayer y de hoy. Proyecto Palmira",
-   "artists": [
-    "Músicas de ayer y de hoy"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-21",
-   "time": "18:00",
-   "venue": "Centro de Convivencia para Mayores Pedro Lain Entralgo",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317226",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317059-316656",
-   "src": "Agenda Zaragoza",
-   "title": "Selezz. Frecuencia Única.",
-   "artists": [
-    "Selezz"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-21",
-   "time": "19:00",
-   "venue": "Plaza del Pilar",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317059",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317253-316885",
-   "src": "Agenda Zaragoza",
-   "title": "Zambombada Flamenca. Asociación Músicos de Hoy.",
-   "artists": [
-    "Zambombada Flamenca"
-   ],
-   "genres": [
-    "Flamenco"
-   ],
-   "date": "2026-12-22",
-   "time": "18:00",
-   "venue": "Casa de las Culturas",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317253",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317061-316658",
-   "src": "Agenda Zaragoza",
-   "title": "Voy a pasármelo bien. Elisa Caro.",
-   "artists": [
-    "Voy a pasármelo bien"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-22",
-   "time": "19:00",
-   "venue": "Plaza del Pilar",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317061",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
   },
   {
    "id": "zgz-308306-306487",
@@ -2167,44 +1185,6 @@
    "venue": "Sala Rock and Blues",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317497",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317206-316836",
-   "src": "Agenda Zaragoza",
-   "title": "Mediterráneos, Actuación musical.",
-   "artists": [
-    "Mediterráneos, Actuación musical"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-23",
-   "time": "17:30",
-   "venue": "Varios lugares",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317206",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317063-316660",
-   "src": "Agenda Zaragoza",
-   "title": "A la una y a la dó, beatbox. Juano",
-   "artists": [
-    "A la una y a la dó, beatbox"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-23",
-   "time": "19:00",
-   "venue": "Plaza del Pilar",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317063",
    "img": "",
    "first_seen": "2026-11-28",
    "tags": []
@@ -2309,25 +1289,6 @@
    "tags": []
   },
   {
-   "id": "zgz-317134-316759",
-   "src": "Agenda Zaragoza",
-   "title": "Pop del 2000 hasta hoy. Diego Molina.",
-   "artists": [
-    "Pop del 2000 hasta hoy"
-   ],
-   "genres": [
-    "Pop"
-   ],
-   "date": "2026-12-26",
-   "time": "19:00",
-   "venue": "Plaza del Pilar",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317134",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
    "id": "zgz-317512-317271",
    "src": "Agenda Zaragoza",
    "title": "La Séptima Farola",
@@ -2389,25 +1350,6 @@
    "tags": []
   },
   {
-   "id": "zgz-317136-316761",
-   "src": "Agenda Zaragoza",
-   "title": "Tote. El Entreverao.",
-   "artists": [
-    "Tote"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-27",
-   "time": "19:00",
-   "venue": "Plaza del Pilar",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317136",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
    "id": "zgz-317501-317259",
    "src": "Agenda Zaragoza",
    "title": "Jazz & Jam Vol Vii",
@@ -2425,29 +1367,6 @@
    "img": "",
    "first_seen": "2026-11-28",
    "tags": []
-  },
-  {
-   "id": "zgz-317138-316763",
-   "src": "Agenda Zaragoza",
-   "title": "Vexilla Regis. FEDARCOR.",
-   "artists": [
-    "Vexilla Regis"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-28",
-   "time": "19:00",
-   "venue": "Plaza del Pilar",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317138",
-   "img": "https://cdn-images.dzcdn.net/images/artist/790df6da2122cb8a91db536ad32625a1/1000x1000-000000-80-0-0.jpg",
-   "first_seen": "2026-11-28",
-   "tags": [],
-   "img_credit": {
-    "src": "Deezer",
-    "url": "https://www.deezer.com/artist/207366547"
-   }
   },
   {
    "id": "zgz-317525-317284",
@@ -2471,86 +1390,6 @@
     "src": "Deezer",
     "url": "https://www.deezer.com/artist/51618992"
    }
-  },
-  {
-   "id": "zgz-317189-316818",
-   "src": "Agenda Zaragoza",
-   "title": "Navidad en San José. Música Irresistible.",
-   "artists": [
-    "Navidad en San José"
-   ],
-   "genres": [
-    "Navidad"
-   ],
-   "date": "2026-12-29",
-   "time": "12:00",
-   "venue": "Barrio San José",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317189",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317290-316922",
-   "src": "Agenda Zaragoza",
-   "title": "Navidad Contigo.",
-   "artists": [
-    "Navidad Contigo"
-   ],
-   "genres": [
-    "Navidad"
-   ],
-   "date": "2026-12-29",
-   "time": "19:00",
-   "venue": "Caja Rural de Aragón",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317290",
-   "img": "https://cdn-images.dzcdn.net/images/artist/f32c887b4bb7bcb1e3438e3c57d2dc4e/1000x1000-000000-80-0-0.jpg",
-   "first_seen": "2026-11-28",
-   "tags": [],
-   "img_credit": {
-    "src": "Deezer",
-    "url": "https://www.deezer.com/artist/242215251"
-   }
-  },
-  {
-   "id": "zgz-317288-316920",
-   "src": "Agenda Zaragoza",
-   "title": "Mañanavieja en Puerto Venecia.",
-   "artists": [
-    "Mañanavieja en Puerto Venecia"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-30",
-   "time": "11:30",
-   "venue": "Puerto Venecia",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317288",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317141-316766",
-   "src": "Agenda Zaragoza",
-   "title": "Coral Boayen (Boquiñeni). FEDARCOR.",
-   "artists": [
-    "Coral Boayen"
-   ],
-   "genres": [
-    "Clásica"
-   ],
-   "date": "2026-12-30",
-   "time": "19:00",
-   "venue": "Plaza del Pilar",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317141",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
   },
   {
    "id": "zgz-317561-317331",
@@ -2654,25 +1493,6 @@
    "tags": []
   },
   {
-   "id": "zgz-317144-316769",
-   "src": "Agenda Zaragoza",
-   "title": "Rubén Lapesa. Rap terapéutico.",
-   "artists": [
-    "Rubén Lapesa"
-   ],
-   "genres": [
-    "Urbano y rap"
-   ],
-   "date": "2027-01-01",
-   "time": "19:00",
-   "venue": "Plaza del Pilar",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317144",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
    "id": "zgz-317565-317334",
    "src": "Agenda Zaragoza",
    "title": "Vermuticº Swing de Año Nuevo",
@@ -2730,25 +1550,6 @@
    "tags": []
   },
   {
-   "id": "zgz-317475-317216",
-   "src": "Agenda Zaragoza",
-   "title": "Alizia Maravillas.MikrÓpera",
-   "artists": [
-    "Alizia Maravillas"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2027-01-02",
-   "time": "",
-   "venue": "Centro Cívico Rio Ebro. Edificio Fernández Ordoñez",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317475",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/agenda-12.png",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
    "id": "zgz-317504-317262",
    "src": "Agenda Zaragoza",
    "title": "Ariadna Redondo",
@@ -2770,25 +1571,6 @@
     "src": "Deezer",
     "url": "https://www.deezer.com/artist/151551472"
    }
-  },
-  {
-   "id": "zgz-317476-317217",
-   "src": "Agenda Zaragoza",
-   "title": "Recital de Violín y Piano.La Ecuación de Dirac (Lauren y Néstor)",
-   "artists": [
-    "Violín y Piano"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2027-01-04",
-   "time": "19:00",
-   "venue": "Centro Cívico Rio Ebro. Edificio Fernández Ordoñez",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317476",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/agenda-13.png",
-   "first_seen": "2026-11-28",
-   "tags": []
   },
   {
    "id": "zgz-317579-317351",
@@ -3447,10 +2229,13 @@
    "genres": [
     "Folk y autor"
    ],
-   "tags": [],
+   "tags": [
+    "Folk",
+    "Música Celta"
+   ],
    "date": "2027-02-05",
    "time": "21:00",
-   "venue": "Teatro de las Esquinas",
+   "venue": "Teatro De Las Esquinas",
    "price": "desde 26.5 €",
    "url": "https://www.laganzua.net/conciertos/tanxugueiras-zaragoza-1018135",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/tanxugueiras-2026.jpg",
@@ -4218,15 +3003,16 @@
     "Pop",
     "Tributos"
    ],
-   "tags": [],
+   "tags": [
+    "Pop Rock"
+   ],
    "date": "2027-03-19",
    "time": "21:00",
-   "venue": "Sala Multiusos Auditorio de Zaragoza",
+   "venue": "Sala Multiusos Auditorio De Zaragoza",
    "price": "desde 38.5 €",
    "url": "https://www.laganzua.net/conciertos/siempre-heroes-tributo-a-heroes-del-silencio-zaragoza-1017855",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/siempre-heroes-2027.jpg",
-   "first_seen": "2026-11-28",
-   "also": []
+   "first_seen": "2026-11-28"
   },
   {
    "id": "gz-1018452",
@@ -4606,16 +3392,15 @@
     "Rock",
     "Pop"
    ],
-   "tags": [
-    "Pop Rock"
-   ],
+   "tags": [],
    "date": "2027-06-26",
    "time": "21:00",
    "venue": "Estadio Ibercaja",
    "price": "desde 59.4 €",
    "url": "https://www.laganzua.net/conciertos/alejandro-sanz-zaragoza-1018418",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/alejandro-sanz-2027.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": []
   },
   {
    "id": "gz-1018234",
@@ -4696,17 +3481,15 @@
     "Rock",
     "Metal y punk"
    ],
-   "tags": [
-    "Hard Rock",
-    "Metal"
-   ],
+   "tags": [],
    "date": "2027-09-18",
    "time": "20:00",
-   "venue": "Sala Multiusos Auditorio De Zaragoza",
+   "venue": "Sala Multiusos Auditorio de Zaragoza",
    "price": "desde 49.5 €",
    "url": "https://www.laganzua.net/conciertos/gotthard-zaragoza-1017715",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/gotthard-2027.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": []
   },
   {
    "id": "gz-1017502",
