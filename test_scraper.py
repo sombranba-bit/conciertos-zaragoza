@@ -7,11 +7,15 @@ fut = (hoy + dt.timedelta(days=10)).isoformat()
 pas = (hoy - dt.timedelta(days=3)).isoformat()
 
 # --- Agenda Zaragoza: estructura real (category id 16 = Música, subEvent.location, openingHours, price)
-ZGZ = {"totalCount": 5, "result": [
+ZGZ = {"totalCount": 9, "result": [
     {"id": 1, "title": "Nuevas Mutaciones Tour 2026. Enrique Bunbury", "type": "Otras", "category": [{"id": 16, "title": "Música"}],
      "image": "//www.zaragoza.es/img.png", "price": [{"fareGroup": "General", "hasCurrencyValue": 30}],
      "subEvent": [{"id": 9, "startDate": fut + "T00:00:00", "endDate": fut + "T00:00:00",
                    "location": {"title": "Sala de Música. Rock and  Blues "}, "openingHours": [{"startTime": "21:00"}]}]},
+    {"id": 6, "title": "Coro Ixena", "type": "Otras", "category": [{"id": 16}], "subEvent": [{"startDate": fut, "location": {"title": "Sala Zeta"}}]},
+    {"id": 7, "title": "Bailes", "type": "Otras", "category": [{"id": 16}], "subEvent": [{"startDate": fut, "location": {"title": "Centro Cívico Delicias"}}]},
+    {"id": 8, "title": "Grupo Tindaya", "type": "Exhibición, proyección, competición", "category": [{"id": 16}], "subEvent": [{"startDate": fut, "location": {"title": "Plaza del Pilar"}}]},
+    {"id": 9, "title": "Federico Albanese", "type": "Exhibición, proyección, competición", "category": [{"id": 16}], "subEvent": [{"startDate": fut, "location": {"title": "Auditorio de Zaragoza"}}]},
     {"id": 5, "title": "Piano", "type": "Otras", "category": [{"id": 16}], "performer": [{"name": "IES"}],
      "subEvent": [{"startDate": pas, "endDate": (hoy + dt.timedelta(days=150)).isoformat(), "location": {"title": "IES"}}]},
     {"id": 2, "title": "Curso de guitarra", "type": "Cursos y talleres", "category": [{"id": 16}],
@@ -57,7 +61,9 @@ def fake_get(url, as_json=True):
 scraper.get = fake_get
 
 z = scraper.zaragoza()
-assert [e["title"] for e in z] == ["Nuevas Mutaciones Tour 2026. Enrique Bunbury"], z  # sin cursos, otras categorías ni pasados
+assert [e["title"] for e in z] == ["Federico Albanese", "Nuevas Mutaciones Tour 2026. Enrique Bunbury"] or \
+       sorted(e["title"] for e in z) == ["Federico Albanese", "Nuevas Mutaciones Tour 2026. Enrique Bunbury"], z  # fuera coro, centro cívico y plaza
+z = [e for e in z if "Bunbury" in e["title"]]  # sin cursos, otras categorías ni pasados
 assert z[0]["venue"] == "Sala Rock and Blues" and z[0]["time"] == "21:00" and z[0]["price"] == "30 €"
 assert z[0]["img"].startswith("https://") and z[0]["artists"] == ["Nuevas Mutaciones Tour 2026"]
 assert scraper.artistas_de_titulo("Bunbury - Gira 2026") == ["Bunbury"]
@@ -136,6 +142,28 @@ n = len(llamadas); scraper.poner_fotos([{"artists": ["Los Coronas"], "img": ""}]
 assert json.load(open("fotos.json"))["loscoronas"]["img"]
 scraper.get = fake_get
 
+# avisos de artistas seguidos: coincidencia, sin repetir, reintento si falla el correo
+ev_a = [{"id": "a1", "artists": ["Los Enemigos"], "title": "Los Enemigos", "date": fut, "url": "u1", "venue": "Oasis", "time": "22:00", "price": ""},
+        {"id": "a2", "artists": ["Nuevas Mutaciones Tour"], "title": "Nuevas Mutaciones Tour. Enrique Bunbury", "date": fut, "url": "u2"},
+        {"id": "a3", "artists": ["Enemigos Íntimos"], "title": "Enemigos Íntimos", "date": fut, "url": "u3"}]
+seg = [{"n": 7, "artista": "Los Enemigos"}, {"n": 8, "artista": "Bunbury"}]
+assert [(s["n"], e["id"]) for s, e in scraper.pendientes(ev_a, seg, set())] == [(7, "a1"), (8, "a2")]
+assert scraper.pendientes(ev_a, seg, {"7:a1", "8:a2"}) == []
+assert "22:00" in scraper.texto_aviso(seg[0], ev_a[0]) and "u1" in scraper.texto_aviso(seg[0], ev_a[0])
+os.chdir(tempfile.mkdtemp())
+enviados = []
+scraper.seguidos_github = lambda: seg
+scraper._post = lambda url, datos, cab: enviados.append(url) or 201
+os.environ.update(GITHUB_REPOSITORY="yo/repo", GH_TOKEN="t", NTFY_TOPIC="tema")
+scraper.enviar_avisos(ev_a)
+assert sum("issues/7/comments" in u for u in enviados) == 1 and sum("ntfy.sh/tema" in u for u in enviados) == 2
+n = len(enviados); scraper.enviar_avisos(ev_a); assert len(enviados) == n  # no repite
+def falla(url, datos, cab): raise OSError("caído")
+scraper._post = falla; os.remove("avisados.json"); scraper.enviar_avisos(ev_a)
+assert json.load(open("avisados.json")) == []  # correo caído: se reintenta mañana
+for k in ("GITHUB_REPOSITORY", "GH_TOKEN", "NTFY_TOPIC"): os.environ.pop(k)
+scraper.seguidos_github = lambda: []
+
 # clasificador: límites de palabra
 assert scraper.clasificar("Música popular") == ["Otros"] and scraper.clasificar("Rapsodia") == ["Otros"]
 assert scraper.artistas_de_titulo("Concierto espejo Willowisp + El Bosque") == ["Willowisp", "El Bosque"]
@@ -155,10 +183,10 @@ os.remove("events.json")
 scraper.main()
 d = json.load(open("events.json", encoding="utf-8"))
 titulos = [e["title"] for e in d["events"]]
-assert len(d["events"]) == 3, titulos  # Bunbury de Zaragoza y de La Ganzúa fusionados
+assert len(d["events"]) == 4, titulos  # Bunbury de Zaragoza y de La Ganzúa fusionados
 bun = next(e for e in d["events"] if e["artists"] == ["Bunbury"])
 assert bun["src"] == "La Ganzúa" and bun["also"][0]["src"] == "Agenda Zaragoza"
-assert d["sources"] == {"Agenda Zaragoza": 1, "La Ganzúa": 2, "Ticketmaster": 1}
+assert d["sources"] == {"Agenda Zaragoza": 2, "La Ganzúa": 2, "Ticketmaster": 1}
 assert open("new.txt", encoding="utf-8").read() == ""  # primera pasada no avisa
 
 # segunda pasada: uno nuevo avisa; los conocidos conservan first_seen
@@ -168,7 +196,7 @@ json.dump(d, open("events.json", "w", encoding="utf-8"))
 TM["_embedded"]["events"].append({"id": "C", "name": "Nuevo", "dates": {"start": {"localDate": fut}}, "url": "u"})
 scraper.main()
 d2 = json.load(open("events.json", encoding="utf-8"))
-assert sum(e["first_seen"] == "2000-01-01" for e in d2["events"]) == 3
+assert sum(e["first_seen"] == "2000-01-01" for e in d2["events"]) == 4
 assert "Nuevo" in open("new.txt", encoding="utf-8").read()
 scraper.main()  # otra pasada el mismo día sin cambios: nada nuevo
 assert open("new.txt", encoding="utf-8").read() == ""
@@ -177,7 +205,7 @@ assert open("new.txt", encoding="utf-8").read() == ""
 scraper.get = lambda url, as_json=True: (_ for _ in ()).throw(OSError("caído")) if "laganzua" in url else fake_get(url)
 scraper.main()
 d3 = json.load(open("events.json", encoding="utf-8"))
-assert len(d3["events"]) == 4 and any(e["src"] == "La Ganzúa" for e in d3["events"]), [e["title"] for e in d3["events"]]
+assert len(d3["events"]) == 5 and any(e["src"] == "La Ganzúa" for e in d3["events"]), [e["title"] for e in d3["events"]]
 assert d3["sources"]["La Ganzúa"] is None
 scraper.main()  # segundo día con la fuente caída: sin enlaces repetidos
 bun = next(e for e in json.load(open("events.json", encoding="utf-8"))["events"] if e["artists"] == ["Bunbury"])

@@ -78,6 +78,15 @@ def sala(nombre):
     return re.sub(r"^Sala de Música\. (?!Sala )", "Sala ", n).replace("Sala de Música. ", "")
 
 
+# Agenda centrada en conciertos y festivales: fuera la programación sociocultural municipal
+NO_CONCIERTO = re.compile(r"\bcoro|\bcoral\b|\bcorales\b|villancic|\bronda|rondalla|\btuna\b|zambomb|aguinaldo|bailes? latinos|"
+                          r"\btalento\b|escuela de|\balumn|\binfantil|\bmayores\b|\bbelen\b|comenzamos la navidad")
+LUGAR_NO = re.compile(r"centro civico|centro de convivencia|zona joven|casa de juventud|transeuntes|parroquia|socioeducativo|"
+                      r"casa de las culturas|grancasa|puerto venecia|\bbarrio\b|caja rural|colegio|\bi\.?e\.?s\b|biblioteca|"
+                      r"residencia|varios lugares")
+LUGAR_MUSICA = re.compile(r"\bsala\b|auditorio|teatro|pabellon|palacio de congresos|caixaforum|lata de bombillas|estadio")
+
+
 # ---------------------------------------------------------------- Agenda de Zaragoza
 def zaragoza():
     out, start, total = [], 0, 1
@@ -89,6 +98,8 @@ def zaragoza():
                 continue
             if e.get("type") == "Cursos y talleres":  # clases de guitarra, etc.
                 continue
+            if NO_CONCIERTO.search(plano(e.get("title"))):  # coros, villancicos, rondas: actos culturales, no conciertos
+                continue
             pr = (e.get("price") or [{}])[0]
             precio = euros(pr.get("hasCurrencyValue"), gratis=True)
             img = e.get("image") or ""
@@ -99,6 +110,11 @@ def zaragoza():
                     continue
                 if (dt.date.fromisoformat(fin) - dt.date.fromisoformat(ini)).days > 31:
                     continue  # cursos y programaciones de meses ("Piano", "Sala Oasis - Programación"), no conciertos
+                lugar = plano((s.get("location") or {}).get("title"))
+                if LUGAR_NO.search(lugar):
+                    continue  # centros cívicos, de mayores, zonas jóvenes...: programación sociocultural
+                if e.get("type") == "Exhibición, proyección, competición" and not LUGAR_MUSICA.search(lugar):
+                    continue  # la programación municipal en plazas (Navidad en el Pilar), no conciertos de sala
                 horas = s.get("openingHours") or [{}]
                 out.append({
                     "id": f"zgz-{e['id']}-{s.get('id', ini)}",
@@ -263,6 +279,80 @@ def poner_fotos(eventos, ruta="fotos.json", max_consultas=150):
     print(f"Fotos: {consultas} consultas a Deezer, {sum(1 for e in eventos if e.get('img'))}/{len(eventos)} conciertos con foto")
 
 
+# ---------------------------------------------------------------- avisos de artistas seguidos
+def _post(url, datos, cabeceras):
+    req = urllib.request.Request(url, data=datos, headers={"User-Agent": UA, **cabeceras}, method="POST")
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return r.status
+
+
+def seguidos_github():
+    """Issues abiertos con la etiqueta 'seguir': el título es el artista. Sin token (en local), lista vacía."""
+    tok, repo = os.environ.get("GH_TOKEN"), os.environ.get("GITHUB_REPOSITORY")
+    if not tok or not repo:
+        return []
+    req = urllib.request.Request(f"https://api.github.com/repos/{repo}/issues?labels=seguir&state=open&per_page=100",
+                                 headers={"User-Agent": UA, "Authorization": f"Bearer {tok}", "Accept": "application/vnd.github+json"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return [{"n": i["number"], "artista": i["title"].strip()} for i in json.load(r) if "pull_request" not in i]
+
+
+def es_de(artista, e):
+    c = _compacto(artista)
+    return len(c) >= 3 and (any(_compacto(a) == c for a in e.get("artists") or []) or (len(c) >= 5 and c in _compacto(e["title"])))
+
+
+def pendientes(eventos, seguidos, avisados):
+    """(seguido, concierto) aún no avisados."""
+    return [(s, e) for s in seguidos for e in eventos if es_de(s["artista"], e) and f'{s["n"]}:{e["id"]}' not in avisados]
+
+
+def texto_aviso(s, e):
+    cuando = dt.date.fromisoformat(e["date"]).strftime("%d/%m/%Y") + (f' a las {e["time"]}' if e.get("time") else "")
+    return f'🎸 {s["artista"]} en Zaragoza: {e["title"]}, {cuando}, {e.get("venue") or "lugar por confirmar"}' + \
+           (f' ({e["price"]})' if e.get("price") else "") + f'. Entradas: {e["url"]}'
+
+
+def enviar_avisos(eventos, ruta="avisados.json"):
+    try:
+        with open(ruta, encoding="utf-8") as f:
+            avisados = set(json.load(f))
+    except FileNotFoundError:
+        avisados = set()
+    try:
+        seguidos = seguidos_github()
+    except Exception as ex:
+        print(f"Aviso: no pude leer los artistas seguidos: {ex}", file=sys.stderr)
+        return
+    env = os.environ
+    for s, e in pendientes(eventos, seguidos, avisados):
+        msg, ok = texto_aviso(s, e), True
+        try:  # correo: comentario en el issue del artista (GitHub lo envía por email)
+            _post(f'https://api.github.com/repos/{env["GITHUB_REPOSITORY"]}/issues/{s["n"]}/comments',
+                  json.dumps({"body": msg}).encode(), {"Authorization": f'Bearer {env["GH_TOKEN"]}', "Content-Type": "application/json"})
+        except Exception as ex:
+            ok = False
+            print(f"Aviso: comentario {s['artista']}: {ex}", file=sys.stderr)
+        if env.get("WHATSAPP_PHONE") and env.get("WHATSAPP_APIKEY"):  # WhatsApp a tu propio número (CallMeBot)
+            try:
+                get("https://api.callmebot.com/whatsapp.php?" + urllib.parse.urlencode(
+                    {"phone": env["WHATSAPP_PHONE"], "apikey": env["WHATSAPP_APIKEY"], "text": msg}), as_json=False)
+            except Exception as ex:
+                print(f"Aviso: WhatsApp {s['artista']}: {ex}", file=sys.stderr)
+        if env.get("NTFY_TOPIC"):  # notificación push (app ntfy)
+            try:
+                _post(f'https://ntfy.sh/{env["NTFY_TOPIC"]}', msg.encode(),
+                      {"Title": f'{s["artista"]} toca en Zaragoza'.encode("latin-1", "ignore").decode("latin-1"),  # cabecera HTTP: latin-1
+                       "Click": e["url"], "Tags": "guitar"})
+            except Exception as ex:
+                print(f"Aviso: ntfy {s['artista']}: {ex}", file=sys.stderr)
+        if ok:  # si el correo falló, se reintenta mañana
+            avisados.add(f'{s["n"]}:{e["id"]}')
+            print(f"Avisado: {s['artista']} · {e['date']}")
+    with open(ruta, "w", encoding="utf-8") as f:
+        json.dump(sorted(avisados), f, indent=0)
+
+
 # ---------------------------------------------------------------- fusión
 PRIORIDAD = {"La Ganzúa": 0, "Ticketmaster": 1, "Agenda Zaragoza": 2}
 
@@ -354,6 +444,7 @@ def main():
         for e in nuevos:
             f.write(f"- **{e['date']}** {e['title']} · {e['venue']} · {', '.join(e['genres'])} ([info]({e['url']}))\n")
     print(f"{len(eventos)} conciertos, {len(nuevos)} nuevos")
+    enviar_avisos(eventos)
 
 
 if __name__ == "__main__":

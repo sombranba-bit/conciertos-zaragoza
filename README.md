@@ -17,11 +17,29 @@ suscríbete a ese issue y GitHub te avisa por email o en la app.
 
 | Fuente | Qué aporta | Clave |
 | --- | --- | --- |
-| Agenda de Zaragoza (datos abiertos del Ayuntamiento) | ~200 conciertos: centros cívicos, Rock & Blues, Creedence, Zeta, Oasis, Auditorio… | No |
+| Agenda de Zaragoza (datos abiertos del Ayuntamiento) | ~120 conciertos y festivales: Rock & Blues, Creedence, Zeta, Oasis, Auditorio, Inverfest… (sin coros, villancicos ni actos de centros cívicos) | No |
 | La Ganzúa (agenda musical) | Giras y salas grandes, con género y foto del artista | No |
 | Ticketmaster Discovery API | Opcional: más giras grandes | Secret `TM_KEY` |
 
 Si una fuente falla un día, se conservan sus conciertos conocidos y el pie de la página lo indica.
+
+## Fotos de artistas
+
+Si un concierto no trae foto, se busca la del artista en Deezer (solo nombres exactos y poco ambiguos).
+`fotos.json` es la caché: para vetar una foto equivocada pon `"img": null, "bloqueada": true` en ese artista.
+
+## Avisos de tus artistas (correo, WhatsApp, push)
+
+1. En la web pulsa **Seguir** y luego **«Avisarme por correo o WhatsApp»**: se abre un issue con la etiqueta
+   `seguir` y el artista como título; confírmalo. (También puedes crearlo a mano.)
+2. Cada mañana, si ese artista tiene fecha en Zaragoza, se comenta en su issue → **GitHub te manda un correo**.
+3. **WhatsApp** (opcional, gratis con CallMeBot, solo a tu número): guarda el contacto +34 644 81 58 78, mándale
+   «I allow callmebot to send me messages», y con la clave que te responde crea los secrets
+   `WHATSAPP_PHONE` (ej. `+34600111222`) y `WHATSAPP_APIKEY`.
+4. **Notificación push** (opcional): instala la app ntfy, suscríbete a un tema con nombre difícil de adivinar
+   y créalo como secret `NTFY_TOPIC`.
+
+Cada concierto se avisa una vez (`avisados.json`). Para dejar de seguir a alguien, cierra su issue.
 
 ## Puesta en marcha
 
