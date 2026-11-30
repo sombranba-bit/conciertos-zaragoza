@@ -28,6 +28,9 @@ jobs:
           WHATSAPP_PHONE: ${{ secrets.WHATSAPP_PHONE }}
           WHATSAPP_APIKEY: ${{ secrets.WHATSAPP_APIKEY }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          AVISOS_EMAIL: ${{ secrets.AVISOS_EMAIL }}
         run: |
           gh label create seguir --color f2b705 --description "Artista que sigo: aviso cuando toque en Zaragoza" 2>/dev/null || true
           python3 scraper.py
