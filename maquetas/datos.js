@@ -45,14 +45,14 @@
       const r = await fetch((window.CZ_DATOS || 'events.json') + '?' + Date.now()); // en /maquetas/ apunta a ../events.json
       if (!r.ok) throw new Error('events.json ' + r.status);
       const d = await r.json();
-      const usos = {}; d.events.forEach(e => e.img && (usos[e.img] = (usos[e.img] || 0) + 1));
+      const usos = {}; d.events.forEach(e => e.img && (usos[e.img] ??= new Set()).add(norm((e.artists || [e.title])[0]))); // misma imagen con artistas distintos = cartel de programa
       const alta = d.events.reduce((m, e) => e.first_seen < m ? e.first_seen : m, '9999'); // carga inicial: no es novedad
       const hace7 = addDays(-7);
       const ev = d.events.filter(e => e.date >= hoy).map(e => ({
         ...e,
         artists: e.artists?.length ? e.artists : [e.title],
         genres: e.genres?.length ? e.genres : ['Otros'],
-        img: usos[e.img] > 3 ? '' : (e.img || ''),
+        img: usos[e.img]?.size > 1 ? '' : (e.img || ''),
         nuevo: e.first_seen !== alta && e.first_seen >= hace7,
         _q: norm([e.title, e.venue, ...(e.artists || []), ...(e.genres || []), ...(e.tags || [])].join(' ')),
       }));

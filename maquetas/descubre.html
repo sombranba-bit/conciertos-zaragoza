@@ -120,7 +120,8 @@ function toast(t){const x=$('toast');x.textContent=t;x.classList.add('on');clear
 function orden(l){
   const gustos={};EV.filter(CZ.sigue).forEach(e=>e.genres.forEach(g=>gustos[g]=(gustos[g]||0)+1));
   const dias=e=>(new Date(e.date)-new Date(CZ.hoy))/864e5;
-  const p=e=>(CZ.sigue(e)?20:0)+e.genres.reduce((n,g)=>n+(gustos[g]?3:0),0)+(e.img?4:0)+(e.nuevo?3:0)+(/desde/.test(e.price)?1:0)+Math.max(0,3-dias(e)/10);
+  // sin artistas seguidos manda lo que tiene foto y entrada (salas y giras) sobre los actos municipales
+  const p=e=>(CZ.sigue(e)?20:0)+e.genres.reduce((n,g)=>n+(gustos[g]?3:0),0)+(e.img?4:0)+(e.nuevo?2:0)+(/desde/.test(e.price)?3:0)+(e.src==='La Ganzúa'?3:0)+Math.max(0,3-dias(e)/10);
   return l.filter(e=>!paso.has(e.id)).sort((a,b)=>p(b)-p(a)||a.date.localeCompare(b.date));
 }
 

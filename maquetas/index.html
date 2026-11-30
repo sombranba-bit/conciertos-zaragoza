@@ -96,9 +96,9 @@ main{max-width:1280px;margin:auto;padding:40px var(--m) 60px;display:grid;grid-t
 <script>window.CZ_DATOS="../events.json"</script>
 <script>
 fetch((window.CZ_DATOS||'events.json')+'?'+Date.now()).then(r=>r.json()).then(d=>{
-  const hoy=new Date().toLocaleDateString('sv'),ev=d.events.filter(e=>e.date>=hoy),u={};ev.forEach(e=>e.img&&(u[e.img]=(u[e.img]||0)+1));
+  const hoy=new Date().toLocaleDateString('sv'),ev=d.events.filter(e=>e.date>=hoy),u={};ev.forEach(e=>e.img&&(u[e.img]??=new Set()).add((e.artists||[e.title])[0]));
   document.getElementById('n-total').textContent=ev.length;
-  document.getElementById('n-foto').textContent=Math.round(ev.filter(e=>e.img&&u[e.img]<=3).length/ev.length*100)+' %';
+  document.getElementById('n-foto').textContent=Math.round(ev.filter(e=>e.img&&u[e.img].size<2).length/ev.length*100)+' %';
 }).catch(()=>{});
 </script>
 </body>
