@@ -99,9 +99,41 @@ u, d2 = scraper.ganzua_pagina(html2)
 assert u["tags"] == [] and d2["tags"] == ["Jazz"] and u["price"] == "desde 20 €", (u, d2)
 assert scraper.euros("12,5") == "12.5 €" and scraper.euros(None) == "" and scraper.euros(0, gratis=True) == "Gratis"
 
+# fotos: coincidencia exacta, sin silueta, sin nombres ambiguos; caché y bloqueo a mano
+DZ = {"Los Coronas": [{"name": "Los Coronas", "nb_fan": 2561, "nb_album": 13, "link": "https://deezer/1", "picture_xl": "https://x/images/artist/" + "a" * 32 + "/1000x1000.jpg"}],
+      "Giulio": [{"name": "Giulio", "nb_fan": 400, "nb_album": 3, "picture_xl": "https://x/images/artist/6e4668158f7a9b64557567a7c3a337c0/1000x1000.jpg"}],
+      "Evolution": [{"name": "Evolution", "nb_fan": 7000, "nb_album": 346, "picture_xl": "https://x/images/artist/" + "b" * 32 + "/x.jpg"}],
+      "Jambass": [{"name": "Jambass", "nb_fan": 2, "nb_album": 5, "picture_xl": "https://x/images/artist/" + "c" * 32 + "/x.jpg"}],
+      "Billywood Crackers": [{"name": "Billywood Crackers", "nb_fan": 0, "nb_album": 3, "picture_xl": "https://x/images/artist/" + "d" * 32 + "/x.jpg"}],
+      "Seven": [{"name": "Seven", "nb_fan": 140, "nb_album": 20, "picture_xl": "https://x/images/artist/" + "f" * 32 + "/x.jpg"}],
+      "Otro Grupo": [{"name": "Otro Grupo Distinto", "nb_fan": 99, "nb_album": 3, "picture_xl": "https://x/images/artist/" + "e" * 32 + "/x.jpg"}]}
+llamadas = []
+def get_dz(url, as_json=True):
+    import urllib.parse as up
+    q = up.parse_qs(up.urlparse(url).query)["q"][0]; llamadas.append(q)
+    return {"data": DZ.get(q, [])}
+scraper.get = get_dz
+assert scraper.deezer("Los Coronas")["img"] and scraper.deezer("Billywood Crackers")["img"]  # fans o nombre distintivo
+for n in ("Giulio", "Evolution", "Jambass", "Otro Grupo", "Seven"):  # silueta, nombre compartido, palabra suelta con pocos fans, no exacto
+    assert scraper.deezer(n)["img"] is None, n
+os.chdir(tempfile.mkdtemp())
+json.dump({"jambass": {"img": None, "bloqueada": True}}, open("fotos.json", "w"))
+evs = [{"artists": ["Los Coronas"], "img": ""}, {"artists": ["Jambass"], "img": ""}, {"artists": ["Navidad"], "img": ""}]
+evs += [{"artists": [f"X{i}"], "img": "https://banner"} for i in range(4)]  # cartel genérico repetido
+llamadas.clear()
+scraper.poner_fotos(evs)
+assert evs[0]["img"].startswith("https://x/") and evs[0]["img_credit"]["src"] == "Deezer"
+assert evs[1]["img"] == "" and evs[2]["img"] == "" and evs[3]["img"] == ""  # bloqueada, genérico, cartel quitado
+assert "Jambass" not in llamadas and "Navidad" not in llamadas
+n = len(llamadas); scraper.poner_fotos(evs); assert len(llamadas) - n <= 4  # Los Coronas sale de la caché
+assert json.load(open("fotos.json"))["loscoronas"]["img"]
+scraper.get = fake_get
+
 # clasificador: límites de palabra
 assert scraper.clasificar("Música popular") == ["Otros"] and scraper.clasificar("Rapsodia") == ["Otros"]
 assert scraper.artistas_de_titulo("Concierto espejo Willowisp + El Bosque") == ["Willowisp", "El Bosque"]
+assert scraper.artistas_de_titulo("Atroz + Dr") == ["Atroz"] and scraper.artistas_de_titulo("Semohe + banda") == ["Semohe"]
+assert scraper.artistas_de_titulo("Erik Romero DJ + animación") == ["Erik Romero DJ"]
 
 os.chdir(tempfile.mkdtemp())
 os.environ["TM_KEY"] = "k"

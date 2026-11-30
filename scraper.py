@@ -54,7 +54,12 @@ def get(url, as_json=True):
 def artistas_de_titulo(t):
     t = re.split(r"\s+[-–:|]\s+|[.:]\s+|\s*\(", t)[0]
     t = re.sub(r"(?i)^\s*(gran\s+)?concierto(s)?\s+(de\s+|del\s+|espejo\s+)?|\s+en zaragoza$", "", t.strip())
-    return [a.strip(" '\"«».") for a in re.split(r"\s+\+\s+|\s+/\s+", t) if a.strip(" .")]
+    partes = [a.strip(" '\"«».") for a in re.split(r"\s+\+\s+|\s+/\s+", t) if a.strip(" .")]
+    # "Atroz + Dr", "Semohe + banda", "Erik Romero DJ + animación": restos que no son artistas
+    return [a for a in partes if len(_compacto(a)) >= 3 and _compacto(a) not in RELLENO] or partes[:1]
+
+
+RELLENO = {"banda", "animacion", "invitados", "invitado", "dj", "djs", "amigos", "yamigos", "mas", "masinvitados", "sorpresa"}
 
 
 def euros(v, gratis=False):
@@ -194,6 +199,67 @@ def ticketmaster(key):
     return out
 
 
+# ---------------------------------------------------------------- fotos de artistas (Deezer)
+SILUETA = {"", "d41d8cd98f00b204e9800998ecf8427e", "6e4668158f7a9b64557567a7c3a337c0"}  # Deezer sin foto
+
+
+def deezer(nombre):
+    """Foto del artista solo si el nombre coincide exacto y no es ambiguo; si no, None."""
+    d = get("https://api.deezer.com/search/artist?limit=5&q=" + urllib.parse.quote(nombre))
+    for a in d.get("data") or []:
+        if _compacto(a.get("name")) != _compacto(nombre):
+            continue
+        h = (re.search(r"/artist/([0-9a-f]*)/", a.get("picture_xl") or "") or [None, ""])[1]
+        palabras = len(nombre.split())
+        fiable = (h not in SILUETA and a.get("nb_album", 0) <= 40  # >40 álbumes = varios artistas con el mismo nombre
+                  and (palabras >= 2 and (len(_compacto(nombre)) >= 8 or a.get("nb_fan", 0) >= 20)  # nombre distintivo
+                       or palabras == 1 and len(_compacto(nombre)) >= 6 and a.get("nb_fan", 0) >= 20))  # palabra suelta: solo si es conocida
+        if fiable:
+            return {"img": a["picture_xl"], "link": a.get("link", ""), "t": HOY}
+        break
+    return {"img": None, "t": HOY}
+
+
+def poner_fotos(eventos, ruta="fotos.json", max_consultas=150):
+    """Quita carteles genéricos y busca la foto de los artistas que no la traen.
+    fotos.json es la caché y el sitio para corregir a mano: {"img": null, "bloqueada": true} veta una foto."""
+    usos = {}
+    for e in eventos:
+        if e.get("img"):
+            usos[e["img"]] = usos.get(e["img"], 0) + 1
+    for e in eventos:
+        if usos.get(e.get("img"), 0) > 3:  # el mismo cartel en muchos conciertos = cartel de un programa
+            e["img"] = ""
+    try:
+        with open(ruta, encoding="utf-8") as f:
+            cache = json.load(f)
+    except FileNotFoundError:
+        cache = {}
+    reintentar = (dt.date.today() - dt.timedelta(days=30)).isoformat()
+    consultas = 0
+    for e in eventos:
+        if e.get("img") or not e.get("artists"):
+            continue
+        k = _compacto(e["artists"][0])
+        if len(k) < 4 or k in GENERICOS:
+            continue
+        c = cache.get(k)
+        if (c is None or (not c.get("img") and not c.get("bloqueada") and c.get("t", "") < reintentar)) and consultas < max_consultas:
+            try:
+                c = cache[k] = deezer(e["artists"][0])
+                consultas += 1
+            except Exception as ex:  # Deezer caído: seguimos sin fotos nuevas, sin ensuciar la caché
+                print(f"Aviso fotos: {ex}", file=sys.stderr)
+                max_consultas = 0
+                continue
+        if c and c.get("img") and not c.get("bloqueada"):
+            e["img"] = c["img"]
+            e["img_credit"] = {"src": "Deezer", "url": c.get("link", "")}
+    with open(ruta, "w", encoding="utf-8") as f:
+        json.dump(dict(sorted(cache.items())), f, ensure_ascii=False, indent=1)
+    print(f"Fotos: {consultas} consultas a Deezer, {sum(1 for e in eventos if e.get('img'))}/{len(eventos)} conciertos con foto")
+
+
 # ---------------------------------------------------------------- fusión
 PRIORIDAD = {"La Ganzúa": 0, "Ticketmaster": 1, "Agenda Zaragoza": 2}
 
@@ -272,6 +338,7 @@ def main():
     # los conciertos conocidos de una fuente caída se conservan (se deduplican igual)
     rescatar = [dict(e) for e in viejos if e["src"] in fallos]
     eventos = fusionar(viejos, recogidos + rescatar)
+    poner_fotos(eventos)
     with open("events.json", "w", encoding="utf-8") as f:
         json.dump({"updated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"),
                    "sources": resumen, "events": eventos}, f, ensure_ascii=False, indent=1)
