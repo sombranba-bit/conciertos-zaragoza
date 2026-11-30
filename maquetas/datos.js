@@ -132,6 +132,34 @@
       if (history.state?.ficha) history.replaceState({ ficha: id }, '', '#' + encodeURIComponent(id));
       else history.pushState({ ficha: id }, '', '#' + encodeURIComponent(id));
     },
+    // ---- Avisos por correo para cualquiera (Firestore por REST, sin SDK). Config en firebase-config.js
+    fb() { const c = window.CZ_FB; return c && c.projectId && c.apiKey ? c : null; },
+    _doc(id, q = '') { const c = CZ.fb(); return `https://firestore.googleapis.com/v1/projects/${c.projectId}/databases/(default)/documents/suscripciones${id ? '/' + encodeURIComponent(id) : ''}?key=${c.apiKey}${q}`; },
+    async suscribir(email, artista) {
+      const id = [...crypto.getRandomValues(new Uint8Array(16))].map(b => b.toString(16).padStart(2, '0')).join('');
+      const f = { email, artista, clave: norm(artista).replace(/[^a-z0-9]/g, ''), estado: 'pendiente' };
+      const r = await fetch(CZ._doc('', '&documentId=' + id), { method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ fields: Object.fromEntries(Object.entries(f).map(([k, v]) => [k, { stringValue: v }])) }) });
+      if (!r.ok) throw new Error('alta ' + r.status);
+    },
+    async estado(id, estado, prueba) { // confirmar (con el código del correo) o dar de baja
+      const campos = { estado: { stringValue: estado }, ...(prueba ? { prueba: { stringValue: prueba } } : {}) };
+      const q = Object.keys(campos).map(k => '&updateMask.fieldPaths=' + k).join('') + '&currentDocument.exists=true';
+      const r = await fetch(CZ._doc(id, q), { method: 'PATCH', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ fields: campos }) });
+      if (!r.ok) throw new Error('estado ' + r.status);
+    },
+    // Formulario de aviso para la ficha (sin Firebase configurado: enlace al issue de GitHub, solo útil para el dueño)
+    formAviso(artista, seguido, plegado) {
+      if (!CZ.fb()) { const u = seguido && CZ.avisoUrl(artista); return u ? `<a class="aviso" href="${esc(u)}" target="_blank" rel="noopener">Avisarme cuando vuelva ${esc(artista)} →</a>` : ''; }
+      const id = 'av' + (CZ._n = (CZ._n || 0) + 1); // único aunque el artista salga en varias tarjetas
+      if (plegado) return `<details class="avisod"><summary>Avisarme por correo</summary>${CZ.formAviso(artista, seguido).replace(/<label for="[^"]*">[\s\S]*?<\/label>/, m => m.replace(/>[^<]*</, '>Te escribimos cuando anuncie fecha<'))}</details>`;
+      return `<form class="avisar" data-avisar="${esc(artista)}" novalidate>
+        <label for="${id}">Te avisamos por correo cuando ${esc(artista)} anuncie fecha en Zaragoza</label>
+        <div class="fila"><input id="${id}" type="email" name="email" required autocomplete="email" inputmode="email" enterkeyhint="send" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="tu@correo.com" value="${esc(store.get('email', ''))}">
+        <button type="submit">Avisarme</button></div>
+        <input class="hp" name="web" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <p class="estado" role="status" aria-live="polite"></p></form>`;
+    },
     vibra() { try { navigator.vibrate?.(12); } catch { } }, // Android; iOS lo ignora
     // Recuperar el foco tras repintar: busca el control equivalente por su data-*
     conFoco(pinta) {
@@ -140,6 +168,21 @@
       if (k) document.querySelector(`[data-${k.replace(/[A-Z]/g, m => '-' + m.toLowerCase())}="${CSS.escape(v)}"]`)?.focus();
     },
   };
+  document.addEventListener('toggle', ev => { if (ev.target.matches?.('details.avisod') && ev.target.open) ev.target.querySelector('input[type=email]')?.focus({ preventScroll: true }); }, true);
+  // envío del formulario de aviso (vale para las tres maquetas)
+  document.addEventListener('submit', async ev => {
+    const f = ev.target.closest?.('form.avisar'); if (!f) return;
+    ev.preventDefault();
+    const est = f.querySelector('.estado'), btn = f.querySelector('button'), inp = f.querySelector('input[type=email]'), email = inp.value.trim();
+    if (f.web.value || btn.disabled) return; // trampa para robots / doble envío
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { est.textContent = 'Escribe un correo válido, por ejemplo nombre@gmail.com'; inp.setAttribute('aria-invalid', 'true'); inp.focus(); return; }
+    inp.removeAttribute('aria-invalid'); btn.disabled = true; btn.textContent = 'Enviando…'; est.textContent = '';
+    try {
+      await CZ.suscribir(email, f.dataset.avisar); store.set('email', email);
+      f.classList.add('hecho'); btn.textContent = 'Apuntado'; CZ.vibra();
+      est.textContent = `Hecho. En unos minutos te llega un correo a ${email}: confírmalo y empezarán los avisos.`;
+    } catch { est.textContent = 'No se ha podido guardar. Revisa la conexión e inténtalo otra vez.'; btn.disabled = false; btn.textContent = 'Avisarme'; }
+  });
   console.assert(CZ.calDates({ date: '2026-12-12', time: '23:00' }) === '20261212T230000/20261213T010000', 'calDates medianoche');
   console.assert(CZ.calDates({ date: '2026-12-12', time: '' }) === '20261212/20261213', 'calDates día completo');
   console.assert(tinta('#f2b705') === '#111' && tinta('#0a5bd8') === '#fff', 'tinta legible');

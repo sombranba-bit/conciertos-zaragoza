@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
-<meta name="theme-color" content="#1b1aa6">
+<meta name="theme-color" content="#C8102E">
 <meta name="color-scheme" content="dark">
 <title>Cartel · Conciertos Zaragoza</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#1b1aa6;--ink:#fff;--acc:#ffd400;--mut:#c9c8ff;--m:clamp(16px,4vw,56px)}
+:root{--bg:#C8102E;--ink:#fff;--acc:#fff;--mut:#ffd6dc;--acc2:#9E0B22;--m:clamp(16px,4vw,56px)}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{background:var(--bg);color:var(--ink)}
 body{font:16px/1.45 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -67,8 +67,8 @@ h1 span{color:var(--acc)}
 .nm{background:none;border:0;cursor:pointer;padding:0;color:var(--ink);text-align:left}
 .nm.t1{font-size:clamp(40px,5.6vw,84px)}
 .nm.t2{font-size:clamp(28px,3.4vw,48px)}
-.nm.t3{font-size:clamp(20px,2.2vw,30px);color:#e6e6ff}
-.nm.sigo{color:var(--acc)}
+.nm.t3{font-size:clamp(20px,2.2vw,30px);color:#ffd6dc}
+.nm.sigo{color:#fff;text-decoration:underline;text-decoration-thickness:.08em;text-underline-offset:.12em}
 .nm:active,.mes:active,.gb:active{opacity:.6}
 .head:active{transform:scale(.98)}
 .head{transition:transform .12s ease-out}
@@ -79,7 +79,7 @@ h1 span{color:var(--acc)}
 
 /* ficha */
 dialog{margin:auto;border:0;padding:0;background:var(--acc);color:var(--bg);width:min(920px,94vw);max-height:92vh;overflow:auto}
-dialog::backdrop{background:rgba(10,10,60,.8)}
+dialog::backdrop{background:rgba(60,0,10,.8)}
 dialog[open]{animation:in .22s cubic-bezier(.2,.7,.2,1)}
 @keyframes in{from{opacity:0;transform:scale(.97)}}
 .fx{display:grid;grid-template-columns:1fr 1.1fr}
@@ -133,6 +133,21 @@ footer{padding:40px var(--m) 60px;color:var(--mut);font-size:14px}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 .cartel.medio{--k:.8}.cartel.largo{--k:.62}
 .cartel span{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+/* formulario de aviso por correo (datos.js) */
+.avisar{margin-top:18px;padding:16px;border-radius:16px;background:var(--f-bg);color:var(--f-ink,inherit)}
+.avisar label{display:block;font-weight:700;font-size:16px;line-height:1.3;margin-bottom:10px}
+.avisar .fila{display:flex;gap:8px;flex-wrap:wrap}
+.avisar input[type=email]{flex:1 1 200px;min-width:0;height:48px;border-radius:999px;border:2px solid transparent;background:var(--f-in,#fff);color:#1c1c1c;padding:0 18px;font-size:16px}
+.avisar input[aria-invalid=true]{border-color:var(--f-err,#C8102E)}
+.avisar input:focus-visible{outline:3px solid var(--f-btn);outline-offset:2px}
+.avisar button{flex:none;height:48px;padding:0 22px;border-radius:999px;border:0;background:var(--f-btn);color:var(--f-btn-ink);font-weight:700;cursor:pointer;touch-action:manipulation;user-select:none;-webkit-user-select:none;transition:transform .1s ease-out,opacity .15s}
+.avisar button:active{transform:scale(.97)}
+.avisar button:disabled{opacity:.7;cursor:default}
+.avisar.hecho button{opacity:1}
+.avisar .estado{margin:10px 0 0;font-size:15px;line-height:1.45}
+.avisar .estado:empty{display:none}
+.avisar .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.avisar{--f-bg:#fbe7ea;--f-ink:#1c1c1c;--f-btn:var(--bg);--f-btn-ink:#fff}
 </style>
 </head>
 <body>
@@ -147,6 +162,7 @@ footer{padding:40px var(--m) 60px;color:var(--mut);font-size:14px}
 <footer id="pie"></footer>
 <dialog id="ficha" aria-labelledby="f-t"></dialog>
 <script>window.CZ_DATOS="../events.json"</script>
+<script src="firebase-config.js"></script>
 <script src="datos.js"></script>
 <script>
 const {esc,safe}=CZ,$=id=>document.getElementById(id);
@@ -196,7 +212,7 @@ function ficha(id){
       <a class="btn" href="${esc(CZ.calUrl(e))}" target="_blank" rel="noopener">Calendario</a>
       <button class="btn" data-fav="${esc(e.artists[0])}" aria-pressed="${s}">${s?'Siguiendo':'Seguir'}</button>
       <button class="btn" data-compartir="${esc(e.id)}">Compartir</button></div>
-      ${s&&CZ.avisoUrl(e.artists[0])?`<a class="aviso" href="${esc(CZ.avisoUrl(e.artists[0]))}" target="_blank" rel="noopener">Avisarme por correo o WhatsApp cuando vuelva ${esc(e.artists[0])} →</a>`:''}
+      ${e.artists[0]?CZ.formAviso(e.artists[0],s):''}
       <small>Info: ${CZ.fuentes(e).map(f=>`<a href="${esc(safe(f.url))}" target="_blank" rel="noopener">${esc(f.src)}</a>`).join(' · ')} ${CZ.credito(e)?'· '+CZ.credito(e):''}</small></div></div>`;
   if(!$('ficha').open)$('ficha').showModal();$('ficha').querySelector('.btn-p').focus();
   CZ.marcar(id);
