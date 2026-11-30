@@ -7,11 +7,13 @@ fut = (hoy + dt.timedelta(days=10)).isoformat()
 pas = (hoy - dt.timedelta(days=3)).isoformat()
 
 # --- Agenda Zaragoza: estructura real (category id 16 = Música, subEvent.location, openingHours, price)
-ZGZ = {"totalCount": 4, "result": [
+ZGZ = {"totalCount": 5, "result": [
     {"id": 1, "title": "Nuevas Mutaciones Tour 2026. Enrique Bunbury", "type": "Otras", "category": [{"id": 16, "title": "Música"}],
      "image": "//www.zaragoza.es/img.png", "price": [{"fareGroup": "General", "hasCurrencyValue": 30}],
      "subEvent": [{"id": 9, "startDate": fut + "T00:00:00", "endDate": fut + "T00:00:00",
                    "location": {"title": "Sala de Música. Rock and  Blues "}, "openingHours": [{"startTime": "21:00"}]}]},
+    {"id": 5, "title": "Piano", "type": "Otras", "category": [{"id": 16}], "performer": [{"name": "IES"}],
+     "subEvent": [{"startDate": pas, "endDate": (hoy + dt.timedelta(days=150)).isoformat(), "location": {"title": "IES"}}]},
     {"id": 2, "title": "Curso de guitarra", "type": "Cursos y talleres", "category": [{"id": 16}],
      "subEvent": [{"startDate": fut, "location": {"title": "CC Delicias"}}]},
     {"id": 3, "title": "Exposición", "category": [{"id": 19}], "subEvent": [{"startDate": fut, "location": {}}]},
@@ -114,24 +116,31 @@ def get_dz(url, as_json=True):
     return {"data": DZ.get(q, [])}
 scraper.get = get_dz
 assert scraper.deezer("Los Coronas")["img"] and scraper.deezer("Billywood Crackers")["img"]  # fans o nombre distintivo
-for n in ("Giulio", "Evolution", "Jambass", "Otro Grupo", "Seven"):  # silueta, nombre compartido, palabra suelta con pocos fans, no exacto
+DZ["Maracaibo"] = [{"name": "Maracaibo", "nb_fan": 300, "nb_album": 4, "picture_xl": "https://x/images/artist/" + "9" * 32 + "/x.jpg"}]
+for n in ("Giulio", "Evolution", "Jambass", "Otro Grupo", "Seven", "Maracaibo"):  # silueta, nombre compartido, palabra suelta con pocos fans, no exacto
     assert scraper.deezer(n)["img"] is None, n
 os.chdir(tempfile.mkdtemp())
 json.dump({"jambass": {"img": None, "bloqueada": True}}, open("fotos.json", "w"))
 evs = [{"artists": ["Los Coronas"], "img": ""}, {"artists": ["Jambass"], "img": ""}, {"artists": ["Navidad"], "img": ""}]
-evs += [{"artists": [f"X{i}"], "img": "https://banner"} for i in range(4)]  # cartel genérico repetido
+evs += [{"artists": [f"X{i}"], "img": "https://banner"} for i in range(2)]  # misma imagen, artistas distintos
+evs += [{"artists": ["Gira Larga"], "img": "https://gira"} for i in range(3)]  # mismo artista varias fechas: se queda
 llamadas.clear()
 scraper.poner_fotos(evs)
 assert evs[0]["img"].startswith("https://x/") and evs[0]["img_credit"]["src"] == "Deezer"
 assert evs[1]["img"] == "" and evs[2]["img"] == "" and evs[3]["img"] == ""  # bloqueada, genérico, cartel quitado
+assert evs[5]["img"] == "https://gira"
 assert "Jambass" not in llamadas and "Navidad" not in llamadas
-n = len(llamadas); scraper.poner_fotos(evs); assert len(llamadas) - n <= 4  # Los Coronas sale de la caché
+n = len(llamadas); scraper.poner_fotos(evs); assert "Los Coronas" not in llamadas[n:]  # sale de la caché
+c = json.load(open("fotos.json")); c["loscoronas"]["v"] = 1; json.dump(c, open("fotos.json", "w"))
+n = len(llamadas); scraper.poner_fotos([{"artists": ["Los Coronas"], "img": ""}]); assert "Los Coronas" in llamadas[n:]  # versión vieja: se revisa
 assert json.load(open("fotos.json"))["loscoronas"]["img"]
 scraper.get = fake_get
 
 # clasificador: límites de palabra
 assert scraper.clasificar("Música popular") == ["Otros"] and scraper.clasificar("Rapsodia") == ["Otros"]
 assert scraper.artistas_de_titulo("Concierto espejo Willowisp + El Bosque") == ["Willowisp", "El Bosque"]
+assert scraper.artistas_de_titulo("Recital de Piano y Canto En clave de invierno.Zona Joven Valdespartera") == ["Piano y Canto En clave de invierno"]
+assert scraper.artistas_de_titulo("INÉS DE LIS (Madrid).") == ["INÉS DE LIS"]
 assert scraper.artistas_de_titulo("Atroz + Dr") == ["Atroz"] and scraper.artistas_de_titulo("Semohe + banda") == ["Semohe"]
 assert scraper.artistas_de_titulo("Erik Romero DJ + animación") == ["Erik Romero DJ"]
 

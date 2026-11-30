@@ -52,8 +52,8 @@ def get(url, as_json=True):
 
 
 def artistas_de_titulo(t):
-    t = re.split(r"\s+[-–:|]\s+|[.:]\s+|\s*\(", t)[0]
-    t = re.sub(r"(?i)^\s*(gran\s+)?concierto(s)?\s+(de\s+|del\s+|espejo\s+)?|\s+en zaragoza$", "", t.strip())
+    t = re.split(r"\s+[-–:|]\s+|[.:]\s+|\.(?=[A-ZÁÉÍÓÚÑ])|\s*\(", t)[0]
+    t = re.sub(r"(?i)^\s*(gran\s+)?(concierto|recital)(s|es)?\s+(de\s+|del\s+|espejo\s+)?|\s+en zaragoza$", "", t.strip())
     partes = [a.strip(" '\"«».") for a in re.split(r"\s+\+\s+|\s+/\s+", t) if a.strip(" .")]
     # "Atroz + Dr", "Semohe + banda", "Erik Romero DJ + animación": restos que no son artistas
     return [a for a in partes if len(_compacto(a)) >= 3 and _compacto(a) not in RELLENO] or partes[:1]
@@ -93,17 +93,18 @@ def zaragoza():
             precio = euros(pr.get("hasCurrencyValue"), gratis=True)
             img = e.get("image") or ""
             desc = sin_html(e.get("description"))[:400]
-            nombres = [p.get("name") or p.get("title") for p in e.get("performer") or [] if isinstance(p, dict)]
             for s in e.get("subEvent") or []:
                 ini, fin = str(s.get("startDate", ""))[:10], str(s.get("endDate") or s.get("startDate", ""))[:10]
                 if not ini or fin < HOY:
                     continue
+                if (dt.date.fromisoformat(fin) - dt.date.fromisoformat(ini)).days > 31:
+                    continue  # cursos y programaciones de meses ("Piano", "Sala Oasis - Programación"), no conciertos
                 horas = s.get("openingHours") or [{}]
                 out.append({
                     "id": f"zgz-{e['id']}-{s.get('id', ini)}",
                     "src": "Agenda Zaragoza",
                     "title": e.get("title", "").strip(),
-                    "artists": [n for n in nombres if n] or artistas_de_titulo(e.get("title", "")),
+                    "artists": artistas_de_titulo(e.get("title", "")),  # "performer" trae el organizador, no el artista
                     "genres": clasificar(e.get("title", ""), desc),
                     "date": max(ini, HOY),  # ciclos ya empezados cuentan desde hoy
                     "time": horas[0].get("startTime", ""),
@@ -200,6 +201,7 @@ def ticketmaster(key):
 
 
 # ---------------------------------------------------------------- fotos de artistas (Deezer)
+FOTOS_V = 2  # sube este número si cambian las reglas: la caché se vuelve a comprobar
 SILUETA = {"", "d41d8cd98f00b204e9800998ecf8427e", "6e4668158f7a9b64557567a7c3a337c0"}  # Deezer sin foto
 
 
@@ -213,22 +215,22 @@ def deezer(nombre):
         palabras = len(nombre.split())
         fiable = (h not in SILUETA and a.get("nb_album", 0) <= 40  # >40 álbumes = varios artistas con el mismo nombre
                   and (palabras >= 2 and (len(_compacto(nombre)) >= 8 or a.get("nb_fan", 0) >= 20)  # nombre distintivo
-                       or palabras == 1 and len(_compacto(nombre)) >= 6 and a.get("nb_fan", 0) >= 20))  # palabra suelta: solo si es conocida
+                       or palabras == 1 and len(_compacto(nombre)) >= 6 and a.get("nb_fan", 0) >= 1000))  # palabra suelta ("Maracaibo"): solo si es muy conocida
         if fiable:
-            return {"img": a["picture_xl"], "link": a.get("link", ""), "t": HOY}
+            return {"img": a["picture_xl"], "link": a.get("link", ""), "t": HOY, "v": FOTOS_V}
         break
-    return {"img": None, "t": HOY}
+    return {"img": None, "t": HOY, "v": FOTOS_V}
 
 
 def poner_fotos(eventos, ruta="fotos.json", max_consultas=150):
     """Quita carteles genéricos y busca la foto de los artistas que no la traen.
     fotos.json es la caché y el sitio para corregir a mano: {"img": null, "bloqueada": true} veta una foto."""
-    usos = {}
+    artistas_por_img = {}
     for e in eventos:
         if e.get("img"):
-            usos[e["img"]] = usos.get(e["img"], 0) + 1
+            artistas_por_img.setdefault(e["img"], set()).add(_compacto((e.get("artists") or [e["title"]])[0]))
     for e in eventos:
-        if usos.get(e.get("img"), 0) > 3:  # el mismo cartel en muchos conciertos = cartel de un programa
+        if len(artistas_por_img.get(e.get("img"), ())) > 1:  # la misma imagen con artistas distintos = cartel de un programa
             e["img"] = ""
     try:
         with open(ruta, encoding="utf-8") as f:
@@ -244,7 +246,8 @@ def poner_fotos(eventos, ruta="fotos.json", max_consultas=150):
         if len(k) < 4 or k in GENERICOS:
             continue
         c = cache.get(k)
-        if (c is None or (not c.get("img") and not c.get("bloqueada") and c.get("t", "") < reintentar)) and consultas < max_consultas:
+        caducada = c is not None and not c.get("bloqueada") and (c.get("v") != FOTOS_V or (not c.get("img") and c.get("t", "") < reintentar))
+        if (c is None or caducada) and consultas < max_consultas:
             try:
                 c = cache[k] = deezer(e["artists"][0])
                 consultas += 1
