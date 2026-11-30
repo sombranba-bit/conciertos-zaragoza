@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#000000">
+<title>Descubre · Conciertos Zaragoza</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#fff;--mut:#bdbdbd;--acc:#c8ff00;--m:clamp(16px,4vw,56px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#000;color:var(--ink);height:100%}
+body{font:16px/1.4 Archivo,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow:hidden}
+a{color:inherit}button,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.num{font-variant-numeric:tabular-nums}
+
+/* barra superior flotante */
+.barra{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;align-items:center;gap:14px;padding:14px var(--m);padding-top:max(14px,env(safe-area-inset-top))}
+.marca{font-weight:900;font-stretch:125%;font-size:15px;text-transform:uppercase;letter-spacing:.02em;white-space:nowrap}
+.modos{display:flex;gap:4px;background:rgba(0,0,0,.55);border-radius:999px;padding:4px}
+.modo{height:36px;padding:0 14px;border:0;border-radius:999px;background:none;cursor:pointer;font-weight:600;color:#ddd;white-space:nowrap}
+.modo[aria-pressed=true]{background:var(--ink);color:#000}
+.barra select{height:44px;border:0;border-radius:999px;background:rgba(0,0,0,.55);padding:0 14px;margin-left:auto}
+.cuenta{font-weight:700;background:rgba(0,0,0,.55);border-radius:999px;padding:8px 12px;font-size:14px}
+
+/* feed */
+.feed{height:100svh;overflow-y:auto;scroll-snap-type:y mandatory;overscroll-behavior:contain;scrollbar-width:none}
+.slide{position:relative;height:100svh;scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(20px,4vw,64px);padding:90px var(--m) 40px}
+.fondo{position:absolute;inset:-60px;z-index:0}
+.fondo .foto,.fondo .cartel{width:100%;height:100%;object-fit:cover;filter:blur(48px) brightness(.42) saturate(1.3)}
+.fondo .cartel span,.fondo .cartel small{display:none}
+.media,.info{position:relative;z-index:1}
+.media{justify-self:end;width:min(100%,62vh);aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:#111}
+.media .foto,.media .cartel{width:100%;height:100%;object-fit:cover;display:block}
+.info{max-width:560px}
+.cuando{color:var(--acc);font-weight:800;font-stretch:110%;text-transform:uppercase;font-size:clamp(16px,1.6vw,20px);letter-spacing:.02em}
+.info h2{font-weight:900;font-stretch:70%;text-transform:uppercase;font-size:clamp(48px,7vw,112px);line-height:.88;letter-spacing:-.01em;margin:10px 0 14px;overflow-wrap:anywhere}
+.info h2.l{font-size:clamp(40px,5vw,80px)}
+.info h2.xl{font-size:clamp(30px,3.4vw,54px);line-height:.95}
+.info h2{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.info p{color:#e6e6e6;font-size:18px}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.tags span{background:rgba(255,255,255,.14);border-radius:999px;padding:5px 12px;font-size:14px;font-weight:600}
+.tags .nuevo{background:var(--acc);color:#000}
+.acts{display:flex;gap:10px;margin-top:26px;flex-wrap:wrap;align-items:center}
+.btn{height:54px;padding:0 24px;border-radius:999px;border:0;font-weight:800;font-size:16px;cursor:pointer;display:inline-flex;align-items:center;gap:8px;text-decoration:none;background:rgba(255,255,255,.14);transition:transform .12s,background .15s}
+.btn:hover{background:rgba(255,255,255,.24)}
+.btn:active{transform:scale(.96)}
+.btn-p{background:var(--ink);color:#000}.btn-p:hover{background:#e8e8e8}
+.sig[aria-pressed=true]{background:var(--acc);color:#000}
+.sig svg{width:20px;height:20px}.sig[aria-pressed=true] path{fill:currentColor}
+.mini{font-size:13px;color:var(--mut);margin-top:16px}
+.mini a{color:var(--mut)}
+.cartel{background:var(--g);display:flex!important;flex-direction:column;justify-content:flex-end;padding:24px;color:#fff;text-align:left}
+.cartel span{font-weight:900;font-stretch:70%;text-transform:uppercase;font-size:calc(clamp(40px,5vw,72px) * var(--k,1));line-height:.88}
+.cartel small{font-weight:700;margin-top:8px}
+
+/* navegación lateral */
+.flechas{position:fixed;right:var(--m);top:50%;transform:translateY(-50%);z-index:5;display:flex;flex-direction:column;gap:10px}
+.flechas button{width:52px;height:52px;border-radius:50%;border:0;background:rgba(0,0,0,.55);cursor:pointer;font-size:22px;transition:transform .12s}
+.flechas button:active{transform:scale(.92)}
+.fin{height:100svh;scroll-snap-align:start;display:grid;place-items:center;text-align:center;padding:var(--m)}
+.fin h2{font-weight:900;font-stretch:70%;text-transform:uppercase;font-size:clamp(40px,6vw,80px);line-height:.9}
+.fin p{color:var(--mut);margin:14px 0 22px}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,160%);visibility:hidden;background:var(--acc);color:#000;font-weight:800;padding:12px 20px;border-radius:999px;z-index:9;transition:transform .25s cubic-bezier(.2,.7,.2,1)}
+.toast.on{transform:translate(-50%,0);visibility:visible}
+.ayuda{position:fixed;left:var(--m);bottom:18px;z-index:5;font-size:13px;color:var(--mut)}
+
+@media (max-width:820px){
+  .barra{flex-wrap:wrap;gap:8px;padding:10px 12px;background:linear-gradient(rgba(0,0,0,.6),transparent)} /* scrim neutro bajo la barra sobre foto */
+  .marca{display:none}
+  .barra select{margin-left:0;flex:1;height:40px}
+  .slide{grid-template-columns:1fr;align-content:end;gap:0;padding:0 0 max(20px,env(safe-area-inset-bottom))}
+  .media{position:absolute;inset:0;width:100%;aspect-ratio:auto;border-radius:0;justify-self:stretch}
+  .media::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 35%,rgba(0,0,0,.92))} /* scrim neutro bajo el texto */
+  .media .cartel span,.media .cartel small{display:none}
+  .info{padding:0 16px 8px}
+  .info h2{font-size:clamp(44px,14vw,72px)}
+  .info h2.l{font-size:clamp(34px,10vw,52px)}
+  .info h2.xl{font-size:clamp(26px,7.4vw,38px)}
+  .info p{font-size:16px}
+  .acts .btn{height:50px;padding:0 18px}
+  .flechas,.ayuda{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.cartel.medio{--k:.8}.cartel.largo{--k:.62}
+.cartel span{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+</style>
+</head>
+<body>
+<header class="barra">
+  <span class="marca">Descubre ZGZ</span>
+  <div class="modos" role="group" aria-label="Qué mostrar">
+    <button class="modo" data-modo="parati" aria-pressed="true">Para ti</button>
+    <button class="modo" data-modo="semana" aria-pressed="false">Esta semana</button>
+    <button class="modo" data-modo="todo" aria-pressed="false">Por fecha</button>
+  </div>
+  <select id="g" aria-label="Estilo"><option value="">Todos los estilos</option></select>
+  <span class="cuenta num" id="cuenta" aria-live="polite"></span>
+</header>
+<h1 style="position:absolute;left:-9999px">Descubre conciertos en Zaragoza</h1>
+<main class="feed" id="feed" tabindex="-1" aria-label="Conciertos, uno por pantalla"><section class="slide"><div class="info"><h2>Cargando…</h2></div></section></main>
+<nav class="flechas" aria-label="Navegar"><button id="up" aria-label="Concierto anterior">↑</button><button id="down" aria-label="Concierto siguiente">↓</button></nav>
+<p class="ayuda">Usa ↑ ↓ o desliza</p>
+<div class="toast" id="toast" role="status"></div>
+<script>window.CZ_DATOS="../events.json"</script>
+<script src="datos.js"></script>
+<script>
+const {esc,safe}=CZ,$=id=>document.getElementById(id);
+const HEART='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>';
+let EV=[],L=[],S={modo:'parati',g:''},actual=0;
+const paso=new Set(CZ.store.get('paso',[]));
+
+function toast(t){const x=$('toast');x.textContent=t;x.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>x.classList.remove('on'),1800)}
+
+// "Para ti": artistas que sigues, luego estilos de esos artistas, con foto, nuevos y cercanos
+function orden(l){
+  const gustos={};EV.filter(CZ.sigue).forEach(e=>e.genres.forEach(g=>gustos[g]=(gustos[g]||0)+1));
+  const dias=e=>(new Date(e.date)-new Date(CZ.hoy))/864e5;
+  const p=e=>(CZ.sigue(e)?20:0)+e.genres.reduce((n,g)=>n+(gustos[g]?3:0),0)+(e.img?4:0)+(e.nuevo?3:0)+(/desde/.test(e.price)?1:0)+Math.max(0,3-dias(e)/10);
+  return l.filter(e=>!paso.has(e.id)).sort((a,b)=>p(b)-p(a)||a.date.localeCompare(b.date));
+}
+
+function lista(){
+  let l=EV.filter(e=>!S.g||e.genres.includes(S.g));
+  if(S.modo==='semana')l=l.filter(e=>e.date<=CZ.addDays(6));
+  return S.modo==='parati'?orden(l):l;
+}
+
+function slide(e,i){
+  const s=CZ.sigue(e);
+  return `<section class="slide" data-i="${i}" aria-label="${i+1} de ${L.length}: ${esc(e.title)}">
+    <div class="fondo" aria-hidden="true">${CZ.portada(e,'',250)}</div>
+    <div class="media">${CZ.portada(e,'',1000)}</div>
+    <div class="info">
+      <div class="cuando">${CZ.fecha(e.date,{weekday:'long',day:'numeric',month:'long'})}${e.time?' · '+esc(e.time):''}</div>
+      <h2 class="${e.title.length>34?'xl':e.title.length>16?'l':''}">${esc(e.title)}</h2>
+      <p>${esc(e.venue||'Zaragoza')}${e.price?' · '+esc(e.price):''}</p>
+      <div class="tags">${e.nuevo?'<span class="nuevo">Nuevo</span>':''}${e.genres.filter(g=>g!=='Otros').map(g=>`<span>${esc(g)}</span>`).join('')}</div>
+      <div class="acts">
+        <button class="btn sig" data-fav="${esc(e.artists[0])}" aria-pressed="${s}">${HEART}${s?'Siguiendo':'Seguir'}</button>
+        <a class="btn btn-p" href="${esc(safe(e.url))}" target="_blank" rel="noopener">Entradas</a>
+        <a class="btn" href="${esc(CZ.calUrl(e))}" target="_blank" rel="noopener">Calendario</a>
+        ${S.modo==='parati'?`<button class="btn" data-paso="${esc(e.id)}">No me interesa</button>`:''}
+      </div>
+      <p class="mini">Info: ${CZ.fuentes(e).map(f=>`<a href="${esc(safe(f.url))}" target="_blank" rel="noopener">${esc(f.src)}</a>`).join(' · ')} ${CZ.credito(e)?'· '+CZ.credito(e):''}</p>
+    </div></section>`;
+}
+
+function pinta(){
+  L=lista();actual=0;
+  $('feed').innerHTML=L.map(slide).join('')+`<section class="fin"><div><h2>Ya lo has visto todo</h2><p>${S.modo==='parati'&&paso.size?`Has descartado ${paso.size}. `:''}Cambia de estilo o mira la agenda por fecha.</p>
+    <button class="btn btn-p" data-modo="todo">Ver por fecha</button>${paso.size?' <button class="btn" data-reset>Recuperar descartados</button>':''}</div></section>`;
+  $('feed').scrollTo({top:0});cuenta();
+  document.querySelectorAll('.modo').forEach(b=>b.setAttribute('aria-pressed',b.dataset.modo===S.modo));
+}
+function cuenta(){$('cuenta').textContent=L.length?`${Math.min(actual+1,L.length)} / ${L.length}`:'0'}
+function ir(d){const h=$('feed').clientHeight;$('feed').scrollTo({top:(Math.round($('feed').scrollTop/h)+d)*h,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
+
+document.addEventListener('click',ev=>{const t=ev.target.closest('button');if(!t)return;const d=t.dataset;
+  if(t.id==='up')return ir(-1);if(t.id==='down')return ir(1);
+  if('modo' in d){S.modo=d.modo;pinta();return}
+  if('reset' in d){paso.clear();CZ.store.set('paso',[]);pinta();return}
+  if('fav' in d){const on=CZ.toggleSigo(d.fav);toast(on?`Sigues a ${d.fav}`:`Ya no sigues a ${d.fav}`);
+    document.querySelectorAll(`[data-fav="${CSS.escape(d.fav)}"]`).forEach(b=>{b.setAttribute('aria-pressed',on);b.innerHTML=HEART+(on?'Siguiendo':'Seguir')});return}
+  if('paso' in d){paso.add(d.paso);CZ.store.set('paso',[...paso]);const sl=t.closest('.slide');toast('Vale, te lo quito');ir(1);setTimeout(()=>{const y=$('feed').scrollTop;sl.remove();L=L.filter(e=>e.id!==d.paso);$('feed').scrollTop=Math.max(0,y-$('feed').clientHeight);cuenta()},450);return}
+});
+$('g').addEventListener('change',e=>{S.g=e.target.value;pinta()});
+document.addEventListener('keydown',e=>{if(['INPUT','SELECT'].includes(e.target.tagName))return;
+  if(['ArrowDown','j','PageDown'].includes(e.key)||(e.key===' '&&e.target.tagName!=='BUTTON')){ir(1);e.preventDefault()}
+  if(['ArrowUp','k','PageUp'].includes(e.key)){ir(-1);e.preventDefault()}});
+$('feed').addEventListener('scroll',()=>{actual=Math.round($('feed').scrollTop/$('feed').clientHeight);cuenta()},{passive:true});
+
+CZ.load().then(ev=>{EV=ev;const cnt={};ev.forEach(e=>e.genres.forEach(g=>cnt[g]=(cnt[g]||0)+1));
+  $('g').innerHTML+=Object.keys(cnt).filter(g=>g!=='Otros').sort((a,b)=>cnt[b]-cnt[a]).map(g=>`<option value="${esc(g)}">${esc(g)}</option>`).join('');
+  pinta();
+}).catch(()=>{$('feed').innerHTML='<section class="fin"><div><h2>Sin conexión</h2><p>No se ha podido cargar la agenda.</p><button class="btn btn-p" onclick="location.reload()">Reintentar</button></div></section>'});
+</script>
+</body>
+</html>
