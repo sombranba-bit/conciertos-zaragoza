@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-30T11:37+00:00",
+ "updated": "2026-11-30T14:10+00:00",
  "sources": {
-  "Agenda Zaragoza": 120,
+  "Agenda Zaragoza": 125,
   "La Ganzúa": 83
  },
  "events": [
@@ -895,6 +895,25 @@
    }
   },
   {
+   "id": "zgz-317727-317557",
+   "src": "Agenda Zaragoza",
+   "title": "La aldea del sol",
+   "artists": [
+    "La aldea del sol"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "date": "2026-12-19",
+   "time": "11:00",
+   "venue": "CaixaForum Zaragoza",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
+   "img": "",
+   "first_seen": "2026-11-30",
+   "tags": []
+  },
+  {
    "id": "gz-1015250",
    "src": "La Ganzúa",
    "title": "Delacueva",
@@ -1072,25 +1091,6 @@
    "tags": []
   },
   {
-   "id": "zgz-317727-317557",
-   "src": "Agenda Zaragoza",
-   "title": "La aldea del sol",
-   "artists": [
-    "La aldea del sol"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-19",
-   "time": "",
-   "venue": "CaixaForum Zaragoza",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
-   "img": "",
-   "first_seen": "2026-11-30",
-   "tags": []
-  },
-  {
    "id": "zgz-317559-317329",
    "src": "Agenda Zaragoza",
    "title": "Vermú Solidario",
@@ -1107,6 +1107,25 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317559",
    "img": "",
    "first_seen": "2026-11-28",
+   "tags": []
+  },
+  {
+   "id": "zgz-317576-317348",
+   "src": "Agenda Zaragoza",
+   "title": "Vaqueros Rotos",
+   "artists": [
+    "Vaqueros Rotos"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "date": "2026-12-20",
+   "time": "13:00",
+   "venue": "",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317576",
+   "img": "",
+   "first_seen": "2026-11-30",
    "tags": []
   },
   {
@@ -1131,6 +1150,25 @@
     "src": "Deezer",
     "url": "https://www.deezer.com/artist/152789242"
    }
+  },
+  {
+   "id": "zgz-317749-317590",
+   "src": "Agenda Zaragoza",
+   "title": "Yo canto en familia a la Navidad",
+   "artists": [
+    "Yo canto en familia a la Navidad"
+   ],
+   "genres": [
+    "Navidad"
+   ],
+   "date": "2026-12-22",
+   "time": "17:30",
+   "venue": "CaixaForum Zaragoza",
+   "price": "4 €",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317749",
+   "img": "",
+   "first_seen": "2026-11-30",
+   "tags": []
   },
   {
    "id": "zgz-308306-306487",
@@ -1190,6 +1228,25 @@
    "tags": []
   },
   {
+   "id": "zgz-317727-317586",
+   "src": "Agenda Zaragoza",
+   "title": "La aldea del sol",
+   "artists": [
+    "La aldea del sol"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "date": "2026-12-23",
+   "time": "11:00",
+   "venue": "CaixaForum Zaragoza",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
+   "img": "",
+   "first_seen": "2026-11-30",
+   "tags": []
+  },
+  {
    "id": "zgz-317499-317257",
    "src": "Agenda Zaragoza",
    "title": "El Practicante",
@@ -1229,6 +1286,25 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317523",
    "img": "",
    "first_seen": "2026-11-28",
+   "tags": []
+  },
+  {
+   "id": "zgz-317727-317587",
+   "src": "Agenda Zaragoza",
+   "title": "La aldea del sol",
+   "artists": [
+    "La aldea del sol"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "date": "2026-12-26",
+   "time": "11:00",
+   "venue": "CaixaForum Zaragoza",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
+   "img": "",
+   "first_seen": "2026-11-30",
    "tags": []
   },
   {
@@ -1490,6 +1566,25 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317564",
    "img": "",
    "first_seen": "2026-11-28",
+   "tags": []
+  },
+  {
+   "id": "zgz-317727-317585",
+   "src": "Agenda Zaragoza",
+   "title": "La aldea del sol",
+   "artists": [
+    "La aldea del sol"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "date": "2027-01-02",
+   "time": "11:00",
+   "venue": "CaixaForum Zaragoza",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
+   "img": "",
+   "first_seen": "2026-11-30",
    "tags": []
   },
   {
@@ -1755,11 +1850,12 @@
    ],
    "date": "2027-01-15",
    "time": "20:30",
-   "venue": "Sala La Lata De Bombillas",
+   "venue": "Sala La Lata de Bombillas",
    "price": "desde 16.5 €",
    "url": "https://www.laganzua.net/conciertos/axolotes-mexicanos-zaragoza-1018577",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/axolotes-mexicanos-2026.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": []
   },
   {
    "id": "gz-1018168",
@@ -2258,9 +2354,7 @@
     "Pop",
     "Indie"
    ],
-   "tags": [
-    "Indie Pop"
-   ],
+   "tags": [],
    "date": "2027-02-05",
    "time": "22:00",
    "venue": "Sala Oasis",
@@ -2346,12 +2440,10 @@
     "Rock",
     "Indie"
    ],
-   "tags": [
-    "Indie Rock"
-   ],
+   "tags": [],
    "date": "2027-02-06",
    "time": "21:00",
-   "venue": "Teatro De Las Esquinas",
+   "venue": "Teatro de las Esquinas",
    "price": "desde 27.5 €",
    "url": "https://www.laganzua.net/conciertos/puno-dragon-zaragoza-1018136",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/puno-dragon-2026.jpg",
@@ -3003,16 +3095,15 @@
     "Pop",
     "Tributos"
    ],
-   "tags": [
-    "Pop Rock"
-   ],
+   "tags": [],
    "date": "2027-03-19",
    "time": "21:00",
-   "venue": "Sala Multiusos Auditorio De Zaragoza",
+   "venue": "Sala Multiusos Auditorio de Zaragoza",
    "price": "desde 38.5 €",
    "url": "https://www.laganzua.net/conciertos/siempre-heroes-tributo-a-heroes-del-silencio-zaragoza-1017855",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/siempre-heroes-2027.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": []
   },
   {
    "id": "gz-1018452",
@@ -3070,15 +3161,17 @@
    "genres": [
     "Urbano y rap"
    ],
-   "tags": [],
+   "tags": [
+    "Urbana",
+    "HipHop Rap"
+   ],
    "date": "2027-04-02",
    "time": "20:30",
    "venue": "Sala López",
    "price": "desde 19.8 €",
    "url": "https://www.laganzua.net/conciertos/zetazen-zaragoza-1018248",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/zetazen-2027.jpg",
-   "first_seen": "2026-11-28",
-   "also": []
+   "first_seen": "2026-11-28"
   },
   {
    "id": "gz-1017974",
@@ -3392,15 +3485,16 @@
     "Rock",
     "Pop"
    ],
-   "tags": [],
+   "tags": [
+    "Pop Rock"
+   ],
    "date": "2027-06-26",
    "time": "21:00",
    "venue": "Estadio Ibercaja",
    "price": "desde 59.4 €",
    "url": "https://www.laganzua.net/conciertos/alejandro-sanz-zaragoza-1018418",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/alejandro-sanz-2027.jpg",
-   "first_seen": "2026-11-28",
-   "also": []
+   "first_seen": "2026-11-28"
   },
   {
    "id": "gz-1018234",
@@ -3481,15 +3575,17 @@
     "Rock",
     "Metal y punk"
    ],
-   "tags": [],
+   "tags": [
+    "Hard Rock",
+    "Metal"
+   ],
    "date": "2027-09-18",
    "time": "20:00",
-   "venue": "Sala Multiusos Auditorio de Zaragoza",
+   "venue": "Sala Multiusos Auditorio De Zaragoza",
    "price": "desde 49.5 €",
    "url": "https://www.laganzua.net/conciertos/gotthard-zaragoza-1017715",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/gotthard-2027.jpg",
-   "first_seen": "2026-11-28",
-   "also": []
+   "first_seen": "2026-11-28"
   },
   {
    "id": "gz-1017502",
