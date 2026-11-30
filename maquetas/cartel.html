@@ -49,7 +49,7 @@ h1 span{color:var(--acc)}
 .head:focus-visible .foto,.head.color .foto{filter:none}
 .head .foto{transition:filter .9s ease-out,transform .4s}
 @media (hover:hover) and (pointer:fine){
-  .mes:hover{color:var(--ink)}.gb:hover{border-color:var(--ink)}.nm:hover{color:var(--acc)}
+  .mes:not([aria-selected=true]):hover{color:var(--ink)}.gb:hover{border-color:var(--ink)}.nm:hover{text-decoration:underline;text-decoration-thickness:.06em;text-underline-offset:.12em}
   .head:hover .foto{filter:none;transform:scale(1.03)}
 }
 .head .cartel span,.head .cartel small{display:none}
