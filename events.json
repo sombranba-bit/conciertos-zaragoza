@@ -1,45 +1,26 @@
 {
- "updated": "2026-11-29T15:50+00:00",
+ "updated": "2026-11-30T10:57+00:00",
  "sources": {
-  "Agenda Zaragoza": 191,
+  "Agenda Zaragoza": 194,
   "La Ganzúa": 83
  },
  "events": [
   {
-   "id": "zgz-317572-317344",
+   "id": "zgz-317004-316601",
    "src": "Agenda Zaragoza",
-   "title": "Jabi Izurieta",
+   "title": "La Parranda Sentimiento Canario. Casa de Canarias en Aragón.",
    "artists": [
-    "Jabi Izurieta"
+    "La Parranda Sentimiento Canario"
    ],
    "genres": [
     "Otros"
    ],
-   "date": "2026-11-29",
-   "time": "13:00",
-   "venue": "",
+   "date": "2026-11-30",
+   "time": "19:00",
+   "venue": "Plaza del Pilar",
    "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317572",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317486-317244",
-   "src": "Agenda Zaragoza",
-   "title": "Mingot & Villar 4tet",
-   "artists": [
-    "Mingot & Villar 4tet"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-11-29",
-   "time": "20:00",
-   "venue": "Sala Rock and Blues",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317486",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317004",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -53,32 +34,12 @@
    "genres": [
     "Otros"
    ],
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "time": "21:00",
    "venue": "Sala Oasis",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/316279",
    "img": "https://www.zaragoza.es/cont/paginas/actividades/icon/musica.png",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-316650-316222",
-   "src": "Agenda Zaragoza",
-   "title": "Flow 2000 en Zaragoza - Sala López",
-   "artists": [
-    "Flow 2000"
-   ],
-   "genres": [
-    "Pop",
-    "Latina"
-   ],
-   "date": "2026-11-29",
-   "time": "",
-   "venue": "Sala López",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/316650",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/corazon___ruben_web-3.png",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -92,7 +53,7 @@
    "genres": [
     "Otros"
    ],
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "time": "",
    "venue": "I.E.S. Medina Albaida",
    "price": "",
@@ -111,7 +72,7 @@
    "genres": [
     "Otros"
    ],
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "time": "",
    "venue": "I.E.S. Medina Albaida",
    "price": "",
@@ -130,7 +91,7 @@
    "genres": [
     "Otros"
    ],
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "time": "",
    "venue": "I.E.S. Medina Albaida",
    "price": "",
@@ -149,31 +110,12 @@
    "genres": [
     "Otros"
    ],
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "time": "",
    "venue": "Zona Joven San Pablo",
    "price": "Gratis",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/313664",
    "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/irene_pellicer_amigos-14.png",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317004-316601",
-   "src": "Agenda Zaragoza",
-   "title": "La Parranda Sentimiento Canario. Casa de Canarias en Aragón.",
-   "artists": [
-    "La Parranda Sentimiento Canario"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-11-30",
-   "time": "19:00",
-   "venue": "Plaza del Pilar",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317004",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -192,7 +134,7 @@
    "venue": "Plaza del Pilar",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317005",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -211,7 +153,7 @@
    "venue": "Plaza del Pilar",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317006",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -230,7 +172,7 @@
    "venue": "Sala Creedence",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317530",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -249,7 +191,7 @@
    "venue": "Plaza del Pilar",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317007",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -287,7 +229,7 @@
    "venue": "Sala Rock and Blues",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317487",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -306,7 +248,7 @@
    "venue": "Plaza del Pilar",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317008",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -325,7 +267,7 @@
    "venue": "",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317568",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -334,8 +276,7 @@
    "src": "Agenda Zaragoza",
    "title": "Atroz + Dr. Saxo",
    "artists": [
-    "Atroz",
-    "Dr"
+    "Atroz"
    ],
    "genres": [
     "Otros"
@@ -345,7 +286,7 @@
    "venue": "Sala Zeta",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317515",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -364,7 +305,7 @@
    "venue": "Sala Utopía",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317580",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -383,7 +324,7 @@
    "venue": "Sala La Ley Seca",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317507",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -402,9 +343,13 @@
    "venue": "Sala Rock and Blues",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317488",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "https://cdn-images.dzcdn.net/images/artist/75bc114dc2ceb64c8cb9297cc7697c2c/1000x1000-000000-80-0-0.jpg",
    "first_seen": "2026-11-28",
-   "tags": []
+   "tags": [],
+   "img_credit": {
+    "src": "Deezer",
+    "url": "https://www.deezer.com/artist/100474"
+   }
   },
   {
    "id": "zgz-317011-316608",
@@ -422,7 +367,7 @@
    "venue": "Plaza del Pilar",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317011",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -463,7 +408,7 @@
    "venue": "Sala Utopía",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317581",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -482,7 +427,7 @@
    "venue": "Sala Zeta",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317516",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -501,9 +446,13 @@
    "venue": "Sala Rock and Blues",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317489",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "https://cdn-images.dzcdn.net/images/artist/5e57eb8864e0454bcf3b3a9cde292125/1000x1000-000000-80-0-0.jpg",
    "first_seen": "2026-11-28",
-   "tags": []
+   "tags": [],
+   "img_credit": {
+    "src": "Deezer",
+    "url": "https://www.deezer.com/artist/142206822"
+   }
   },
   {
    "id": "zgz-317531-317290",
@@ -520,7 +469,7 @@
    "venue": "Sala Creedence",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317531",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -539,7 +488,7 @@
    "venue": "Plaza del Pilar",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317017",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -558,9 +507,13 @@
    "venue": "Sala Rock and Blues",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317490",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "https://cdn-images.dzcdn.net/images/artist/84661dbb93ea9308d67cb64574155757/1000x1000-000000-80-0-0.jpg",
    "first_seen": "2026-11-28",
-   "tags": []
+   "tags": [],
+   "img_credit": {
+    "src": "Deezer",
+    "url": "https://www.deezer.com/artist/291703651"
+   }
   },
   {
    "id": "gz-1016517",
@@ -599,7 +552,7 @@
    "venue": "Sala Creedence",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317532",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -608,8 +561,7 @@
    "src": "Agenda Zaragoza",
    "title": "Erik Romero DJ + Animación. XMAS Party Show.",
    "artists": [
-    "Erik Romero DJ",
-    "Animación"
+    "Erik Romero DJ"
    ],
    "genres": [
     "Electrónica"
@@ -619,7 +571,7 @@
    "venue": "Plaza del Pilar",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317024",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -639,7 +591,7 @@
    "venue": "Sala Creedence",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317533",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -658,7 +610,7 @@
    "venue": "Plaza del Pilar",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317027",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -677,7 +629,7 @@
    "venue": "Plaza del Pilar",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317031",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -696,7 +648,7 @@
    "venue": "Sala Rock and Blues",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317491",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -715,7 +667,7 @@
    "venue": "Sala Zeta",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317517",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -734,7 +686,7 @@
    "venue": "Varios lugares",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317228",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -772,7 +724,7 @@
    "venue": "Centro de transeúntes Parroquia de Santa Mónica",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317216",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -791,7 +743,7 @@
    "venue": "Plaza del Pilar",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317034",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -848,7 +800,7 @@
    "venue": "",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317568",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -867,9 +819,13 @@
    "venue": "Sala La Campana Underground",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317586",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "https://cdn-images.dzcdn.net/images/artist/98249366939307d48c11cbce89535d94/1000x1000-000000-80-0-0.jpg",
    "first_seen": "2026-11-28",
-   "tags": []
+   "tags": [],
+   "img_credit": {
+    "src": "Deezer",
+    "url": "https://www.deezer.com/artist/2040241"
+   }
   },
   {
    "id": "zgz-317518-317277",
@@ -886,7 +842,7 @@
    "venue": "Sala Zeta",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317518",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -905,9 +861,13 @@
    "venue": "Sala La Ley Seca",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317508",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "https://cdn-images.dzcdn.net/images/artist/ea4c58228ea4ede1a6d25d489b191418/1000x1000-000000-80-0-0.jpg",
    "first_seen": "2026-11-28",
-   "tags": []
+   "tags": [],
+   "img_credit": {
+    "src": "Deezer",
+    "url": "https://www.deezer.com/artist/12861755"
+   }
   },
   {
    "id": "zgz-317534-317293",
@@ -924,7 +884,7 @@
    "venue": "Sala Creedence",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317534",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -933,8 +893,7 @@
    "src": "Agenda Zaragoza",
    "title": "Semohe + banda",
    "artists": [
-    "Semohe",
-    "banda"
+    "Semohe"
    ],
    "genres": [
     "Otros"
@@ -944,7 +903,7 @@
    "venue": "",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317573",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -991,7 +950,7 @@
    "venue": "Sala La Campana Underground",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317587",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -1012,7 +971,7 @@
    "venue": "Sala Utopía",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317582",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -1032,7 +991,7 @@
    "venue": "Sala Creedence",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317535",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -1051,7 +1010,7 @@
    "venue": "Sala Zeta",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317519",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -1070,7 +1029,7 @@
    "venue": "Sala La Ley Seca",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317509",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -1108,7 +1067,7 @@
    "venue": "Sala Creedence",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317536",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -1127,9 +1086,13 @@
    "venue": "",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317574",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "https://cdn-images.dzcdn.net/images/artist/d29ab2a0230d9c44bb8e99142f658bc6/1000x1000-000000-80-0-0.jpg",
    "first_seen": "2026-11-28",
-   "tags": []
+   "tags": [],
+   "img_credit": {
+    "src": "Deezer",
+    "url": "https://www.deezer.com/artist/169342307"
+   }
   },
   {
    "id": "zgz-316478-316048",
@@ -1205,8 +1168,27 @@
    "venue": "Plaza del Pilar",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317044",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
+   "img": "",
    "first_seen": "2026-11-28",
+   "tags": []
+  },
+  {
+   "id": "zgz-317723-317553",
+   "src": "Agenda Zaragoza",
+   "title": "Lina y Marco Mezquida",
+   "artists": [
+    "Lina y Marco Mezquida"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "date": "2026-12-13",
+   "time": "19:00",
+   "venue": "CaixaForum Zaragoza",
+   "price": "15 €",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317723",
+   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-26.png",
+   "first_seen": "2026-11-30",
    "tags": []
   },
   {
@@ -1224,7 +1206,7 @@
    "venue": "Plaza del Pilar",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317046",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -1263,7 +1245,7 @@
    "venue": "Auditorio de Zaragoza Princesa Leonor",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317256",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -1301,7 +1283,7 @@
    "venue": "Plaza del Pilar",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317047",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -1320,7 +1302,7 @@
    "venue": "Plaza España",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317258",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -1339,7 +1321,7 @@
    "venue": "Auditorio de Zaragoza Princesa Leonor",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317259",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -1358,7 +1340,7 @@
    "venue": "Plaza del Pilar",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317049",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -1377,7 +1359,7 @@
    "venue": "Basílica de Santa Engracia",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317221",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -1396,9 +1378,13 @@
    "venue": "Sala Creedence",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317538",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "https://cdn-images.dzcdn.net/images/artist/cbc403f21fc8bb25c41ede30b0ace7d4/1000x1000-000000-80-0-0.jpg",
    "first_seen": "2026-11-28",
-   "tags": []
+   "tags": [],
+   "img_credit": {
+    "src": "Deezer",
+    "url": "https://www.deezer.com/artist/93096842"
+   }
   },
   {
    "id": "zgz-317260-316892",
@@ -1416,7 +1402,7 @@
    "venue": "Plaza San Pablo",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317260",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -1436,7 +1422,7 @@
    "venue": "Centro Socioeducativo las Armas",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317257",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -1455,7 +1441,7 @@
    "venue": "Plaza del Pilar",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317050",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -1494,7 +1480,7 @@
    "venue": "Sala Zeta",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317520",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -1513,7 +1499,7 @@
    "venue": "Sala Rock and Blues",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317493",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -1532,7 +1518,7 @@
    "venue": "La Azucarera",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/316999",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -1551,7 +1537,7 @@
    "venue": "Plaza del Pilar",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317052",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -1570,7 +1556,7 @@
    "venue": "Plaza San Francisco",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317217",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -1589,7 +1575,7 @@
    "venue": "Grancasa",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317261",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -1627,7 +1613,7 @@
    "venue": "",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317568",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -1647,7 +1633,7 @@
    ],
    "date": "2026-12-18",
    "time": "21:00",
-   "venue": "Sala Multiusos Auditorio de Zaragoza",
+   "venue": "Sala Multiusos Auditorio De Zaragoza",
    "price": "desde 38.5 €",
    "url": "https://www.laganzua.net/conciertos/fernandocosta-zaragoza-1015770",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/fernandocosta-2025.jpg",
@@ -1674,9 +1660,13 @@
    "venue": "Sala Utopía",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317583",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "https://cdn-images.dzcdn.net/images/artist/e55e0aada4c02a50a656ebcd2bf3705c/1000x1000-000000-80-0-0.jpg",
    "first_seen": "2026-11-28",
-   "tags": []
+   "tags": [],
+   "img_credit": {
+    "src": "Deezer",
+    "url": "https://www.deezer.com/artist/14423711"
+   }
   },
   {
    "id": "zgz-317521-317280",
@@ -1693,7 +1683,7 @@
    "venue": "Sala Zeta",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317521",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -1712,7 +1702,7 @@
    "venue": "Sala La Ley Seca",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317510",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -1731,9 +1721,13 @@
    "venue": "Sala Rock and Blues",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317494",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "https://cdn-images.dzcdn.net/images/artist/31a8c2d507653b9dd4313d6e4e4be5da/1000x1000-000000-80-0-0.jpg",
    "first_seen": "2026-11-28",
-   "tags": []
+   "tags": [],
+   "img_credit": {
+    "src": "Deezer",
+    "url": "https://www.deezer.com/artist/65893"
+   }
   },
   {
    "id": "zgz-315446-314883",
@@ -1753,6 +1747,29 @@
    "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/imagen_bailes_latinos.png",
    "first_seen": "2026-11-28",
    "tags": []
+  },
+  {
+   "id": "zgz-317055-316652",
+   "src": "Agenda Zaragoza",
+   "title": "Maracaibo. Villancicos.",
+   "artists": [
+    "Maracaibo"
+   ],
+   "genres": [
+    "Navidad"
+   ],
+   "date": "2026-12-19",
+   "time": "19:00",
+   "venue": "Plaza del Pilar",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317055",
+   "img": "https://cdn-images.dzcdn.net/images/artist/b6f7fb014c076a3af19870c549adbf80/1000x1000-000000-80-0-0.jpg",
+   "first_seen": "2026-11-30",
+   "tags": [],
+   "img_credit": {
+    "src": "Deezer",
+    "url": "https://www.deezer.com/artist/1444743"
+   }
   },
   {
    "id": "gz-1015250",
@@ -1792,7 +1809,7 @@
    "venue": "",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317575",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -1850,7 +1867,7 @@
    "venue": "Sala Utopía",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317584",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -1869,7 +1886,7 @@
    "venue": "Sala Creedence",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317557",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -1889,7 +1906,7 @@
    "venue": "Sala Zeta",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317522",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -1909,7 +1926,7 @@
    "venue": "Sala La Ley Seca",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317511",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -1928,7 +1945,7 @@
    "venue": "Sala Rock and Blues",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317495",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -1947,8 +1964,27 @@
    "venue": "Sala Creedence",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317558",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
+   "tags": []
+  },
+  {
+   "id": "zgz-317727-317557",
+   "src": "Agenda Zaragoza",
+   "title": "La aldea del sol",
+   "artists": [
+    "La aldea del sol"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "date": "2026-12-19",
+   "time": "",
+   "venue": "CaixaForum Zaragoza",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
+   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-26.png",
+   "first_seen": "2026-11-30",
    "tags": []
   },
   {
@@ -1984,25 +2020,6 @@
    ]
   },
   {
-   "id": "zgz-317225-316855",
-   "src": "Agenda Zaragoza",
-   "title": "Rondalla de Jotas Otero del Cid.",
-   "artists": [
-    "Rondalla de Jotas Otero del Cid"
-   ],
-   "genres": [
-    "Folk y autor"
-   ],
-   "date": "2026-12-20",
-   "time": "12:00",
-   "venue": "Varios lugares",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317225",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
    "id": "zgz-317559-317329",
    "src": "Agenda Zaragoza",
    "title": "Vermú Solidario",
@@ -2017,26 +2034,7 @@
    "venue": "Sala Creedence",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317559",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317576-317348",
-   "src": "Agenda Zaragoza",
-   "title": "Vaqueros Rotos",
-   "artists": [
-    "Vaqueros Rotos"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-20",
-   "time": "13:00",
-   "venue": "",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317576",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -2057,9 +2055,10 @@
    "venue": "Centro Cívico La Almozara",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/316634",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/copia_de_brown_white_vintage_classic_minimalist_memo_a5_document.png",
+   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/viki.png",
    "first_seen": "2026-11-28",
-   "tags": []
+   "tags": [],
+   "also": []
   },
   {
    "id": "zgz-316321-315889",
@@ -2079,7 +2078,8 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/316321",
    "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/combo_insta.png",
    "first_seen": "2026-11-28",
-   "tags": []
+   "tags": [],
+   "also": []
   },
   {
    "id": "zgz-315438-314875",
@@ -2098,33 +2098,29 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/315438",
    "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/sara_montero_1__foto_seleccionada_-4.png",
    "first_seen": "2026-11-28",
-   "tags": []
+   "tags": [],
+   "also": []
   },
   {
-   "id": "zgz-316235-315800",
+   "id": "zgz-316654-316226",
    "src": "Agenda Zaragoza",
-   "title": "Concierto presentación disco \"Canciones de invierno\"",
+   "title": "Bladimir Ros . Presentación disco Canciones de Invierno",
    "artists": [
-    "presentación disco \"Canciones de invierno"
+    "Bladimir Ros"
    ],
    "genres": [
     "Rock",
     "Folk y autor"
    ],
    "date": "2026-12-20",
-   "time": "18:30",
+   "time": "19:00",
    "venue": "Centro Cívico Teodoro Sánchez Punter (San José)",
    "price": "15 €",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/316235",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/icon/musica.png",
-   "first_seen": "2026-11-28",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/316654",
+   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/bladimir_ros-2.png",
+   "first_seen": "2026-11-30",
    "tags": [],
-   "also": [
-    {
-     "src": "Agenda Zaragoza",
-     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/316654"
-    }
-   ]
+   "also": []
   },
   {
    "id": "zgz-317496-317254",
@@ -2141,9 +2137,13 @@
    "venue": "Sala Rock and Blues",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317496",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "https://cdn-images.dzcdn.net/images/artist/04ad6977ffe3243ddba735850eaa94a6/1000x1000-000000-80-0-0.jpg",
    "first_seen": "2026-11-28",
-   "tags": []
+   "tags": [],
+   "img_credit": {
+    "src": "Deezer",
+    "url": "https://www.deezer.com/artist/152789242"
+   }
   },
   {
    "id": "zgz-317226-316856",
@@ -2160,7 +2160,7 @@
    "venue": "Centro de Convivencia para Mayores Pedro Lain Entralgo",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317226",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -2179,7 +2179,7 @@
    "venue": "Plaza del Pilar",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317059",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -2198,7 +2198,7 @@
    "venue": "Casa de las Culturas",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317253",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -2217,7 +2217,7 @@
    "venue": "Plaza del Pilar",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317061",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -2255,7 +2255,7 @@
    "venue": "Sala Rock and Blues",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317498",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -2274,7 +2274,7 @@
    "venue": "Sala Rock and Blues",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317497",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -2293,7 +2293,7 @@
    "venue": "Varios lugares",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317206",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -2312,7 +2312,7 @@
    "venue": "Plaza del Pilar",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317063",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -2331,9 +2331,13 @@
    "venue": "Sala Rock and Blues",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317499",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "https://cdn-images.dzcdn.net/images/artist/a8be62c3af92877f8e469ff42427f059/1000x1000-000000-80-0-0.jpg",
    "first_seen": "2026-11-28",
-   "tags": []
+   "tags": [],
+   "img_credit": {
+    "src": "Deezer",
+    "url": "https://www.deezer.com/artist/385291561"
+   }
   },
   {
    "id": "zgz-317523-317282",
@@ -2350,7 +2354,7 @@
    "venue": "Sala Zeta",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317523",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -2369,7 +2373,7 @@
    "venue": "Sala Rock and Blues",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317500",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -2388,7 +2392,7 @@
    "venue": "",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317577",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -2407,7 +2411,7 @@
    "venue": "Sala Creedence",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317560",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -2426,7 +2430,7 @@
    "venue": "Plaza del Pilar",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317134",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -2445,9 +2449,13 @@
    "venue": "Sala La Ley Seca",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317512",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "https://cdn-images.dzcdn.net/images/artist/d728dea86a6cde694048e2becb8fdab9/1000x1000-000000-80-0-0.jpg",
    "first_seen": "2026-11-28",
-   "tags": []
+   "tags": [],
+   "img_credit": {
+    "src": "Deezer",
+    "url": "https://www.deezer.com/artist/209269587"
+   }
   },
   {
    "id": "zgz-317524-317283",
@@ -2464,7 +2472,7 @@
    "venue": "Sala Zeta",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317524",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -2483,7 +2491,7 @@
    "venue": "",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317578",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -2502,7 +2510,7 @@
    "venue": "Plaza del Pilar",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317136",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -2521,7 +2529,7 @@
    "venue": "Sala Rock and Blues",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317501",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -2540,9 +2548,13 @@
    "venue": "Plaza del Pilar",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317138",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
+   "img": "https://cdn-images.dzcdn.net/images/artist/790df6da2122cb8a91db536ad32625a1/1000x1000-000000-80-0-0.jpg",
    "first_seen": "2026-11-28",
-   "tags": []
+   "tags": [],
+   "img_credit": {
+    "src": "Deezer",
+    "url": "https://www.deezer.com/artist/207366547"
+   }
   },
   {
    "id": "zgz-317525-317284",
@@ -2559,9 +2571,13 @@
    "venue": "Sala Zeta",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317525",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "https://cdn-images.dzcdn.net/images/artist/517aefdce96f1c296b81102296573e88/1000x1000-000000-80-0-0.jpg",
    "first_seen": "2026-11-28",
-   "tags": []
+   "tags": [],
+   "img_credit": {
+    "src": "Deezer",
+    "url": "https://www.deezer.com/artist/51618992"
+   }
   },
   {
    "id": "zgz-317189-316818",
@@ -2578,7 +2594,7 @@
    "venue": "Barrio San José",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317189",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -2597,9 +2613,13 @@
    "venue": "Caja Rural de Aragón",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317290",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
+   "img": "https://cdn-images.dzcdn.net/images/artist/f32c887b4bb7bcb1e3438e3c57d2dc4e/1000x1000-000000-80-0-0.jpg",
    "first_seen": "2026-11-28",
-   "tags": []
+   "tags": [],
+   "img_credit": {
+    "src": "Deezer",
+    "url": "https://www.deezer.com/artist/242215251"
+   }
   },
   {
    "id": "zgz-317288-316920",
@@ -2616,7 +2636,7 @@
    "venue": "Puerto Venecia",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317288",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -2635,7 +2655,7 @@
    "venue": "Plaza del Pilar",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317141",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -2646,8 +2666,7 @@
    "artists": [
     "Capitán Elefante",
     "Amaalvuelo",
-    "manolOn DJ",
-    "invitados"
+    "manolOn DJ"
    ],
    "genres": [
     "Electrónica"
@@ -2657,7 +2676,7 @@
    "venue": "Sala Creedence",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317561",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -2676,9 +2695,13 @@
    "venue": "Sala Rock and Blues",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317502",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "https://cdn-images.dzcdn.net/images/artist/34a6d8f409ecf1b2f7077feb531fd603/1000x1000-000000-80-0-0.jpg",
    "first_seen": "2026-11-28",
-   "tags": []
+   "tags": [],
+   "img_credit": {
+    "src": "Deezer",
+    "url": "https://www.deezer.com/artist/68350152"
+   }
   },
   {
    "id": "zgz-317526-317285",
@@ -2695,7 +2718,7 @@
    "venue": "Sala Zeta",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317526",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -2714,7 +2737,7 @@
    "venue": "Sala Creedence",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317563",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -2733,7 +2756,7 @@
    "venue": "Sala Creedence",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317564",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -2752,7 +2775,7 @@
    "venue": "Plaza del Pilar",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317144",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -2771,7 +2794,7 @@
    "venue": "Sala Creedence",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317565",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -2790,7 +2813,7 @@
    "venue": "Sala Utopía",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317585",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -2809,7 +2832,7 @@
    "venue": "Sala Rock and Blues",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317503",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -2847,9 +2870,13 @@
    "venue": "Sala Rock and Blues",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317504",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "https://cdn-images.dzcdn.net/images/artist/c9e88cf679d4e8170358bad653d912a8/1000x1000-000000-80-0-0.jpg",
    "first_seen": "2026-11-28",
-   "tags": []
+   "tags": [],
+   "img_credit": {
+    "src": "Deezer",
+    "url": "https://www.deezer.com/artist/151551472"
+   }
   },
   {
    "id": "zgz-317476-317217",
@@ -2885,7 +2912,7 @@
    "venue": "",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317579",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -2904,7 +2931,7 @@
    "venue": "Sala Zeta",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317527",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -2942,7 +2969,7 @@
    "venue": "Sala Creedence",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317566",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -2961,7 +2988,7 @@
    "venue": "Sala Creedence",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317567",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-23.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -3160,7 +3187,7 @@
    ],
    "date": "2027-01-22",
    "time": "21:00",
-   "venue": "Teatro de las Esquinas",
+   "venue": "Teatro De Las Esquinas",
    "price": "desde 27.5 €",
    "url": "https://www.laganzua.net/conciertos/funambulista-zaragoza-1018131",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/funambulista-2026.jpg",
@@ -3268,8 +3295,7 @@
    "price": "desde 22 €",
    "url": "https://www.laganzua.net/conciertos/reality-zaragoza-1015677",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/reality-2026.jpg",
-   "first_seen": "2026-11-28",
-   "also": []
+   "first_seen": "2026-11-28"
   },
   {
    "id": "gz-1018133",
@@ -3528,13 +3554,10 @@
    "genres": [
     "Folk y autor"
    ],
-   "tags": [
-    "Folk",
-    "Música Celta"
-   ],
+   "tags": [],
    "date": "2027-02-05",
    "time": "21:00",
-   "venue": "Teatro De Las Esquinas",
+   "venue": "Teatro de las Esquinas",
    "price": "desde 26.5 €",
    "url": "https://www.laganzua.net/conciertos/tanxugueiras-zaragoza-1018135",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/tanxugueiras-2026.jpg",
@@ -3557,7 +3580,9 @@
     "Pop",
     "Indie"
    ],
-   "tags": [],
+   "tags": [
+    "Indie Pop"
+   ],
    "date": "2027-02-05",
    "time": "22:00",
    "venue": "Sala Oasis",
@@ -4300,16 +4325,15 @@
     "Pop",
     "Tributos"
    ],
-   "tags": [
-    "Pop Rock"
-   ],
+   "tags": [],
    "date": "2027-03-19",
    "time": "21:00",
-   "venue": "Sala Multiusos Auditorio De Zaragoza",
+   "venue": "Sala Multiusos Auditorio de Zaragoza",
    "price": "desde 38.5 €",
    "url": "https://www.laganzua.net/conciertos/siempre-heroes-tributo-a-heroes-del-silencio-zaragoza-1017855",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/siempre-heroes-2027.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": []
   },
   {
    "id": "gz-1018452",
@@ -4367,17 +4391,15 @@
    "genres": [
     "Urbano y rap"
    ],
-   "tags": [
-    "Urbana",
-    "HipHop Rap"
-   ],
+   "tags": [],
    "date": "2027-04-02",
    "time": "20:30",
    "venue": "Sala López",
    "price": "desde 19.8 €",
    "url": "https://www.laganzua.net/conciertos/zetazen-zaragoza-1018248",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/zetazen-2027.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": []
   },
   {
    "id": "gz-1017974",

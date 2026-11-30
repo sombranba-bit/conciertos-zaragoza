@@ -1,3 +1,445 @@
 {
- "vertical": {"img": null, "bloqueada": true, "nota": "Deezer da una boy band latina, no el grupo local"}
+ "32aniversario": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "alaunayaladobeatbox": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "aledevo": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "amorelectrico": {
+  "img": "https://cdn-images.dzcdn.net/images/artist/d29ab2a0230d9c44bb8e99142f658bc6/1000x1000-000000-80-0-0.jpg",
+  "link": "https://www.deezer.com/artist/169342307",
+  "t": "2026-11-30"
+ },
+ "angelahoodoo": {
+  "img": "https://cdn-images.dzcdn.net/images/artist/5e57eb8864e0454bcf3b3a9cde292125/1000x1000-000000-80-0-0.jpg",
+  "link": "https://www.deezer.com/artist/142206822",
+  "t": "2026-11-30"
+ },
+ "ariadnaredondo": {
+  "img": "https://cdn-images.dzcdn.net/images/artist/c9e88cf679d4e8170358bad653d912a8/1000x1000-000000-80-0-0.jpg",
+  "link": "https://www.deezer.com/artist/151551472",
+  "t": "2026-11-30"
+ },
+ "asociacionculturalecuatorianaelcondor": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "asociaciongospeldezaragozaconciertogospel": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "atroz": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "billywoodcrackers": {
+  "img": "https://cdn-images.dzcdn.net/images/artist/84661dbb93ea9308d67cb64574155757/1000x1000-000000-80-0-0.jpg",
+  "link": "https://www.deezer.com/artist/291703651",
+  "t": "2026-11-30"
+ },
+ "blacksuitsduroycrudo": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "bluebrotherstributeband": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "boltancheros": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "callesesenora": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "candela": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "capitanelefante": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "chavigarciadeliciousband": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "chocabeat": {
+  "img": "https://cdn-images.dzcdn.net/images/artist/ea4c58228ea4ede1a6d25d489b191418/1000x1000-000000-80-0-0.jpg",
+  "link": "https://www.deezer.com/artist/12861755",
+  "t": "2026-11-30"
+ },
+ "contraelviento": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "convdevoz": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "coralboayen": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "corodezaragozajovenenlaazucarera": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "coroinfantilamicimusicaeycoraldesanmateo": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "coroixena": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "coromusicalia": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "daragon": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "delto": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "diasalternos": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "diegoescusol": {
+  "img": "https://cdn-images.dzcdn.net/images/artist/98249366939307d48c11cbce89535d94/1000x1000-000000-80-0-0.jpg",
+  "link": "https://www.deezer.com/artist/2040241",
+  "t": "2026-11-30"
+ },
+ "direi": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "duocumanos": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "edumecanismo": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "elbisylospreslis": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "elpracticante": {
+  "img": "https://cdn-images.dzcdn.net/images/artist/a8be62c3af92877f8e469ff42427f059/1000x1000-000000-80-0-0.jpg",
+  "link": "https://www.deezer.com/artist/385291561",
+  "t": "2026-11-30"
+ },
+ "erikromerodj": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "fedh": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "felizantinavidad": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "fiestaclausuramiradatabu": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "flamencoalaire": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "giuliomercati": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "gruporocieroaromasdelrocio": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "grupotindaya": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "happynewyearfest": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "hogarextremeno": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "honoristunadearagon": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "jambass": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "jamdelzorro": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "jazzjamvolvii": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "joselordbeyronyelrocknavideno": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "kosmetica": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "laparrandasentimientocanario": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "laranna": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "laseptimafarola": {
+  "img": "https://cdn-images.dzcdn.net/images/artist/d728dea86a6cde694048e2becb8fdab9/1000x1000-000000-80-0-0.jpg",
+  "link": "https://www.deezer.com/artist/209269587",
+  "t": "2026-11-30"
+ },
+ "loscoronas": {
+  "img": "https://cdn-images.dzcdn.net/images/artist/75bc114dc2ceb64c8cb9297cc7697c2c/1000x1000-000000-80-0-0.jpg",
+  "link": "https://www.deezer.com/artist/100474",
+  "t": "2026-11-30"
+ },
+ "luzycandela": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "mananaviejaenpuertovenecia": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "maracaibo": {
+  "img": "https://cdn-images.dzcdn.net/images/artist/b6f7fb014c076a3af19870c549adbf80/1000x1000-000000-80-0-0.jpg",
+  "link": "https://www.deezer.com/artist/1444743",
+  "t": "2026-11-30"
+ },
+ "marcu": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "mediterraneosactuacionmusical": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "molissesion": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "musicasdeayerydehoy": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "navidadcontigo": {
+  "img": "https://cdn-images.dzcdn.net/images/artist/f32c887b4bb7bcb1e3438e3c57d2dc4e/1000x1000-000000-80-0-0.jpg",
+  "link": "https://www.deezer.com/artist/242215251",
+  "t": "2026-11-30"
+ },
+ "navidaddeeducacionzaragoza": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "navidadensanjose": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "navidadrock": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "newyeareveparty": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "nicefellas": {
+  "img": "https://cdn-images.dzcdn.net/images/artist/34a6d8f409ecf1b2f7077feb531fd603/1000x1000-000000-80-0-0.jpg",
+  "link": "https://www.deezer.com/artist/68350152",
+  "t": "2026-11-30"
+ },
+ "nochedereyesconleosusana": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "nocheflamenco": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "oracion": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "partygoodfhader": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "popdel2000hastahoy": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "pothamus": {
+  "img": "https://cdn-images.dzcdn.net/images/artist/cbc403f21fc8bb25c41ede30b0ace7d4/1000x1000-000000-80-0-0.jpg",
+  "link": "https://www.deezer.com/artist/93096842",
+  "t": "2026-11-30"
+ },
+ "redcactus": {
+  "img": "https://cdn-images.dzcdn.net/images/artist/04ad6977ffe3243ddba735850eaa94a6/1000x1000-000000-80-0-0.jpg",
+  "link": "https://www.deezer.com/artist/152789242",
+  "t": "2026-11-30"
+ },
+ "relojes": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "rondadenavidadaguinaldosvillancicosybailes": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "rondajotera": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "rubenlapesa": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "selezz": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "semohe": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "seven": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "sexmuseum": {
+  "img": "https://cdn-images.dzcdn.net/images/artist/31a8c2d507653b9dd4313d6e4e4be5da/1000x1000-000000-80-0-0.jpg",
+  "link": "https://www.deezer.com/artist/65893",
+  "t": "2026-11-30"
+ },
+ "shakearound": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "shakearoundlostorontos": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "songsshanesong": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "surstromming": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "tardeoviedicioncampanadasclandestinas": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "thefallofatlantis": {
+  "img": "https://cdn-images.dzcdn.net/images/artist/e55e0aada4c02a50a656ebcd2bf3705c/1000x1000-000000-80-0-0.jpg",
+  "link": "https://www.deezer.com/artist/14423711",
+  "t": "2026-11-30"
+ },
+ "themonkeygroove": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "theroadhouse": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "toifelthal": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "tote": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "tubancicos": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "tyrantstributoajudaspriest": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "vermusolidario": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "vermuticoswingdeanonuevo": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "vermuticoswingsolidario": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "vertical": {
+  "img": null,
+  "bloqueada": true,
+  "nota": "Deezer da una boy band latina, no el grupo local"
+ },
+ "vexillaregis": {
+  "img": "https://cdn-images.dzcdn.net/images/artist/790df6da2122cb8a91db536ad32625a1/1000x1000-000000-80-0-0.jpg",
+  "link": "https://www.deezer.com/artist/207366547",
+  "t": "2026-11-30"
+ },
+ "vikiandthechristmasjazzband": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "voyapasarmelobien": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "warg": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "winston": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "yodiablo": {
+  "img": "https://cdn-images.dzcdn.net/images/artist/517aefdce96f1c296b81102296573e88/1000x1000-000000-80-0-0.jpg",
+  "link": "https://www.deezer.com/artist/51618992",
+  "t": "2026-11-30"
+ },
+ "zambombadaflamenca": {
+  "img": null,
+  "t": "2026-11-30"
+ },
+ "zonazhiphopskillz": {
+  "img": null,
+  "t": "2026-11-30"
+ }
 }
