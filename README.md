@@ -32,7 +32,12 @@ Si un concierto no trae foto, se busca la del artista en Deezer (solo nombres ex
 
 1. En la web pulsa **Seguir** y luego **«Avisarme por correo o WhatsApp»**: se abre un issue con la etiqueta
    `seguir` y el artista como título; confírmalo. (También puedes crearlo a mano.)
-2. Cada mañana, si ese artista tiene fecha en Zaragoza, se comenta en su issue → **GitHub te manda un correo**.
+2. Cada mañana, si ese artista tiene fecha en Zaragoza, te llega un aviso:
+   - **Correo propio con diseño** (rojo y blanco, foto del artista, botones de entradas y calendario) si configuras Gmail:
+     activa la verificación en dos pasos en tu cuenta de Google, crea una *contraseña de aplicación* en
+     https://myaccount.google.com/apppasswords y guarda los secrets `SMTP_USER` (tu Gmail) y `SMTP_PASS` (esa contraseña,
+     sin espacios). Opcional: `AVISOS_EMAIL` si quieres recibirlo en otra dirección.
+   - Si no configuras Gmail, se comenta en el issue del artista y **GitHub te manda su correo genérico**.
 3. **WhatsApp** (opcional, gratis con CallMeBot, solo a tu número): guarda el contacto +34 644 81 58 78, mándale
    «I allow callmebot to send me messages», y con la clave que te responde crea los secrets
    `WHATSAPP_PHONE` (ej. `+34600111222`) y `WHATSAPP_APIKEY`.

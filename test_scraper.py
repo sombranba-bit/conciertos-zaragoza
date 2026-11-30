@@ -1,5 +1,5 @@
 """Prueba sin red: python test_scraper.py"""
-import datetime as dt, json, os, tempfile
+import datetime as dt, json, os, tempfile, urllib.parse
 import scraper
 
 hoy = dt.date.today()
@@ -161,7 +161,19 @@ n = len(enviados); scraper.enviar_avisos(ev_a); assert len(enviados) == n  # no 
 def falla(url, datos, cab): raise OSError("caído")
 scraper._post = falla; os.remove("avisados.json"); scraper.enviar_avisos(ev_a)
 assert json.load(open("avisados.json")) == []  # correo caído: se reintenta mañana
-for k in ("GITHUB_REPOSITORY", "GH_TOKEN", "NTFY_TOPIC"): os.environ.pop(k)
+# correo propio: sustituye al comentario de GitHub, con enlaces y sin HTML inyectable
+correos = []
+scraper.enviar_correo = lambda asunto, h, t: correos.append((asunto, h, t))
+scraper._post = lambda url, datos, cab: enviados.append(url) or 201
+os.environ.update(SMTP_USER="yo@gmail.com", SMTP_PASS="x"); os.environ.pop("NTFY_TOPIC"); os.remove("avisados.json")
+n = len(enviados); scraper.enviar_avisos(ev_a)
+assert len(correos) == 2 and len(enviados) == n, (correos, enviados[n:])  # correo propio, ningún comentario
+asunto, h, t = scraper.correo_aviso({"n": 7, "artista": "Los <b>Enemigos"}, dict(ev_a[0], img="https://f/x.jpg", genres=["Rock"]), "yo/repo")
+assert "<b>Enemigos" not in h and "&lt;b&gt;" in h and "https://f/x.jpg" in h and "yo.github.io/repo/maquetas/taquilla.html#a1" in h
+assert "github.com/yo/repo/issues/7" in h and "calendar.google.com" in h and "u1" in t and asunto.startswith("🎸 Los <b>Enemigos toca en Zaragoza")
+cal = urllib.parse.parse_qs(urllib.parse.urlparse(scraper.enlaces({"n": 1}, {"date": "2026-12-12", "time": "23:00", "title": "X", "url": "u", "id": "i"}, "a/b")["calendario"]).query)["dates"][0]
+assert cal == "20261212T230000/20261213T010000", cal
+for k in ("GITHUB_REPOSITORY", "GH_TOKEN", "SMTP_USER", "SMTP_PASS"): os.environ.pop(k)
 scraper.seguidos_github = lambda: []
 
 # clasificador: límites de palabra

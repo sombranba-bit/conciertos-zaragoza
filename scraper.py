@@ -6,7 +6,8 @@ Fuentes:
   - Ticketmaster Discovery API (opcional, secret TM_KEY).
 Solo librería estándar. Escribe new.txt con los conciertos nuevos de esta pasada.
 """
-import datetime as dt, html, json, os, re, sys, unicodedata, urllib.error, urllib.parse, urllib.request
+import datetime as dt, html, json, os, re, smtplib, sys, unicodedata, urllib.error, urllib.parse, urllib.request
+from email.message import EmailMessage
 
 HOY = dt.date.today().isoformat()
 UA = "Mozilla/5.0 (compatible; conciertos-zaragoza/2.0; +https://github.com)"
@@ -313,6 +314,84 @@ def texto_aviso(s, e):
            (f' ({e["price"]})' if e.get("price") else "") + f'. Entradas: {e["url"]}'
 
 
+DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
+MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
+
+
+def fecha_larga(d):
+    d = dt.date.fromisoformat(d)
+    return f"{DIAS[d.weekday()]} {d.day} de {MESES[d.month - 1]}"
+
+
+def enlaces(s, e, repo):
+    """Entradas, calendario, ficha en la agenda y dejar de seguir."""
+    usuario, nombre = (repo or "/").split("/", 1)
+    ini = e["date"].replace("-", "") + (f'T{e["time"].replace(":", "")}00' if re.match(r"^\d\d:\d\d$", e.get("time") or "") else "")
+    if "T" in ini:
+        h = dt.datetime.strptime(ini, "%Y%m%dT%H%M%S") + dt.timedelta(hours=2)
+        fin = h.strftime("%Y%m%dT%H%M%S")
+    else:
+        fin = (dt.date.fromisoformat(e["date"]) + dt.timedelta(days=1)).strftime("%Y%m%d")
+    cal = "https://calendar.google.com/calendar/render?" + urllib.parse.urlencode({
+        "action": "TEMPLATE", "text": e["title"], "dates": f"{ini}/{fin}", "ctz": "Europe/Madrid",
+        "location": (e.get("venue") + ", " if e.get("venue") else "") + "Zaragoza", "details": e["url"]})
+    return {"entradas": e["url"], "calendario": cal,
+            "ficha": f"https://{usuario}.github.io/{nombre}/maquetas/taquilla.html#{urllib.parse.quote(e['id'])}" if repo else e["url"],
+            "dejar": f"https://github.com/{repo}/issues/{s['n']}" if repo else ""}
+
+
+def correo_aviso(s, e, repo):
+    """(asunto, html, texto) del correo personalizado de un artista seguido."""
+    esc = html.escape
+    L = enlaces(s, e, repo)
+    cuando = fecha_larga(e["date"]).capitalize() + (f' · {e["time"]} h' if e.get("time") else "")
+    lugar = e.get("venue") or "Lugar por confirmar"
+    asunto = f'🎸 {s["artista"]} toca en Zaragoza · {fecha_larga(e["date"])}'
+    foto = e.get("img") if str(e.get("img", "")).startswith("https://") else ""
+    estilos = ", ".join(g for g in e.get("genres") or [] if g != "Otros")
+    boton = 'display:inline-block;padding:14px 24px;border-radius:999px;font:600 16px Helvetica,Arial,sans-serif;text-decoration:none'
+    # Paleta de la bandera de Zaragoza: carmesí y blanco; tinta casi negra para leer cómodo
+    ROJO, ROJO_OSC, TINTA, GRIS = "#C8102E", "#9E0B22", "#1c1c1c", "#5f5f5f"
+    cuerpo = f"""<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><title>{esc(asunto)}</title></head>
+<body style="margin:0;padding:0;background:#f2f2f2">
+<div style="display:none;max-height:0;overflow:hidden">{esc(cuando)} en {esc(lugar)}{' · ' + esc(e['price']) if e.get('price') else ''}</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f2f2f2"><tr><td align="center" style="padding:24px 12px">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;background:#ffffff;border-radius:18px;overflow:hidden">
+<tr><td style="background:{ROJO};padding:18px 24px">
+<div style="font:800 17px Helvetica,Arial,sans-serif;color:#ffffff;letter-spacing:-.01em">Conciertos Zaragoza</div>
+<div style="font:600 13px Helvetica,Arial,sans-serif;color:#ffffff;opacity:.9;margin-top:4px;text-transform:uppercase;letter-spacing:.04em">Viene alguien que sigues</div></td></tr>
+{f'<tr><td style="padding:20px 24px 0"><a href="{esc(L["ficha"])}"><img src="{esc(foto)}" alt="{esc(s["artista"])}" width="512" style="display:block;width:100%;max-width:512px;height:auto;border-radius:12px;border:0"></a></td></tr>' if foto else ''}
+<tr><td style="padding:20px 24px 0;font:800 40px/1.02 Helvetica,Arial,sans-serif;color:{TINTA};letter-spacing:-.03em">{esc(s["artista"])}</td></tr>
+{f'<tr><td style="padding:8px 24px 0;font:400 15px Helvetica,Arial,sans-serif;color:{GRIS}">{esc(e["title"])}</td></tr>' if e["title"].strip().lower() != s["artista"].strip().lower() else ''}
+<tr><td style="padding:18px 24px 0;font:400 17px/1.6 Helvetica,Arial,sans-serif;color:{TINTA}">
+<b style="color:{ROJO_OSC}">{esc(cuando)}</b><br>{esc(lugar)}, Zaragoza{f'<br><span style="color:{GRIS}">{esc(e["price"])}</span>' if e.get("price") else ''}{f'<br><span style="color:{GRIS}">{esc(estilos)}</span>' if estilos else ''}</td></tr>
+<tr><td style="padding:24px 24px 0"><a href="{esc(L["entradas"])}" style="{boton};background:{ROJO};color:#ffffff">Entradas</a>&nbsp;
+<a href="{esc(L["calendario"])}" style="{boton};background:#ffffff;color:{ROJO};border:2px solid {ROJO};padding:12px 22px">Al calendario</a></td></tr>
+<tr><td style="padding:22px 24px 24px;font:400 14px Helvetica,Arial,sans-serif;color:{GRIS}">
+<a href="{esc(L["ficha"])}" style="color:{ROJO_OSC};font-weight:600">Ver en la agenda</a>{f' · <a href="{esc(L["dejar"])}" style="color:{GRIS}">Dejar de seguir a {esc(s["artista"])}</a>' if L["dejar"] else ''}</td></tr>
+<tr><td style="height:8px;background:{ROJO};font-size:0;line-height:0">&nbsp;</td></tr>
+</table>
+<p style="font:400 12px Helvetica,Arial,sans-serif;color:#7a7a7a;margin:16px 0 0">Te llega porque sigues a {esc(s["artista"])} en tu agenda de conciertos de Zaragoza.</p>
+</td></tr></table></body></html>"""
+    texto = (f'{s["artista"]} toca en Zaragoza\n\n{e["title"]}\n{cuando}\n{lugar}' + (f'\n{e["price"]}' if e.get("price") else "") +
+             f'\n\nEntradas: {L["entradas"]}\nAl calendario: {L["calendario"]}\nVer en la agenda: {L["ficha"]}' +
+             (f'\nDejar de seguir: {L["dejar"]}' if L["dejar"] else ""))
+    return asunto, cuerpo, texto
+
+
+def enviar_correo(asunto, cuerpo_html, texto):
+    """Correo propio por SMTP (Gmail con contraseña de aplicación). Destino: AVISOS_EMAIL o la misma cuenta."""
+    env = os.environ
+    m = EmailMessage()
+    m["Subject"], m["From"], m["To"] = asunto, f'Conciertos Zaragoza <{env["SMTP_USER"]}>', env.get("AVISOS_EMAIL") or env["SMTP_USER"]
+    m.set_content(texto)
+    m.add_alternative(cuerpo_html, subtype="html")
+    with smtplib.SMTP_SSL(env.get("SMTP_HOST", "smtp.gmail.com"), int(env.get("SMTP_PORT", "465")), timeout=30) as c:
+        c.login(env["SMTP_USER"], env["SMTP_PASS"])
+        c.send_message(m)
+
+
 def enviar_avisos(eventos, ruta="avisados.json"):
     try:
         with open(ruta, encoding="utf-8") as f:
@@ -327,12 +406,19 @@ def enviar_avisos(eventos, ruta="avisados.json"):
     env = os.environ
     for s, e in pendientes(eventos, seguidos, avisados):
         msg, ok = texto_aviso(s, e), True
-        try:  # correo: comentario en el issue del artista (GitHub lo envía por email)
-            _post(f'https://api.github.com/repos/{env["GITHUB_REPOSITORY"]}/issues/{s["n"]}/comments',
-                  json.dumps({"body": msg}).encode(), {"Authorization": f'Bearer {env["GH_TOKEN"]}', "Content-Type": "application/json"})
-        except Exception as ex:
-            ok = False
-            print(f"Aviso: comentario {s['artista']}: {ex}", file=sys.stderr)
+        if env.get("SMTP_USER") and env.get("SMTP_PASS"):  # correo propio con diseño, en lugar del de GitHub
+            try:
+                enviar_correo(*correo_aviso(s, e, env.get("GITHUB_REPOSITORY", "")))
+            except Exception as ex:
+                ok = False
+                print(f"Aviso: correo {s['artista']}: {ex}", file=sys.stderr)
+        else:
+            try:  # sin Gmail configurado: comentario en el issue del artista (GitHub lo envía por email)
+                _post(f'https://api.github.com/repos/{env["GITHUB_REPOSITORY"]}/issues/{s["n"]}/comments',
+                      json.dumps({"body": msg}).encode(), {"Authorization": f'Bearer {env["GH_TOKEN"]}', "Content-Type": "application/json"})
+            except Exception as ex:
+                ok = False
+                print(f"Aviso: comentario {s['artista']}: {ex}", file=sys.stderr)
         if env.get("WHATSAPP_PHONE") and env.get("WHATSAPP_APIKEY"):  # WhatsApp a tu propio número (CallMeBot)
             try:
                 get("https://api.callmebot.com/whatsapp.php?" + urllib.parse.urlencode(
