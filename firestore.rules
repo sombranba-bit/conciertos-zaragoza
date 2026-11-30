@@ -1,0 +1,25 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{db}/documents {
+    // Suscripciones a avisos por correo. Desde la web solo se puede:
+    //  - crear una pendiente (id aleatorio largo, campos y formato validados),
+    //  - confirmarla con el código secreto del correo, o darla de baja conociendo su id (que solo viaja en el correo).
+    // Nadie puede leer ni listar: los correos solo los ve el robot (cuenta de servicio).
+    match /suscripciones/{id} {
+      allow create: if id.size() >= 20
+        && request.resource.data.keys().hasOnly(['email', 'artista', 'clave', 'estado'])
+        && request.resource.data.estado == 'pendiente'
+        && request.resource.data.email is string && request.resource.data.email.size() <= 120
+        && request.resource.data.email.matches('^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$')
+        && request.resource.data.artista is string && request.resource.data.artista.size() > 0 && request.resource.data.artista.size() <= 100
+        && request.resource.data.clave is string && request.resource.data.clave.size() <= 100;
+      // confirmar exige el código secreto que el robot puso en el correo (quien dio el alta no lo conoce)
+      allow update: if (request.resource.data.diff(resource.data).affectedKeys().hasOnly(['estado', 'prueba'])
+          && resource.data.estado == 'pendiente' && request.resource.data.estado == 'confirmada'
+          && 'token' in resource.data && request.resource.data.prueba == resource.data.token)
+        || (request.resource.data.diff(resource.data).affectedKeys().hasOnly(['estado'])
+          && request.resource.data.estado == 'baja');
+      allow read, delete: if false;
+    }
+  }
+}

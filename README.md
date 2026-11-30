@@ -28,7 +28,7 @@ Si una fuente falla un día, se conservan sus conciertos conocidos y el pie de l
 Si un concierto no trae foto, se busca la del artista en Deezer (solo nombres exactos y poco ambiguos).
 `fotos.json` es la caché: para vetar una foto equivocada pon `"img": null, "bloqueada": true` en ese artista.
 
-## Avisos de tus artistas (correo, WhatsApp, push)
+## Avisos solo para ti (issues de GitHub, WhatsApp, push)
 
 1. En la web pulsa **Seguir** y luego **«Avisarme por correo o WhatsApp»**: se abre un issue con la etiqueta
    `seguir` y el artista como título; confírmalo. (También puedes crearlo a mano.)
@@ -45,6 +45,31 @@ Si un concierto no trae foto, se busca la del artista en Deezer (solo nombres ex
    y créalo como secret `NTFY_TOPIC`.
 
 Cada concierto se avisa una vez (`avisados.json`). Para dejar de seguir a alguien, cierra su issue.
+
+## Avisos por correo para cualquier visitante
+
+En la ficha de cada concierto hay un recuadro **«Te avisamos por correo…»**: cualquiera escribe su correo (Gmail,
+Hotmail, Yahoo, el que sea) y sin cuenta de GitHub. Funciona así:
+
+1. La web guarda el alta como *pendiente* en Firestore (Firebase). Nadie puede leer esa lista desde fuera.
+2. Cada 15 minutos el workflow **Suscripciones por correo** manda un correo de confirmación con el diseño de la agenda.
+3. La persona pulsa «Sí, avisadme» y desde entonces recibe un correo cada vez que ese artista anuncia fecha en Zaragoza.
+   Cada correo lleva «Darme de baja». Las altas sin confirmar se borran a los 7 días.
+
+Puesta en marcha (una vez):
+
+1. **Gmail de envío**: crea una cuenta nueva (p. ej. *conciertoszaragoza.avisos@gmail.com*), activa la verificación en dos
+   pasos y crea una contraseña de aplicación en https://myaccount.google.com/apppasswords.
+   Secrets `SMTP_USER` (el Gmail) y `SMTP_PASS` (la contraseña de 16 letras, sin espacios).
+2. **Firebase**: en https://console.firebase.google.com crea un proyecto → *Firestore Database* → Crear (modo producción,
+   ubicación `eur3`). En la pestaña *Reglas* pega el contenido de `firestore.rules` y publica.
+3. **Datos públicos de la web**: *Configuración del proyecto → Tus apps → Web (</>)* → registra la app y copia `projectId`
+   y `apiKey` en `maquetas/firebase-config.js`. No son secretos: lo que protege los datos son las reglas.
+4. **Llave del robot**: *Configuración del proyecto → Cuentas de servicio → Generar nueva clave privada*. Pega el JSON
+   entero como secret `FIREBASE_SA` y borra el fichero descargado.
+5. **Actions → Suscripciones por correo → Run workflow** para probar.
+
+Gmail admite unos 500 correos al día; el robot manda como mucho 120 por pasada y reintenta los que fallen.
 
 ## Puesta en marcha
 

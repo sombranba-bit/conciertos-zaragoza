@@ -340,10 +340,12 @@ def enlaces(s, e, repo):
             "dejar": f"https://github.com/{repo}/issues/{s['n']}" if repo else ""}
 
 
-def correo_aviso(s, e, repo):
+def correo_aviso(s, e, repo, baja=""):
     """(asunto, html, texto) del correo personalizado de un artista seguido."""
     esc = html.escape
     L = enlaces(s, e, repo)
+    if baja:  # suscriptor por correo: su enlace de baja en vez del issue
+        L["dejar"] = baja
     cuando = fecha_larga(e["date"]).capitalize() + (f' · {e["time"]} h' if e.get("time") else "")
     lugar = e.get("venue") or "Lugar por confirmar"
     asunto = f'🎸 {s["artista"]} toca en Zaragoza · {fecha_larga(e["date"])}'
@@ -380,11 +382,13 @@ def correo_aviso(s, e, repo):
     return asunto, cuerpo, texto
 
 
-def enviar_correo(asunto, cuerpo_html, texto):
-    """Correo propio por SMTP (Gmail con contraseña de aplicación). Destino: AVISOS_EMAIL o la misma cuenta."""
+def enviar_correo(asunto, cuerpo_html, texto, para=None, baja=""):
+    """Correo propio por SMTP (Gmail con contraseña de aplicación). Destino: 'para', AVISOS_EMAIL o la misma cuenta."""
     env = os.environ
     m = EmailMessage()
-    m["Subject"], m["From"], m["To"] = asunto, f'Conciertos Zaragoza <{env["SMTP_USER"]}>', env.get("AVISOS_EMAIL") or env["SMTP_USER"]
+    m["Subject"], m["From"], m["To"] = asunto, f'Conciertos Zaragoza <{env["SMTP_USER"]}>', para or env.get("AVISOS_EMAIL") or env["SMTP_USER"]
+    if baja:
+        m["List-Unsubscribe"] = f"<{baja}>"  # botón "darse de baja" de Gmail/Outlook
     m.set_content(texto)
     m.add_alternative(cuerpo_html, subtype="html")
     with smtplib.SMTP_SSL(env.get("SMTP_HOST", "smtp.gmail.com"), int(env.get("SMTP_PORT", "465")), timeout=30) as c:
