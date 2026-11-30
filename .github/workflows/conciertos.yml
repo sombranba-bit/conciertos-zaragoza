@@ -21,15 +21,21 @@ jobs:
       - uses: actions/checkout@v5
       - name: Probar el scraper
         run: python3 test_scraper.py
-      - name: Recoger conciertos
+      - name: Recoger conciertos y avisar de tus artistas
         env:
           TM_KEY: ${{ secrets.TM_KEY }}
-        run: python3 scraper.py
+          GH_TOKEN: ${{ github.token }}
+          WHATSAPP_PHONE: ${{ secrets.WHATSAPP_PHONE }}
+          WHATSAPP_APIKEY: ${{ secrets.WHATSAPP_APIKEY }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          gh label create seguir --color f2b705 --description "Artista que sigo: aviso cuando toque en Zaragoza" 2>/dev/null || true
+          python3 scraper.py
       - name: Guardar datos
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add events.json fotos.json
+          git add events.json fotos.json avisados.json 2>/dev/null || git add events.json fotos.json
           git diff --cached --quiet || git commit -m "Actualizar conciertos $(date +%F)"
           git push
       - name: Avisar de novedades
