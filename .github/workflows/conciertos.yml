@@ -29,7 +29,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add events.json
+          git add events.json fotos.json
           git diff --cached --quiet || git commit -m "Actualizar conciertos $(date +%F)"
           git push
       - name: Avisar de novedades
