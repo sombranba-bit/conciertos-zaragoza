@@ -306,10 +306,38 @@ dialog.cal{overflow-x:hidden;overflow-y:auto}
 .cal-d.hoy::after{background:var(--ambar)}
 @media (max-height:640px){.cal-h{padding-top:12px;padding-bottom:10px}.cal-h output{font-size:22px}.cal-d{height:38px}.mes h3{min-height:36px;font-size:24px;margin:2px 0 6px}.pres{padding-top:10px}}
 @media (pointer:coarse){.info a.aviso,.info .mini a{display:inline-block;padding:8px 0;min-height:44px;box-sizing:border-box}}
+.ftog{display:none}
+@media (max-width:820px){
+  /* barra compacta: modos arriba; debajo búsqueda, contador y un botón que abre vista y estilo */
+  .barra{gap:8px;padding:10px 12px 8px}
+  .modos{order:1;flex:1 1 100%}.modo{height:38px;font-size:14px}
+  .busca{order:2;flex:1 1 0;min-width:0;max-width:none}.busca:focus-within{flex-basis:0}
+  .herr{display:contents}
+  .cuenta{order:3;min-width:0;height:44px;padding:0 12px;display:grid;place-items:center}
+  .ftog{order:4;display:grid;place-items:center;position:relative;width:44px;height:44px;border:0;border-radius:50%;background:rgba(7,11,11,.62);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);color:#fff;cursor:pointer}
+  .ftog svg{width:22px;height:22px}
+  .ftog[aria-expanded=true]{background:var(--rojo)}
+  .ftog.on::after{content:"";position:absolute;top:8px;right:8px;width:9px;height:9px;border-radius:50%;background:var(--ambar);box-shadow:0 0 0 2px #070b0b}
+  .vistas{order:5}.barra select{order:6;flex:1 1 0;min-width:0;margin:0;height:44px}
+  .barra:not(.fx) :is(.vistas,#g){display:none}
+  .barra.fx .cuenta{display:none}.barra.fx .busca{flex:1 1 calc(100% - 52px)}
+  /* ficha: Entradas y tres iconos en una sola fila; "Pasar" sube a la esquina de la foto */
+  .info{padding:0 16px}
+  .acts{display:flex;flex-wrap:nowrap;gap:8px;align-items:center;margin-top:14px;padding-bottom:0}
+  .acts .btn-p{flex:1;width:auto;min-width:0;height:52px;justify-content:center}
+  .rail{position:static;display:flex;flex-direction:row;gap:6px}
+  .rail .ic,.rail .sig{width:48px;height:48px;min-height:48px;border-radius:50%;padding:0;justify-content:center;flex-direction:row;background:rgba(255,255,255,.16)}
+  .rail .ic>svg,.rail .sig>svg{width:22px;height:22px;padding:0;border-radius:0;background:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+  .rail .ic span:not(.sr),.rail .sig .t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .rail .sig[aria-pressed=true]{background:var(--rojo);color:#fff}
+  .rail .gd[aria-pressed=true]{background:#fff;color:var(--negro)}.rail .gd[aria-pressed=true]>svg{background:none}
+  .rail [data-paso]{position:absolute;right:16px;top:-56px;width:40px;height:40px;min-height:40px;background:rgba(7,11,11,.5);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+  .rail [data-paso]>svg{width:18px;height:18px}
+}
 </style>
 </head>
 <body>
-<script src="intro.js?v=16" data-tema="oscuro" data-min="7000"></script>
+<script src="intro.js?v=17" data-tema="oscuro" data-min="7000"></script>
 <header class="barra">
   <span class="marca"><i><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><path d="M4 7h16v3a2 2 0 0 0 0 4v3H4v-3a2 2 0 0 0 0-4z"/><path d="M14 7v10" stroke-dasharray="2 2"/></svg></i>ZGZ</span>
   <div class="modos" role="group" aria-label="Qué mostrar">
@@ -333,6 +361,7 @@ dialog.cal{overflow-x:hidden;overflow-y:auto}
     <select id="g" aria-label="Estilo"><option value="">Todos los estilos</option></select>
     <span class="cuenta num" id="cuenta" aria-live="polite"></span>
   </div>
+  <button class="ftog" id="ftog" aria-expanded="false" aria-controls="g" aria-label="Más filtros: vista y estilo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg></button>
 </header>
 <h1 style="position:absolute;left:-9999px">Descubre conciertos en Zaragoza</h1>
 <main class="feed" id="feed" tabindex="-1" aria-label="Conciertos, uno por pantalla"><section class="slide" aria-busy="true"></section></main>
@@ -543,6 +572,9 @@ $('feed').addEventListener('wheel',e=>{
 },{passive:false});
 $('feed').addEventListener('scroll',()=>{actual=Math.round($('feed').scrollTop/$('feed').clientHeight);if(actual>0)usaste();cuenta()},{passive:true});
 
+if(matchMedia('(max-width:820px)').matches)document.getElementById('q').placeholder='Artista o sala';
+document.getElementById('ftog').addEventListener('click',e=>{const b=document.querySelector('.barra'),x=b.classList.toggle('fx');e.currentTarget.setAttribute('aria-expanded',x)});
+(()=>{const g=document.getElementById('g'),t=document.getElementById('ftog'),m=()=>t.classList.toggle('on',!!g.value||!document.querySelector('.vb[data-vista=feed]').getAttribute('aria-pressed').includes('true'));g.addEventListener('change',m);document.querySelector('.vistas').addEventListener('click',()=>setTimeout(m,0))})();
 CZ.load().then(ev=>{EV=ev;const cnt={};ev.forEach(e=>e.genres.forEach(g=>cnt[g]=(cnt[g]||0)+1));
   $('g').innerHTML+=Object.keys(cnt).filter(g=>g!=='Otros').sort((a,b)=>cnt[b]-cnt[a]).map(g=>`<option value="${esc(g)}">${esc(g)}</option>`).join('');
   pinta();
