@@ -46,9 +46,10 @@ button,.modo,.rail{-webkit-user-select:none;user-select:none;-webkit-touch-callo
 @media (min-width:1500px){.media{width:min(100%,72vh)}.info{max-width:760px}.info p{font-size:20px}.talon-d b{font-size:16px}.btn{height:58px;font-size:17px}.cuando{font-size:18px}}
 .cuando{display:flex;align-items:center;gap:10px;flex-wrap:wrap;color:var(--ambar);font-family:var(--mono);font-weight:700;text-transform:uppercase;font-size:clamp(13px,1.3vw,16px);letter-spacing:.06em}
 .cuando .cd{background:var(--rojo);color:#fff;border-radius:999px;padding:4px 10px;font-size:.82em;letter-spacing:.05em}
-.info h2{font-family:var(--rotulo);font-weight:900;font-stretch:70%;text-transform:uppercase;font-size:clamp(48px,7vw,112px);line-height:.88;letter-spacing:-.01em;margin:10px 0 14px;overflow-wrap:anywhere}
-.info h2.l{font-size:clamp(40px,5vw,80px)}
-.info h2.xl{font-size:clamp(30px,3.4vw,54px);line-height:.95}
+.info{container-type:inline-size}
+.info h2{--fs:clamp(48px,7vw,112px);font-family:var(--rotulo);font-weight:900;font-stretch:70%;text-transform:uppercase;font-size:min(var(--fs),calc(100cqw / (var(--w,8) * .62)));line-height:.9;letter-spacing:-.01em;padding:.16em 0 .08em;margin:-2px 0 6px;overflow-wrap:break-word;hyphens:manual}
+.info h2.l{--fs:clamp(40px,5vw,80px)}
+.info h2.xl{--fs:clamp(30px,3.4vw,54px);line-height:.95}
 .info h2{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
 .info p{color:#e6e9e8;font-size:18px}
 .talon-d{margin-top:16px;display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:4px 28px;padding-top:14px;border-top:2px dotted rgba(255,255,255,.28);font-family:var(--mono)}
@@ -114,9 +115,9 @@ button,.modo,.rail{-webkit-user-select:none;user-select:none;-webkit-touch-callo
   .media::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 30%,rgba(7,11,11,.94))} /* scrim neutro bajo el texto */
   .media .cartel span,.media .cartel small{display:none}
   .info{padding:0 16px 8px}
-  .info h2{font-size:clamp(44px,14vw,72px)}
-  .info h2.l{font-size:clamp(34px,10vw,52px)}
-  .info h2.xl{font-size:clamp(26px,7.4vw,38px)}
+  .info h2{--fs:clamp(44px,14vw,72px)}
+  .info h2.l{--fs:clamp(34px,10vw,52px)}
+  .info h2.xl{--fs:clamp(26px,7.4vw,38px)}
   .info p{font-size:16px}
   .flechas,.ayuda{display:none}
   .info{padding:0 88px 0 16px}
@@ -141,7 +142,7 @@ button,.modo,.rail{-webkit-user-select:none;user-select:none;-webkit-touch-callo
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 .cartel.medio{--k:.8}.cartel.largo{--k:.62}
-.cartel span{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.cartel span{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;padding:.16em 0 .08em;margin:-.16em 0 -.08em;overflow-wrap:anywhere}
 /* formulario de aviso por correo (datos.js) */
 .avisar{margin-top:18px;padding:16px;border-radius:18px;background:var(--f-bg);color:var(--f-ink,inherit)}
 .avisar label{display:block;font-weight:700;font-size:16px;line-height:1.3;margin-bottom:10px}
@@ -207,7 +208,7 @@ body.vv :is(.flechas,.pista){display:none}
 .tarj .abre::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 38%,rgba(7,11,11,.95))}
 .tarj .sh{position:absolute;left:14px;right:14px;bottom:13px;z-index:1;display:grid;gap:4px}
 .tarj .sh .mono,.fl .mono{font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--ambar)}
-.tarj .sh b{font-family:var(--rotulo);font-weight:900;font-stretch:70%;text-transform:uppercase;font-size:clamp(22px,2.1vw,32px);line-height:.9;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.tarj .sh b{font-family:var(--rotulo);font-weight:900;font-stretch:70%;text-transform:uppercase;font-size:clamp(22px,2.1vw,32px);line-height:.9;padding:.16em 0 .06em;margin:-.16em 0 -.06em;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
 .tarj .sh small{font-size:13px;color:#d3d8d6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .etq{position:absolute;left:12px;top:12px;z-index:1;display:flex;gap:6px}
 .etq span{background:var(--ambar);color:#111;border-radius:999px;padding:4px 10px;font:700 10px var(--mono);letter-spacing:.08em;text-transform:uppercase}
@@ -223,7 +224,7 @@ body.vv :is(.flechas,.pista){display:none}
 .fl .abre:active{background:rgba(255,255,255,.06)}
 .th{width:60px;height:60px;border-radius:12px;overflow:hidden;background:#111}
 .fl .q{display:grid;gap:3px;min-width:0}
-.fl .q b{font-family:var(--rotulo);font-weight:800;font-stretch:78%;text-transform:uppercase;font-size:clamp(20px,2vw,28px);line-height:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fl .q b{font-family:var(--rotulo);font-weight:800;font-stretch:78%;text-transform:uppercase;font-size:clamp(20px,2vw,28px);line-height:1.05;padding-top:.14em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .fl .q small{color:var(--mut);font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .fl .pr{font:700 12px var(--mono);letter-spacing:.05em;text-transform:uppercase;background:rgba(255,255,255,.1);border-radius:999px;padding:6px 12px;white-space:nowrap}
 .fl .pr.gr{background:#1d4d2c;color:#bdf0cc}
@@ -378,7 +379,7 @@ function slide(e,i){
     <svg class="corazon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="currentColor"/></svg>
     <div class="info">
       <div class="cuando"><span>${CZ.fecha(e.date,{weekday:'short',day:'numeric',month:'short'}).replace(/\./g,'')}${CZ.hora(e)?' · '+esc(CZ.hora(e)):''}</span><span class="cd">${esc(CZ.cuenta(e).txt)}</span></div>
-      <h2 class="${T.h.length>34?'xl':T.h.length>16?'l':''}">${esc(T.h)}</h2>${T.sub?`<p class="sub">${esc(T.sub)}</p>`:''}
+      <h2 class="${T.h.length>34?'xl':T.h.length>16?'l':''}" style="--w:${Math.max(4,...T.h.split(/\s+/).map(w=>w.length))}">${esc(T.h)}</h2>${T.sub?`<p class="sub">${esc(T.sub)}</p>`:''}
       <div class="talon-d"><div><small>SALA</small><b>${esc(e.venue||'Por confirmar')}</b></div><div><small>PRECIO</small><b class="${CZ.gratis(e)?'gr':''}">${esc(precio(e))}</b></div></div>
       <div class="tags">${e.nuevo?'<span class="nuevo">Nuevo</span>':''}${CZ.gratis(e)?'<span class="gr">Entrada libre</span>':''}${e.genres.filter(g=>g!=='Otros').map(g=>`<span>${esc(g)}</span>`).join('')}</div>
       ${e.artists[0]?CZ.formAviso(e.artists[0],s,true):''}
