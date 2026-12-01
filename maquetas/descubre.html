@@ -196,7 +196,7 @@ button,.modo,.rail{-webkit-user-select:none;user-select:none;-webkit-touch-callo
 .vista>.vac{margin-top:calc(var(--bh,100px) + 12vh)}
 .vista[hidden]{display:none}
 body.vv .barra{background:rgba(7,11,11,.94);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
-body.vv :is(.flechas,.ayuda,.pista){display:none}
+body.vv :is(.flechas,.pista){display:none}
 .mosaico{display:grid;grid-template-columns:repeat(auto-fill,minmax(clamp(150px,17vw,250px),1fr));gap:clamp(10px,1.3vw,20px);max-width:2400px;margin-left:auto;margin-right:auto}
 .tarj{position:relative;aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:#111;box-shadow:0 18px 40px -26px #000}
 .tarj .abre{position:absolute;inset:0;width:100%;height:100%;display:block;border:0;background:none;padding:0;text-align:left;color:inherit;cursor:pointer}
@@ -291,6 +291,14 @@ dialog.cal[open]{animation:sube .26s var(--sale)}
   .media .cartel span{font-size:calc(clamp(40px,15cqw,130px) * var(--k,1))}
   .media .cartel small{font-size:13px}
 }
+.tecla{margin-top:2px;text-align:center;font:500 10px/1.5 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mut);transition:opacity .4s var(--sale)}
+.tecla.off{opacity:0;pointer-events:none}
+/* selector de fechas: sin scroll horizontal, pie siempre visible y puntos discretos */
+dialog.cal{overflow-x:hidden;overflow-y:auto}
+.cal-f{position:sticky;bottom:0;background:#0d1313;z-index:2}
+.cal-d.hay::after{width:4px;height:4px;margin-left:-2px;background:rgba(242,235,227,.55)}
+.cal-d.hoy::after{background:var(--ambar)}
+@media (max-height:640px){.cal-h{padding-top:12px;padding-bottom:10px}.cal-h output{font-size:22px}.cal-d{height:38px}.mes h3{min-height:36px;font-size:24px;margin:2px 0 6px}.pres{padding-top:10px}}
 </style>
 </head>
 <body>
@@ -321,8 +329,7 @@ dialog.cal[open]{animation:sube .26s var(--sale)}
 <h1 style="position:absolute;left:-9999px">Descubre conciertos en Zaragoza</h1>
 <main class="feed" id="feed" tabindex="-1" aria-label="Conciertos, uno por pantalla"><section class="slide"><div class="info"><h2>Cargando…</h2></div></section></main>
 <main class="vista" id="vista" tabindex="-1" aria-label="Conciertos" hidden></main>
-<nav class="flechas" aria-label="Navegar"><button id="up" aria-label="Concierto anterior">↑</button><button id="down" aria-label="Concierto siguiente">↓</button></nav>
-<p class="ayuda">Usa ↑ ↓ o desliza</p>
+<nav class="flechas" aria-label="Navegar"><button id="up" aria-label="Concierto anterior">↑</button><button id="down" aria-label="Concierto siguiente">↓</button><span class="tecla" id="tecla" aria-hidden="true">Teclas<br>↑ ↓</span></nav>
 <div class="toast" id="toast" role="status"></div>
 <dialog class="cal" id="cal" aria-labelledby="cal-t">
   <div class="cal-h"><div><small id="cal-t">Elige día o rango</small><output id="cal-o" aria-live="polite"></output></div><button class="cal-x" data-cal-x aria-label="Cerrar">×</button></div>
@@ -422,7 +429,9 @@ function pinta(){
   const pf=document.querySelector('.modo[data-modo=todo]');pf.textContent=S.desde?rangoTxt(S.desde,S.hasta):'Por fecha';pf.classList.toggle('rango',!!S.desde);
 }
 function cuenta(){$('cuenta').textContent=S.vista!=='feed'?`${L.length} ${L.length===1?'concierto':'conciertos'}`:L.length?`${Math.min(actual+1,L.length)} / ${L.length}`:'0'}
-function ir(d){const h=$('feed').clientHeight;$('feed').scrollTo({top:(Math.round($('feed').scrollTop/h)+d)*h,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
+function usaste(){if(CZ.store.get('tecla',false))return;CZ.store.set('tecla',true);$('tecla').classList.add('off')}
+if(CZ.store.get('tecla',false))$('tecla').classList.add('off');
+function ir(d){usaste();const h=$('feed').clientHeight;$('feed').scrollTo({top:(Math.round($('feed').scrollTop/h)+d)*h,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
 
 document.addEventListener('click',ev=>{const t=ev.target.closest('button');if(!t)return;const d=t.dataset;
   if(t.id==='up')return ir(-1);if(t.id==='down')return ir(1);
@@ -506,7 +515,7 @@ $('feed').addEventListener('pointerup',ev=>{const m=ev.target.closest('[data-med
 document.addEventListener('keydown',e=>{if(['INPUT','SELECT'].includes(e.target.tagName)||S.vista!=='feed'||$('cal').open)return;
   if(['ArrowDown','j','PageDown'].includes(e.key)||(e.key===' '&&e.target.tagName!=='BUTTON')){ir(1);e.preventDefault()}
   if(['ArrowUp','k','PageUp'].includes(e.key)){ir(-1);e.preventDefault()}});
-$('feed').addEventListener('scroll',()=>{actual=Math.round($('feed').scrollTop/$('feed').clientHeight);cuenta()},{passive:true});
+$('feed').addEventListener('scroll',()=>{actual=Math.round($('feed').scrollTop/$('feed').clientHeight);if(actual>0)usaste();cuenta()},{passive:true});
 
 CZ.load().then(ev=>{EV=ev;const cnt={};ev.forEach(e=>e.genres.forEach(g=>cnt[g]=(cnt[g]||0)+1));
   $('g').innerHTML+=Object.keys(cnt).filter(g=>g!=='Otros').sort((a,b)=>cnt[b]-cnt[a]).map(g=>`<option value="${esc(g)}">${esc(g)}</option>`).join('');
