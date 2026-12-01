@@ -6,7 +6,7 @@
   --rojo:#d21a2b; --rojo2:#9a0a1a; --rojo-s:#f5dcd7;
   --verde:#1a5a52; --ok:#2c6b3a; --ok-s:#dcebd6;
   --led:#0d1313; --ambar:#f5b82e; --led-gris:#9aa3a0;
-  --r:22px; --r2:14px; --m:clamp(16px,3.4vw,40px);
+  --r:22px; --r2:14px; --m:clamp(16px,4vw,96px);
   --sombra:0 1px 0 rgba(13,19,19,.04),0 8px 24px -12px rgba(13,19,19,.18);
   --sale:cubic-bezier(.2,.8,.2,1);
   --rotulo:"Archivo","Arial Narrow",system-ui,sans-serif;
