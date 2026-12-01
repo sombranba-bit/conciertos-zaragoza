@@ -3,6 +3,7 @@
 Fuentes:
   - Agenda de Zaragoza (API de datos abiertos del Ayuntamiento), sin clave.
   - La Ganzúa (agenda musical; lee el JSON-LD MusicEvent de su listado).
+  - Conciertos.Club (buscador por provincia: cubre pueblos como Épila, Calatayud o Tarazona).
   - Ticketmaster Discovery API (opcional, secret TM_KEY).
 Solo librería estándar. Escribe new.txt con los conciertos nuevos de esta pasada.
 """
@@ -183,6 +184,52 @@ def ganzua():
             break
         out += pagina
     return out
+
+
+# ---------------------------------------------------------------- Conciertos.Club (provincia de Zaragoza)
+def _meta(bloque, nombre):
+    m = re.search(r'itemprop="%s"\s+content="([^"]*)"|content="([^"]*)"\s+itemprop="%s"' % (nombre, nombre), bloque)
+    return html.unescape(m[1] or m[2]) if m else ""
+
+
+def conciertos_club_pagina(body):
+    """Tarjetas <li> del buscador: título, estilo y sala del HTML; fecha, foto y precio de los microdatos."""
+    out, vistos = [], set()
+    for li in re.findall(r'<li[^>]*>\s*<div class="wrap">.*?</li>', body, re.S):
+        m = re.search(r'<a class="nombre" href="/(?:\w+)/conciertos/(\d+)-[^"]*"[^>]*>([^<]+)</a>', li)
+        fecha = _meta(li, "startDate")
+        if not m or m[1] in vistos or not re.match(r"\d{4}-\d\d-\d\d", fecha):
+            continue
+        vistos.add(m[1])
+        estilo = (re.search(r'<span class="estilo">\s*/?\s*([^<]*)', li) or [None, ""])[1].strip()
+        lugar = html.unescape((re.search(r'<a class="local"[^>]*>(?:(?!</a>).)*?</span>\s*([^<]*)', li, re.S) or [None, ""])[1]).strip()
+        sala_, _, pueblo = lugar.rpartition(". ")  # "Sala Multiusos de Ëpila. Épila (Zaragoza)"
+        pueblo = re.sub(r"\s*\(.*", "", pueblo).strip()
+        precio = (re.search(r'class="precio"[^>]*>\s*([^<]*)', li) or [None, ""])[1]
+        nums = re.findall(r"\d+(?:,\d+)?", precio)
+        out.append({
+            "id": "cc-" + m[1],
+            "src": "Conciertos.Club",
+            "title": html.unescape(m[2]).strip(),
+            "artists": [html.unescape(m[2]).strip()],
+            "genres": clasificar(estilo),
+            "tags": [estilo] if estilo else [],
+            "date": fecha[:10],
+            "time": fecha[11:16],
+            # fuera de la capital se añade el pueblo para que se vea de un vistazo
+            "venue": sala(sala_ or lugar) + (f" ({pueblo})" if pueblo and plano(pueblo) != "zaragoza" else ""),
+            "price": "desde " + euros(nums[0]) if nums and euros(nums[0]) else "",
+            "url": "https://conciertos.club" + re.search(r'href="([^"?]*)"', li)[1],
+            "img": _meta(li, "image"),
+        })
+    return out
+
+
+def conciertos_club():
+    desde = dt.date.today()
+    q = urllib.parse.urlencode({"artist_id": "", "local_id": "", "provin_id": 5, "estilo_id": "",
+                                "fecha1": desde.strftime("%d/%m/%Y"), "fecha2": (desde + dt.timedelta(days=400)).strftime("%d/%m/%Y")})
+    return conciertos_club_pagina(get("https://conciertos.club/search.php?" + q, as_json=False))
 
 
 # ---------------------------------------------------------------- Ticketmaster
@@ -444,7 +491,7 @@ def enviar_avisos(eventos, ruta="avisados.json"):
 
 
 # ---------------------------------------------------------------- fusión
-PRIORIDAD = {"La Ganzúa": 0, "Ticketmaster": 1, "Agenda Zaragoza": 2}
+PRIORIDAD = {"La Ganzúa": 0, "Ticketmaster": 1, "Agenda Zaragoza": 2, "Conciertos.Club": 3}
 
 
 GENERICOS = {"navidad", "concierto", "conciertos", "villancicos", "festival", "openmic", "jam", "jamsession", "recital", "gala", "musica", "tributo"}
@@ -502,7 +549,7 @@ def main():
     viejos = anterior.get("events", [])
     # sin datos previos, o datos de la v1 (otros ids): no avisar de todo como "nuevo"
     primera = not viejos or "sources" not in anterior
-    fuentes = [("Agenda Zaragoza", zaragoza), ("La Ganzúa", ganzua)]
+    fuentes = [("Agenda Zaragoza", zaragoza), ("La Ganzúa", ganzua), ("Conciertos.Club", conciertos_club)]
     if os.environ.get("TM_KEY"):
         fuentes.append(("Ticketmaster", lambda: ticketmaster(os.environ["TM_KEY"])))
     recogidos, fallos, resumen = [], [], {}

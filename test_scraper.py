@@ -50,7 +50,19 @@ TM = {"_embedded": {"events": [
 ]}}
 
 
+# Conciertos.Club: tarjeta tal como la sirve /search.php (con la tarjeta repetida, que el buscador a veces la duplica)
+CC = f'''<ul><li itemscope itemprop="itemListElement" itemtype="https://schema.org/MusicEvent"> <div class="wrap"> <div class="time">S20/2/27<br />21:00</div>
+<div class="img"><a href="/zaragoza/conciertos/128612-pignoise"><img class="lazy" data-src="https://doc.conciertos.club/doc/cp/p.jpg" src="/img/nofoto.jpg"></a></div>
+<div class="datos"><div class="main"><a class="nombre" href="/zaragoza/conciertos/128612-pignoise" aria-label="Concierto de Pignoise en Zaragoza" >Pignoise</a>
+<span class="estilo"> / Pop-rock/Indie</span></div><div class="secondary"><a class="local" href="/zaragoza/locales/sala-multiusos-de-epila" title="Sala Multiusos de Ëpila, Épila (Zaragoza)"><span class="icon_svg icon_local"><img src="/img/ico_local.svg"></span> Sala Multiusos de Ëpila. Épila (Zaragoza)</a>
+<span class="precio_wrap"><span class="precio" title="Precio entrada desde 37&euro;">37&euro;</span></span></div></div>
+<div class="microdatos"><meta itemprop="image" content="https://doc.conciertos.club/doc/c/2027/pignoise_20270220.jpg" /><meta itemprop="startDate" content="{fut}T21:00" /></div></div></li>'''
+CC = CC + CC.replace("<ul>", "")
+
+
 def fake_get(url, as_json=True):
+    if "conciertos.club" in url:
+        return CC
     if "ticketmaster" in url:
         return TM
     if "laganzua" in url:
@@ -195,10 +207,10 @@ os.remove("events.json")
 scraper.main()
 d = json.load(open("events.json", encoding="utf-8"))
 titulos = [e["title"] for e in d["events"]]
-assert len(d["events"]) == 4, titulos  # Bunbury de Zaragoza y de La Ganzúa fusionados
+assert len(d["events"]) == 5, titulos  # Bunbury de Zaragoza y de La Ganzúa fusionados
 bun = next(e for e in d["events"] if e["artists"] == ["Bunbury"])
 assert bun["src"] == "La Ganzúa" and bun["also"][0]["src"] == "Agenda Zaragoza"
-assert d["sources"] == {"Agenda Zaragoza": 2, "La Ganzúa": 2, "Ticketmaster": 1}
+assert d["sources"] == {"Agenda Zaragoza": 2, "La Ganzúa": 2, "Conciertos.Club": 1, "Ticketmaster": 1}
 assert open("new.txt", encoding="utf-8").read() == ""  # primera pasada no avisa
 
 # segunda pasada: uno nuevo avisa; los conocidos conservan first_seen
@@ -208,7 +220,7 @@ json.dump(d, open("events.json", "w", encoding="utf-8"))
 TM["_embedded"]["events"].append({"id": "C", "name": "Nuevo", "dates": {"start": {"localDate": fut}}, "url": "u"})
 scraper.main()
 d2 = json.load(open("events.json", encoding="utf-8"))
-assert sum(e["first_seen"] == "2000-01-01" for e in d2["events"]) == 4
+assert sum(e["first_seen"] == "2000-01-01" for e in d2["events"]) == 5
 assert "Nuevo" in open("new.txt", encoding="utf-8").read()
 scraper.main()  # otra pasada el mismo día sin cambios: nada nuevo
 assert open("new.txt", encoding="utf-8").read() == ""
@@ -217,9 +229,12 @@ assert open("new.txt", encoding="utf-8").read() == ""
 scraper.get = lambda url, as_json=True: (_ for _ in ()).throw(OSError("caído")) if "laganzua" in url else fake_get(url)
 scraper.main()
 d3 = json.load(open("events.json", encoding="utf-8"))
-assert len(d3["events"]) == 5 and any(e["src"] == "La Ganzúa" for e in d3["events"]), [e["title"] for e in d3["events"]]
+assert len(d3["events"]) == 6 and any(e["src"] == "La Ganzúa" for e in d3["events"]), [e["title"] for e in d3["events"]]
 assert d3["sources"]["La Ganzúa"] is None
 scraper.main()  # segundo día con la fuente caída: sin enlaces repetidos
 bun = next(e for e in json.load(open("events.json", encoding="utf-8"))["events"] if e["artists"] == ["Bunbury"])
 assert len(bun["also"]) == 1, bun["also"]
+pig = next(e for e in json.load(open("events.json", encoding="utf-8"))["events"] if e["artists"] == ["Pignoise"])
+assert pig["venue"] == "Sala Multiusos de Ëpila (Épila)" and pig["price"] == "desde 37 €" and pig["src"] == "Conciertos.Club" and pig["img"].endswith("pignoise_20270220.jpg"), pig
+assert len(scraper.conciertos_club_pagina(CC)) == 1  # tarjeta duplicada = un concierto
 print("OK")

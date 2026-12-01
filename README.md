@@ -19,6 +19,7 @@ suscríbete a ese issue y GitHub te avisa por email o en la app.
 | --- | --- | --- |
 | Agenda de Zaragoza (datos abiertos del Ayuntamiento) | ~120 conciertos y festivales: Rock & Blues, Creedence, Zeta, Oasis, Auditorio, Inverfest… (sin coros, villancicos ni actos de centros cívicos) | No |
 | La Ganzúa (agenda musical) | Giras y salas grandes, con género y foto del artista | No |
+| Conciertos.Club (buscador por provincia) | Conciertos de pueblos de la provincia (Épila, etc.) con foto y precio | No |
 | Ticketmaster Discovery API | Opcional: más giras grandes | Secret `TM_KEY` |
 
 Si una fuente falla un día, se conservan sus conciertos conocidos y el pie de la página lo indica.
@@ -79,7 +80,7 @@ Gmail admite unos 500 correos al día; el robot manda como mucho 120 por pasada 
    **Settings → Secrets and variables → Actions → New repository secret** con el nombre `TM_KEY`.
 3. **Settings → Pages**: «Deploy from a branch», rama `main`, carpeta `/ (root)`.
 4. **Actions → Conciertos Zaragoza → Run workflow**.
-5. En el log mira «N de Agenda Zaragoza» y «N de La Ganzúa». Si alguna sale con ERROR, pásame el log.
+5. En el log mira «N de Agenda Zaragoza» y «N de La Ganzúa» y «N de Conciertos.Club». Si alguna sale con ERROR, pásame el log.
 
 Pruebas sin red: `python3 test_scraper.py` (el workflow las ejecuta antes de cada pasada).
 
