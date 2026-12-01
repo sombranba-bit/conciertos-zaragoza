@@ -42,6 +42,7 @@
     toggleSigo(nombre) { const k = norm(nombre); sigo.has(k) ? sigo.delete(k) : sigo.add(k); store.set('sigo', [...sigo]); return sigo.has(k); },
     togglePlan(id) { plan.has(id) ? plan.delete(id) : plan.add(id); store.set('plan', [...plan]); return plan.has(id); },
     async load() {
+      try {
       const r = await fetch((window.CZ_DATOS || 'events.json') + '?' + Date.now()); // en /maquetas/ apunta a ../events.json
       if (!r.ok) throw new Error('events.json ' + r.status);
       const d = await r.json();
@@ -62,6 +63,7 @@
       ev.forEach(e => e.peso = (e.civico ? -2 : 0) + (e.img ? 3 : 0) + (/desde/.test(e.price) ? 2 : 0) + (e.src === 'La Ganzúa' ? 2 : 0) + (e.also?.length ? 1 : 0) + (CZ.sigue(e) ? 5 : 0));
       CZ.updated = d.updated; CZ.sources = d.sources || {};
       return ev;
+      } finally { dispatchEvent(new Event('cz:listo')); } // la intro se retira cuando la agenda ya está pintada
     },
     busca(ev, q) { const w = norm(q).split(/\s+/).filter(Boolean); return w.length ? ev.filter(e => w.every(x => e._q.includes(x))) : ev; },
     calDates(e) { // con hora: 2 h; sin hora: día completo

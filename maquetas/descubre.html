@@ -35,6 +35,7 @@ button,.modo,.rail{-webkit-user-select:none;user-select:none;-webkit-touch-callo
 
 /* feed */
 .feed{height:100svh;height:100dvh;overflow-y:auto;scroll-snap-type:y mandatory;overscroll-behavior:contain;scrollbar-width:none}
+.slide.ph{contain:strict}
 .slide{position:relative;height:100svh;height:100dvh;scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(20px,4vw,64px);padding:90px var(--m) 40px}
 .fondo{position:absolute;inset:-60px;z-index:0}
 .fondo .foto,.fondo .cartel{width:100%;height:100%;object-fit:cover;filter:blur(48px) brightness(.4) saturate(1.2)}
@@ -304,6 +305,7 @@ dialog.cal{overflow-x:hidden;overflow-y:auto}
 </style>
 </head>
 <body>
+<script>window.CZ_DATOS="../events.json"</script><script src="intro.js?v=4" data-tema="oscuro"></script>
 <header class="barra">
   <span class="marca"><i><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><path d="M4 7h16v3a2 2 0 0 0 0 4v3H4v-3a2 2 0 0 0 0-4z"/><path d="M14 7v10" stroke-dasharray="2 2"/></svg></i>ZGZ</span>
   <div class="modos" role="group" aria-label="Qué mostrar">
@@ -329,7 +331,7 @@ dialog.cal{overflow-x:hidden;overflow-y:auto}
   </div>
 </header>
 <h1 style="position:absolute;left:-9999px">Descubre conciertos en Zaragoza</h1>
-<main class="feed" id="feed" tabindex="-1" aria-label="Conciertos, uno por pantalla"><section class="slide"><div class="info"><h2>Cargando…</h2></div></section></main>
+<main class="feed" id="feed" tabindex="-1" aria-label="Conciertos, uno por pantalla"><section class="slide" aria-busy="true"></section></main>
 <main class="vista" id="vista" tabindex="-1" aria-label="Conciertos" hidden></main>
 <nav class="flechas" aria-label="Navegar"><button id="up" aria-label="Concierto anterior">↑</button><button id="down" aria-label="Concierto siguiente">↓</button><span class="tecla" id="tecla" aria-hidden="true">Teclas<br>↑ ↓</span></nav>
 <div class="toast" id="toast" role="status"></div>
@@ -339,7 +341,6 @@ dialog.cal{overflow-x:hidden;overflow-y:auto}
   <div class="meses" id="meses"></div>
   <div class="cal-f"><button class="btn" data-cal-borrar>Borrar</button><span class="ayuda2">Toca un día, o dos para un rango</span><button class="btn btn-p" data-cal-ok id="cal-ok">Ver conciertos</button></div>
 </dialog>
-<script>window.CZ_DATOS="../events.json"</script>
 <script src="firebase-config.js?v=2611"></script>
 <script src="datos.js?v=2613"></script>
 <script>
@@ -416,14 +417,24 @@ function pintaVista(){
   const g={};L.forEach(e=>(g[e.date]??=[]).push(e));
   v.innerHTML=`<div class="listado">${Object.keys(g).sort().map(d=>`<h3 class="gh"><b>${esc(CZ.cap?CZ.cap(CZ.fecha(d,{weekday:'long',day:'numeric',month:'long'})):CZ.fecha(d,{weekday:'long',day:'numeric',month:'long'}))}</b><span>${g[d].length} ${g[d].length===1?'concierto':'conciertos'}</span></h3>${g[d].map(fila).join('')}`).join('')}</div>`;
 }
+// Solo las primeras pantallas se pintan completas; el resto son huecos de la misma altura que se rellenan al acercarte (menos de 1.500 nodos en vez de 11.000).
+const HIDRATA=5;
+const hueco=(e,i)=>`<section class="slide ph" id="s-${esc(e.id)}" data-i="${i}" aria-label="${i+1} de ${L.length}: ${esc(e.title)}"></section>`;
+let io=null;
+function hidrata(){
+  if(io)io.disconnect();
+  io=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;const el=en.target;io.unobserve(el);
+    const id=el.id.slice(2),i=L.findIndex(x=>x.id===id),e=L[i];if(e&&el.classList.contains('ph'))el.outerHTML=slide(e,i)}),{root:$('feed'),rootMargin:'200% 0px'});
+  $('feed').querySelectorAll('.slide.ph').forEach(x=>io.observe(x));
+}
 function pinta(){
   L=lista();actual=0;
   const f=S.vista==='feed';
   document.body.classList.toggle('vv',!f);$('feed').hidden=!f;$('vista').hidden=f;
   if(f){
-    $('feed').innerHTML=L.map(slide).join('')+`<section class="fin">${CZ.skyline('skyline')}<div>${L.length?`<h2>Ya lo has visto todo</h2><p>${S.modo==='parati'&&paso.size?`Has descartado ${paso.size}. `:''}Cambia de estilo o mira la agenda por fecha.</p>
+    $('feed').innerHTML=L.map((e,i)=>i<HIDRATA?slide(e,i):hueco(e,i)).join('')+`<section class="fin">${CZ.skyline('skyline')}<div>${L.length?`<h2>Ya lo has visto todo</h2><p>${S.modo==='parati'&&paso.size?`Has descartado ${paso.size}. `:''}Cambia de estilo o mira la agenda por fecha.</p>
     <button class="btn btn-p" data-modo="todo">Ver por fecha</button>${paso.size?' <button class="btn" data-reset>Recuperar descartados</button>':''}`:vacio()}</div></section>`;
-    $('feed').scrollTo({top:0});
+    $('feed').scrollTo({top:0});hidrata();
   }else{pintaVista();$('vista').scrollTo({top:0})}
   cuenta();
   document.querySelectorAll('.modo').forEach(b=>b.setAttribute('aria-pressed',!S.q&&b.dataset.modo===S.modo));
@@ -533,7 +544,7 @@ CZ.load().then(ev=>{EV=ev;const cnt={};ev.forEach(e=>e.genres.forEach(g=>cnt[g]=
   pinta();
   // enlace directo #id: ir a ese concierto (si estaba descartado, se busca en "Por fecha")
   const id=decodeURIComponent(location.hash.slice(1));
-  if(id&&EV.some(e=>e.id===id)){S.vista='feed';if(!L.some(e=>e.id===id)){S.modo='todo';S.desde=S.hasta='';pinta()}else pinta();document.getElementById('s-'+id)?.scrollIntoView()}
+  if(id&&EV.some(e=>e.id===id)){S.vista='feed';if(!L.some(e=>e.id===id)){S.modo='todo';S.desde=S.hasta='';pinta()}else pinta();document.getElementById('s-'+id)?.scrollIntoView();hidrata()}
   // pista de deslizar, solo la primera vez y solo en táctil
   if(!CZ.store.get('pista',false)&&matchMedia('(pointer:coarse)').matches){document.body.insertAdjacentHTML('beforeend','<p class="pista" aria-hidden="true">Desliza hacia arriba ↑</p>');CZ.store.set('pista',true);
     $('feed').addEventListener('scroll',()=>document.querySelector('.pista')?.remove(),{once:true,passive:true});setTimeout(()=>document.querySelector('.pista')?.remove(),6000)}
