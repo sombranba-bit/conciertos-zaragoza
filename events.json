@@ -1,10 +1,51 @@
 {
- "updated": "2026-11-30T19:41+00:00",
+ "updated": "2026-12-01T19:45+00:00",
  "sources": {
-  "Agenda Zaragoza": 125,
-  "La Ganzúa": 84
+  "Agenda Zaragoza": 134,
+  "La Ganzúa": 86,
+  "Conciertos.Club": 193
  },
  "events": [
+  {
+   "id": "cc-123993",
+   "src": "Conciertos.Club",
+   "title": "Francisco",
+   "artists": [
+    "Francisco"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [
+    "Música ligera"
+   ],
+   "date": "2026-12-01",
+   "time": "20:00",
+   "venue": "Teatro de las Esquinas (Zaragoza)",
+   "price": "desde 38 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/123993-francisco",
+   "img": "https://doc.conciertos.club/doc/c/2026/francisco_20261201.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "zgz-317818-317677",
+   "src": "Agenda Zaragoza",
+   "title": "Somardas Open Mic de Comedia",
+   "artists": [
+    "Somardas Open Mic de Comedia"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "date": "2026-12-02",
+   "time": "20:00",
+   "venue": "Sala El refugio del crápula.",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317818",
+   "img": "",
+   "first_seen": "2026-12-01",
+   "tags": []
+  },
   {
    "id": "zgz-317530-317289",
    "src": "Agenda Zaragoza",
@@ -25,6 +66,27 @@
    "tags": []
   },
   {
+   "id": "cc-130446",
+   "src": "Conciertos.Club",
+   "title": "Mocedades + Los Panchos",
+   "artists": [
+    "Mocedades + Los Panchos"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [
+    "Música ligera"
+   ],
+   "date": "2026-12-02",
+   "time": "21:00",
+   "venue": "Auditorio de Zaragoza - Sala Mozart (Zaragoza)",
+   "price": "desde 40 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/130446-mocedades-los-panchos",
+   "img": "https://doc.conciertos.club/doc/c/2026/mocedadesylo_20261202.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "zgz-317487-317245",
    "src": "Agenda Zaragoza",
    "title": "Laranna",
@@ -42,6 +104,32 @@
    "img": "",
    "first_seen": "2026-11-28",
    "tags": []
+  },
+  {
+   "id": "cc-123930",
+   "src": "Conciertos.Club",
+   "title": "Little Barrie",
+   "artists": [
+    "Little Barrie"
+   ],
+   "genres": [
+    "Rock",
+    "Indie"
+   ],
+   "tags": [
+    "Rock/Rock Alternativo"
+   ],
+   "date": "2026-12-03",
+   "time": "21:00",
+   "venue": "La Lata de Bombillas (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/123930-little-barrie",
+   "img": "https://cdn-images.dzcdn.net/images/artist/f262ad938f12a4103f8ba0818ee2525b/1000x1000-000000-80-0-0.jpg",
+   "first_seen": "2026-12-01",
+   "img_credit": {
+    "src": "Deezer",
+    "url": "https://www.deezer.com/artist/8542"
+   }
   },
   {
    "id": "zgz-317568-317342",
@@ -120,6 +208,154 @@
    "tags": []
   },
   {
+   "id": "cc-124003",
+   "src": "Conciertos.Club",
+   "title": "Los Coronas",
+   "artists": [
+    "Los Coronas"
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "tags": [
+    "Rock and roll/Garage"
+   ],
+   "date": "2026-12-04",
+   "time": "21:00",
+   "venue": "Rock & Blues Café (Zaragoza)",
+   "price": "desde 20 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/124003-los-coronas",
+   "img": "https://doc.conciertos.club/doc/c/2026/loscoronas_20261204.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-125229",
+   "src": "Conciertos.Club",
+   "title": "Cyril Kamer",
+   "artists": [
+    "Cyril Kamer"
+   ],
+   "genres": [
+    "Urbano y rap"
+   ],
+   "tags": [
+    "Hip-Hop"
+   ],
+   "date": "2026-12-04",
+   "time": "22:00",
+   "venue": "Oasis Club Teatro (Zaragoza)",
+   "price": "desde 27.5 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/125229-cyril-kamer",
+   "img": "",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-130512",
+   "src": "Conciertos.Club",
+   "title": "Evo",
+   "artists": [
+    "Evo"
+   ],
+   "genres": [
+    "Rock",
+    "Metal y punk"
+   ],
+   "tags": [
+    "Metal/Rock duro"
+   ],
+   "date": "2026-12-04",
+   "time": "22:00",
+   "venue": "Sala Utopía (Zaragoza)",
+   "price": "desde 15 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/130512-evo",
+   "img": "https://doc.conciertos.club/doc/c/2026/evo4dediciem_20261204.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-123942",
+   "src": "Conciertos.Club",
+   "title": "Raúl Clyde",
+   "artists": [
+    "Raúl Clyde"
+   ],
+   "genres": [
+    "Urbano y rap"
+   ],
+   "tags": [
+    "Urbana/Reggaeton/Trap"
+   ],
+   "date": "2026-12-05",
+   "time": "19:00",
+   "venue": "Oasis Club Teatro (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/123942-raul-clyde",
+   "img": "https://doc.conciertos.club/doc/c/2026/raulclyde_20261205.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-123964",
+   "src": "Conciertos.Club",
+   "title": "Abba The New Experience",
+   "artists": [
+    "Abba The New Experience"
+   ],
+   "genres": [
+    "Tributos"
+   ],
+   "tags": [
+    "Versiones/Tributos"
+   ],
+   "date": "2026-12-05",
+   "time": "19:00",
+   "venue": "Auditorio de Zaragoza - Sala Mozart (Zaragoza)",
+   "price": "desde 28 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/123964-abba-the-new-experience",
+   "img": "https://conciertos.club/doc/a/2023/a_abbathenewexperience.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-130385",
+   "src": "Conciertos.Club",
+   "title": "Zenith. Tributo a Ghost",
+   "artists": [
+    "Zenith. Tributo a Ghost"
+   ],
+   "genres": [
+    "Tributos"
+   ],
+   "tags": [
+    "Versiones/Tributos"
+   ],
+   "date": "2026-12-05",
+   "time": "20:00",
+   "venue": "Sala López (Zaragoza)",
+   "price": "desde 12.37 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/130385-zenith-tributo-a-ghost",
+   "img": "https://doc.conciertos.club/doc/c/2026/zenithtribut_20261205.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-130397",
+   "src": "Conciertos.Club",
+   "title": "Orina + Silitia",
+   "artists": [
+    "Orina + Silitia"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [
+    "Mestizaje/Fusión"
+   ],
+   "date": "2026-12-05",
+   "time": "20:30",
+   "venue": "La Lata de Bombillas (Zaragoza)",
+   "price": "desde 12.89 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/130397-orina-silitia",
+   "img": "https://doc.conciertos.club/doc/c/2026/orinasilitia_20261205.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "gz-1015964",
    "src": "La Ganzúa",
    "title": "Raul Clyde",
@@ -149,16 +385,23 @@
     "WARG"
    ],
    "genres": [
-    "Otros"
+    "Rock",
+    "Metal y punk"
    ],
    "date": "2026-12-05",
    "time": "21:00",
    "venue": "Sala Utopía",
-   "price": "",
+   "price": "desde 10 €",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317581",
    "img": "",
    "first_seen": "2026-11-28",
-   "tags": []
+   "tags": [],
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130469-warg"
+    }
+   ]
   },
   {
    "id": "zgz-317516-317275",
@@ -187,7 +430,8 @@
     "Angela Hoodoo"
    ],
    "genres": [
-    "Otros"
+    "Rock",
+    "Folk y autor"
    ],
    "date": "2026-12-05",
    "time": "21:00",
@@ -197,6 +441,12 @@
    "img": "https://cdn-images.dzcdn.net/images/artist/5e57eb8864e0454bcf3b3a9cde292125/1000x1000-000000-80-0-0.jpg",
    "first_seen": "2026-11-28",
    "tags": [],
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/124016-angela-hoodoo"
+    }
+   ],
    "img_credit": {
     "src": "Deezer",
     "url": "https://www.deezer.com/artist/142206822"
@@ -222,6 +472,27 @@
    "tags": []
   },
   {
+   "id": "cc-125953",
+   "src": "Conciertos.Club",
+   "title": "Deltó! Tributo a Extremoduro",
+   "artists": [
+    "Deltó! Tributo a Extremoduro"
+   ],
+   "genres": [
+    "Tributos"
+   ],
+   "tags": [
+    "Versiones/Tributos"
+   ],
+   "date": "2026-12-05",
+   "time": "22:30",
+   "venue": "Sala Z (Zaragoza)",
+   "price": "desde 15.67 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/125953-delto-tributo-a-extremoduro",
+   "img": "https://doc.conciertos.club/doc/c/2026/deltotribu_20261205.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "zgz-317490-317248",
    "src": "Agenda Zaragoza",
    "title": "Billywood Crackers",
@@ -229,7 +500,8 @@
     "Billywood Crackers"
    ],
    "genres": [
-    "Otros"
+    "Rock",
+    "Folk y autor"
    ],
    "date": "2026-12-06",
    "time": "20:00",
@@ -239,6 +511,12 @@
    "img": "https://cdn-images.dzcdn.net/images/artist/84661dbb93ea9308d67cb64574155757/1000x1000-000000-80-0-0.jpg",
    "first_seen": "2026-11-28",
    "tags": [],
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130310-billywood-crackers"
+    }
+   ],
    "img_credit": {
     "src": "Deezer",
     "url": "https://www.deezer.com/artist/291703651"
@@ -263,7 +541,13 @@
    "price": "desde 27.5 €",
    "url": "https://www.laganzua.net/conciertos/rebrote-zaragoza-1016517",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/rebrote-2026.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/128338-rebrote"
+    }
+   ]
   },
   {
    "id": "zgz-317532-317291",
@@ -325,6 +609,28 @@
    "tags": []
   },
   {
+   "id": "cc-117395",
+   "src": "Conciertos.Club",
+   "title": "The Sadies",
+   "artists": [
+    "The Sadies"
+   ],
+   "genres": [
+    "Rock",
+    "Folk y autor"
+   ],
+   "tags": [
+    "Americana/Folk Rock/Country"
+   ],
+   "date": "2026-12-09",
+   "time": "21:00",
+   "venue": "La Lata de Bombillas (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/117395-the-sadies",
+   "img": "https://conciertos.club/doc/c/2026/c_thesadies2611.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "zgz-317517-317276",
    "src": "Agenda Zaragoza",
    "title": "Jam del Zorro",
@@ -361,6 +667,35 @@
    "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/rrss_1600x900_ficha.png",
    "first_seen": "2026-11-28",
    "tags": []
+  },
+  {
+   "id": "zgz-317816-317674",
+   "src": "Agenda Zaragoza",
+   "title": "Daniel Higiénico",
+   "artists": [
+    "Daniel Higiénico"
+   ],
+   "genres": [
+    "Folk y autor"
+   ],
+   "date": "2026-12-11",
+   "time": "20:00",
+   "venue": "Sala El refugio del crápula.",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317816",
+   "img": "https://cdn-images.dzcdn.net/images/artist/f911edca97703774dd5e1043e5123e0c/1000x1000-000000-80-0-0.jpg",
+   "first_seen": "2026-12-01",
+   "tags": [],
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130528-daniel-higienico"
+    }
+   ],
+   "img_credit": {
+    "src": "Deezer",
+    "url": "https://www.deezer.com/artist/112495"
+   }
   },
   {
    "id": "zgz-317568-317340",
@@ -443,6 +778,91 @@
    "tags": []
   },
   {
+   "id": "cc-123950",
+   "src": "Conciertos.Club",
+   "title": "Las Novias",
+   "artists": [
+    "Las Novias"
+   ],
+   "genres": [
+    "Rock",
+    "Indie"
+   ],
+   "tags": [
+    "Rock/Rock Alternativo"
+   ],
+   "date": "2026-12-11",
+   "time": "21:00",
+   "venue": "Oasis Club Teatro (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/123950-las-novias",
+   "img": "https://doc.conciertos.club/doc/c/2026/lasnovias_20261211.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-125917",
+   "src": "Conciertos.Club",
+   "title": "Pedrá! Tributo a Extremoduro",
+   "artists": [
+    "Pedrá! Tributo a Extremoduro"
+   ],
+   "genres": [
+    "Tributos"
+   ],
+   "tags": [
+    "Versiones/Tributos"
+   ],
+   "date": "2026-12-11",
+   "time": "21:00",
+   "venue": "La Casa Del Loco (Zaragoza)",
+   "price": "desde 18.55 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/125917-pedra-tributo-a-extremoduro",
+   "img": "https://doc.conciertos.club/doc/c/2026/pedratribu_20261211.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-130396",
+   "src": "Conciertos.Club",
+   "title": "Pensamiento Único + Las Tristes",
+   "artists": [
+    "Pensamiento Único + Las Tristes"
+   ],
+   "genres": [
+    "Metal y punk"
+   ],
+   "tags": [
+    "Post-Punk"
+   ],
+   "date": "2026-12-11",
+   "time": "21:00",
+   "venue": "La Lata de Bombillas (Zaragoza)",
+   "price": "desde 12 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/130396-pensamiento-unico-las-tristes",
+   "img": "https://doc.conciertos.club/doc/c/2026/pensamientou_20261211.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-130481",
+   "src": "Conciertos.Club",
+   "title": "Fuet!",
+   "artists": [
+    "Fuet!"
+   ],
+   "genres": [
+    "Metal y punk"
+   ],
+   "tags": [
+    "Punk/Hardcore"
+   ],
+   "date": "2026-12-11",
+   "time": "21:00",
+   "venue": "Roze (Zaragoza)",
+   "price": "desde 16.5 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/130481-fuet",
+   "img": "https://doc.conciertos.club/doc/c/2026/fuet_20261211.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "zgz-317534-317293",
    "src": "Agenda Zaragoza",
    "title": "Fiesta Clausura \"Mirada Tabú\"",
@@ -462,6 +882,45 @@
    "tags": []
   },
   {
+   "id": "zgz-317820-317681",
+   "src": "Agenda Zaragoza",
+   "title": "Juako Malavirgen y Marcos Mas",
+   "artists": [
+    "Juako Malavirgen y Marcos Mas"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "date": "2026-12-12",
+   "time": "18:00",
+   "venue": "Belushi Club de Comedia",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317820",
+   "img": "",
+   "first_seen": "2026-12-01",
+   "tags": []
+  },
+  {
+   "id": "zgz-317817-317675",
+   "src": "Agenda Zaragoza",
+   "title": "Ruido",
+   "artists": [
+    "Ruido"
+   ],
+   "genres": [
+    "Rock",
+    "Pop"
+   ],
+   "date": "2026-12-12",
+   "time": "20:00",
+   "venue": "Sala El refugio del crápula.",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317817",
+   "img": "",
+   "first_seen": "2026-12-01",
+   "tags": []
+  },
+  {
    "id": "zgz-317573-317345",
    "src": "Agenda Zaragoza",
    "title": "Semohe + banda",
@@ -473,12 +932,39 @@
    ],
    "date": "2026-12-12",
    "time": "20:00",
-   "venue": "",
-   "price": "",
+   "venue": "Moliner 7 (Zaragoza)",
+   "price": "desde 10 €",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317573",
    "img": "",
    "first_seen": "2026-11-28",
-   "tags": []
+   "tags": [],
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130467-semohe"
+    }
+   ]
+  },
+  {
+   "id": "cc-119561",
+   "src": "Conciertos.Club",
+   "title": "El Chojín",
+   "artists": [
+    "El Chojín"
+   ],
+   "genres": [
+    "Urbano y rap"
+   ],
+   "tags": [
+    "Hip-Hop"
+   ],
+   "date": "2026-12-12",
+   "time": "20:00",
+   "venue": "Sala López (Zaragoza)",
+   "price": "desde 25.45 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/119561-el-chojin",
+   "img": "https://doc.conciertos.club/doc/c/2026/2026-9-25-concierto-de-el-chojin-en-bilbao-gira-balance-220261212.jpg",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "gz-1014963",
@@ -505,6 +991,10 @@
     {
      "src": "Agenda Zaragoza",
      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/308165"
+    },
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/114264-bunbury"
     }
    ]
   },
@@ -546,6 +1036,48 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317582",
    "img": "",
    "first_seen": "2026-11-28",
+   "tags": []
+  },
+  {
+   "id": "cc-116377",
+   "src": "Conciertos.Club",
+   "title": "Apartamentos Acapulco",
+   "artists": [
+    "Apartamentos Acapulco"
+   ],
+   "genres": [
+    "Rock",
+    "Pop",
+    "Indie"
+   ],
+   "tags": [
+    "Pop-rock/Indie"
+   ],
+   "date": "2026-12-12",
+   "time": "20:30",
+   "venue": "La Lata de Bombillas (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/116377-apartamentos-acapulco",
+   "img": "https://conciertos.club/doc/a/2024/a_apartamentosacapulco.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "zgz-317821-317682",
+   "src": "Agenda Zaragoza",
+   "title": "Felipe Mateos",
+   "artists": [
+    "Felipe Mateos"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "date": "2026-12-12",
+   "time": "21:00",
+   "venue": "Belushi Club de Comedia",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317821",
+   "img": "",
+   "first_seen": "2026-12-01",
    "tags": []
   },
   {
@@ -668,6 +1200,48 @@
    "tags": []
   },
   {
+   "id": "cc-130468",
+   "src": "Conciertos.Club",
+   "title": "The Soulful Trio",
+   "artists": [
+    "The Soulful Trio"
+   ],
+   "genres": [
+    "Jazz, blues y soul"
+   ],
+   "tags": [
+    "Jazz/Swing"
+   ],
+   "date": "2026-12-13",
+   "time": "19:30",
+   "venue": "El Corazón Verde (Zaragoza)",
+   "price": "desde 12 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/130468-the-soulful-trio",
+   "img": "https://doc.conciertos.club/doc/c/2026/thesoulfultr_20261213.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-123949",
+   "src": "Conciertos.Club",
+   "title": "Cyril Kamer",
+   "artists": [
+    "Cyril Kamer"
+   ],
+   "genres": [
+    "Urbano y rap"
+   ],
+   "tags": [
+    "Hip-Hop"
+   ],
+   "date": "2026-12-14",
+   "time": "22:00",
+   "venue": "Oasis Club Teatro (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/123949-cyril-kamer",
+   "img": "https://doc.conciertos.club/doc/c/2026/cyrilkamer_20261214.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "zgz-317256-316888",
    "src": "Agenda Zaragoza",
    "title": "Concierto de Navidad.",
@@ -704,6 +1278,25 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317259",
    "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
    "first_seen": "2026-11-28",
+   "tags": []
+  },
+  {
+   "id": "zgz-317818-317676",
+   "src": "Agenda Zaragoza",
+   "title": "Somardas Open Mic de Comedia",
+   "artists": [
+    "Somardas Open Mic de Comedia"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "date": "2026-12-16",
+   "time": "20:00",
+   "venue": "Sala El refugio del crápula.",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317818",
+   "img": "",
+   "first_seen": "2026-12-01",
    "tags": []
   },
   {
@@ -798,7 +1391,7 @@
    ],
    "date": "2026-12-18",
    "time": "21:00",
-   "venue": "Sala Multiusos Auditorio De Zaragoza",
+   "venue": "Sala Multiusos Auditorio de Zaragoza",
    "price": "desde 38.5 €",
    "url": "https://www.laganzua.net/conciertos/fernandocosta-zaragoza-1015770",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/fernandocosta-2025.jpg",
@@ -807,6 +1400,10 @@
     {
      "src": "Agenda Zaragoza",
      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/304387"
+    },
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/123992-fernandocosta"
     }
    ]
   },
@@ -818,7 +1415,8 @@
     "The Fall Of Atlantis"
    ],
    "genres": [
-    "Otros"
+    "Rock",
+    "Metal y punk"
    ],
    "date": "2026-12-18",
    "time": "21:00",
@@ -828,6 +1426,12 @@
    "img": "https://cdn-images.dzcdn.net/images/artist/e55e0aada4c02a50a656ebcd2bf3705c/1000x1000-000000-80-0-0.jpg",
    "first_seen": "2026-11-28",
    "tags": [],
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130533-the-fall-of-atlantis"
+    }
+   ],
    "img_credit": {
     "src": "Deezer",
     "url": "https://www.deezer.com/artist/14423711"
@@ -879,20 +1483,68 @@
     "Sex Museum"
    ],
    "genres": [
-    "Otros"
+    "Rock"
    ],
    "date": "2026-12-18",
    "time": "21:00",
    "venue": "Sala Rock and Blues",
-   "price": "",
+   "price": "desde 25 €",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317494",
    "img": "https://cdn-images.dzcdn.net/images/artist/31a8c2d507653b9dd4313d6e4e4be5da/1000x1000-000000-80-0-0.jpg",
    "first_seen": "2026-11-28",
    "tags": [],
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130308-sex-museum"
+    }
+   ],
    "img_credit": {
     "src": "Deezer",
     "url": "https://www.deezer.com/artist/65893"
    }
+  },
+  {
+   "id": "cc-130448",
+   "src": "Conciertos.Club",
+   "title": "Hija de la Luna. Tributo a Mecano",
+   "artists": [
+    "Hija de la Luna. Tributo a Mecano"
+   ],
+   "genres": [
+    "Tributos"
+   ],
+   "tags": [
+    "Versiones/Tributos"
+   ],
+   "date": "2026-12-18",
+   "time": "21:00",
+   "venue": "Auditorio de Zaragoza - Sala Mozart (Zaragoza)",
+   "price": "desde 30 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/130448-hija-de-la-luna-tributo-a-mecano",
+   "img": "https://doc.conciertos.club/doc/c/2026/hijadelaluna_20261218.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-130367",
+   "src": "Conciertos.Club",
+   "title": "Copacabana",
+   "artists": [
+    "Copacabana"
+   ],
+   "genres": [
+    "Tributos"
+   ],
+   "tags": [
+    "Versiones/Tributos"
+   ],
+   "date": "2026-12-18",
+   "time": "22:00",
+   "venue": "Oasis Club Teatro (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/130367-copacabana",
+   "img": "https://doc.conciertos.club/doc/c/2026/copacabana_20261218.jpg",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "zgz-317727-317557",
@@ -933,7 +1585,13 @@
    "price": "desde 16.5 €",
    "url": "https://www.laganzua.net/conciertos/delacueva-zaragoza-1015250",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/delacueva-2025.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/113602-delacueva"
+    }
+   ]
   },
   {
    "id": "zgz-317575-317347",
@@ -972,7 +1630,36 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/315989",
    "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/06eff611-e043-4e58-bfed-d485b358a234.jpg",
    "first_seen": "2026-11-28",
-   "tags": []
+   "tags": [],
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130532-diego-el-cigala"
+    }
+   ]
+  },
+  {
+   "id": "cc-117223",
+   "src": "Conciertos.Club",
+   "title": "Depedro",
+   "artists": [
+    "Depedro"
+   ],
+   "genres": [
+    "Rock",
+    "Pop",
+    "Indie"
+   ],
+   "tags": [
+    "Pop-rock/Indie"
+   ],
+   "date": "2026-12-19",
+   "time": "20:00",
+   "venue": "Teatro de las Esquinas (Zaragoza)",
+   "price": "desde 30 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/117223-depedro",
+   "img": "https://doc.conciertos.club/doc/c/2026/depedro_20261219.jpg",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "zgz-317584-317356",
@@ -1060,16 +1747,43 @@
     "Shake-A-Round Los Torontos"
    ],
    "genres": [
-    "Otros"
+    "Rock"
    ],
    "date": "2026-12-19",
    "time": "21:00",
    "venue": "Sala Rock and Blues",
-   "price": "",
+   "price": "desde 15 €",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317495",
    "img": "",
    "first_seen": "2026-11-28",
-   "tags": []
+   "tags": [],
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/119272-los-torontos"
+    }
+   ]
+  },
+  {
+   "id": "cc-130447",
+   "src": "Conciertos.Club",
+   "title": "Sara Baras",
+   "artists": [
+    "Sara Baras"
+   ],
+   "genres": [
+    "Flamenco"
+   ],
+   "tags": [
+    "Flamenco/Copla"
+   ],
+   "date": "2026-12-19",
+   "time": "21:00",
+   "venue": "Auditorio de Zaragoza - Sala Mozart (Zaragoza)",
+   "price": "desde 45 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/130447-sara-baras",
+   "img": "https://doc.conciertos.club/doc/c/2026/sarabaras_20261219.jpg",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "zgz-317558-317328",
@@ -1136,7 +1850,8 @@
     "Red Cactus"
    ],
    "genres": [
-    "Otros"
+    "Rock",
+    "Folk y autor"
    ],
    "date": "2026-12-20",
    "time": "20:00",
@@ -1146,6 +1861,12 @@
    "img": "https://cdn-images.dzcdn.net/images/artist/04ad6977ffe3243ddba735850eaa94a6/1000x1000-000000-80-0-0.jpg",
    "first_seen": "2026-11-28",
    "tags": [],
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130307-red-cactus"
+    }
+   ],
    "img_credit": {
     "src": "Deezer",
     "url": "https://www.deezer.com/artist/152789242"
@@ -1216,7 +1937,7 @@
     "Seven"
    ],
    "genres": [
-    "Otros"
+    "Tributos"
    ],
    "date": "2026-12-22",
    "time": "20:00",
@@ -1225,7 +1946,13 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317497",
    "img": "",
    "first_seen": "2026-11-28",
-   "tags": []
+   "tags": [],
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130306-seven"
+    }
+   ]
   },
   {
    "id": "zgz-317727-317586",
@@ -1238,7 +1965,7 @@
     "Otros"
    ],
    "date": "2026-12-23",
-   "time": "16:00",
+   "time": "11:00",
    "venue": "CaixaForum Zaragoza",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
@@ -1289,6 +2016,25 @@
    "tags": []
   },
   {
+   "id": "zgz-317727-317587",
+   "src": "Agenda Zaragoza",
+   "title": "La aldea del sol",
+   "artists": [
+    "La aldea del sol"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "date": "2026-12-26",
+   "time": "11:00",
+   "venue": "CaixaForum Zaragoza",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
+   "img": "",
+   "first_seen": "2026-11-30",
+   "tags": []
+  },
+  {
    "id": "zgz-317500-317258",
    "src": "Agenda Zaragoza",
    "title": "Callese Señora",
@@ -1296,16 +2042,22 @@
     "Callese Señora"
    ],
    "genres": [
-    "Otros"
+    "Tributos"
    ],
    "date": "2026-12-26",
    "time": "12:30",
    "venue": "Sala Rock and Blues",
-   "price": "",
+   "price": "desde 14 €",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317500",
    "img": "",
    "first_seen": "2026-11-28",
-   "tags": []
+   "tags": [],
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/124002-callese-senora-tributo-a-siniestro-total"
+    }
+   ]
   },
   {
    "id": "zgz-317577-317349",
@@ -1324,25 +2076,6 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317577",
    "img": "",
    "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317727-317587",
-   "src": "Agenda Zaragoza",
-   "title": "La aldea del sol",
-   "artists": [
-    "La aldea del sol"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-26",
-   "time": "16:00",
-   "venue": "CaixaForum Zaragoza",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
-   "img": "",
-   "first_seen": "2026-11-30",
    "tags": []
   },
   {
@@ -1426,6 +2159,46 @@
    "tags": []
   },
   {
+   "id": "zgz-317819-317679",
+   "src": "Agenda Zaragoza",
+   "title": "Somardas Comedy. Especial Fin de Año",
+   "artists": [
+    "Somardas Comedy"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "date": "2026-12-27",
+   "time": "19:00",
+   "venue": "Sala El refugio del crápula.",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317819",
+   "img": "",
+   "first_seen": "2026-12-01",
+   "tags": []
+  },
+  {
+   "id": "cc-123999",
+   "src": "Conciertos.Club",
+   "title": "Carlos Núñez",
+   "artists": [
+    "Carlos Núñez"
+   ],
+   "genres": [
+    "Folk y autor"
+   ],
+   "tags": [
+    "Folk"
+   ],
+   "date": "2026-12-27",
+   "time": "19:30",
+   "venue": "Teatro de las Esquinas (Zaragoza)",
+   "price": "desde 25 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/123999-carlos-nunez",
+   "img": "https://conciertos.club/doc/a/2017/a_carlosnunez.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "zgz-317501-317259",
    "src": "Agenda Zaragoza",
    "title": "Jazz & Jam Vol Vii",
@@ -1466,6 +2239,46 @@
     "src": "Deezer",
     "url": "https://www.deezer.com/artist/51618992"
    }
+  },
+  {
+   "id": "cc-130424",
+   "src": "Conciertos.Club",
+   "title": "Concierto de Navidad",
+   "artists": [
+    "Concierto de Navidad"
+   ],
+   "genres": [
+    "Clásica"
+   ],
+   "tags": [
+    "Clásica"
+   ],
+   "date": "2026-12-29",
+   "time": "19:30",
+   "venue": "Auditorio de Zaragoza - Sala Mozart (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/130424-concierto-de-navidad",
+   "img": "https://doc.conciertos.club/doc/c/2026/elmesiasconc_20261229.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "zgz-317818-317678",
+   "src": "Agenda Zaragoza",
+   "title": "Somardas Open Mic de Comedia",
+   "artists": [
+    "Somardas Open Mic de Comedia"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "date": "2026-12-30",
+   "time": "20:00",
+   "venue": "Sala El refugio del crápula.",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317818",
+   "img": "",
+   "first_seen": "2026-12-01",
+   "tags": []
   },
   {
    "id": "zgz-317561-317331",
@@ -1645,6 +2458,25 @@
    "tags": []
   },
   {
+   "id": "zgz-317819-317680",
+   "src": "Agenda Zaragoza",
+   "title": "Somardas Comedy. Especial Fin de Año",
+   "artists": [
+    "Somardas Comedy"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "date": "2027-01-03",
+   "time": "19:00",
+   "venue": "Sala El refugio del crápula.",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317819",
+   "img": "",
+   "first_seen": "2026-12-01",
+   "tags": []
+  },
+  {
    "id": "zgz-317504-317262",
    "src": "Agenda Zaragoza",
    "title": "Ariadna Redondo",
@@ -1744,6 +2576,27 @@
    "tags": []
   },
   {
+   "id": "cc-123997",
+   "src": "Conciertos.Club",
+   "title": "dMANÁ. Tributo a Maná",
+   "artists": [
+    "dMANÁ. Tributo a Maná"
+   ],
+   "genres": [
+    "Tributos"
+   ],
+   "tags": [
+    "Versiones/Tributos"
+   ],
+   "date": "2027-01-08",
+   "time": "21:00",
+   "venue": "Teatro de las Esquinas (Zaragoza)",
+   "price": "desde 32 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/123997-dmana-tributo-a-mana",
+   "img": "https://doc.conciertos.club/doc/c/2027/amarescomb_20270108.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "zgz-317567-317336",
    "src": "Agenda Zaragoza",
    "title": "The Monkey Groove",
@@ -1788,6 +2641,10 @@
     {
      "src": "Agenda Zaragoza",
      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317607"
+    },
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130384-drugos"
     }
    ]
   },
@@ -1813,7 +2670,56 @@
    "price": "desde 29.7 €",
    "url": "https://www.laganzua.net/conciertos/modelo-zaragoza-1016056",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/modelo-band-2026.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/128554-modelo"
+    }
+   ]
+  },
+  {
+   "id": "cc-130366",
+   "src": "Conciertos.Club",
+   "title": "Non Servium",
+   "artists": [
+    "Non Servium"
+   ],
+   "genres": [
+    "Metal y punk"
+   ],
+   "tags": [
+    "Punk/Hardcore"
+   ],
+   "date": "2027-01-09",
+   "time": "22:00",
+   "venue": "Oasis Club Teatro (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/130366-non-servium",
+   "img": "https://doc.conciertos.club/doc/c/2027/nonservium_20270109.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-130301",
+   "src": "Conciertos.Club",
+   "title": "Beefhead",
+   "artists": [
+    "Beefhead"
+   ],
+   "genres": [
+    "Rock",
+    "Indie"
+   ],
+   "tags": [
+    "Rock/Rock Alternativo"
+   ],
+   "date": "2027-01-10",
+   "time": "20:00",
+   "venue": "Rock & Blues Café (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/130301-beefhead",
+   "img": "https://doc.conciertos.club/doc/c/2027/beefhead_20270110.jpg",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "zgz-317608-317381",
@@ -1823,7 +2729,7 @@
     "PANCHO VARONA"
    ],
    "genres": [
-    "Otros"
+    "Folk y autor"
    ],
    "date": "2027-01-15",
    "time": "20:00",
@@ -1832,7 +2738,36 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317608",
    "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/pancho.png",
    "first_seen": "2026-11-28",
-   "tags": []
+   "tags": [],
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130423-pancho-varona"
+    }
+   ]
+  },
+  {
+   "id": "cc-130474",
+   "src": "Conciertos.Club",
+   "title": "Miguel Costas",
+   "artists": [
+    "Miguel Costas"
+   ],
+   "genres": [
+    "Rock",
+    "Pop",
+    "Indie"
+   ],
+   "tags": [
+    "Pop-rock/Indie"
+   ],
+   "date": "2027-01-15",
+   "time": "20:00",
+   "venue": "Sala López (Zaragoza)",
+   "price": "desde 22.7 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/130474-miguel-costas",
+   "img": "https://doc.conciertos.club/doc/c/2027/miguelcostas_20270115.jpg",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "gz-1018577",
@@ -1850,11 +2785,33 @@
    ],
    "date": "2027-01-15",
    "time": "20:30",
-   "venue": "Sala La Lata De Bombillas",
+   "venue": "Sala La Lata de Bombillas",
    "price": "desde 16.5 €",
    "url": "https://www.laganzua.net/conciertos/axolotes-mexicanos-zaragoza-1018577",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/axolotes-mexicanos-2026.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": []
+  },
+  {
+   "id": "cc-130299",
+   "src": "Conciertos.Club",
+   "title": "Mamá Ladilla",
+   "artists": [
+    "Mamá Ladilla"
+   ],
+   "genres": [
+    "Metal y punk"
+   ],
+   "tags": [
+    "Punk/Hardcore"
+   ],
+   "date": "2027-01-15",
+   "time": "21:00",
+   "venue": "Rock & Blues Café (Zaragoza)",
+   "price": "desde 15 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/130299-mama-ladilla",
+   "img": "https://doc.conciertos.club/doc/c/2027/mamaladilla_20270115.jpg",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "gz-1018168",
@@ -1881,8 +2838,34 @@
     {
      "src": "Agenda Zaragoza",
      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317609"
+    },
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130365-carino"
     }
    ]
+  },
+  {
+   "id": "cc-130472",
+   "src": "Conciertos.Club",
+   "title": "Bloodhunter + Death Legacy",
+   "artists": [
+    "Bloodhunter + Death Legacy"
+   ],
+   "genres": [
+    "Rock",
+    "Metal y punk"
+   ],
+   "tags": [
+    "Metal/Rock duro"
+   ],
+   "date": "2027-01-16",
+   "time": "19:30",
+   "venue": "Sala Z (Zaragoza)",
+   "price": "desde 15 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/130472-bloodhunter-death-legacy",
+   "img": "https://doc.conciertos.club/doc/c/2027/bloodhunterd_20270116.jpg",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "gz-1018130",
@@ -1909,6 +2892,10 @@
     {
      "src": "Agenda Zaragoza",
      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317610"
+    },
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/123963-sho-hai"
     }
    ]
   },
@@ -1938,8 +2925,33 @@
     {
      "src": "Agenda Zaragoza",
      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317611"
+    },
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/123948-los-enemigos"
     }
    ]
+  },
+  {
+   "id": "cc-130509",
+   "src": "Conciertos.Club",
+   "title": "El cascanueces",
+   "artists": [
+    "El cascanueces"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [
+    "Danza/Ballet"
+   ],
+   "date": "2027-01-19",
+   "time": "20:00",
+   "venue": "Auditorio de Zaragoza - Sala Mozart (Zaragoza)",
+   "price": "desde 38 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/130509-el-cascanueces",
+   "img": "https://doc.conciertos.club/doc/c/2027/elballetdeki_20270119.jpg",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "gz-1018131",
@@ -1966,6 +2978,10 @@
     {
      "src": "Agenda Zaragoza",
      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317614"
+    },
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130493-funambulista"
     }
    ]
   },
@@ -2015,6 +3031,10 @@
     {
      "src": "Agenda Zaragoza",
      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317612"
+    },
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/125865-la-bien-querida"
     }
    ]
   },
@@ -2042,6 +3062,10 @@
     {
      "src": "Agenda Zaragoza",
      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317616"
+    },
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130435-yerai-cortes"
     }
    ]
   },
@@ -2065,7 +3089,13 @@
    "price": "desde 22 €",
    "url": "https://www.laganzua.net/conciertos/reality-zaragoza-1015677",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/reality-2026.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/116666-reality"
+    }
+   ]
   },
   {
    "id": "gz-1018133",
@@ -2092,8 +3122,55 @@
     {
      "src": "Agenda Zaragoza",
      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317618"
+    },
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130494-xoel-lopez"
     }
    ]
+  },
+  {
+   "id": "cc-130322",
+   "src": "Conciertos.Club",
+   "title": "Band of Friends. Tributo a Rory Gallagher",
+   "artists": [
+    "Band of Friends. Tributo a Rory Gallagher"
+   ],
+   "genres": [
+    "Tributos"
+   ],
+   "tags": [
+    "Versiones/Tributos"
+   ],
+   "date": "2027-01-23",
+   "time": "21:00",
+   "venue": "Rock & Blues Café (Zaragoza)",
+   "price": "desde 26 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/130322-band-of-friends-tributo-a-rory-gallagher",
+   "img": "https://conciertos.club/doc/a/2023/a_bandoffriends.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-130619",
+   "src": "Conciertos.Club",
+   "title": "Mandrágora Negra + Ethernal",
+   "artists": [
+    "Mandrágora Negra + Ethernal"
+   ],
+   "genres": [
+    "Rock",
+    "Metal y punk"
+   ],
+   "tags": [
+    "Metal/Rock duro"
+   ],
+   "date": "2027-01-23",
+   "time": "21:00",
+   "venue": "Sala Utopía (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/130619-mandragora-negra-ethernal",
+   "img": "",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "gz-1018134",
@@ -2123,6 +3200,10 @@
     {
      "src": "Agenda Zaragoza",
      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317615"
+    },
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130495-ruben-pozo"
     }
    ]
   },
@@ -2134,16 +3215,111 @@
     "LA MILAGROSA"
    ],
    "genres": [
-    "Otros"
+    "Rock",
+    "Pop",
+    "Indie"
    ],
    "date": "2027-01-23",
    "time": "22:00",
    "venue": "Sala Oasis",
-   "price": "",
+   "price": "desde 17.5 €",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317617",
    "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/la_milagrosa_zgz_1.png",
    "first_seen": "2026-11-28",
-   "tags": []
+   "tags": [],
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/125864-la-milagrosa"
+    }
+   ]
+  },
+  {
+   "id": "cc-130321",
+   "src": "Conciertos.Club",
+   "title": "El bueno, el feo y el malo",
+   "artists": [
+    "El bueno, el feo y el malo"
+   ],
+   "genres": [
+    "Tributos"
+   ],
+   "tags": [
+    "Versiones/Tributos"
+   ],
+   "date": "2027-01-28",
+   "time": "21:00",
+   "venue": "Rock & Blues Café (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/130321-el-bueno-el-feo-y-el-malo",
+   "img": "https://doc.conciertos.club/doc/c/2027/elbuenoelfeo_20270128.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-123846",
+   "src": "Conciertos.Club",
+   "title": "El Altar del Holocausto",
+   "artists": [
+    "El Altar del Holocausto"
+   ],
+   "genres": [
+    "Rock",
+    "Metal y punk"
+   ],
+   "tags": [
+    "Metal/Rock duro"
+   ],
+   "date": "2027-01-29",
+   "time": "20:00",
+   "venue": "Sala López (Zaragoza)",
+   "price": "desde 18.56 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/123846-el-altar-del-holocausto",
+   "img": "https://doc.conciertos.club/doc/c/2027/elaltardel_20270129.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-123929",
+   "src": "Conciertos.Club",
+   "title": "Perfecto Miserable",
+   "artists": [
+    "Perfecto Miserable"
+   ],
+   "genres": [
+    "Rock",
+    "Pop",
+    "Indie"
+   ],
+   "tags": [
+    "Pop-rock/Indie"
+   ],
+   "date": "2027-01-29",
+   "time": "21:00",
+   "venue": "La Lata de Bombillas (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/123929-perfecto-miserable",
+   "img": "https://conciertos.club/doc/a/2026/a_perfectomiserable.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-130320",
+   "src": "Conciertos.Club",
+   "title": "Los Coringas",
+   "artists": [
+    "Los Coringas"
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "tags": [
+    "Rock and roll/Garage"
+   ],
+   "date": "2027-01-29",
+   "time": "21:00",
+   "venue": "Rock & Blues Café (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/130320-los-coringas",
+   "img": "https://conciertos.club/doc/a/2026/a_loscoringas.jpg",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "gz-1016744",
@@ -2167,7 +3343,59 @@
    "price": "desde 27 €",
    "url": "https://www.laganzua.net/conciertos/cupido-zaragoza-1016744",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/cupido-2027.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/123726-cupido"
+    }
+   ]
+  },
+  {
+   "id": "cc-119336",
+   "src": "Conciertos.Club",
+   "title": "Carmen 113",
+   "artists": [
+    "Carmen 113"
+   ],
+   "genres": [
+    "Rock",
+    "Pop",
+    "Indie"
+   ],
+   "tags": [
+    "Pop-rock/Indie"
+   ],
+   "date": "2027-01-30",
+   "time": "20:00",
+   "venue": "Sala López (Zaragoza)",
+   "price": "desde 15.47 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/119336-carmen-113",
+   "img": "https://doc.conciertos.club/doc/c/2027/carmen113_20270130.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-130483",
+   "src": "Conciertos.Club",
+   "title": "Molan los 90",
+   "artists": [
+    "Molan los 90"
+   ],
+   "genres": [
+    "Rock",
+    "Pop",
+    "Indie"
+   ],
+   "tags": [
+    "Pop-rock/Indie"
+   ],
+   "date": "2027-01-30",
+   "time": "20:00",
+   "venue": "Sala Multiusos (Épila)",
+   "price": "desde 24.2 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/130483-molan-los-90",
+   "img": "https://doc.conciertos.club/doc/c/2027/molanlos90_20270130.jpg",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "gz-1016647",
@@ -2190,7 +3418,77 @@
    "price": "desde 17.6 €",
    "url": "https://www.laganzua.net/conciertos/levitants-zaragoza-1016647",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/the-levitants-2026.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/124139-levitants"
+    }
+   ]
+  },
+  {
+   "id": "cc-125950",
+   "src": "Conciertos.Club",
+   "title": "Synchronicity. Tributo a The Police",
+   "artists": [
+    "Synchronicity. Tributo a The Police"
+   ],
+   "genres": [
+    "Tributos"
+   ],
+   "tags": [
+    "Versiones/Tributos"
+   ],
+   "date": "2027-01-30",
+   "time": "21:00",
+   "venue": "La Casa Del Loco (Zaragoza)",
+   "price": "desde 22 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/125950-synchronicity-tributo-a-the-police",
+   "img": "https://doc.conciertos.club/doc/c/2027/synchronic_20270130.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-130319",
+   "src": "Conciertos.Club",
+   "title": "Pölvora",
+   "artists": [
+    "Pölvora"
+   ],
+   "genres": [
+    "Rock",
+    "Indie"
+   ],
+   "tags": [
+    "Rock/Rock Alternativo"
+   ],
+   "date": "2027-01-30",
+   "time": "21:00",
+   "venue": "Rock & Blues Café (Zaragoza)",
+   "price": "desde 15 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/130319-polvora",
+   "img": "https://doc.conciertos.club/doc/c/2027/polvora_20270130.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-130364",
+   "src": "Conciertos.Club",
+   "title": "Elyella",
+   "artists": [
+    "Elyella"
+   ],
+   "genres": [
+    "Electrónica"
+   ],
+   "tags": [
+    "Electrónica/Dance"
+   ],
+   "date": "2027-01-30",
+   "time": "22:00",
+   "venue": "Oasis Club Teatro (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/130364-elyella",
+   "img": "https://doc.conciertos.club/doc/c/2027/elyella_20270130.jpg",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "gz-1017840",
@@ -2339,8 +3637,37 @@
     {
      "src": "Agenda Zaragoza",
      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317624"
+    },
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/123996-tanxugueiras"
+    },
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130498-tanxugueiras"
     }
    ]
+  },
+  {
+   "id": "cc-130630",
+   "src": "Conciertos.Club",
+   "title": "Nuei",
+   "artists": [
+    "Nuei"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [
+    "Mestizaje/Fusión"
+   ],
+   "date": "2027-02-05",
+   "time": "21:00",
+   "venue": "Rock & Blues Café (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/130630-nuei",
+   "img": "",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "gz-1018210",
@@ -2367,6 +3694,10 @@
     {
      "src": "Agenda Zaragoza",
      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317625"
+    },
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130363-tu-otra-bonita"
     }
    ]
   },
@@ -2428,7 +3759,13 @@
    "price": "desde 15 €",
    "url": "https://www.laganzua.net/conciertos/the-steepwater-band-zaragoza-1017664",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/steepwater-band-2027.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130318-the-steepwater-band"
+    }
+   ]
   },
   {
    "id": "gz-1018136",
@@ -2455,6 +3792,10 @@
     {
      "src": "Agenda Zaragoza",
      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317630"
+    },
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/125867-puno-dragon"
     }
    ]
   },
@@ -2488,23 +3829,81 @@
    ]
   },
   {
-   "id": "zgz-317631-317404",
-   "src": "Agenda Zaragoza",
-   "title": "LA CABRA MECÁNICA. Inverfest",
+   "id": "cc-119562",
+   "src": "Conciertos.Club",
+   "title": "Sienna",
    "artists": [
-    "LA CABRA MECÁNICA"
+    "Sienna"
    ],
    "genres": [
-    "Rock"
+    "Rock",
+    "Pop",
+    "Indie"
+   ],
+   "tags": [
+    "Pop-rock/Indie"
+   ],
+   "date": "2027-02-06",
+   "time": "21:00",
+   "venue": "Sala López (Zaragoza)",
+   "price": "desde 19.8 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/119562-sienna",
+   "img": "https://conciertos.club/doc/a/2019/a_sienna.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-124877",
+   "src": "Conciertos.Club",
+   "title": "Sylvania + La Dama Negra",
+   "artists": [
+    "Sylvania + La Dama Negra"
+   ],
+   "genres": [
+    "Rock",
+    "Metal y punk"
+   ],
+   "tags": [
+    "Metal/Rock duro"
+   ],
+   "date": "2027-02-06",
+   "time": "21:00",
+   "venue": "Sala Utopía (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/124877-sylvania-la-dama-negra",
+   "img": "https://doc.conciertos.club/doc/c/2026/sylvaniala_20261107.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "gz-1018659",
+   "src": "La Ganzúa",
+   "title": "La Cabra Mecánica",
+   "artists": [
+    "La Cabra Mecánica"
+   ],
+   "genres": [
+    "Rock",
+    "Pop"
+   ],
+   "tags": [
+    "Pop Rock"
    ],
    "date": "2027-02-06",
    "time": "22:00",
    "venue": "Sala Oasis",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317631",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/zg27cabra1oasis_web.png",
+   "price": "desde 24.5 €",
+   "url": "https://www.laganzua.net/conciertos/la-cabra-mecanica-zaragoza-1018659",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/la-cabra-mecanica-2026.jpg",
    "first_seen": "2026-11-28",
-   "tags": []
+   "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317631"
+    },
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130362-la-cabra-mecanica"
+    }
+   ]
   },
   {
    "id": "zgz-317632-317405",
@@ -2524,6 +3923,27 @@
    "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/iv27amancio1principal_web.png",
    "first_seen": "2026-11-28",
    "tags": []
+  },
+  {
+   "id": "cc-130431",
+   "src": "Conciertos.Club",
+   "title": "Filarmónica de Zaragoza",
+   "artists": [
+    "Filarmónica de Zaragoza"
+   ],
+   "genres": [
+    "Clásica"
+   ],
+   "tags": [
+    "Clásica"
+   ],
+   "date": "2027-02-08",
+   "time": "19:30",
+   "venue": "Auditorio de Zaragoza - Sala Luis Galve (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/130431-filarmonica-de-zaragoza",
+   "img": "https://doc.conciertos.club/doc/c/2027/laguirlande_20270208.jpg",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "gz-1018137",
@@ -2553,6 +3973,10 @@
     {
      "src": "Agenda Zaragoza",
      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317633"
+    },
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130430-kiko-veneno"
     }
    ]
   },
@@ -2617,8 +4041,34 @@
     {
      "src": "Agenda Zaragoza",
      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317636"
+    },
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130361-carlangas"
     }
    ]
+  },
+  {
+   "id": "cc-130633",
+   "src": "Conciertos.Club",
+   "title": "Streamer + Redshark",
+   "artists": [
+    "Streamer + Redshark"
+   ],
+   "genres": [
+    "Rock",
+    "Metal y punk"
+   ],
+   "tags": [
+    "Metal/Rock duro"
+   ],
+   "date": "2027-02-13",
+   "time": "19:45",
+   "venue": "Sala Utopía (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/130633-streamer-redshark",
+   "img": "",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "zgz-317637-317415",
@@ -2638,6 +4088,28 @@
    "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/zg27molina1mozart_web.png",
    "first_seen": "2026-11-28",
    "tags": []
+  },
+  {
+   "id": "cc-130400",
+   "src": "Conciertos.Club",
+   "title": "El último vecino",
+   "artists": [
+    "El último vecino"
+   ],
+   "genres": [
+    "Pop",
+    "Electrónica"
+   ],
+   "tags": [
+    "Pop electrónico"
+   ],
+   "date": "2027-02-13",
+   "time": "20:30",
+   "venue": "La Lata de Bombillas (Zaragoza)",
+   "price": "desde 18.92 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/130400-el-ultimo-vecino",
+   "img": "https://conciertos.club/doc/a/2026/a_elultimovecino.jpg",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "gz-1018138",
@@ -2664,8 +4136,34 @@
     {
      "src": "Agenda Zaragoza",
      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317638"
+    },
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130124-standstill"
     }
    ]
+  },
+  {
+   "id": "cc-130315",
+   "src": "Conciertos.Club",
+   "title": "Uncle Sal",
+   "artists": [
+    "Uncle Sal"
+   ],
+   "genres": [
+    "Rock",
+    "Folk y autor"
+   ],
+   "tags": [
+    "Americana/Folk Rock/Country"
+   ],
+   "date": "2027-02-13",
+   "time": "21:00",
+   "venue": "Rock & Blues Café (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/130315-uncle-sal",
+   "img": "https://doc.conciertos.club/doc/c/2027/unclesal_20270213.jpg",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "gz-1017489",
@@ -2687,7 +4185,13 @@
    "price": "desde 24 €",
    "url": "https://www.laganzua.net/conciertos/rupatrupa-zaragoza-1017489",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/rupatrupa-2027.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130484-rupatrupa"
+    }
+   ]
   },
   {
    "id": "gz-1015792",
@@ -2710,7 +4214,13 @@
    "price": "desde 18 €",
    "url": "https://www.laganzua.net/conciertos/mujeres-zaragoza-1015792",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/mujeres-2026.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/120718-mujeres-go-cactus"
+    }
+   ]
   },
   {
    "id": "gz-1018215",
@@ -2739,27 +4249,68 @@
     {
      "src": "Agenda Zaragoza",
      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317639"
+    },
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/129190-begut"
     }
    ]
   },
   {
-   "id": "zgz-317641-317419",
-   "src": "Agenda Zaragoza",
-   "title": "CARLOS SADNESS. Inverfest",
+   "id": "cc-130329",
+   "src": "Conciertos.Club",
+   "title": "Corazones eléctricos",
    "artists": [
-    "CARLOS SADNESS"
+    "Corazones eléctricos"
    ],
    "genres": [
-    "Pop"
+    "Rock",
+    "Indie"
+   ],
+   "tags": [
+    "Rock/Rock Alternativo"
+   ],
+   "date": "2027-02-19",
+   "time": "21:00",
+   "venue": "Rock & Blues Café (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/130329-corazones-electricos",
+   "img": "https://doc.conciertos.club/doc/c/2027/corazonesele_20270219.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "gz-1018660",
+   "src": "La Ganzúa",
+   "title": "Carlos Sadness",
+   "artists": [
+    "Carlos Sadness"
+   ],
+   "genres": [
+    "Pop",
+    "Indie",
+    "Folk y autor"
+   ],
+   "tags": [
+    "Indie Pop",
+    "Música de Autor"
    ],
    "date": "2027-02-19",
    "time": "22:00",
    "venue": "Sala Oasis",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317641",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/zg27sadness1oasis_web.png",
+   "price": "desde 27.5 €",
+   "url": "https://www.laganzua.net/conciertos/carlos-sadness-zaragoza-1018660",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/carlos-sadness-2026.jpg",
    "first_seen": "2026-11-28",
-   "tags": []
+   "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317641"
+    },
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130360-carlos-sadness"
+    }
+   ]
   },
   {
    "id": "zgz-317640-317418",
@@ -2769,16 +4320,45 @@
     "PACO PECADO"
    ],
    "genres": [
-    "Otros"
+    "Rock",
+    "Pop",
+    "Indie"
    ],
    "date": "2027-02-19",
    "time": "22:00",
    "venue": "Lata de Bombillas",
-   "price": "",
+   "price": "desde 16.5 €",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317640",
    "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/paco_pecado_web.png",
    "first_seen": "2026-11-28",
-   "tags": []
+   "tags": [],
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130501-paco-pecado"
+    }
+   ]
+  },
+  {
+   "id": "cc-125949",
+   "src": "Conciertos.Club",
+   "title": "Tributo a Creedence Clearwater Revival",
+   "artists": [
+    "Tributo a Creedence Clearwater Revival"
+   ],
+   "genres": [
+    "Tributos"
+   ],
+   "tags": [
+    "Versiones/Tributos"
+   ],
+   "date": "2027-02-20",
+   "time": "20:00",
+   "venue": "La Casa Del Loco (Zaragoza)",
+   "price": "desde 29.7 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/125949-tributo-a-creedence-clearwater-revival",
+   "img": "https://doc.conciertos.club/doc/c/2027/clearwater_20270220.jpg",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "gz-1017155",
@@ -2805,6 +4385,10 @@
     {
      "src": "Agenda Zaragoza",
      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/315793"
+    },
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/120749-kase-o"
     }
    ]
   },
@@ -2830,7 +4414,13 @@
    "price": "desde 18 €",
    "url": "https://www.laganzua.net/conciertos/los-estanques-zaragoza-1018482",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/los-estanques-2027.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130631-los-estanques"
+    }
+   ]
   },
   {
    "id": "zgz-317642-317420",
@@ -2850,6 +4440,157 @@
    "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/ng27nepal1lata_web.png",
    "first_seen": "2026-11-28",
    "tags": []
+  },
+  {
+   "id": "cc-128612",
+   "src": "Conciertos.Club",
+   "title": "Pignoise",
+   "artists": [
+    "Pignoise"
+   ],
+   "genres": [
+    "Rock",
+    "Pop",
+    "Indie"
+   ],
+   "tags": [
+    "Pop-rock/Indie"
+   ],
+   "date": "2027-02-20",
+   "time": "21:00",
+   "venue": "Sala Multiusos de Ëpila (Épila)",
+   "price": "desde 37 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/128612-pignoise",
+   "img": "https://doc.conciertos.club/doc/c/2027/pignoise_20270220.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-130632",
+   "src": "Conciertos.Club",
+   "title": "Lendakaris Muertos",
+   "artists": [
+    "Lendakaris Muertos"
+   ],
+   "genres": [
+    "Metal y punk"
+   ],
+   "tags": [
+    "Punk/Hardcore"
+   ],
+   "date": "2027-02-20",
+   "time": "21:00",
+   "venue": "Teatro de las Esquinas (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/130632-lendakaris-muertos",
+   "img": "https://conciertos.club/doc/a/2017/a_lendakarismuertos.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-130359",
+   "src": "Conciertos.Club",
+   "title": "La Frontera",
+   "artists": [
+    "La Frontera"
+   ],
+   "genres": [
+    "Rock",
+    "Indie"
+   ],
+   "tags": [
+    "Rock/Rock Alternativo"
+   ],
+   "date": "2027-02-20",
+   "time": "22:00",
+   "venue": "Oasis Club Teatro (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/130359-la-frontera",
+   "img": "https://doc.conciertos.club/doc/c/2027/lafrontera_20270220.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-123837",
+   "src": "Conciertos.Club",
+   "title": "The Monsters",
+   "artists": [
+    "The Monsters"
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "tags": [
+    "Rock and roll/Garage"
+   ],
+   "date": "2027-02-22",
+   "time": "21:00",
+   "venue": "Sala Creedence (Zaragoza)",
+   "price": "desde 14 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/123837-the-monsters",
+   "img": "https://doc.conciertos.club/doc/c/2027/themonster_20270222.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-130399",
+   "src": "Conciertos.Club",
+   "title": "Winona Riders",
+   "artists": [
+    "Winona Riders"
+   ],
+   "genres": [
+    "Rock",
+    "Indie"
+   ],
+   "tags": [
+    "Rock/Rock Alternativo"
+   ],
+   "date": "2027-02-25",
+   "time": "20:30",
+   "venue": "La Lata de Bombillas (Zaragoza)",
+   "price": "desde 17.51 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/130399-winona-riders",
+   "img": "https://conciertos.club/doc/a/2026/a_winonariders.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-121345",
+   "src": "Conciertos.Club",
+   "title": "Macaco",
+   "artists": [
+    "Macaco"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [
+    "Mestizaje/Fusión"
+   ],
+   "date": "2027-02-25",
+   "time": "21:00",
+   "venue": "Oasis Club Teatro (Zaragoza)",
+   "price": "desde 25 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/121345-macaco",
+   "img": "https://doc.conciertos.club/doc/c/2026/macaco20270404.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-130328",
+   "src": "Conciertos.Club",
+   "title": "Martín Bruhn",
+   "artists": [
+    "Martín Bruhn"
+   ],
+   "genres": [
+    "Folk y autor"
+   ],
+   "tags": [
+    "World Music/Música Étnica"
+   ],
+   "date": "2027-02-25",
+   "time": "21:00",
+   "venue": "Rock & Blues Café (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/130328-martin-bruhn",
+   "img": "https://doc.conciertos.club/doc/c/2027/martinbruhn_20270225.jpg",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "gz-1018139",
@@ -2876,8 +4617,33 @@
     {
      "src": "Agenda Zaragoza",
      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317643"
+    },
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130383-gara-duran"
     }
    ]
+  },
+  {
+   "id": "cc-130429",
+   "src": "Conciertos.Club",
+   "title": "Catherine Russell",
+   "artists": [
+    "Catherine Russell"
+   ],
+   "genres": [
+    "Jazz, blues y soul"
+   ],
+   "tags": [
+    "Jazz/Swing"
+   ],
+   "date": "2027-02-26",
+   "time": "20:00",
+   "venue": "Auditorio de Zaragoza - Sala Mozart (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/130429-catherine-russell",
+   "img": "https://doc.conciertos.club/doc/c/2027/catherinerus_20270226.jpg",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "gz-1018175",
@@ -2932,7 +4698,100 @@
    "price": "desde 27.5 €",
    "url": "https://www.laganzua.net/conciertos/ginebras-zaragoza-1015980",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/ginebras-2027.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/119663-ginebras"
+    }
+   ]
+  },
+  {
+   "id": "cc-128587",
+   "src": "Conciertos.Club",
+   "title": "Vértize",
+   "artists": [
+    "Vértize"
+   ],
+   "genres": [
+    "Rock",
+    "Indie"
+   ],
+   "tags": [
+    "Rock/Rock Alternativo"
+   ],
+   "date": "2027-02-26",
+   "time": "21:00",
+   "venue": "Sala Utopía (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/128587-vertize",
+   "img": "https://conciertos.club/doc/a/2026/a_vertize.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-130327",
+   "src": "Conciertos.Club",
+   "title": "The Cherry Boppers",
+   "artists": [
+    "The Cherry Boppers"
+   ],
+   "genres": [
+    "Jazz, blues y soul"
+   ],
+   "tags": [
+    "Jazz/Swing"
+   ],
+   "date": "2027-02-26",
+   "time": "21:00",
+   "venue": "Rock & Blues Café (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/130327-the-cherry-boppers",
+   "img": "https://doc.conciertos.club/doc/c/2027/thecherrybop_20270226.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-130395",
+   "src": "Conciertos.Club",
+   "title": "Error 97 + Capros",
+   "artists": [
+    "Error 97 + Capros"
+   ],
+   "genres": [
+    "Rock",
+    "Pop",
+    "Indie"
+   ],
+   "tags": [
+    "Pop-rock/Indie"
+   ],
+   "date": "2027-02-26",
+   "time": "21:00",
+   "venue": "La Lata de Bombillas (Zaragoza)",
+   "price": "desde 13.5 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/130395-error-97-capros",
+   "img": "https://doc.conciertos.club/doc/c/2027/error97capro_20270226.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-129949",
+   "src": "Conciertos.Club",
+   "title": "Bihotza",
+   "artists": [
+    "Bihotza"
+   ],
+   "genres": [
+    "Metal y punk"
+   ],
+   "tags": [
+    "Punk/Hardcore"
+   ],
+   "date": "2027-02-26",
+   "time": "22:00",
+   "venue": "La Casa Del Loco (Zaragoza)",
+   "price": "desde 16.5 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/129949-bihotza",
+   "img": "https://doc.conciertos.club/doc/c/2027/bihotzazarag_20270226.jpg",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "gz-1018140",
@@ -2960,6 +4819,10 @@
     {
      "src": "Agenda Zaragoza",
      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317645"
+    },
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/123962-rodrigo-cuevas"
     }
    ]
   },
@@ -2984,7 +4847,13 @@
    "price": "desde 24 €",
    "url": "https://www.laganzua.net/conciertos/metrika-zaragoza-1017032",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/metrika-2027.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130358-metrika"
+    }
+   ]
   },
   {
    "id": "gz-1016571",
@@ -2996,7 +4865,10 @@
    "genres": [
     "Folk y autor"
    ],
-   "tags": [],
+   "tags": [
+    "World Music",
+    "Mestizaje"
+   ],
    "date": "2027-03-04",
    "time": "20:30",
    "venue": "Sala López",
@@ -3004,7 +4876,33 @@
    "url": "https://www.laganzua.net/conciertos/balkan-paradise-orchestra-zaragoza-1016571",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/balkan-paradise-orchestra-2026.jpg",
    "first_seen": "2026-11-28",
-   "also": []
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/122273-balkan-paradise-orchestra"
+    }
+   ]
+  },
+  {
+   "id": "cc-129065",
+   "src": "Conciertos.Club",
+   "title": "No Konforme + Laura Dsk",
+   "artists": [
+    "No Konforme + Laura Dsk"
+   ],
+   "genres": [
+    "Metal y punk"
+   ],
+   "tags": [
+    "Punk/Hardcore"
+   ],
+   "date": "2027-03-05",
+   "time": "20:30",
+   "venue": "Roze (Zaragoza)",
+   "price": "desde 16.5 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/129065-no-konforme-laura-dsk",
+   "img": "https://doc.conciertos.club/doc/c/2027/nokonformela_20270305.jpg",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "gz-1017390",
@@ -3023,10 +4921,81 @@
    "date": "2027-03-05",
    "time": "21:00",
    "venue": "Sala Oasis",
-   "price": "",
+   "price": "desde 23 €",
    "url": "https://www.laganzua.net/conciertos/ill-pekeno-ergo-pro-zaragoza-1017390",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/ill-pekeno-ergo-pro-2027.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/127996-ill-pekeno-ergo-pro"
+    }
+   ]
+  },
+  {
+   "id": "cc-130394",
+   "src": "Conciertos.Club",
+   "title": "Alison Darwin + Supercremalleras",
+   "artists": [
+    "Alison Darwin + Supercremalleras"
+   ],
+   "genres": [
+    "Rock",
+    "Pop",
+    "Indie"
+   ],
+   "tags": [
+    "Pop-rock/Indie"
+   ],
+   "date": "2027-03-05",
+   "time": "21:00",
+   "venue": "La Lata de Bombillas (Zaragoza)",
+   "price": "desde 13.41 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/130394-alison-darwin-supercremalleras",
+   "img": "https://doc.conciertos.club/doc/c/2027/alisondarwin_20270305.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-130478",
+   "src": "Conciertos.Club",
+   "title": "Andy",
+   "artists": [
+    "Andy"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [
+    "Música ligera"
+   ],
+   "date": "2027-03-05",
+   "time": "21:30",
+   "venue": "Teatro de las Esquinas (Zaragoza)",
+   "price": "desde 27.5 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/130478-andy",
+   "img": "https://doc.conciertos.club/doc/c/2027/andygirarena_20270305.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-130428",
+   "src": "Conciertos.Club",
+   "title": "Puro Relajo",
+   "artists": [
+    "Puro Relajo"
+   ],
+   "genres": [
+    "Folk y autor"
+   ],
+   "tags": [
+    "World Music/Música Étnica"
+   ],
+   "date": "2027-03-06",
+   "time": "19:30",
+   "venue": "Auditorio de Zaragoza - Sala Mozart (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/130428-puro-relajo",
+   "img": "https://doc.conciertos.club/doc/c/2027/purorelajo_20270306.jpg",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "gz-1017898",
@@ -3048,7 +5017,13 @@
    "price": "desde 22 €",
    "url": "https://www.laganzua.net/conciertos/inigo-quintero-zaragoza-1017898",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/inigo-quintero-2026.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130381-inigo-quintero"
+    }
+   ]
   },
   {
    "id": "gz-1017435",
@@ -3073,7 +5048,101 @@
    "price": "desde 17.61 €",
    "url": "https://www.laganzua.net/conciertos/anabel-lee-zaragoza-1017435",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/anabel-lee-2026.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/129005-anabel-lee"
+    }
+   ]
+  },
+  {
+   "id": "cc-130326",
+   "src": "Conciertos.Club",
+   "title": "Jodie Cash",
+   "artists": [
+    "Jodie Cash"
+   ],
+   "genres": [
+    "Rock",
+    "Folk y autor"
+   ],
+   "tags": [
+    "Americana/Folk Rock/Country"
+   ],
+   "date": "2027-03-06",
+   "time": "21:00",
+   "venue": "Rock & Blues Café (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/130326-jodie-cash",
+   "img": "https://doc.conciertos.club/doc/c/2027/jodiecash_20270306.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-130517",
+   "src": "Conciertos.Club",
+   "title": "Da Igual",
+   "artists": [
+    "Da Igual"
+   ],
+   "genres": [
+    "Rock",
+    "Pop",
+    "Indie"
+   ],
+   "tags": [
+    "Pop-rock/Indie"
+   ],
+   "date": "2027-03-06",
+   "time": "21:30",
+   "venue": "La Casa Del Loco (Zaragoza)",
+   "price": "desde 19.8 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/130517-da-igual",
+   "img": "https://conciertos.club/doc/a/2023/a_daigual.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-130482",
+   "src": "Conciertos.Club",
+   "title": "Mafalda Cardenal",
+   "artists": [
+    "Mafalda Cardenal"
+   ],
+   "genres": [
+    "Folk y autor"
+   ],
+   "tags": [
+    "Folk"
+   ],
+   "date": "2027-03-06",
+   "time": "22:00",
+   "venue": "Oasis Club Teatro (Zaragoza)",
+   "price": "desde 24.5 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/130482-mafalda-cardenal",
+   "img": "https://doc.conciertos.club/doc/c/2027/mafaldacarde_20270306.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-127818",
+   "src": "Conciertos.Club",
+   "title": "Elliott Murphy",
+   "artists": [
+    "Elliott Murphy"
+   ],
+   "genres": [
+    "Rock",
+    "Indie"
+   ],
+   "tags": [
+    "Rock/Rock Alternativo"
+   ],
+   "date": "2027-03-11",
+   "time": "21:00",
+   "venue": "Teatro de las Esquinas (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/127818-elliott-murphy",
+   "img": "https://doc.conciertos.club/doc/c/2027/elliottmur_20270122.jpg",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "gz-1018283",
@@ -3098,6 +5167,134 @@
    "first_seen": "2026-11-28"
   },
   {
+   "id": "cc-130324",
+   "src": "Conciertos.Club",
+   "title": "J Teixi Band",
+   "artists": [
+    "J Teixi Band"
+   ],
+   "genres": [
+    "Jazz, blues y soul"
+   ],
+   "tags": [
+    "Blues/RNB"
+   ],
+   "date": "2027-03-12",
+   "time": "21:00",
+   "venue": "Rock & Blues Café (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/130324-j-teixi-band",
+   "img": "https://conciertos.club/doc/a/2020/a_jteixiband.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-130636",
+   "src": "Conciertos.Club",
+   "title": "500 Noches Banda. Tributo a Joaquín Sabina",
+   "artists": [
+    "500 Noches Banda. Tributo a Joaquín Sabina"
+   ],
+   "genres": [
+    "Tributos"
+   ],
+   "tags": [
+    "Versiones/Tributos"
+   ],
+   "date": "2027-03-12",
+   "time": "21:00",
+   "venue": "Teatro de las Esquinas (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/130636-500-noches-banda-tributo-a-joaquin-sabina",
+   "img": "",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-127080",
+   "src": "Conciertos.Club",
+   "title": "Radiobleach. Tributo a Nirvana + Black Hole Jam. Tributo a Pearl Jam y Soundgarden + Foo Fakers. Tributo a Foo Fighters + The Rooster Project. Tributo a Alice in Chains",
+   "artists": [
+    "Radiobleach. Tributo a Nirvana + Black Hole Jam. Tributo a Pearl Jam y Soundgarden + Foo Fakers. Tributo a Foo Fighters + The Rooster Project. Tributo a Alice in Chains"
+   ],
+   "genres": [
+    "Tributos"
+   ],
+   "tags": [
+    "Versiones/Tributos"
+   ],
+   "date": "2027-03-12",
+   "time": "22:00",
+   "venue": "La Casa Del Loco (Zaragoza)",
+   "price": "desde 14.3 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/127080-radiobleach-tributo-a-nirvana-black-hole-jam-tributo-a-pearl-jam-y-soundgarden-foo-fakers-tributo-a-foo-fighters-the-rooster-project-tributo-a-alice-in-chains",
+   "img": "https://conciertos.club/doc/c/2026/c_grungexxl.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-130516",
+   "src": "Conciertos.Club",
+   "title": "Itaca Band",
+   "artists": [
+    "Itaca Band"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [
+    "Mestizaje/Fusión"
+   ],
+   "date": "2027-03-13",
+   "time": "21:00",
+   "venue": "Sala López (Zaragoza)",
+   "price": "desde 19.8 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/130516-itaca-band",
+   "img": "https://doc.conciertos.club/doc/c/2027/itaca_20270313.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-130635",
+   "src": "Conciertos.Club",
+   "title": "Sons of Aguirre + Scila",
+   "artists": [
+    "Sons of Aguirre + Scila"
+   ],
+   "genres": [
+    "Urbano y rap"
+   ],
+   "tags": [
+    "Hip-Hop"
+   ],
+   "date": "2027-03-13",
+   "time": "22:00",
+   "venue": "Oasis Club Teatro (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/130635-sons-of-aguirre-scila",
+   "img": "https://conciertos.club/doc/a/2017/a_sonsofaguirre.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-125938",
+   "src": "Conciertos.Club",
+   "title": "Paula Koops",
+   "artists": [
+    "Paula Koops"
+   ],
+   "genres": [
+    "Rock",
+    "Pop",
+    "Indie"
+   ],
+   "tags": [
+    "Pop-rock/Indie"
+   ],
+   "date": "2027-03-14",
+   "time": "20:00",
+   "venue": "Oasis Club Teatro (Zaragoza)",
+   "price": "desde 25.21 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/125938-paula-koops",
+   "img": "https://doc.conciertos.club/doc/c/2027/paulakoops_20270314.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "gz-1017855",
    "src": "La Ganzúa",
    "title": "Siempre Héroes",
@@ -3119,6 +5316,93 @@
    "url": "https://www.laganzua.net/conciertos/siempre-heroes-tributo-a-heroes-del-silencio-zaragoza-1017855",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/siempre-heroes-2027.jpg",
    "first_seen": "2026-11-28"
+  },
+  {
+   "id": "cc-129099",
+   "src": "Conciertos.Club",
+   "title": "The Héroes Experience. Tributo a Héroes del Silencio",
+   "artists": [
+    "The Héroes Experience. Tributo a Héroes del Silencio"
+   ],
+   "genres": [
+    "Tributos"
+   ],
+   "tags": [
+    "Versiones/Tributos"
+   ],
+   "date": "2027-03-19",
+   "time": "21:00",
+   "venue": "Sala Multiusos del Auditorio (Zaragoza)",
+   "price": "desde 38.5 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/129099-the-heroes-experience-tributo-a-heroes-del-silencio",
+   "img": "https://conciertos.club/doc/c/2026/c_theheroes2610.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-130331",
+   "src": "Conciertos.Club",
+   "title": "Connie & The Rockets",
+   "artists": [
+    "Connie & The Rockets"
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "tags": [
+    "Rock and roll/Garage"
+   ],
+   "date": "2027-03-19",
+   "time": "21:00",
+   "venue": "Rock & Blues Café (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/130331-connie-the-rockets",
+   "img": "https://doc.conciertos.club/doc/c/2027/connieandthe_20270319.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-130393",
+   "src": "Conciertos.Club",
+   "title": "Nadie Patín",
+   "artists": [
+    "Nadie Patín"
+   ],
+   "genres": [
+    "Rock",
+    "Pop",
+    "Indie"
+   ],
+   "tags": [
+    "Pop-rock/Indie"
+   ],
+   "date": "2027-03-19",
+   "time": "21:00",
+   "venue": "La Lata de Bombillas (Zaragoza)",
+   "price": "desde 12.4 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/130393-nadie-patin",
+   "img": "https://doc.conciertos.club/doc/c/2027/nadiepatin_20270319.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-128581",
+   "src": "Conciertos.Club",
+   "title": "Sarria",
+   "artists": [
+    "Sarria"
+   ],
+   "genres": [
+    "Rock",
+    "Indie"
+   ],
+   "tags": [
+    "Rock/Rock Alternativo"
+   ],
+   "date": "2027-03-20",
+   "time": "21:00",
+   "venue": "Rock & Blues Café (Zaragoza)",
+   "price": "desde 16 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/128581-sarria",
+   "img": "https://conciertos.club/doc/a/2026/a_sarria.jpg",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "gz-1018452",
@@ -3189,6 +5473,70 @@
    "first_seen": "2026-11-28"
   },
   {
+   "id": "cc-130338",
+   "src": "Conciertos.Club",
+   "title": "Brioles",
+   "artists": [
+    "Brioles"
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "tags": [
+    "Rock and roll/Garage"
+   ],
+   "date": "2027-04-02",
+   "time": "21:00",
+   "venue": "Rock & Blues Café (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/130338-brioles",
+   "img": "https://doc.conciertos.club/doc/c/2027/losbrioles_20270402.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-130405",
+   "src": "Conciertos.Club",
+   "title": "La Azotea",
+   "artists": [
+    "La Azotea"
+   ],
+   "genres": [
+    "Rock",
+    "Indie"
+   ],
+   "tags": [
+    "Rock/Rock Alternativo"
+   ],
+   "date": "2027-04-02",
+   "time": "21:00",
+   "venue": "La Lata de Bombillas (Zaragoza)",
+   "price": "desde 12 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/130405-la-azotea",
+   "img": "https://conciertos.club/doc/a/2024/a_laazotea.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-130638",
+   "src": "Conciertos.Club",
+   "title": "Barry B",
+   "artists": [
+    "Barry B"
+   ],
+   "genres": [
+    "Urbano y rap"
+   ],
+   "tags": [
+    "Urbana/Reggaeton/Trap"
+   ],
+   "date": "2027-04-02",
+   "time": "22:00",
+   "venue": "Oasis Club Teatro (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/130638-barry-b",
+   "img": "https://conciertos.club/doc/a/2025/a_barryb.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "gz-1017974",
    "src": "La Ganzúa",
    "title": "Foyone",
@@ -3208,7 +5556,100 @@
    "price": "desde 24.2 €",
    "url": "https://www.laganzua.net/conciertos/foyone-zaragoza-1017974",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/foyone-2027.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130504-foyone"
+    }
+   ]
+  },
+  {
+   "id": "cc-130398",
+   "src": "Conciertos.Club",
+   "title": "Holywater",
+   "artists": [
+    "Holywater"
+   ],
+   "genres": [
+    "Rock",
+    "Indie"
+   ],
+   "tags": [
+    "Rock/Rock Alternativo"
+   ],
+   "date": "2027-04-03",
+   "time": "20:30",
+   "venue": "La Lata de Bombillas (Zaragoza)",
+   "price": "desde 16.5 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/130398-holywater",
+   "img": "https://doc.conciertos.club/doc/c/2027/holywater_20270403.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-130637",
+   "src": "Conciertos.Club",
+   "title": "Mda",
+   "artists": [
+    "Mda"
+   ],
+   "genres": [
+    "Urbano y rap"
+   ],
+   "tags": [
+    "Urbana/Reggaeton/Trap"
+   ],
+   "date": "2027-04-05",
+   "time": "22:00",
+   "venue": "Oasis Club Teatro (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/130637-mda",
+   "img": "https://conciertos.club/doc/a/2026/a_mda.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-130477",
+   "src": "Conciertos.Club",
+   "title": "Mercedes Cañas",
+   "artists": [
+    "Mercedes Cañas"
+   ],
+   "genres": [
+    "Rock",
+    "Pop",
+    "Indie"
+   ],
+   "tags": [
+    "Pop-rock/Indie"
+   ],
+   "date": "2027-04-09",
+   "time": "22:00",
+   "venue": "La Casa Del Loco (Zaragoza)",
+   "price": "desde 24.5 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/130477-mercedes-canas",
+   "img": "https://doc.conciertos.club/doc/c/2027/mercedescana_20270409.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-125952",
+   "src": "Conciertos.Club",
+   "title": "Izaro",
+   "artists": [
+    "Izaro"
+   ],
+   "genres": [
+    "Folk y autor"
+   ],
+   "tags": [
+    "Cantautores"
+   ],
+   "date": "2027-04-10",
+   "time": "19:30",
+   "venue": "Sala López (Zaragoza)",
+   "price": "desde 19.8 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/125952-izaro",
+   "img": "https://doc.conciertos.club/doc/c/2027/izaro_20270410.jpg",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "gz-1018516",
@@ -3236,6 +5677,72 @@
    "first_seen": "2026-11-28"
   },
   {
+   "id": "cc-123928",
+   "src": "Conciertos.Club",
+   "title": "Amor Líquido",
+   "artists": [
+    "Amor Líquido"
+   ],
+   "genres": [
+    "Rock",
+    "Pop",
+    "Indie"
+   ],
+   "tags": [
+    "Pop-rock/Indie"
+   ],
+   "date": "2027-04-10",
+   "time": "21:00",
+   "venue": "La Lata de Bombillas (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/123928-amor-liquido",
+   "img": "https://conciertos.club/doc/a/2026/a_amorliquido.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-123961",
+   "src": "Conciertos.Club",
+   "title": "Alchemy Project. Tributo a Dire Straits",
+   "artists": [
+    "Alchemy Project. Tributo a Dire Straits"
+   ],
+   "genres": [
+    "Tributos"
+   ],
+   "tags": [
+    "Versiones/Tributos"
+   ],
+   "date": "2027-04-10",
+   "time": "21:00",
+   "venue": "Auditorio de Zaragoza - Sala Mozart (Zaragoza)",
+   "price": "desde 32 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/123961-alchemy-project-tributo-a-dire-straits",
+   "img": "https://conciertos.club/doc/a/2023/a_alchemyproject.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-130335",
+   "src": "Conciertos.Club",
+   "title": "The Hanging Stars",
+   "artists": [
+    "The Hanging Stars"
+   ],
+   "genres": [
+    "Rock",
+    "Indie"
+   ],
+   "tags": [
+    "Rock/Rock Alternativo"
+   ],
+   "date": "2027-04-14",
+   "time": "21:00",
+   "venue": "Rock & Blues Café (Zaragoza)",
+   "price": "desde 17 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/130335-the-hanging-stars",
+   "img": "https://doc.conciertos.club/doc/c/2027/thehangingst_20270414.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "gz-1018551",
    "src": "La Ganzúa",
    "title": "Rulo Y La Contrabanda",
@@ -3258,6 +5765,73 @@
    "first_seen": "2026-11-28"
   },
   {
+   "id": "cc-125902",
+   "src": "Conciertos.Club",
+   "title": "Elephant Stone",
+   "artists": [
+    "Elephant Stone"
+   ],
+   "genres": [
+    "Rock",
+    "Pop",
+    "Indie"
+   ],
+   "tags": [
+    "Pop-rock/Indie"
+   ],
+   "date": "2027-04-16",
+   "time": "21:00",
+   "venue": "Sala Creedence (Zaragoza)",
+   "price": "desde 16 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/125902-elephant-stone",
+   "img": "https://doc.conciertos.club/doc/c/2027/elephantst_20270416.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-130518",
+   "src": "Conciertos.Club",
+   "title": "Un pingüino en mi ascensor",
+   "artists": [
+    "Un pingüino en mi ascensor"
+   ],
+   "genres": [
+    "Rock",
+    "Pop",
+    "Indie"
+   ],
+   "tags": [
+    "Pop-rock/Indie"
+   ],
+   "date": "2027-04-16",
+   "time": "21:00",
+   "venue": "Roze (Zaragoza)",
+   "price": "desde 24 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/130518-un-pinguino-en-mi-ascensor",
+   "img": "https://conciertos.club/doc/a/2017/a_unpinguinoenmiascensor.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-128175",
+   "src": "Conciertos.Club",
+   "title": "Abbey Road. Tributo a The Beatles",
+   "artists": [
+    "Abbey Road. Tributo a The Beatles"
+   ],
+   "genres": [
+    "Tributos"
+   ],
+   "tags": [
+    "Versiones/Tributos"
+   ],
+   "date": "2027-04-18",
+   "time": "21:00",
+   "venue": "Auditorio de Zaragoza - Sala Mozart (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/128175-abbey-road-tributo-a-the-beatles",
+   "img": "https://doc.conciertos.club/doc/c/2026/poster-1790767980.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "gz-1017181",
    "src": "La Ganzúa",
    "title": "Talco",
@@ -3278,7 +5852,139 @@
    "price": "desde 25 €",
    "url": "https://www.laganzua.net/conciertos/talco-zaragoza-1017181",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/talco-2027.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/126006-talco"
+    }
+   ]
+  },
+  {
+   "id": "cc-130479",
+   "src": "Conciertos.Club",
+   "title": "Marwan",
+   "artists": [
+    "Marwan"
+   ],
+   "genres": [
+    "Folk y autor"
+   ],
+   "tags": [
+    "Cantautores"
+   ],
+   "date": "2027-04-22",
+   "time": "22:00",
+   "venue": "Oasis Club Teatro (Zaragoza)",
+   "price": "desde 33 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/130479-marwan",
+   "img": "https://doc.conciertos.club/doc/c/2027/marwanenzara_20270422.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-130645",
+   "src": "Conciertos.Club",
+   "title": "Félis",
+   "artists": [
+    "Félis"
+   ],
+   "genres": [
+    "Folk y autor"
+   ],
+   "tags": [
+    "Cantautores"
+   ],
+   "date": "2027-04-23",
+   "time": "21:00",
+   "venue": "Rock & Blues Café (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/130645-felis",
+   "img": "",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-130644",
+   "src": "Conciertos.Club",
+   "title": "Marwan",
+   "artists": [
+    "Marwan"
+   ],
+   "genres": [
+    "Folk y autor"
+   ],
+   "tags": [
+    "Cantautores"
+   ],
+   "date": "2027-04-23",
+   "time": "22:00",
+   "venue": "Oasis Club Teatro (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/130644-marwan",
+   "img": "https://conciertos.club/doc/a/2026/a_marwan.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-125943",
+   "src": "Conciertos.Club",
+   "title": "Morodo & Okoumé Lions",
+   "artists": [
+    "Morodo & Okoumé Lions"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [
+    "Reggae/Ska"
+   ],
+   "date": "2027-04-24",
+   "time": "20:00",
+   "venue": "Sala López (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/125943-morodo-okoume-lions",
+   "img": "https://conciertos.club/doc/a/2017/a_morodo.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-128147",
+   "src": "Conciertos.Club",
+   "title": "Ben Poole",
+   "artists": [
+    "Ben Poole"
+   ],
+   "genres": [
+    "Jazz, blues y soul"
+   ],
+   "tags": [
+    "Blues/RNB"
+   ],
+   "date": "2027-04-24",
+   "time": "21:00",
+   "venue": "Rock & Blues Café (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/128147-ben-poole",
+   "img": "https://doc.conciertos.club/doc/c/2027/benpooleen_20270423.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-130642",
+   "src": "Conciertos.Club",
+   "title": "Ana Carla Maza",
+   "artists": [
+    "Ana Carla Maza"
+   ],
+   "genres": [
+    "Jazz, blues y soul"
+   ],
+   "tags": [
+    "Jazz/Swing"
+   ],
+   "date": "2027-04-24",
+   "time": "22:00",
+   "venue": "Oasis Club Teatro (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/130642-ana-carla-maza",
+   "img": "https://conciertos.club/doc/a/2026/a_anacarlamaza.jpg",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "gz-1017815",
@@ -3301,7 +6007,126 @@
    "price": "desde 19.8 €",
    "url": "https://www.laganzua.net/conciertos/nerve-agent-zaragoza-1017815",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/nerve-agent-2026.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130641-nerve-agent"
+    }
+   ]
+  },
+  {
+   "id": "cc-131741",
+   "src": "Conciertos.Club",
+   "title": "Estados de ánimo. Tributo a El Canto del Loco",
+   "artists": [
+    "Estados de ánimo. Tributo a El Canto del Loco"
+   ],
+   "genres": [
+    "Tributos"
+   ],
+   "tags": [
+    "Versiones/Tributos"
+   ],
+   "date": "2027-05-01",
+   "time": "22:00",
+   "venue": "Oasis Club Teatro (Zaragoza)",
+   "price": "desde 19.53 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/131741-estados-de-animo-tributo-a-el-canto-del-loco",
+   "img": "https://doc.conciertos.club/doc/c/2027/tributoaelca_20270501.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-122728",
+   "src": "Conciertos.Club",
+   "title": "La Banda Sabinera",
+   "artists": [
+    "La Banda Sabinera"
+   ],
+   "genres": [
+    "Tributos"
+   ],
+   "tags": [
+    "Versiones/Tributos"
+   ],
+   "date": "2027-05-02",
+   "time": "18:30",
+   "venue": "Auditorio de Zaragoza - Sala Mozart (Zaragoza)",
+   "price": "desde 33 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/122728-la-banda-sabinera",
+   "img": "",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-129244",
+   "src": "Conciertos.Club",
+   "title": "SFDK",
+   "artists": [
+    "SFDK"
+   ],
+   "genres": [
+    "Urbano y rap"
+   ],
+   "tags": [
+    "Hip-Hop"
+   ],
+   "date": "2027-05-07",
+   "time": "21:00",
+   "venue": "Auditorio de Zaragoza - Sala Multiusos (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/129244-sfdk",
+   "img": "https://doc.conciertos.club/doc/c/2026/poster-1792789506.jpg",
+   "first_seen": "2026-12-01",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130640-sfdk"
+    }
+   ]
+  },
+  {
+   "id": "cc-131629",
+   "src": "Conciertos.Club",
+   "title": "Las Dianas",
+   "artists": [
+    "Las Dianas"
+   ],
+   "genres": [
+    "Rock",
+    "Pop",
+    "Indie"
+   ],
+   "tags": [
+    "Pop-rock/Indie"
+   ],
+   "date": "2027-05-07",
+   "time": "21:00",
+   "venue": "La Lata de Bombillas (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/131629-las-dianas",
+   "img": "https://conciertos.club/doc/a/2024/a_lasdianas.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-131756",
+   "src": "Conciertos.Club",
+   "title": "Blake",
+   "artists": [
+    "Blake"
+   ],
+   "genres": [
+    "Urbano y rap"
+   ],
+   "tags": [
+    "Hip-Hop"
+   ],
+   "date": "2027-05-07",
+   "time": "21:00",
+   "venue": "Sala López (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/131756-blake",
+   "img": "https://doc.conciertos.club/doc/c/2026/poster-1795726005.jpg",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "zgz-315794-315286",
@@ -3323,7 +6148,82 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/315794",
    "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/siloeh.png",
    "first_seen": "2026-11-28",
-   "tags": []
+   "tags": [],
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/128249-siloe"
+    }
+   ]
+  },
+  {
+   "id": "cc-125942",
+   "src": "Conciertos.Club",
+   "title": "Miguelichi López",
+   "artists": [
+    "Miguelichi López"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [
+    "Mestizaje/Fusión"
+   ],
+   "date": "2027-05-14",
+   "time": "20:00",
+   "venue": "Sala López (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/125942-miguelichi-lopez",
+   "img": "https://cdn-images.dzcdn.net/images/artist/955317c089e9261323d4273c59100abb/1000x1000-000000-80-0-0.jpg",
+   "first_seen": "2026-12-01",
+   "img_credit": {
+    "src": "Deezer",
+    "url": "https://www.deezer.com/artist/113127552"
+   }
+  },
+  {
+   "id": "cc-130333",
+   "src": "Conciertos.Club",
+   "title": "Índigo",
+   "artists": [
+    "Índigo"
+   ],
+   "genres": [
+    "Tributos"
+   ],
+   "tags": [
+    "Versiones/Tributos"
+   ],
+   "date": "2027-05-14",
+   "time": "21:00",
+   "venue": "Rock & Blues Café (Zaragoza)",
+   "price": "desde 10 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/130333-indigo",
+   "img": "https://doc.conciertos.club/doc/c/2027/indigo_20270514.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-125945",
+   "src": "Conciertos.Club",
+   "title": "El Último Tributo. Tributo a El Último de la Fila",
+   "artists": [
+    "El Último Tributo. Tributo a El Último de la Fila"
+   ],
+   "genres": [
+    "Rock",
+    "Pop",
+    "Indie"
+   ],
+   "tags": [
+    "Pop-rock/Indie"
+   ],
+   "date": "2027-05-15",
+   "time": "21:00",
+   "venue": "Teatro de las Esquinas (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/125945-el-ultimo-tributo-tributo-a-el-ultimo-de-la-fila",
+   "img": "https://conciertos.club/doc/a/2017/a_elultimotributo.jpg",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "gz-1017888",
@@ -3347,7 +6247,34 @@
    "price": "desde 20 €",
    "url": "https://www.laganzua.net/conciertos/viva-belgrado-zaragoza-1017888",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/viva-belgrado-2027.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130639-viva-belgrado"
+    }
+   ]
+  },
+  {
+   "id": "cc-130332",
+   "src": "Conciertos.Club",
+   "title": "The Maharajas",
+   "artists": [
+    "The Maharajas"
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "tags": [
+    "Rock and roll/Garage"
+   ],
+   "date": "2027-05-19",
+   "time": "21:00",
+   "venue": "Rock & Blues Café (Zaragoza)",
+   "price": "desde 15 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/130332-the-maharajas",
+   "img": "https://conciertos.club/doc/a/2023/a_themaharajas.jpg",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "gz-1017886",
@@ -3389,10 +6316,16 @@
    "date": "2027-05-22",
    "time": "20:00",
    "venue": "Sala Multiusos Auditorio De Zaragoza",
-   "price": "",
+   "price": "desde 49.5 €",
    "url": "https://www.laganzua.net/conciertos/stratovarius-zaragoza-1018537",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/stratovarius-2027g.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/128825-mago-de-oz-obus-stratovarius"
+    }
+   ]
   },
   {
    "id": "gz-1017692",
@@ -3419,6 +6352,93 @@
    "first_seen": "2026-11-28"
   },
   {
+   "id": "cc-130654",
+   "src": "Conciertos.Club",
+   "title": "Los Punsetes",
+   "artists": [
+    "Los Punsetes"
+   ],
+   "genres": [
+    "Rock",
+    "Pop",
+    "Indie"
+   ],
+   "tags": [
+    "Pop-rock/Indie"
+   ],
+   "date": "2027-05-22",
+   "time": "22:00",
+   "venue": "Oasis Club Teatro (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/130654-los-punsetes",
+   "img": "https://conciertos.club/doc/a/2019/a_lospunsetes.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-130227",
+   "src": "Conciertos.Club",
+   "title": "The Muggs",
+   "artists": [
+    "The Muggs"
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "tags": [
+    "Rock and roll/Garage"
+   ],
+   "date": "2027-05-27",
+   "time": "21:00",
+   "venue": "Rock & Blues Café (Zaragoza)",
+   "price": "desde 25 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/130227-the-muggs",
+   "img": "https://doc.conciertos.club/doc/c/2026/poster-1794045410.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-130653",
+   "src": "Conciertos.Club",
+   "title": "Burning",
+   "artists": [
+    "Burning"
+   ],
+   "genres": [
+    "Rock",
+    "Indie"
+   ],
+   "tags": [
+    "Rock/Rock Alternativo"
+   ],
+   "date": "2027-05-30",
+   "time": "22:00",
+   "venue": "Oasis Club Teatro (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/130653-burning",
+   "img": "https://conciertos.club/doc/a/2017/a_burning.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-130652",
+   "src": "Conciertos.Club",
+   "title": "Orquesta Nacional de España",
+   "artists": [
+    "Orquesta Nacional de España"
+   ],
+   "genres": [
+    "Clásica"
+   ],
+   "tags": [
+    "Clásica"
+   ],
+   "date": "2027-06-02",
+   "time": "19:30",
+   "venue": "Auditorio de Zaragoza - Sala Luis Galve (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/130652-orquesta-nacional-de-espana",
+   "img": "https://conciertos.club/doc/a/2020/a_one.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "zgz-315810-315303",
    "src": "Agenda Zaragoza",
    "title": "Federico Albanese. The Blue Hour",
@@ -3438,6 +6458,27 @@
    "tags": []
   },
   {
+   "id": "cc-130651",
+   "src": "Conciertos.Club",
+   "title": "Estrella Morente",
+   "artists": [
+    "Estrella Morente"
+   ],
+   "genres": [
+    "Flamenco"
+   ],
+   "tags": [
+    "Flamenco/Copla"
+   ],
+   "date": "2027-06-12",
+   "time": "20:00",
+   "venue": "Auditorio de Zaragoza - Sala Mozart (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/130651-estrella-morente",
+   "img": "https://conciertos.club/doc/a/2024/a_estrellamorente.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "gz-1017364",
    "src": "La Ganzúa",
    "title": "David Bisbal",
@@ -3448,7 +6489,9 @@
     "Rock",
     "Pop"
    ],
-   "tags": [],
+   "tags": [
+    "Pop Rock"
+   ],
    "date": "2027-06-12",
    "time": "21:00",
    "venue": "Pabellón Príncipe Felipe",
@@ -3460,6 +6503,10 @@
     {
      "src": "Agenda Zaragoza",
      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/315795"
+    },
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/128269-david-bisbal"
     }
    ]
   },
@@ -3482,10 +6529,16 @@
    "date": "2027-06-19",
    "time": "21:00",
    "venue": "Pabellón Príncipe Felipe",
-   "price": "",
+   "price": "desde 38 €",
    "url": "https://www.laganzua.net/conciertos/ultraligera-zaragoza-1018600",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/ultraligera-2027.jpg",
-   "first_seen": "2026-11-29"
+   "first_seen": "2026-11-29",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/131586-ultraligera"
+    }
+   ]
   },
   {
    "id": "gz-1018418",
@@ -3507,7 +6560,13 @@
    "price": "desde 59.4 €",
    "url": "https://www.laganzua.net/conciertos/alejandro-sanz-zaragoza-1018418",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/alejandro-sanz-2027.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/131091-alejandro-sanz"
+    }
+   ]
   },
   {
    "id": "gz-1018234",
@@ -3520,16 +6579,15 @@
     "Rock",
     "Pop"
    ],
-   "tags": [
-    "Pop Rock"
-   ],
+   "tags": [],
    "date": "2027-07-02",
    "time": "22:00",
    "venue": "Estadio Ibercaja",
    "price": "desde 60 €",
    "url": "https://www.laganzua.net/conciertos/dani-martin-zaragoza-1018234",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/dani-martin-2027.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": []
   },
   {
    "id": "gz-1017829",
@@ -3551,7 +6609,13 @@
    "price": "desde 59 €",
    "url": "https://www.laganzua.net/conciertos/arde-bogota-zaragoza-1017829",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/arde-bogota-2027.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/128931-arde-bogota"
+    }
+   ]
   },
   {
    "id": "gz-1016302",
@@ -3572,10 +6636,16 @@
    "date": "2027-09-04",
    "time": "21:00",
    "venue": "Antiguo Campo De Fútbol",
-   "price": "",
+   "price": "desde 55.5 €",
    "url": "https://www.laganzua.net/conciertos/el-barrio-ejea-de-los-caballeros-1016302",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/el-barrio-2027.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/120241-el-barrio"
+    }
+   ]
   },
   {
    "id": "gz-1017715",
@@ -3588,15 +6658,173 @@
     "Rock",
     "Metal y punk"
    ],
-   "tags": [],
+   "tags": [
+    "Hard Rock",
+    "Metal"
+   ],
    "date": "2027-09-18",
    "time": "20:00",
-   "venue": "Sala Multiusos Auditorio de Zaragoza",
+   "venue": "Sala Multiusos Auditorio De Zaragoza",
    "price": "desde 49.5 €",
    "url": "https://www.laganzua.net/conciertos/gotthard-zaragoza-1017715",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/gotthard-2027.jpg",
-   "first_seen": "2026-11-28",
-   "also": []
+   "first_seen": "2026-11-28"
+  },
+  {
+   "id": "cc-123947",
+   "src": "Conciertos.Club",
+   "title": "Alejandro Astola",
+   "artists": [
+    "Alejandro Astola"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [
+    "Mestizaje/Fusión"
+   ],
+   "date": "2027-09-25",
+   "time": "22:00",
+   "venue": "Oasis Club Teatro (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/123947-alejandro-astola",
+   "img": "https://cdn-images.dzcdn.net/images/artist/f0a2730a36757ff96147ddc6227a8994/1000x1000-000000-80-0-0.jpg",
+   "first_seen": "2026-12-01",
+   "img_credit": {
+    "src": "Deezer",
+    "url": "https://www.deezer.com/artist/9420114"
+   }
+  },
+  {
+   "id": "cc-130649",
+   "src": "Conciertos.Club",
+   "title": "Alejandro Astola",
+   "artists": [
+    "Alejandro Astola"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [
+    "Mestizaje/Fusión"
+   ],
+   "date": "2027-09-26",
+   "time": "22:00",
+   "venue": "Oasis Club Teatro (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/130649-alejandro-astola",
+   "img": "https://cdn-images.dzcdn.net/images/artist/f0a2730a36757ff96147ddc6227a8994/1000x1000-000000-80-0-0.jpg",
+   "first_seen": "2026-12-01",
+   "img_credit": {
+    "src": "Deezer",
+    "url": "https://www.deezer.com/artist/9420114"
+   }
+  },
+  {
+   "id": "cc-131768",
+   "src": "Conciertos.Club",
+   "title": "Jarfaiter",
+   "artists": [
+    "Jarfaiter"
+   ],
+   "genres": [
+    "Urbano y rap"
+   ],
+   "tags": [
+    "Hip-Hop"
+   ],
+   "date": "2027-10-02",
+   "time": "21:00",
+   "venue": "Oasis Club Teatro (Zaragoza)",
+   "price": "desde 20 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/131768-jarfaiter",
+   "img": "https://doc.conciertos.club/doc/c/2026/jimmy-jazz-gasteiz20270129.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-130648",
+   "src": "Conciertos.Club",
+   "title": "Jarfaiter",
+   "artists": [
+    "Jarfaiter"
+   ],
+   "genres": [
+    "Urbano y rap"
+   ],
+   "tags": [
+    "Hip-Hop"
+   ],
+   "date": "2027-10-03",
+   "time": "22:00",
+   "venue": "Oasis Club Teatro (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/130648-jarfaiter",
+   "img": "https://doc.conciertos.club/doc/c/2026/jimmy-jazz-gasteiz20270129.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-131784",
+   "src": "Conciertos.Club",
+   "title": "Policarpo 318",
+   "artists": [
+    "Policarpo 318"
+   ],
+   "genres": [
+    "Urbano y rap"
+   ],
+   "tags": [
+    "Urbana/Reggaeton/Trap"
+   ],
+   "date": "2027-10-30",
+   "time": "21:00",
+   "venue": "Sala López (Zaragoza)",
+   "price": "desde 15 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/131784-policarpo-318",
+   "img": "",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-130647",
+   "src": "Conciertos.Club",
+   "title": "Robert Jon & The Wreck",
+   "artists": [
+    "Robert Jon & The Wreck"
+   ],
+   "genres": [
+    "Rock",
+    "Indie"
+   ],
+   "tags": [
+    "Rock/Rock Alternativo"
+   ],
+   "date": "2027-11-03",
+   "time": "21:30",
+   "venue": "Oasis Club Teatro (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/130647-robert-jon-the-wreck",
+   "img": "https://conciertos.club/doc/a/2023/a_robertjonandthewreck.jpg",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-130646",
+   "src": "Conciertos.Club",
+   "title": "PuroIndie. Tributo al Indie Español",
+   "artists": [
+    "PuroIndie. Tributo al Indie Español"
+   ],
+   "genres": [
+    "Tributos"
+   ],
+   "tags": [
+    "Versiones/Tributos"
+   ],
+   "date": "2027-11-05",
+   "time": "21:00",
+   "venue": "Sala Z (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/130646-puroindie-tributo-al-indie-espanol",
+   "img": "https://conciertos.club/doc/a/2026/a_puroindie.jpg",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "gz-1017502",
@@ -3620,7 +6848,13 @@
    "price": "desde 27 €",
    "url": "https://www.laganzua.net/conciertos/tierra-santa-zaragoza-1017502",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/tierra-santa-2027.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130505-tierra-santa"
+    }
+   ]
   },
   {
    "id": "gz-1017018",
@@ -3643,7 +6877,13 @@
    "price": "desde 27.5 €",
    "url": "https://www.laganzua.net/conciertos/al-safir-zaragoza-1017018",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/al-safir-2027.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/127503-al-safir"
+    }
+   ]
   },
   {
    "id": "gz-1018355",
@@ -3664,7 +6904,13 @@
    "price": "desde 49.5 €",
    "url": "https://www.laganzua.net/conciertos/pecos-zaragoza-1018355",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/pecos-2027.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130993-pecos"
+    }
+   ]
   }
  ]
 }
