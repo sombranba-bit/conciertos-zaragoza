@@ -67,19 +67,19 @@ class Firestore:
 # ---------------------------------------------------------------- correos
 def correo_confirmacion(artista, url_confirmar, url_baja):
     esc = html.escape
-    ROJO, TINTA, GRIS = "#C8102E", "#1c1c1c", "#5f5f5f"
+    ROJO, TINTA, GRIS = "#d21a2b", "#0d1313", "#625b57"
     asunto = f"Confirma tus avisos de {artista}"
     cuerpo = f"""<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(asunto)}</title></head>
-<body style="margin:0;padding:0;background:#f2f2f2">
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f2f2f2"><tr><td align="center" style="padding:24px 12px">
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;background:#ffffff;border-radius:18px;overflow:hidden">
+<body style="margin:0;padding:0;background:#f2ebe3">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f2ebe3"><tr><td align="center" style="padding:24px 12px">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;background:#fbf8f4;border-radius:22px;overflow:hidden">
 <tr><td style="background:{ROJO};padding:18px 24px;font:800 17px Helvetica,Arial,sans-serif;color:#ffffff">Conciertos Zaragoza</td></tr>
 <tr><td style="padding:28px 24px 0;font:800 30px/1.1 Helvetica,Arial,sans-serif;color:{TINTA};letter-spacing:-.02em">¿Te avisamos cuando {esc(artista)} toque en Zaragoza?</td></tr>
 <tr><td style="padding:14px 24px 0;font:400 17px/1.55 Helvetica,Arial,sans-serif;color:{TINTA}">Confirma con un clic y te escribiremos cada vez que anuncie fecha, con la sala, la hora y el enlace a las entradas.</td></tr>
 <tr><td style="padding:24px 24px 0"><a href="{esc(url_confirmar)}" style="display:inline-block;padding:15px 28px;border-radius:999px;font:600 17px Helvetica,Arial,sans-serif;text-decoration:none;background:{ROJO};color:#ffffff">Sí, avisadme</a></td></tr>
 <tr><td style="padding:22px 24px 26px;font:400 14px/1.5 Helvetica,Arial,sans-serif;color:{GRIS}">Si no lo has pedido tú, ignora este correo: sin confirmar no recibirás nada y tu dirección se borra en 7 días.
 <br><a href="{esc(url_baja)}" style="color:{GRIS}">Borrar mi dirección ahora</a></td></tr>
-<tr><td style="height:8px;background:{ROJO};font-size:0;line-height:0">&nbsp;</td></tr>
+<tr><td style="height:10px;background:#9a0a1a;font-size:0;line-height:0">&nbsp;</td></tr>
 </table></td></tr></table></body></html>"""
     texto = (f"¿Te avisamos cuando {artista} toque en Zaragoza?\n\nConfirma aquí: {url_confirmar}\n\n"
              f"Si no lo has pedido tú, ignora este correo (se borra en 7 días) o bórralo ya: {url_baja}")

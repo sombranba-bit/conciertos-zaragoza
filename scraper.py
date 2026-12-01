@@ -353,13 +353,13 @@ def correo_aviso(s, e, repo, baja=""):
     estilos = ", ".join(g for g in e.get("genres") or [] if g != "Otros")
     boton = 'display:inline-block;padding:14px 24px;border-radius:999px;font:600 16px Helvetica,Arial,sans-serif;text-decoration:none'
     # Paleta de la bandera de Zaragoza: carmesí y blanco; tinta casi negra para leer cómodo
-    ROJO, ROJO_OSC, TINTA, GRIS = "#C8102E", "#9E0B22", "#1c1c1c", "#5f5f5f"
+    ROJO, ROJO_OSC, TINTA, GRIS = "#d21a2b", "#9a0a1a", "#0d1313", "#625b57"
     cuerpo = f"""<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light"><title>{esc(asunto)}</title></head>
-<body style="margin:0;padding:0;background:#f2f2f2">
+<body style="margin:0;padding:0;background:#f2ebe3">
 <div style="display:none;max-height:0;overflow:hidden">{esc(cuando)} en {esc(lugar)}{' · ' + esc(e['price']) if e.get('price') else ''}</div>
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f2f2f2"><tr><td align="center" style="padding:24px 12px">
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;background:#ffffff;border-radius:18px;overflow:hidden">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f2ebe3"><tr><td align="center" style="padding:24px 12px">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;background:#fbf8f4;border-radius:22px;overflow:hidden">
 <tr><td style="background:{ROJO};padding:18px 24px">
 <div style="font:800 17px Helvetica,Arial,sans-serif;color:#ffffff;letter-spacing:-.01em">Conciertos Zaragoza</div>
 <div style="font:600 13px Helvetica,Arial,sans-serif;color:#ffffff;opacity:.9;margin-top:4px;text-transform:uppercase;letter-spacing:.04em">Viene alguien que sigues</div></td></tr>
@@ -369,10 +369,10 @@ def correo_aviso(s, e, repo, baja=""):
 <tr><td style="padding:18px 24px 0;font:400 17px/1.6 Helvetica,Arial,sans-serif;color:{TINTA}">
 <b style="color:{ROJO_OSC}">{esc(cuando)}</b><br>{esc(lugar)}, Zaragoza{f'<br><span style="color:{GRIS}">{esc(e["price"])}</span>' if e.get("price") else ''}{f'<br><span style="color:{GRIS}">{esc(estilos)}</span>' if estilos else ''}</td></tr>
 <tr><td style="padding:24px 24px 0"><a href="{esc(L["entradas"])}" style="{boton};background:{ROJO};color:#ffffff">Entradas</a>&nbsp;
-<a href="{esc(L["calendario"])}" style="{boton};background:#ffffff;color:{ROJO};border:2px solid {ROJO};padding:12px 22px">Al calendario</a></td></tr>
+<a href="{esc(L["calendario"])}" style="{boton};background:#fbf8f4;color:#0d1313;border:2px solid #ddd3c8;padding:12px 22px">Al calendario</a></td></tr>
 <tr><td style="padding:22px 24px 24px;font:400 14px Helvetica,Arial,sans-serif;color:{GRIS}">
 <a href="{esc(L["ficha"])}" style="color:{ROJO_OSC};font-weight:600">Ver en la agenda</a>{f' · <a href="{esc(L["dejar"])}" style="color:{GRIS}">Dejar de seguir a {esc(s["artista"])}</a>' if L["dejar"] else ''}</td></tr>
-<tr><td style="height:8px;background:{ROJO};font-size:0;line-height:0">&nbsp;</td></tr>
+<tr><td style="height:10px;background:#9a0a1a;font-size:0;line-height:0">&nbsp;</td></tr>
 </table>
 <p style="font:400 12px Helvetica,Arial,sans-serif;color:#7a7a7a;margin:16px 0 0">Te llega porque sigues a {esc(s["artista"])} en tu agenda de conciertos de Zaragoza.</p>
 </td></tr></table></body></html>"""
