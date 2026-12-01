@@ -11,13 +11,13 @@
     set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)) } catch { } }
   };
 
-  // Un color por género para los carteles sin foto (sólidos, sin degradados)
+  // Un color por género para los carteles sin foto: sólidos, apagados, de la familia papel/tinta/rojo
   const GENEROS = {
-    'Rock': '#e0283c', 'Pop': '#ff3d8b', 'Indie': '#11896a', 'Metal y punk': '#262626', 'Urbano y rap': '#0a5bd8',
-    'Electrónica': '#008fb0', 'Flamenco': '#a8001f', 'Jazz, blues y soul': '#f2b705', 'Clásica': '#4f6272',
-    'Folk y autor': '#6b7d1f', 'Latina': '#ff7a00', 'Tributos': '#d81b60', 'Navidad': '#13804a', 'Otros': '#4f6272'
+    'Rock': '#c8202f', 'Pop': '#b4436c', 'Indie': '#1a5a52', 'Metal y punk': '#1d2424', 'Urbano y rap': '#2b4a7e',
+    'Electrónica': '#23707e', 'Flamenco': '#8f1222', 'Jazz, blues y soul': '#c48a1b', 'Clásica': '#55606b',
+    'Folk y autor': '#5f6f2a', 'Latina': '#c4622a', 'Tributos': '#7d3a5f', 'Navidad': '#2c6b3a', 'Otros': '#6b6461'
   };
-  const VARIOS = ['#e0283c', '#11896a', '#0a5bd8', '#008fb0', '#f2b705', '#a8001f', '#d81b60', '#ff7a00', '#13804a', '#6b7d1f'];
+  const VARIOS = ['#c8202f', '#1a5a52', '#2b4a7e', '#23707e', '#c48a1b', '#8f1222', '#7d3a5f', '#c4622a', '#2c6b3a', '#5f6f2a'];
   const hash = s => [...String(s)].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
   // sin género: color estable por nombre (siempre el mismo para cada artista), no un gris uniforme
   const colorDe = e => { const g = (e.genres || [])[0]; return g && g !== 'Otros' ? GENEROS[g] || VARIOS[hash(g) % 10] : VARIOS[hash(e.artists?.[0] || e.title) % 10]; };
@@ -57,7 +57,9 @@
         _q: norm([e.title, e.venue, ...(e.artists || []), ...(e.genres || []), ...(e.tags || [])].join(' ')),
       }));
       // relevancia para destacar: con foto, con precio (sala de pago) y con sello de ticketera pesan más
-      ev.forEach(e => e.peso = (e.img ? 3 : 0) + (/desde/.test(e.price) ? 2 : 0) + (e.src === 'La Ganzúa' ? 2 : 0) + (e.also?.length ? 1 : 0) + (CZ.sigue(e) ? 5 : 0));
+      const civico = e => /plaza del pilar|centro c[ií]vico|casa de cultura|biblioteca|centro de historias|plaza|parque|junta|auditorio municipal|centro de mayores/i.test(e.venue || '') && !/desde/.test(e.price || '');
+      ev.forEach(e => e.civico = civico(e));
+      ev.forEach(e => e.peso = (e.civico ? -2 : 0) + (e.img ? 3 : 0) + (/desde/.test(e.price) ? 2 : 0) + (e.src === 'La Ganzúa' ? 2 : 0) + (e.also?.length ? 1 : 0) + (CZ.sigue(e) ? 5 : 0));
       CZ.updated = d.updated; CZ.sources = d.sources || {};
       return ev;
     },
@@ -160,6 +162,96 @@
         <input class="hp" name="web" tabindex="-1" autocomplete="off" aria-hidden="true">
         <p class="estado" role="status" aria-live="polite"></p></form>`;
     },
+    // Sala: la misma con nombres distintos ("Rock & Blues" / "Rock and Blues", "Lata de Bombillas") cuenta como una
+    claveSala(v) { return norm(v).replace(/&/g, ' and ').replace(/\b(sala|la|el|los|las|de|del|the|zaragoza)\b/g, '').replace(/[^a-z0-9]/g, ''); },
+    salas(ev) {
+      const m = {};
+      ev.filter(e => e.venue && !/varios lugares/i.test(e.venue)).forEach(e => {
+        const k = CZ.claveSala(e.venue), s = (m[k] ??= { k, nombres: {}, ev: [] });
+        s.nombres[e.venue] = (s.nombres[e.venue] || 0) + 1; s.ev.push(e);
+      });
+      return Object.values(m).map(s => ({ k: s.k, nombre: Object.entries(s.nombres).sort((a, b) => b[1] - a[1])[0][0].replace(/(?!^)\b(De|Del|La|Las|Los|El|Y|En)\b/g, w => w.toLowerCase()), ev: s.ev.sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time)) }))
+        .sort((a, b) => b.ev.length - a.ev.length || a.nombre.localeCompare(b.nombre));
+    },
+    llegar(e) { return e.venue ? `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(e.venue + ', Zaragoza')}&travelmode=transit` : ''; },
+    gratis: e => /gratis|gratuit|libre/i.test(e.price || '') || /entrada libre|gratuit/i.test(e.title || ''),
+    euros(e) { const m = String(e.price || '').match(/(\d+(?:[.,]\d+)?)\s*€/); return m ? +m[1].replace(',', '.') : null; },
+    hora: e => /^\d\d:\d\d$/.test(e.time || '') ? e.time : '',
+    // Cuenta atrás grande ("3 H", "45 MIN", "2 DÍAS") y frase corta, con la hora de ahora
+    cuenta(e, ahora = new Date()) {
+      const t = CZ.hora(e), ini = new Date(e.date + 'T' + (t || '12:00'));
+      const min = Math.round((ini - ahora) / 6e4), dias = Math.round((new Date(e.date + 'T12:00') - new Date(iso(ahora) + 'T12:00')) / 864e5);
+      if (dias === 0 && t) {
+        if (min > 90) return { n: Math.round(min / 60), u: 'H', txt: `Empieza en ${Math.round(min / 60)} h` };
+        if (min > 0) return { n: min, u: 'MIN', txt: `Empieza en ${min} min` };
+        if (min > -150) return { n: 'YA', u: '', txt: 'Está empezando' };
+        return { n: 'HOY', u: '', txt: 'Hoy' };
+      }
+      if (dias === 0) return { n: 'HOY', u: '', txt: 'Hoy' };
+      if (dias === 1) return { n: 1, u: 'DÍA', txt: 'Mañana' };
+      return { n: dias, u: 'DÍAS', txt: `Dentro de ${dias} días` };
+    },
+    // Dibujo de línea de Zaragoza (Pilar y Puente de Piedra) para las cabeceras, decorativo
+    I: {
+  pin:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>',
+  star:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>',
+  heart:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>',
+  cal:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>',
+  ruta:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 18H15a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h6.5"/></svg>',
+  share:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 15V3M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>',
+  ticket:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16v3a2 2 0 0 0 0 4v3H4v-3a2 2 0 0 0 0-4z"/></svg>',
+  walk:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="13" cy="4" r="2"/><path d="m9 21 2-6 3 2v4M7 12l3-4 4 2 3 3"/></svg>',
+  x:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>',
+  hoy:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16v3a2 2 0 0 0 0 4v3H4v-3a2 2 0 0 0 0-4z"/><path d="M14 7v10" stroke-dasharray="2 2"/></svg>',
+  salas:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6"/></svg>',
+  mis:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z" stroke-linejoin="round"/></svg>',
+},
+    toast(txt, deshacer) { // aviso breve con "Deshacer" (necesita <div class="toast" id="toast">)
+      const t = document.getElementById('toast'); if (!t) return;
+      t.querySelector('span').textContent = txt; const b = t.querySelector('button');
+      b.textContent = deshacer ? 'Deshacer' : ''; b.onclick = () => { deshacer && deshacer(); t.classList.remove('ver') };
+      t.classList.add('ver'); clearTimeout(CZ._tt); CZ._tt = setTimeout(() => t.classList.remove('ver'), 3800);
+    },
+    fichaHTML(e, EV) { // contenido de la hoja de detalle, compartido por las maquetas
+      const I = CZ.I, { esc, safe } = CZ;
+      const corto = d => CZ.fecha(d, { weekday: 'short', day: 'numeric', month: 'short' }).replace(/\./g, '');
+      const precio = x => CZ.gratis(x) ? 'Gratis' : CZ.euros(x) != null ? ('desde ' + String(CZ.euros(x)).replace('.', ',') + ' €') : '';
+      const orden = l => [...l].sort((a, b) => (a.date + (CZ.hora(a) || '99')).localeCompare(b.date + (CZ.hora(b) || '99')));
+      const s = CZ.sigue(e), g = CZ.plan.has(e.id), T = CZ.titular(e), c = CZ.cuenta(e), p = precio(e);
+      const misma = orden(EV.filter(x => x.id !== e.id && e.venue && CZ.claveSala(x.venue || '') === CZ.claveSala(e.venue))).slice(0, 4);
+      const dia = EV.filter(x => x.id !== e.id && x.date === e.date).sort((a, b) => b.peso - a.peso).slice(0, 4);
+      return `<span class="asa" aria-hidden="true"></span>
+    <div class="f-bar"><button class="cerrar" data-cerrar>Cerrar</button><span class="mono">${esc(corto(e.date))}${CZ.hora(e)?' · '+esc(CZ.hora(e)):''}</span><button class="ib" data-compartir="${esc(e.id)}" aria-label="Compartir">${I.share}</button></div>
+    <div class="f-in">
+      <div class="f-media">${CZ.portada(e,'',1000)}</div>
+      <article class="billete f-b"><div class="arr">
+        <div class="cab"><span class="mono">${I.ticket.replace('<svg','<svg width="14" height="14" style="vertical-align:-2px;margin-right:6px"')}Entrada · ${esc(e.genres.join(' / ').replace('Otros','Directo'))}</span>${p?`<span class="caja"><small>${CZ.gratis(e)?'ENTRADA':'DESDE'}</small><b class="num">${esc(CZ.gratis(e)?'0 €':String(CZ.euros(e)).replace('.',',')+' €')}</b></span>`:''}</div>
+        <h2 class="rot" id="f-t">${esc(T.h)}</h2>${T.sub?`<p class="sub">${esc(T.sub)}</p>`:''}
+        <div class="cuando"><b class="num">${esc(String(c.n))}${c.u?`<span style="font-size:.4em;margin-left:4px">${c.u}</span>`:''}</b><span>${esc(CZ.cap(CZ.fecha(e.date,{weekday:'long',day:'numeric',month:'long'})))}<br>${CZ.hora(e)?esc(CZ.hora(e))+' h':'Hora por confirmar'}</span></div>
+      </div>
+      <div class="talon"><div><small>SALA</small><b>${esc(e.venue||'Por confirmar')}</b></div>${e.artists.length>1?`<div><small>ARTISTAS</small><b>${esc(e.artists.slice(0,3).join(', '))}</b></div>`:`<div><small>ESTILO</small><b>${esc(e.genres.join(', ').replace('Otros','Directo'))}</b></div>`}<div><small>PRECIO</small><b>${esc(p||'En la web')}</b></div></div></article>
+      ${CZ.gratis(e)?`<p class="ok-pie">${I.walk}Entrada libre: llega con tiempo, el aforo manda.</p>`:''}
+      <div class="f-acts">
+        <a class="btn btn-r" href="${esc(safe(e.url))}" target="_blank" rel="noopener">${I.ticket}${CZ.gratis(e)?'Ver la ficha oficial':'Entradas'}</a>
+        <button class="btn" data-plan="${esc(e.id)}" aria-pressed="${g}">${I.star}${g?'Guardado':'Guardar'}</button>
+        <button class="btn" data-fav="${esc(e.artists[0])}" aria-pressed="${s}">${I.heart}${s?'Siguiendo':'Seguir'}</button>
+        <a class="btn" href="${esc(CZ.calUrl(e))}" target="_blank" rel="noopener">${I.cal}Calendario</a>
+        ${CZ.llegar(e)?`<a class="btn" href="${esc(CZ.llegar(e))}" target="_blank" rel="noopener" style="grid-column:span 3">${I.ruta}Cómo llegar en tranvía o bus</a>`:''}
+      </div>
+      ${e.artists[0]?CZ.formAviso(e.artists[0],s):''}
+      ${misma.length?`<div class="led"><div class="cab"><span>Más en <b>${esc(e.venue)}</b></span><span>${misma.length}</span></div><ol>${misma.map(x=>`<li><button class="fila" data-ver="${esc(x.id)}"><span class="h num">${esc(CZ.fecha(x.date,{day:'2-digit',month:'2-digit'}))}</span><span class="a">${esc(x.artists[0])}<span class="s">${esc(CZ.hora(x)||'')}</span></span><span class="p">${esc(CZ.gratis(x)?'GRATIS':CZ.euros(x)!=null?String(CZ.euros(x)).replace('.',',')+' €':'')}</span></button></li>`).join('')}</ol></div>`:''}
+      ${dia.length?`<div class="led"><div class="cab"><span>Ese mismo día</span><span>${dia.length}</span></div><ol>${dia.map(x=>`<li><button class="fila" data-ver="${esc(x.id)}"><span class="h num">${esc(CZ.hora(x)||'—')}</span><span class="a">${esc(x.artists[0])}<span class="s">${esc(x.venue||'')}</span></span><span class="p"></span></button></li>`).join('')}</ol></div>`:''}
+      <small class="fu">Información: ${CZ.fuentes(e).map(f=>`<a href="${esc(safe(f.url))}" target="_blank" rel="noopener">${esc(f.src)}</a>`).join(' · ')}${CZ.credito(e)?' · '+CZ.credito(e):''}</small>
+    </div>`;
+    },
+    skyline(cls = 'skyline') {
+      const cup = (x, r, h) => `M${x - r} 62 Q${x - r} ${62 - h} ${x} ${62 - h} Q${x + r} ${62 - h} ${x + r} 62 M${x} ${62 - h} v-7 M${x - 3} ${55 - h} h6`;
+      const torre = x => `M${x} 100 V34 h18 V100 M${x + 2} 34 V22 h14 V34 M${x + 4} 22 V12 h10 V22 M${x + 9} 12 V0 M${x + 5} 46 h8 v10 h-8z M${x + 5} 66 h8 v10 h-8z`;
+      const arcos = [0, 1, 2, 3, 4, 5, 6].map(i => `M${60 + i * 70} 132 Q${95 + i * 70} 100 ${130 + i * 70} 132`).join(' ');
+      const d = [torre(34), torre(548), 'M52 100 H548 M52 62 H548', cup(116, 20, 18), cup(176, 20, 18), cup(236, 22, 20), cup(300, 34, 34), cup(364, 22, 20), cup(424, 20, 18), cup(484, 20, 18),
+        'M80 100 v-24 M520 100 v-24', [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].map(i => `M${86 + i * 38} 96 v-18 a5 5 0 0 1 10 0 v18`).join(' '), 'M0 100 H600 M20 108 H580', arcos, 'M0 132 H600'].join(' ');
+      return `<svg class="${cls}" viewBox="0 0 600 140" aria-hidden="true" focusable="false" preserveAspectRatio="xMidYMax meet"><path d="${d}" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+    },
     vibra() { try { navigator.vibrate?.(12); } catch { } }, // Android; iOS lo ignora
     // Recuperar el foco tras repintar: busca el control equivalente por su data-*
     conFoco(pinta) {
@@ -188,5 +280,8 @@
   console.assert(tinta('#f2b705') === '#111' && tinta('#0a5bd8') === '#fff', 'tinta legible');
   console.assert(CZ.titular({ artists: ['La Parranda Sentimiento Canario'], title: 'La Parranda Sentimiento Canario. Casa de Canarias en Aragón.' }).h === 'La Parranda Sentimiento Canario', 'titular corto');
   console.assert(CZ.finde().length === 3 && new Date(CZ.finde()[0] + 'T12:00').getDay() === 5, 'finde empieza en viernes');
+  console.assert(CZ.claveSala('Sala Rock & Blues') === CZ.claveSala('Sala Rock and Blues') && CZ.claveSala('Sala La Lata De Bombillas') === CZ.claveSala('Lata de Bombillas'), 'salas unificadas');
+  console.assert(CZ.cuenta({ date: '2026-12-12', time: '21:00' }, new Date('2026-12-12T18:00')).txt === 'Empieza en 3 h' && CZ.cuenta({ date: '2026-12-14', time: '' }, new Date('2026-12-12T18:00')).n === 2, 'cuenta atrás');
+  console.assert(CZ.euros({ price: 'desde 27.5 €' }) === 27.5 && CZ.gratis({ price: 'Gratis' }), 'precio');
   window.CZ = CZ;
 })();

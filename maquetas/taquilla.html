@@ -4,243 +4,523 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
 <meta name="color-scheme" content="light">
-<meta name="theme-color" content="#C8102E">
+<meta name="theme-color" content="#f2ebe3">
 <title>Taquilla · Conciertos Zaragoza</title>
+<meta name="description" content="Qué hay hoy, mañana y este finde en las salas de Zaragoza, con cuenta atrás, cómo llegar y tus planes guardados.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="zgz.css?v=2613">
 <style>
-:root{--bg:#fff;--s1:#f5f0f0;--s2:#ebe3e4;--ink:#1c1c1c;--mut:#5f5f5f;--acc:#C8102E;--acc2:#9E0B22;--r:14px;--m:clamp(16px,3vw,40px)}
-*{box-sizing:border-box;margin:0;padding:0}
-html,body{background:var(--bg);color:var(--ink)}
-body{font:16px/1.4 "Inter Tight",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-html{-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%}
-a{color:inherit}button,input{font:inherit;color:inherit}
-input{font-size:16px} /* menos de 16px y iOS hace zoom al escribir */
-button,a{touch-action:manipulation}
-button,.chip{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
-:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
-.num{font-variant-numeric:tabular-nums}
+/* ---- cabecera ---- */
+.top{position:sticky;top:0;z-index:10;background:rgba(242,235,227,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .2s}
+.top.raya{border-color:var(--linea)}
+.top .in{max-width:1180px;margin:0 auto;padding:12px var(--m);display:flex;align-items:center;gap:14px}
+.top nav{display:flex;gap:4px;margin-left:8px}
+.top nav button{height:40px;padding:0 14px;border:0;border-radius:999px;background:none;cursor:pointer;font-weight:600;color:var(--gris)}
+.top nav button[aria-selected=true]{background:var(--carta);color:var(--tinta);box-shadow:var(--sombra)}
+.top .sp{flex:1}
+.q{width:min(340px,100%);height:44px;border-radius:999px;border:1.5px solid var(--linea);background:var(--carta);padding:0 16px 0 42px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23625b57' stroke-width='2'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-size:18px;background-position:14px center}
+.q::placeholder{color:var(--gris2)}
+.q:focus{border-color:var(--tinta);outline:none}
+#bq{display:none}
 
-header{position:sticky;top:0;z-index:5;background:var(--acc);color:#fff;padding:14px var(--m);display:flex;gap:16px;align-items:center}
-.logo{font-weight:800;font-size:20px;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
-.logo b{color:#fff;font-weight:400}
-.q{flex:1;min-width:0;max-width:520px;height:44px;border-radius:999px;border:0;background:#fff;color:#1c1c1c;padding:0 18px}
-.q::placeholder{color:var(--mut)}
-.chips{position:sticky;top:72px;z-index:4;background:var(--bg);display:flex;gap:8px;overflow-x:auto;padding:4px var(--m) 14px;scrollbar-width:none;scroll-padding:0 var(--m)}
-.chip{flex:none;height:38px;padding:0 16px;border-radius:999px;border:0;background:var(--s1);cursor:pointer;white-space:nowrap;transition:background .15s}
-.chip[aria-pressed=true]{background:var(--acc);color:#fff;font-weight:600}
-main{padding:8px var(--m) 80px}
-h1{font-size:clamp(34px,4.6vw,60px);font-weight:800;letter-spacing:-.04em;line-height:.95;margin:18px 0 6px}
-.sub{color:var(--mut);font-size:17px}
-.sub b{color:var(--ink);font-weight:600}
-h2{font-size:clamp(22px,3vw,30px);font-weight:800;letter-spacing:-.03em;margin:48px 0 16px;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
-h2 small{font-size:14px;font-weight:500;color:var(--mut);letter-spacing:0}
+main{max-width:1180px;margin:0 auto;padding:0 var(--m) 140px;position:relative}
+.vista[hidden]{display:none}
 
-/* carrusel este finde */
-.rail{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(300px,34%);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;scrollbar-width:thin}
-.big{scroll-snap-align:start;position:relative;aspect-ratio:4/5;border-radius:var(--r);overflow:hidden;background:var(--s1);text-align:left;border:0;cursor:pointer;display:block;width:100%}
-.big .cartel span,.big .cartel small{display:none}
-.big .foto,.big .cartel{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
-.big .pie{color:#fff;position:absolute;left:0;right:0;bottom:0;padding:70px 20px 18px;background:linear-gradient(transparent,rgba(0,0,0,.85))} /* scrim neutro bajo texto sobre foto */
-.big .d{font-weight:700;color:#fff;font-size:14px;text-transform:uppercase;letter-spacing:.02em}
-.big .n{font-size:clamp(26px,3vw,38px);font-weight:800;letter-spacing:-.03em;line-height:1;margin:4px 0}
-.big .v{color:#ddd;font-size:15px}
+/* ---- portada: lo próximo ---- */
+.hoy{position:relative;padding-top:clamp(40px,7vw,86px)}
+.hoy .skyline{top:6px}
+.hoy-g{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:22px;align-items:start;position:relative}
+.kick{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+h1{font-size:clamp(44px,6.4vw,84px)}
+.lead{font-family:var(--mono);font-size:13px;color:var(--gris);margin:10px 0 20px;display:flex;align-items:center;gap:8px}
+.lead svg{width:15px;height:15px}
+.seg{margin-bottom:16px}
 
-/* rejilla */
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:28px 18px}
-.card{position:relative}
-.card .ph{display:block;width:100%;aspect-ratio:4/5;border-radius:var(--r);overflow:hidden;background:var(--s1);border:0;cursor:pointer;padding:0;position:relative}
-.card .foto,.card .cartel{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s cubic-bezier(.2,.7,.2,1)}
-.card .ph:active{transform:scale(.985)}
-.date{display:flex;gap:8px;align-items:baseline;margin-top:12px;color:var(--acc2);font-weight:700;font-size:14px;text-transform:uppercase}
-.card h3{font-size:19px;font-weight:800;letter-spacing:-.02em;line-height:1.15;margin:3px 0 4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.card h3 button{all:unset;cursor:pointer}
-.card h3 button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
-.card p{color:var(--mut);font-size:14px}
-.nuevo{position:absolute;top:10px;left:10px;background:var(--acc);color:#fff;font-size:12px;font-weight:800;padding:4px 9px;border-radius:999px;z-index:1;pointer-events:none}
-.fav{position:absolute;top:8px;right:8px;z-index:1;width:44px;height:44px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;display:grid;place-items:center;cursor:pointer;transition:transform .12s}
-.fav:active{transform:scale(.88)}
-.fav svg{width:20px;height:20px}
-.fav[aria-pressed=true]{background:var(--acc);color:#fff}
-.fav[aria-pressed=true] path{fill:currentColor}
+.billete.prox{--corte:66%;box-shadow:0 18px 40px -22px rgba(154,10,26,.55)}
+.prox .arr{padding:18px 20px 22px;display:grid;grid-template-columns:minmax(0,1fr) minmax(120px,40%);gap:16px;align-items:end}
+.prox .meta{display:flex;justify-content:space-between;align-items:center;grid-column:1/-1}
+.prox .meta .mono{display:flex;align-items:center;gap:8px;font-size:11px;font-weight:700}
+.prox .meta .mono i{width:26px;height:26px;border-radius:7px;background:#fff;color:var(--rojo);display:grid;place-items:center;font:800 12px/1 var(--mono);font-style:normal}
+.prox .meta .pill{color:#fff;background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.55)}
+.cuenta{display:flex;align-items:flex-end;gap:10px;line-height:.8}
+.cuenta b{font-family:var(--rotulo);font-stretch:70%;font-weight:900;font-size:clamp(96px,12vw,150px);letter-spacing:-.03em}
+.cuenta span{display:flex;flex-direction:column;gap:8px;padding-bottom:10px}
+.cuenta span .mono{font-size:15px;font-weight:700}
+.cuenta span em{font-style:normal;font-family:var(--mono);font-size:22px;font-weight:700;border-top:2px solid rgba(255,255,255,.55);padding-top:8px}
+.prox .quien{margin-top:14px}
+.prox .quien .mono{font-size:10px;opacity:.8}
+.prox h2{font-size:clamp(28px,3.4vw,40px);margin-top:4px;overflow-wrap:anywhere}
+.prox .donde{font-size:15px;opacity:.92;margin-top:6px}
+.prox .foto-b{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:4/5;background:rgba(255,255,255,.12);border:0;padding:0;cursor:pointer;box-shadow:0 10px 24px -12px rgba(0,0,0,.5)}
+.prox .foto-b .foto,.prox .foto-b .cartel{width:100%;height:100%;object-fit:cover;display:block}
+.prox .foto-b .cartel span{display:none}
+.prox .ver{all:unset;cursor:pointer;display:block}
+.prox .ver:focus-visible{outline:2.5px solid #fff;outline-offset:4px;border-radius:6px}
+/* línea de tiempo del talón */
+.talon{padding:14px 20px 18px}
+.talon .cab{display:flex;justify-content:space-between;font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;opacity:.85;margin-bottom:12px}
+.linea{position:relative;height:58px;margin:0 6px}
+.linea::before{content:"";position:absolute;left:0;right:0;top:30px;height:2px;background:rgba(255,255,255,.5)}
+.linea .t{position:absolute;top:0;transform:translateX(-50%);border:0;background:none;color:#fff;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:5px;padding:0 4px;font-family:var(--mono);font-size:10px;font-weight:700}
+.linea .t i{width:13px;height:13px;border-radius:50%;background:#fff;box-shadow:0 0 0 3px var(--rojo2);margin-top:2px}
+.linea .t.yo i{background:var(--ambar)}
+.linea .t small{font-weight:500;opacity:.8;white-space:nowrap;max-width:86px;overflow:hidden;text-overflow:ellipsis}
+.linea .ya{position:absolute;top:22px;width:2px;height:18px;background:var(--ambar);transform:translateX(-50%)}
+.linea .ya::after{content:"AHORA";position:absolute;top:22px;left:50%;transform:translateX(-50%);font:700 9px var(--mono);color:var(--ambar);letter-spacing:.08em}
+.prox.vacia .arr{display:block;padding:26px 22px}
+.prox.vacia h2{margin:8px 0 14px}
+.prox.vacia .btn{background:#fff;color:var(--rojo)}
 
-/* cartel tipográfico (sin foto) */
-.cartel{background:var(--g);display:flex!important;flex-direction:column;justify-content:flex-end;padding:18px;color:#fff;text-align:left}
-.cartel span{font-size:calc(clamp(22px,2.6vw,34px) * var(--k,1));font-weight:800;letter-spacing:-.04em;line-height:.95;overflow-wrap:anywhere}
-.cartel small{margin-top:8px;font-size:13px;font-weight:600;opacity:.8}
+.led.tablero .cab .mono{font-size:11px}
+.semana{background:var(--carta);border-radius:var(--r2);box-shadow:var(--sombra);padding:14px 14px 10px}
+.sem-h{display:flex;justify-content:space-between;color:var(--gris);margin-bottom:10px}
+.barras{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.barras button{border:0;background:none;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:5px;padding:4px 0;border-radius:10px;transition:background .15s}
+.barras b{font-family:var(--mono);font-size:12px}
+.barras .b{width:100%;height:64px;display:flex;align-items:flex-end;justify-content:center}
+.barras .b i{width:68%;border-radius:6px 6px 3px 3px;background:var(--papel2);transition:background .15s}
+.barras button:first-child .b i{background:var(--rojo)}
+.barras button[aria-pressed=true]{background:var(--rojo-s)}
+.barras button[aria-pressed=true] .b i{background:var(--rojo2)}
+.barras .mono{font-size:10px;color:var(--gris)}
+.lado{display:flex;flex-direction:column;gap:12px}
+.lado .mas-led{border:0;background:none;color:var(--ambar);font-family:var(--mono);font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:12px 16px;cursor:pointer;text-align:left;width:100%;border-top:1px solid #1c2525}
+.atajos{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.atajo{border:0;border-radius:var(--r2);background:var(--carta);box-shadow:var(--sombra);padding:14px;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:6px;transition:transform .1s var(--sale)}
+.atajo:active{transform:scale(.98)}
+.atajo b{font-family:var(--rotulo);font-stretch:75%;font-weight:800;font-size:30px;line-height:1}
+.atajo .mono{font-size:10px;color:var(--gris)}
 
-.mas{display:block;margin:36px auto 0;height:48px;padding:0 28px;border-radius:999px;border:0;background:var(--s2);cursor:pointer;font-weight:600}
-.vacio{background:var(--s1);border-radius:var(--r);padding:40px;color:var(--mut);text-align:center}
-.vacio button{margin-top:14px}
-.skel{aspect-ratio:4/5;border-radius:var(--r);background:var(--s1);animation:pulse 1.2s ease-in-out infinite}
-@keyframes pulse{50%{opacity:.5}}
+/* ---- secciones ---- */
+.sec{margin-top:clamp(44px,6vw,72px)}
+.sec-h{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:14px}
+.sec-h h2{font-size:clamp(30px,3.6vw,44px)}
+.sec-h .mono{color:var(--gris)}
+.sec-h a,.sec-h button.link{border:0;background:none;cursor:pointer;color:var(--rojo);font-weight:700;font-size:15px;white-space:nowrap;text-decoration:none}
 
-/* ficha */
-dialog{margin:auto;border:0;padding:0;background:var(--s1);color:var(--ink);border-radius:20px;width:min(880px,94vw);max-height:92vh;overflow:auto}
-dialog::backdrop{background:rgba(0,0,0,.75)}
-dialog[open]{animation:sube .22s cubic-bezier(.2,.7,.2,1)}
-@keyframes sube{from{opacity:0;transform:translateY(16px)}}
-.fx{display:grid;grid-template-columns:1fr 1fr}
-.fx .media{aspect-ratio:4/5;position:relative;overflow:hidden}
-.fx .foto,.fx .cartel{width:100%;height:100%;object-fit:cover}
-.fx .cartel span{font-size:calc(44px * var(--k,1))}
-.fx .txt{padding:28px;display:flex;flex-direction:column;gap:14px}
-.fx h3{font-size:clamp(28px,4vw,44px);font-weight:800;letter-spacing:-.04em;line-height:1}
-.fx dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;font-size:15px}
-.fx dt{color:var(--mut)}
-.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
-.btn{height:48px;padding:0 22px;border-radius:999px;display:inline-flex;align-items:center;gap:8px;font-weight:600;text-decoration:none;border:0;cursor:pointer;background:var(--s2);transition:transform .12s,background .15s}
-.btn:active{transform:scale(.97)}
-.btn-p{background:var(--acc);color:#fff}
-.aviso{color:var(--acc);font-weight:600;text-decoration:none}
-.fx .sub{color:var(--mut);font-size:15px;margin-top:-6px}
-.fx .media:has(.cartel){aspect-ratio:auto;min-height:110px}
-.fx .media .cartel span{display:none}
-.asa{display:none}
-.cerrar{position:absolute;top:12px;right:12px;z-index:4;width:44px;height:44px;border-radius:50%;border:0;background:rgba(0,0,0,.6);color:#fff;cursor:pointer;font-size:22px}
-.fx small,.fx small a{color:var(--mut)}
-footer{padding:40px var(--m);color:var(--mut);font-size:14px}
-footer a{color:var(--ink)}
+/* salas como postes */
+.postes{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(250px,23%);gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px;scrollbar-width:none;margin:0 calc(var(--m) * -1);padding-left:var(--m);padding-right:var(--m);scroll-padding:0 var(--m)}
+.postes::-webkit-scrollbar{display:none}
+.poste{scroll-snap-align:start;background:var(--carta);border-radius:var(--r);box-shadow:var(--sombra);padding:14px;display:flex;flex-direction:column;gap:10px;text-align:left;border:0;cursor:pointer;transition:transform .12s var(--sale)}
+.poste:active{transform:scale(.98)}
+.poste .ph{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.poste .nom{font-family:var(--rotulo);font-stretch:75%;font-weight:800;font-size:22px;line-height:1.02}
+.poste .cnt{flex:none;border:2px solid var(--rojo);border-radius:8px;padding:2px 7px 3px;text-align:center;color:var(--rojo2)}
+.poste .cnt small{display:block;font:700 8px var(--mono);letter-spacing:.08em}
+.poste .cnt b{font-family:var(--rotulo);font-stretch:70%;font-weight:900;font-size:22px;line-height:1}
+.poste .sig{background:var(--led);color:#fff;border-radius:10px;padding:9px 11px;font-family:var(--mono);font-size:12px;display:flex;flex-direction:column;gap:6px}
+.poste .sig span{display:flex;gap:8px;min-width:0}
+.poste .sig em{font-style:normal;color:var(--ambar);font-weight:700;flex:none}
+.poste .sig i{font-style:normal;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-transform:uppercase}
 
+/* filtros y rejilla */
+.filtros{position:sticky;top:68px;z-index:6;background:var(--papel);padding:10px 0;display:flex;gap:8px;align-items:center;margin:0 calc(var(--m) * -1);padding-left:var(--m);padding-right:var(--m)}
+.filtros .chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;flex:1;min-width:0}
+.filtros .chips::-webkit-scrollbar{display:none}
+.orden{flex:none;margin-bottom:4px;height:40px;border-radius:999px;border:1px solid var(--linea);background:var(--carta);padding:0 34px 0 14px;font-size:15px;font-weight:600;appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230d1313' stroke-width='2.4'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-size:14px;background-position:right 12px center;cursor:pointer}
+.activo{display:flex;align-items:center;gap:10px;margin:4px 0 12px;font-size:15px}
+.activo button{border:0;background:var(--tinta);color:#fff;border-radius:999px;height:32px;padding:0 12px;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.dia-h{display:flex;align-items:baseline;gap:12px;margin:0 0 12px;padding-bottom:8px;border-bottom:1.5px solid var(--tinta)}
+.dia-h b{font-family:var(--rotulo);font-stretch:72%;font-weight:800;font-size:26px;line-height:1}
+.dia-h .mono{color:var(--gris);white-space:nowrap;margin-left:auto}
+.dia:first-child{margin-top:8px}
+.filas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.ev{cursor:pointer;position:relative;background:var(--carta);border-radius:20px;box-shadow:var(--sombra);padding:8px;display:grid;grid-template-columns:104px minmax(0,1fr) auto;gap:14px;align-items:center;transition:transform .14s var(--sale)}
+.ev.yo{box-shadow:inset 0 0 0 2px var(--rojo),var(--sombra)}
+.ev .ph{display:block;width:104px;aspect-ratio:1;border-radius:14px;overflow:hidden;background:var(--papel2);border:0;cursor:pointer;padding:0}
+.ev .foto,.ev .cartel{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s var(--sale)}
+.ev .cartel{padding:9px}.ev .cartel span{font-size:14px;line-height:.95;-webkit-line-clamp:5}.ev .cartel small{display:none}
+.ev .cuerpo{display:flex;flex-direction:column;gap:4px;min-width:0;padding:2px 0}
+.ev .cuando{color:var(--rojo2);font-weight:700;font-size:11px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ev h3{font-family:var(--rotulo);font-stretch:74%;font-weight:800;font-size:23px;line-height:1.02;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.ev h3 button{all:unset;cursor:pointer}
+.ev h3 button:focus-visible{outline:2.5px solid var(--rojo);outline-offset:2px;border-radius:4px}
+.ev .sala{display:flex;align-items:center;gap:6px;color:var(--gris);font-size:14px;min-width:0}
+.ev .sala svg{width:14px;height:14px;flex:none}
+.ev .sala span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ev .etq{display:flex;gap:6px}.ev .etq:empty{display:none}
+.ev .etq .pill{height:22px;font-size:10px;padding:0 8px}
+.ev .der{display:flex;flex-direction:column;align-items:flex-end;justify-content:space-between;align-self:stretch;padding:6px 4px 0 0;gap:8px}
+.ev .precio{font-family:var(--mono);font-size:12px;font-weight:700;white-space:nowrap}
+.ev .precio.gr{color:var(--ok)}
+.dia{margin-top:26px}
+.mas{display:flex;margin:28px auto 0}
+
+/* vista salas */
+.lista-salas{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.lista-salas .poste{cursor:default}
+.lista-salas .acc{display:flex;gap:8px}
+.lista-salas .acc .btn{min-height:42px;padding:0 16px;font-size:14px;flex:1}
+
+/* vista mis planes */
+.mis{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:22px;align-items:start}
+.entrada{--corte:72%;margin-bottom:12px}
+.entrada .arr{display:grid;grid-template-columns:86px 1fr auto;gap:14px;align-items:center;padding:14px}
+.entrada .fe{text-align:center;background:#fff;color:var(--rojo2);border-radius:12px;padding:8px 4px}
+.entrada .fe small{display:block;font:700 10px var(--mono);letter-spacing:.08em}
+.entrada .fe b{font-family:var(--rotulo);font-stretch:70%;font-weight:900;font-size:36px;line-height:1}
+.entrada h3{font-family:var(--rotulo);font-stretch:74%;font-weight:800;font-size:24px;line-height:1.02;overflow-wrap:anywhere}
+.entrada h3 button{all:unset;cursor:pointer}
+.entrada .s{font-size:14px;opacity:.9}
+.entrada .talon{display:flex;justify-content:space-between;gap:10px;padding:9px 14px;font-family:var(--mono);font-size:11px;letter-spacing:.04em;text-transform:uppercase}
+.entrada .x{width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;cursor:pointer;display:grid;place-items:center}
+.entrada .x svg{width:16px;height:16px}
+.sigo-l{background:var(--carta);border-radius:var(--r);box-shadow:var(--sombra);overflow:hidden}
+.sigo-l li{list-style:none;display:flex;align-items:center;gap:12px;padding:12px 14px;border-bottom:1px solid var(--linea)}
+.sigo-l li:last-child{border:0}
+.sigo-l .nm{flex:1;min-width:0}
+.sigo-l .nm b{display:block;font-weight:700;text-transform:capitalize}
+.sigo-l .nm small{color:var(--gris);font-size:13px}
+.sigo-l button{border:0;background:none;color:var(--rojo);font-weight:700;cursor:pointer;min-height:40px;padding:0 6px}
+.acc-mis{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 18px}
+
+footer{max-width:1180px;margin:0 auto;padding:30px var(--m) calc(120px + env(safe-area-inset-bottom,0px));color:var(--gris);font-size:13px;font-family:var(--mono)}
+footer a{color:var(--tinta)}
+
+@media (min-width:901px){.tabbar{display:none}.toast{bottom:28px}footer{padding-bottom:40px}main{padding-bottom:60px}}
+@media (max-width:900px){
+  .filas{grid-template-columns:1fr}
+  .top nav{display:none}
+  .hoy-g,.mis{grid-template-columns:1fr}
+  .postes{grid-auto-columns:76%}
+}
 @media (max-width:700px){
-  header{padding:10px 16px;gap:10px}.logo{font-size:17px}
-  .chips{top:64px}
-  .rail{grid-auto-columns:82%}
-  .grid{grid-template-columns:1fr 1fr;gap:22px 12px}
-  .card h3{font-size:16px}
-  header{position:static}
-  .chips{top:0;padding-top:10px}
-  .fx{grid-template-columns:1fr}.fx .media{aspect-ratio:4/3;touch-action:pan-x}
-  dialog{width:100vw;max-width:100vw;max-height:92dvh;margin:auto 0 0;border-radius:20px 20px 0 0;overscroll-behavior:contain}
-  .asa{display:block;position:absolute;top:0;left:0;right:0;height:34px;z-index:3;touch-action:none}
-  .asa::after{content:"";position:absolute;top:9px;left:50%;width:40px;height:5px;margin-left:-20px;border-radius:3px;background:rgba(0,0,0,.22)}
-  .fx .txt{padding:20px 18px 0}
-  .acts{position:sticky;bottom:0;background:var(--s1);padding:12px 0 calc(12px + env(safe-area-inset-bottom,0px))}
-  .acts .btn{flex:1 1 calc(50% - 10px);justify-content:center}
-  .acts .btn-p{flex-basis:100%}
-  footer{padding-bottom:calc(40px + env(safe-area-inset-bottom,0px))}
-  dialog[open]{animation:subeM .26s cubic-bezier(.2,.7,.2,1)}
-  @keyframes subeM{from{transform:translateY(40%)}}
+  .top .in{padding:10px 16px;gap:10px}
+  .top .q{display:none}
+  #bq{display:grid}
+  .top.busca .q{display:block;position:absolute;left:12px;right:12px;top:8px;width:auto;height:46px;z-index:2}
+  .vivo{display:none}
+  .filtros{top:62px}
+  .orden{max-width:150px}
+  .hoy{padding-top:36px}
+  .prox .arr{grid-template-columns:minmax(0,1fr) 38%;padding:16px 16px 18px}
+  .cuenta b{font-size:96px}
+  .cuenta span{padding-bottom:6px}.cuenta span em{font-size:18px}
+  .talon{padding:12px 14px 14px}
+  .ev{grid-template-columns:84px minmax(0,1fr) auto;gap:12px}
+  .ev .ph{width:84px}
+  .ev h3{font-size:20px}
+  .ev .sala{font-size:13px}
+  .seg button{padding:6px 10px;min-height:52px}.seg button .mono{font-size:9px;letter-spacing:.03em}.seg button b{font-size:17px}
+  .prox h2{font-size:28px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .f-in{padding:0 14px 20px}
+  .f-acts .btn{font-size:13px}
 }
 @media (hover:hover) and (pointer:fine){
-  .chip:hover{background:var(--s2)}.big:hover .foto,.card .ph:hover .foto{transform:scale(1.04)}
-  .card h3 button:hover{text-decoration:underline}.mas:hover{background:#e0d5d6}.btn-p:hover{background:var(--acc2)}
+  .ev:hover{transform:translateY(-2px)}
+  .ev .ph:hover .foto{transform:scale(1.05)}
+  .ev h3 button:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+  .poste:hover,.atajo:hover{transform:translateY(-2px)}
+  .top nav button:not([aria-selected=true]):hover{color:var(--tinta)}
+  .linea .t:hover small{opacity:1;text-decoration:underline}
+  .barras button:hover{background:var(--papel)}
+  .barras button:hover .b i{background:var(--tinta)}
+  .prox .foto-b:hover .foto{transform:scale(1.03)}
+  .sec-h a:hover,.sec-h button.link:hover{text-decoration:underline}
 }
-.chip:active{transform:scale(.95)}.chip{transition:background .15s,transform .1s}
-.big:active{transform:scale(.98)}.big{transition:transform .12s ease-out}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-.cartel.medio{--k:.8}.cartel.largo{--k:.62}
-.cartel span{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-/* formulario de aviso por correo (datos.js) */
-.avisar{margin-top:18px;padding:16px;border-radius:16px;background:var(--f-bg);color:var(--f-ink,inherit)}
-.avisar label{display:block;font-weight:700;font-size:16px;line-height:1.3;margin-bottom:10px}
-.avisar .fila{display:flex;gap:8px;flex-wrap:wrap}
-.avisar input[type=email]{flex:1 1 200px;min-width:0;height:48px;border-radius:999px;border:2px solid transparent;background:var(--f-in,#fff);color:#1c1c1c;padding:0 18px;font-size:16px}
-.avisar input[aria-invalid=true]{border-color:var(--f-err,#C8102E)}
-.avisar input:focus-visible{outline:3px solid var(--f-btn);outline-offset:2px}
-.avisar button{flex:none;height:48px;padding:0 22px;border-radius:999px;border:0;background:var(--f-btn);color:var(--f-btn-ink);font-weight:700;cursor:pointer;touch-action:manipulation;user-select:none;-webkit-user-select:none;transition:transform .1s ease-out,opacity .15s}
-.avisar button:active{transform:scale(.97)}
-.avisar button:disabled{opacity:.7;cursor:default}
-.avisar.hecho button{opacity:1}
-.avisar .estado{margin:10px 0 0;font-size:15px;line-height:1.45}
-.avisar .estado:empty{display:none}
-.avisar .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
-.avisar{--f-bg:var(--s2);--f-btn:var(--acc);--f-btn-ink:#fff}
+.prox .foto-b .foto{transition:transform .5s var(--sale)}
 </style>
 </head>
 <body>
-<header>
-  <a class="logo" href="./">Taquilla <b>ZGZ</b></a>
-  <input class="q" id="q" type="search" placeholder="Busca un grupo, una sala o un estilo" aria-label="Buscar conciertos">
+<header class="top" id="top">
+  <div class="in">
+    <a class="marca" href="./" aria-label="Taquilla ZGZ, inicio"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16v3a2 2 0 0 0 0 4v3H4v-3a2 2 0 0 0 0-4z"/><path d="M14 7v10" stroke-dasharray="2 2"/></svg></i>ZGZ</a>
+    <nav role="tablist" aria-label="Secciones" id="nav"></nav>
+    <span class="sp"></span>
+    <input class="q" id="q" type="search" placeholder="Artista, sala o estilo" aria-label="Buscar conciertos" enterkeyhint="search" autocomplete="off">
+    <button class="ib" id="bq" aria-label="Buscar" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+    <div class="vivo" id="vivo"><span class="mono">Actualizado</span><small id="upd">—</small></div>
+  </div>
 </header>
-<nav class="chips" id="chips" aria-label="Géneros"></nav>
+
 <main>
-  <h1>Conciertos en Zaragoza</h1>
-  <p class="sub" id="sub">Cargando la agenda…</p>
-  <section id="finde" aria-labelledby="h-finde"></section>
-  <section id="todo" aria-labelledby="h-todo"></section>
+  <section class="vista" id="v-agenda">
+    <div class="hoy" id="hoy">
+      <div class="kick"><span class="pill"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 11 21 3l-8 18-2-8z"/></svg>Lo próximo</span></div>
+      <h1 class="rot" id="h1">Conciertos en Zaragoza</h1>
+      <p class="lead" id="lead">Cargando la agenda…</p>
+      <div class="hoy-g">
+        <div>
+          <div class="seg" id="seg" role="tablist" aria-label="Cuándo"></div>
+          <div id="prox"><div class="skel" style="height:420px"></div></div>
+        </div>
+        <div class="lado" id="lado"></div>
+      </div>
+    </div>
+    <section class="sec" aria-labelledby="h-salas">
+      <div class="sec-h"><div><span class="mono">Las salas con más fechas</span><h2 class="rot" id="h-salas">Por sala</h2></div><button class="link" data-vista="salas">Todas las salas →</button></div>
+      <div class="postes" id="postes"></div>
+    </section>
+    <section class="sec" aria-labelledby="h-todo" id="s-todo">
+      <div class="sec-h"><div><span class="mono" id="cnt-todo"></span><h2 class="rot" id="h-todo">Toda la agenda</h2></div>
+        <label class="oculto" for="orden">Ordenar</label><select class="orden" id="orden"><option value="fecha">Por fecha</option><option value="nuevo">Recién añadidos</option><option value="precio">Más baratos</option></select></div>
+      <div class="filtros" id="filtros"><div class="chips" id="chips" role="group" aria-label="Filtros"></div></div>
+      <div id="activo"></div>
+      <div id="todo"></div>
+    </section>
+  </section>
+
+  <section class="vista" id="v-salas" hidden aria-labelledby="h-vs">
+    <div class="hoy" style="padding-top:clamp(36px,6vw,70px)">
+      <span class="pill">Salas y escenarios</span>
+      <h1 class="rot" id="h-vs" style="margin-top:12px">Dónde se toca</h1>
+      <p class="lead" id="lead-salas"></p>
+    </div>
+    <div class="lista-salas" id="lista-salas"></div>
+  </section>
+
+  <section class="vista" id="v-mis" hidden aria-labelledby="h-mis">
+    <div class="hoy" style="padding-top:clamp(36px,6vw,70px)">
+      <span class="pill">Tus planes</span>
+      <h1 class="rot" id="h-mis" style="margin-top:12px">Mis planes</h1>
+      <p class="lead">Se guardan en este navegador, sin cuenta.</p>
+    </div>
+    <div class="mis">
+      <div><div class="sec-h"><h2 class="rot" style="font-size:30px">Entradas guardadas</h2></div><div class="acc-mis" id="acc-mis"></div><div id="guardados"></div></div>
+      <div><div class="sec-h"><h2 class="rot" style="font-size:30px">Artistas que sigues</h2></div><div id="sigo"></div></div>
+    </div>
+  </section>
 </main>
 <footer id="pie"></footer>
-<dialog id="ficha" aria-labelledby="f-t"></dialog>
+
+<nav class="tabbar" id="tabbar" role="tablist" aria-label="Secciones"></nav>
+<div class="toast" id="toast" role="status" aria-live="polite"><span></span><button type="button"></button></div>
+<dialog class="hoja" id="ficha" aria-labelledby="f-t"></dialog>
+
 <script>window.CZ_DATOS="../events.json"</script>
 <script src="firebase-config.js?v=2611"></script>
-<script src="datos.js?v=2611"></script>
+<script src="datos.js?v=2613"></script>
 <script>
 const {esc,safe}=CZ, $=id=>document.getElementById(id);
-const HEART='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>';
-let EV=[], S={g:'',q:'',n:24}, abierta='';
+const I=CZ.I;
+let EV=[], SALAS=[], abierta='';
+const S={vista:'agenda',r:'hoy',f:'',sala:'',dia:'',q:'',orden:'fecha',n:24};
+const dc=d=>CZ.fecha(d,{weekday:'short',day:'numeric'}).replace(/\./g,'').replace(',','');
+const corto=d=>CZ.fecha(d,{weekday:'short',day:'numeric',month:'short'}).replace(/\./g,'');
+const precio=e=>CZ.gratis(e)?'Gratis':CZ.euros(e)!=null?('desde '+String(CZ.euros(e)).replace('.',',')+' €'):'';
+const enPlan=e=>CZ.plan.has(e.id);
 
-const fecha=e=>`<span>${CZ.fecha(e.date,{weekday:'short',day:'numeric',month:'short'}).replace(/\./g,'')}</span>${e.time?`<span>${esc(e.time)}</span>`:''}`;
-const fav=e=>{const s=CZ.sigue(e);return `<button class="fav" data-fav="${esc(e.artists[0])}" aria-pressed="${s}" aria-label="${s?'Dejar de seguir':'Seguir'} a ${esc(e.artists[0])}">${HEART}</button>`};
-
-function filtrados(){return CZ.busca(EV,S.q).filter(e=>!S.g||(S.g==='sigo'?CZ.sigue(e):e.genres.includes(S.g)))}
-
-function pinta(){
-  const l=filtrados();
-  // chips con recuento
-  const base=CZ.busca(EV,S.q), cnt={};base.forEach(e=>e.genres.forEach(g=>cnt[g]=(cnt[g]||0)+1));
-  const gs=Object.keys(cnt).filter(g=>g!=='Otros').sort((a,b)=>cnt[b]-cnt[a]);
-  $('chips').innerHTML=[['','Todo',base.length],['sigo','Siguiendo',base.filter(CZ.sigue).length],...gs.map(g=>[g,g,cnt[g]])]
-    .map(([k,t,n])=>`<button class="chip" data-g="${esc(k)}" aria-pressed="${S.g===k}">${esc(t)} <span class="num" style="opacity:.6">${n}</span></button>`).join('');
-  // este finde: lo más destacado
-  const [v,,d]=CZ.finde(), fin=l.filter(e=>e.date>=v&&e.date<=d).sort((a,b)=>b.peso-a.peso||a.date.localeCompare(b.date));
-  $('finde').innerHTML=fin.length?`<h2 id="h-finde">Este finde <small class="num">${fin.length} conciertos</small></h2><div class="rail">${fin.slice(0,10).map(e=>`
-    <button class="big" data-ver="${esc(e.id)}" aria-label="${esc(e.title)}, ${CZ.fecha(e.date,{weekday:'long',day:'numeric'})}">${CZ.portada(e,'',1000)}
-      <div class="pie"><div class="d">${fecha(e).replace(/<\/?span>/g,' ')}</div><div class="n">${esc(e.title)}</div><div class="v">${esc(e.venue||'Zaragoza')}${e.price?' · '+esc(e.price):''}</div></div></button>`).join('')}</div>`:'';
-  // todo
-  const vis=l.slice(0,S.n);
-  $('todo').innerHTML=`<h2 id="h-todo">${S.g==='sigo'?'Artistas que sigues':S.g||'Toda la agenda'} <small class="num">${l.length}</small></h2>`+
-    (l.length?`<div class="grid">${vis.map(e=>`<article class="card">
-      ${e.nuevo?'<span class="nuevo">Nuevo</span>':''}${fav(e)}
-      <button class="ph" data-ver="${esc(e.id)}" tabindex="-1" aria-hidden="true">${CZ.portada(e)}</button>
-      <div class="date num">${fecha(e)}</div>
-      <h3><button data-ver="${esc(e.id)}">${esc(e.title)}</button></h3>
-      <p>${esc([e.venue,e.price].filter(Boolean).join(' · ')||'Zaragoza')}</p></article>`).join('')}</div>
-      ${l.length>S.n?`<button class="mas" data-mas>Ver ${Math.min(24,l.length-S.n)} más de ${l.length-S.n}</button>`:''}`
-    :`<div class="vacio">${S.g==='sigo'?'Aún no sigues a nadie. Pulsa el corazón de un concierto y aquí verás sus fechas.':'No hay conciertos con esa búsqueda.'}<br><button class="btn" data-limpia>Ver toda la agenda</button></div>`);
-  $('sub').innerHTML=`<b class="num">${EV.length}</b> conciertos próximos · <b class="num">${EV.filter(e=>e.nuevo).length}</b> ${EV.filter(e=>e.nuevo).length===1?'nuevo':'nuevos'} esta semana`;
+// ---- rangos del selector ----
+function rangos(){
+  const [v,,d]=CZ.finde(), m=CZ.addDays(1);
+  return [
+    {k:'hoy',t:'Hoy',sub:dc(CZ.hoy),f:e=>e.date===CZ.hoy},
+    {k:'man',t:'Mañana',sub:dc(m),f:e=>e.date===m},
+    {k:'finde',t:'Finde',sub:`${CZ.fecha(v,{day:'numeric'})}–${CZ.fecha(d,{day:'numeric',month:'short'}).replace('.','')}`,f:e=>e.date>=v&&e.date<=d},
+    {k:'sem',t:'7 días',sub:'→ '+dc(CZ.addDays(6)),f:e=>e.date<=CZ.addDays(6)},
+  ];
+}
+const orden=l=>[...l].sort((a,b)=>(a.date+(CZ.hora(a)||'99')).localeCompare(b.date+(CZ.hora(b)||'99')));
+// el destacado del rango: lo que aún no ha pasado, con más peso; a igualdad, lo más cercano
+function destacado(l){
+  const ahora=new Date(), vivos=l.filter(e=>{const c=CZ.cuenta(e,ahora);return c.n!=='HOY'||!CZ.hora(e)||e.date!==CZ.hoy});
+  return [...(vivos.length?vivos:l)].sort((a,b)=>b.peso-a.peso||(a.date+a.time).localeCompare(b.date+b.time))[0];
 }
 
+function pintaSeg(){
+  $('seg').innerHTML=rangos().map(r=>{const n=EV.filter(r.f).length;
+    return `<button role="tab" data-r="${r.k}" aria-selected="${S.r===r.k}" aria-label="${r.t}: ${n} conciertos"><span class="mono">${esc(r.sub)}</span><b>${r.t}<span class="num" style="opacity:.6;font-size:.78em;margin-left:5px">${n}</span></b></button>`}).join('');
+}
+
+function linea(l,r){
+  // eje: un día (horas) o varios (días)
+  const pts=l.filter(CZ.hora).length?l:l; if(!l.length)return '';
+  const unDia=r.k==='hoy'||r.k==='man';
+  let ini,fin,pos;
+  if(unDia){const hs=l.map(e=>CZ.hora(e)).filter(Boolean).map(h=>+h.slice(0,2)+h.slice(3)/60);
+    ini=Math.min(17,...hs);fin=Math.max(24,...hs.map(h=>h+1));pos=e=>CZ.hora(e)?((+CZ.hora(e).slice(0,2)+CZ.hora(e).slice(3)/60)-ini)/(fin-ini):.02;}
+  else{const ds=[...new Set(l.map(e=>e.date))].sort();ini=0;fin=Math.max(1,ds.length-1);pos=e=>ds.length<2?.5:ds.indexOf(e.date)/fin;}
+  // como mucho 6 marcas: las de más peso (el resto está en el tablero)
+  const marcas=[...l].sort((a,b)=>b.peso-a.peso).slice(0,6);
+  let ya='';if(r.k==='hoy'){const n=new Date(),h=n.getHours()+n.getMinutes()/60;if(h>=ini&&h<=fin)ya=`<span class="ya" style="left:${((h-ini)/(fin-ini)*100).toFixed(1)}%"></span>`}
+  const cab=unDia?[`${String(Math.floor(ini)).padStart(2,'0')}:00`,`${String(Math.floor(fin)%24).padStart(2,'0')}:00`]:[corto(l[0].date),corto(l.at(-1).date)];
+  return `<div class="cab"><span>${unDia?'La noche, hora a hora':'Día a día'}</span><span>${l.length} ${l.length===1?'concierto':'conciertos'}</span></div>
+    <div class="linea">${ya}${marcas.map(e=>`<button class="t ${CZ.sigue(e)||enPlan(e)?'yo':''}" style="left:${(Math.min(.97,Math.max(.03,pos(e)))*100).toFixed(1)}%" data-ver="${esc(e.id)}" aria-label="${esc(e.title)}, ${unDia?esc(CZ.hora(e)||'hora por confirmar'):corto(e.date)}">${unDia?esc(CZ.hora(e)||'—'):esc(CZ.fecha(e.date,{weekday:'short'}).replace('.',''))}<i></i><small>${esc(e.artists[0])}</small></button>`).join('')}</div>
+    <div class="cab" style="margin:6px 0 0"><span>${cab[0]}</span><span>${cab[1]}</span></div>`;
+}
+
+function pintaHoy(){
+  const r=rangos().find(x=>x.k===S.r), l=orden(EV.filter(r.f));
+  const titulos={hoy:'Esta noche en Zaragoza',man:'Mañana en Zaragoza',finde:'Este finde en Zaragoza',sem:'Esta semana en Zaragoza'};
+  $('h1').textContent=titulos[S.r];
+  const gr=l.filter(CZ.gratis).length,salas=new Set(l.map(e=>CZ.claveSala(e.venue||'?'))).size;
+  $('lead').innerHTML=`${I.walk}<span>${l.length} ${l.length===1?'concierto':'conciertos'} · ${salas} ${salas===1?'sala':'salas'}${gr?` · ${gr} gratis`:''}</span>`;
+  pintaSeg();
+  if(!l.length){
+    const sig=EV.find(e=>e.date>CZ.hoy);
+    $('prox').innerHTML=`<div class="billete prox vacia"><div class="arr"><span class="mono">Sin conciertos ${r.k==='hoy'?'hoy':r.k==='man'?'mañana':'en estos días'}</span><h2 class="rot">El escenario descansa</h2>
+      ${sig?`<button class="btn" data-ver="${esc(sig.id)}">Lo siguiente: ${esc(sig.artists[0])} · ${corto(sig.date)}</button>`:''}</div><div class="talon" style="height:18px"></div></div>`;
+  }else{
+    const e=destacado(l), c=CZ.cuenta(e), T=CZ.titular(e), p=precio(e);
+    $('prox').innerHTML=`<article class="billete prox">
+      <div class="arr">
+        <div class="meta"><span class="mono"><i>${esc(CZ.fecha(e.date,{day:'numeric'}))}</i>${r.k==='hoy'||r.k==='man'?'Destacado':'Lo más fuerte'}</span><span class="pill">${esc(p||e.genres[0].replace('Otros','Directo'))}</span></div>
+        <div>
+          <div class="cuenta" aria-label="${esc(c.txt)}"><b class="num">${esc(String(c.n))}</b><span>${c.u?`<span class="mono">${c.u}</span>`:''}${CZ.hora(e)?`<em class="num">${esc(CZ.hora(e))}</em>`:''}</span></div>
+          <button class="ver quien" data-ver="${esc(e.id)}"><span class="mono">${esc(CZ.cap(CZ.fecha(e.date,{weekday:'long',day:'numeric',month:'long'})))}</span><h2 class="rot">${esc(T.h)}</h2><p class="donde">${esc(e.venue||'Lugar por confirmar')}</p></button>
+        </div>
+        <button class="foto-b" data-ver="${esc(e.id)}" tabindex="-1" aria-hidden="true">${CZ.portada(e,'',800)}</button>
+      </div>
+      <div class="talon">${linea(l,r)}</div></article>`;
+  }
+  // tablero LED
+  const max=7;
+  $('lado').innerHTML=`<div class="led tablero"><div class="cab"><span>Cartelera · <b>${esc(r.t)}</b></span><span class="num">${new Date().toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'})}</span></div>
+    ${l.length?`<ol>${l.slice(0,max).map(filaLed).join('')}</ol>${l.length>max?`<button class="mas-led" data-todo-rango>Ver los ${l.length} en la agenda →</button>`:''}`:`<p class="vacio">No hay nada anunciado. Mira el finde o la agenda completa.</p>`}</div>
+    <div class="atajos">
+      <button class="atajo" data-filtro="gratis"><span class="mono">Sin pagar</span><b class="num">${EV.filter(CZ.gratis).length}</b><span>Conciertos gratis</span></button>
+      <button class="atajo" data-filtro="nuevo"><span class="mono">Esta semana</span><b class="num">${EV.filter(e=>e.nuevo).length}</b><span>Recién anunciados</span></button>
+    </div>${semana()}`;
+}
+function semana(){
+  const ds=[...Array(7)].map((_,i)=>CZ.addDays(i)),cn=ds.map(d=>EV.filter(e=>e.date===d).length),mx=Math.max(1,...cn);
+  return `<div class="semana"><div class="sem-h"><span class="mono">Los próximos 7 días</span><span class="mono num">${cn.reduce((a,b)=>a+b,0)} fechas</span></div>
+    <div class="barras">${ds.map((d,i)=>`<button data-dia="${d}" aria-pressed="${S.dia===d}" aria-label="${esc(CZ.fecha(d,{weekday:'long',day:'numeric'}))}: ${cn[i]} conciertos"><b class="num">${cn[i]}</b><span class="b"><i style="height:${Math.max(6,cn[i]/mx*100).toFixed(0)}%"></i></span><span class="mono">${esc(CZ.fecha(d,{weekday:'short'}).replace('.','').slice(0,3))}</span></button>`).join('')}</div></div>`;
+}
+const filaLed=e=>`<li><button class="fila" data-ver="${esc(e.id)}"><span class="h num">${esc(CZ.hora(e)||CZ.fecha(e.date,{day:'2-digit',month:'2-digit'}))}</span><span class="a">${esc(e.artists[0])}<span class="s">${esc(e.venue||'Zaragoza')}${CZ.hora(e)&&S.r!=='hoy'&&S.r!=='man'?' · '+esc(CZ.fecha(e.date,{weekday:'short',day:'numeric'}).replace('.','')):''}</span></span><span class="p ${CZ.gratis(e)?'gr':''}">${esc(CZ.gratis(e)?'GRATIS':CZ.euros(e)!=null?String(CZ.euros(e)).replace('.',',')+' €':'')}</span></button></li>`;
+
+function poste(s,completo){
+  const sig=s.ev.slice(0,completo?3:2);
+  return `<${completo?'article':'button'} class="poste" ${completo?'':`data-sala="${esc(s.k)}" aria-label="${esc(s.nombre)}: ${s.ev.length} conciertos"`}>
+    <div class="ph"><span class="nom">${esc(s.nombre.replace(/^Sala /,''))}</span><span class="cnt" aria-hidden="true"><small>FECHAS</small><b class="num">${s.ev.length}</b></span></div>
+    <div class="sig">${sig.map(e=>`<span><em class="num">${esc(CZ.fecha(e.date,{day:'2-digit',month:'2-digit'}))}</em><i>${esc(e.artists[0])}</i></span>`).join('')}</div>
+    ${completo?`<div class="acc"><button class="btn" data-sala="${esc(s.k)}">Ver fechas</button>${CZ.llegar(s.ev[0])?`<a class="btn" href="${esc(CZ.llegar(s.ev[0]))}" target="_blank" rel="noopener">${I.ruta}Cómo llegar</a>`:''}</div>`:''}
+  </${completo?'article':'button'}>`;
+}
+
+function filtrados(){
+  let l=CZ.busca(EV,S.q);
+  if(S.f==='gratis')l=l.filter(CZ.gratis);else if(S.f==='nuevo')l=l.filter(e=>e.nuevo);else if(S.f==='sigo')l=l.filter(CZ.sigue);else if(S.f)l=l.filter(e=>e.genres.includes(S.f));
+  if(S.sala)l=l.filter(e=>CZ.claveSala(e.venue||'')===S.sala);
+  if(S.dia)l=l.filter(e=>e.date===S.dia);
+  if(S.orden==='nuevo')return [...l].sort((a,b)=>(b.first_seen||'').localeCompare(a.first_seen||'')||a.date.localeCompare(b.date));
+  if(S.orden==='precio')return [...l].sort((a,b)=>(CZ.gratis(a)?0:CZ.euros(a)??999)-(CZ.gratis(b)?0:CZ.euros(b)??999)||a.date.localeCompare(b.date));
+  return orden(l);
+}
+function card(e){
+  const p=precio(e),g=enPlan(e),h=CZ.hora(e);
+  return `<article class="ev ${CZ.sigue(e)?'yo':''}" data-id="${esc(e.id)}">
+    <button class="ph" data-ver="${esc(e.id)}" tabindex="-1" aria-hidden="true" aria-label="${esc(e.title)}">${CZ.portada(e,'',300)}</button>
+    <div class="cuerpo"><span class="cuando mono num">${S.orden==='fecha'?'':esc(corto(e.date))+' · '}${esc(h||'Hora por confirmar')}${e.genres[0]!=='Otros'?' · '+esc(e.genres[0]):''}</span>
+      <h3><button data-ver="${esc(e.id)}">${esc(CZ.titular(e).h)}</button></h3>
+      <span class="sala">${I.pin}<span>${esc(e.venue||'Zaragoza')}</span></span>
+      <span class="etq">${e.nuevo?'<span class="pill">Nuevo</span>':''}${CZ.sigue(e)?'<span class="pill">Sigues</span>':''}</span></div>
+    <div class="der"><span class="precio num ${CZ.gratis(e)?'gr':''}">${esc(CZ.gratis(e)?'Gratis':CZ.euros(e)!=null?String(CZ.euros(e)).replace('.',',')+' €':'')}</span>
+      <button class="guarda" data-plan="${esc(e.id)}" aria-pressed="${g}" aria-label="${g?'Quitar de':'Guardar en'} mis planes: ${esc(e.title)}">${I.star}</button></div></article>`;
+}
+function pintaTodo(){
+  const base=CZ.busca(EV,S.q),cnt={};base.forEach(e=>e.genres.forEach(g=>cnt[g]=(cnt[g]||0)+1));
+  const gs=Object.keys(cnt).filter(g=>g!=='Otros').sort((a,b)=>cnt[b]-cnt[a]);
+  const fs=[['','Todo',base.length],['gratis','Gratis',base.filter(CZ.gratis).length],['nuevo','Nuevos',base.filter(e=>e.nuevo).length],['sigo','Siguiendo',base.filter(CZ.sigue).length],...gs.map(g=>[g,g,cnt[g]])].filter(([k,,n])=>!k||n||S.f===k);
+  $('chips').innerHTML=fs.map(([k,t,n])=>`<button class="chip" data-f="${esc(k)}" aria-pressed="${S.f===k}">${esc(t)} <span class="n num">${n}</span></button>`).join('');
+  const l=filtrados(), sala=S.sala&&SALAS.find(s=>s.k===S.sala);
+  $('activo').innerHTML=sala||S.q||S.dia?`<div class="activo">${S.dia?`<button data-quita="dia">${esc(CZ.cap(CZ.fecha(S.dia,{weekday:'long',day:'numeric'})))} ${I.x.replace('<svg','<svg width="14" height="14"')}</button>`:''}${sala?`<button data-quita="sala">${esc(sala.nombre)} ${I.x.replace('<svg','<svg width="14" height="14"')}</button>`:''}${S.q?`<button data-quita="q">«${esc(S.q)}» ${I.x.replace('<svg','<svg width="14" height="14"')}</button>`:''}<span class="mono">${l.length} resultados</span></div>`:'';
+  $('cnt-todo').textContent=`${l.length} ${l.length===1?'concierto':'conciertos'}`;
+  if(!l.length){$('todo').innerHTML=`<div class="vacio"><b>Nada por aquí</b>${S.f==='sigo'?'Aún no sigues a nadie. Abre un concierto y pulsa «Seguir».':'Prueba con otro filtro o quita la búsqueda.'}<br><button class="btn" data-limpia>Ver toda la agenda</button></div>`;return}
+  const vis=l.slice(0,S.n);
+  let html='';
+  if(S.orden==='fecha'){const dias={};vis.forEach(e=>(dias[e.date]??=[]).push(e));
+    html=Object.entries(dias).map(([d,es])=>`<div class="dia"><div class="dia-h"><b>${esc(CZ.cap(CZ.fecha(d,{weekday:'long',day:'numeric',month:'short'}).replace('.','').replace(',','')))}</b><span class="mono">${d===CZ.hoy?'Hoy · ':d===CZ.addDays(1)?'Mañana · ':''}${es.length} ${es.length===1?'concierto':'conciertos'}</span></div><div class="filas">${es.map(card).join('')}</div></div>`).join('');}
+  else html=`<div class="filas">${vis.map(card).join('')}</div>`;
+  $('todo').innerHTML=html+(l.length>S.n?`<button class="btn mas" data-mas>Ver ${Math.min(24,l.length-S.n)} más · quedan ${l.length-S.n}</button>`:'');
+}
+
+function pintaSalas(){
+  $('postes').innerHTML=SALAS.slice(0,10).map(s=>poste(s,false)).join('');
+  $('lead-salas').textContent=`${SALAS.length} salas y escenarios con fechas anunciadas`;
+  $('lista-salas').innerHTML=SALAS.map(s=>poste(s,true)).join('');
+}
+
+function pintaMis(){
+  const g=orden(EV.filter(enPlan)), sg=[...CZ.sigo];
+  $('acc-mis').innerHTML=g.length?`<button class="btn btn-p" data-ics>${I.cal}Añadir los ${g.length} al calendario</button><button class="btn" data-compartir-plan>${I.share}Compartir mi plan</button>`:'';
+  $('guardados').innerHTML=g.length?g.map(e=>`<article class="billete entrada"><div class="arr">
+      <div class="fe"><small>${esc(CZ.fecha(e.date,{weekday:'short'}).replace('.','').toUpperCase())}</small><b class="num">${esc(CZ.fecha(e.date,{day:'numeric'}))}</b><small>${esc(CZ.fecha(e.date,{month:'short'}).replace('.','').toUpperCase())}</small></div>
+      <div><h3><button data-ver="${esc(e.id)}">${esc(CZ.titular(e).h)}</button></h3><p class="s">${esc(e.venue||'Zaragoza')}</p></div>
+      <button class="x" data-plan="${esc(e.id)}" aria-pressed="true" aria-label="Quitar ${esc(e.title)} de mis planes">${I.x}</button></div>
+      <div class="talon"><span>${esc(CZ.cuenta(e).txt)}</span><span class="num">${esc(CZ.hora(e)||'Hora por confirmar')} · ${esc(precio(e)||'Precio en la web')}</span></div></article>`).join('')
+    :`<div class="vacio"><b>Sin planes todavía</b>Pulsa la estrella de un concierto y aparecerá aquí con su cuenta atrás.<br><button class="btn" data-vista="agenda">Ir a la agenda</button></div>`;
+  $('sigo').innerHTML=sg.length?`<ul class="sigo-l">${sg.map(k=>{const es=EV.filter(e=>e.artists.some(a=>CZ.norm(a)===k));const nom=es[0]?.artists.find(a=>CZ.norm(a)===k)||k;
+      return `<li><div class="nm"><b>${esc(nom)}</b><small>${es.length?`${es.length} ${es.length===1?'fecha':'fechas'} · la próxima ${corto(es[0].date)}`:'Sin fechas ahora: te avisaremos'}</small></div>${es[0]?`<button data-ver="${esc(es[0].id)}">Ver</button>`:''}<button data-fav="${esc(nom)}" aria-label="Dejar de seguir a ${esc(nom)}">Quitar</button></li>`}).join('')}</ul>`
+    :`<div class="vacio"><b>No sigues a nadie</b>En la ficha de un concierto pulsa «Seguir» y verás aquí sus fechas.</div>`;
+}
+
+function pintaTabs(){
+  const t=[['agenda','Hoy',I.hoy],['salas','Salas',I.salas],['mis','Mis planes',I.mis]], n=EV.filter(enPlan).length;
+  const h=([k,txt,ic],bar)=>`<button role="tab" data-vista="${k}" aria-selected="${S.vista===k}">${bar?ic:''}${txt}${k==='mis'&&n&&bar?`<span class="badge num">${n}</span>`:''}${k==='mis'&&n&&!bar?` <span class="num" style="color:var(--rojo)">${n}</span>`:''}</button>`;
+  $('tabbar').innerHTML=t.map(x=>h(x,1)).join(''); $('nav').innerHTML=t.map(x=>h(x,0)).join('');
+}
+function vista(v,sinScroll){
+  S.vista=v; for(const k of ['agenda','salas','mis'])$('v-'+k).hidden=k!==v;
+  if(v==='mis')pintaMis(); pintaTabs(); if(!sinScroll)scrollTo({top:0});
+}
+function pinta(){pintaHoy();pintaTodo();if(S.vista==='mis')pintaMis();pintaTabs()}
+
+// ---- ficha ----
 function ficha(id){
-  const e=EV.find(x=>x.id===id);if(!e)return;
-  abierta=id; const s=CZ.sigue(e),T=CZ.titular(e);
-  $('ficha').innerHTML=`<span class="asa" aria-hidden="true"></span><button class="cerrar" data-cerrar aria-label="Cerrar">×</button><div class="fx">
-    <div class="media">${CZ.portada(e,'',1000)}</div>
-    <div class="txt"><h3 id="f-t">${esc(T.h)}</h3>${T.sub?`<p class="sub">${esc(T.sub)}</p>`:''}
-      <dl><dt>Cuándo</dt><dd>${CZ.cap(CZ.fecha(e.date,{weekday:'long',day:'numeric',month:'long'}))}${e.time?', '+esc(e.time)+' h':''}</dd>
-      <dt>Dónde</dt><dd>${esc(e.venue||'Ver en la ficha')}</dd>${e.price?`<dt>Precio</dt><dd>${esc(e.price)}</dd>`:''}
-      <dt>Estilo</dt><dd>${esc(e.genres.join(', ').replace('Otros','Sin clasificar'))}</dd>
-      ${e.artists.length>1?`<dt>Cartel</dt><dd>${esc(e.artists.join(', '))}</dd>`:''}</dl>
-      <div class="acts"><a class="btn btn-p" href="${esc(safe(e.url))}" target="_blank" rel="noopener">Entradas</a>
-        <a class="btn" href="${esc(CZ.calUrl(e))}" target="_blank" rel="noopener">Al calendario</a>
-        <button class="btn" data-fav="${esc(e.artists[0])}" aria-pressed="${s}"><svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="${s?'currentColor':'none'}" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>${s?'Siguiendo':'Seguir'}</button>
-        <button class="btn" data-compartir="${esc(e.id)}">Compartir</button></div>
-      ${e.artists[0]?CZ.formAviso(e.artists[0],s):''}
-      <small>Info: ${CZ.fuentes(e).map(f=>`<a href="${esc(safe(f.url))}" target="_blank" rel="noopener">${esc(f.src)}</a>`).join(' · ')} ${CZ.credito(e)?'· '+CZ.credito(e):''}</small></div></div>`;
-  if(!$('ficha').open)$('ficha').showModal(); $('ficha').querySelector('.btn-p').focus();
+  const e=EV.find(x=>x.id===id);if(!e)return;abierta=id;
+  $('ficha').innerHTML=CZ.fichaHTML(e,EV);
+  const d=$('ficha'); if(!d.open)d.showModal(); else d.scrollTo({top:0}); d.querySelector('.btn-r').focus({preventScroll:true});
   CZ.marcar(id);
 }
 
+// ---- avisos breves con deshacer ----
+const toast=CZ.toast;
+
+function plan(id,btn){
+  const on=CZ.togglePlan(id);CZ.vibra();
+  if(btn){btn.classList.remove('pop');void btn.offsetWidth;if(on)btn.classList.add('pop')}
+  const e=EV.find(x=>x.id===id);
+  const repinta=()=>{CZ.conFoco(()=>{pintaHoy();pintaTodo();if(S.vista==='mis')pintaMis();pintaTabs()});if($('ficha').open&&abierta)ficha(abierta)};
+  repinta(); toast(on?`Guardado: ${e.artists[0]}`:`Quitado de tus planes`,()=>{CZ.togglePlan(id);repinta()});
+}
+
 document.addEventListener('click',ev=>{
-  const t=ev.target.closest('button');if(!t)return;const d=t.dataset;
+  const t=ev.target.closest('button');
+  if(!t){const c=ev.target.closest('.ev[data-id]');if(c&&!ev.target.closest('a'))ficha(c.dataset.id);return} // toda la tarjeta abre la ficha
+  const d=t.dataset;
   if('ver' in d)return ficha(d.ver);
   if('cerrar' in d)return $('ficha').close();
-  if('compartir' in d){CZ.compartir(EV.find(e=>e.id===d.compartir)).then(r=>{if(r==='copiado'){t.textContent='Enlace copiado';setTimeout(()=>t.textContent='Compartir',1800)}});return}
-  if('fav' in d){CZ.toggleSigo(d.fav);CZ.vibra();if($('ficha').open){pinta();ficha(abierta);$('ficha').querySelector('[data-fav]').focus()}else CZ.conFoco(pinta);return}
-  if('g' in d){S.g=d.g;S.n=24;CZ.conFoco(pinta);return}
-  if('mas' in d){S.n+=24;pinta();document.querySelectorAll('.card h3 button')[S.n-24]?.focus();return}
-  if('limpia' in d){S={g:'',q:'',n:24};$('q').value='';pinta();}
+  if('plan' in d)return plan(d.plan,t);
+  if('fav' in d){const on=CZ.toggleSigo(d.fav);CZ.vibra();toast(on?`Sigues a ${d.fav}`:`Ya no sigues a ${d.fav}`);CZ.conFoco(pinta);if($('ficha').open)ficha(abierta);return}
+  if('compartir' in d){CZ.compartir(EV.find(e=>e.id===d.compartir)).then(r=>r==='copiado'&&toast('Enlace copiado'));return}
+  if('r' in d){S.r=d.r;CZ.conFoco(pintaHoy);return}
+  if('vista' in d){if($('ficha').open)$('ficha').close();vista(d.vista);return}
+  if('sala' in d){S.sala=d.sala;S.f='';S.n=24;if(S.vista!=='agenda')vista('agenda',1);pintaTodo();$('s-todo').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});return}
+  if('dia' in d){S.dia=S.dia===d.dia?'':d.dia;S.n=60;pintaHoy();pintaTodo();if(S.dia)$('s-todo').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});return}
+  if('filtro' in d){S.f=d.filtro;S.sala='';S.n=24;pintaTodo();$('s-todo').scrollIntoView({behavior:'smooth'});return}
+  if('todoRango' in d){S.f='';S.sala='';S.n=60;pintaTodo();$('s-todo').scrollIntoView({behavior:'smooth'});return}
+  if('f' in d){S.f=S.f===d.f&&d.f?'':d.f;S.n=24;CZ.conFoco(pintaTodo);return}
+  if('quita' in d){S[d.quita]='';if(d.quita==='q')$('q').value='';pintaTodo();return}
+  if('mas' in d){const i=S.n;S.n+=24;pintaTodo();document.querySelectorAll('.ev h3 button')[i]?.focus({preventScroll:true});return}
+  if('limpia' in d){S.f='';S.sala='';S.dia='';S.q='';$('q').value='';pintaTodo();return}
+  if('ics' in d){const a=document.createElement('a');a.href=URL.createObjectURL(CZ.ics(orden(EV.filter(enPlan))));a.download='mis-conciertos-zaragoza.ics';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4000);toast('Calendario descargado');return}
+  if('compartirPlan' in d){const g=orden(EV.filter(enPlan)),txt='Mis conciertos en Zaragoza:\n'+g.map(e=>`· ${corto(e.date)}${CZ.hora(e)?' '+CZ.hora(e):''} — ${e.artists[0]} (${e.venue||'Zaragoza'})`).join('\n');
+    (navigator.share?navigator.share({title:'Mis conciertos',text:txt}).catch(()=>{}):navigator.clipboard.writeText(txt).then(()=>toast('Plan copiado')));return}
 });
+$('orden').addEventListener('change',e=>{S.orden=e.target.value;S.n=24;pintaTodo()});
+let tq;$('q').addEventListener('input',e=>{clearTimeout(tq);tq=setTimeout(()=>{S.q=e.target.value.trim();S.n=24;if(S.vista!=='agenda')vista('agenda',1);pintaTodo();if(S.q)$('s-todo').scrollIntoView({block:'start'})},160)});
+$('bq').addEventListener('click',()=>{const o=$('top').classList.toggle('busca');$('bq').setAttribute('aria-expanded',o);if(o)$('q').focus()});
+$('q').addEventListener('blur',()=>{if(!$('q').value){$('top').classList.remove('busca');$('bq').setAttribute('aria-expanded','false')}});
+$('q').addEventListener('keydown',e=>{if(e.key==='Escape'){$('q').value='';$('q').dispatchEvent(new Event('input'));$('q').blur()}});
+addEventListener('scroll',()=>$('top').classList.toggle('raya',scrollY>8),{passive:true});
 CZ.hoja($('ficha'));
-// al llegar al final se cargan más solas (el botón queda para teclado y si falla el observador)
-const fin=new IntersectionObserver(es=>{if(es[0].isIntersecting){S.n+=24;pinta()}},{rootMargin:'600px'});
-new MutationObserver(()=>{fin.disconnect();const m=document.querySelector('[data-mas]');if(m)fin.observe(m)}).observe($('todo'),{childList:true});
-let tq;$('q').addEventListener('input',e=>{clearTimeout(tq);tq=setTimeout(()=>{S.q=e.target.value;S.n=24;pinta()},120)});
+// carga continua al bajar (el botón sigue para teclado)
+const io=new IntersectionObserver(es=>{if(es[0].isIntersecting){S.n+=24;pintaTodo()}},{rootMargin:'700px'});
+new MutationObserver(()=>{io.disconnect();const m=document.querySelector('[data-mas]');if(m)io.observe(m)}).observe($('todo'),{childList:true});
+// la cuenta atrás y el "ahora" se refrescan cada minuto
+setInterval(()=>{if(EV.length&&!document.hidden)CZ.conFoco(pintaHoy)},60000);
 
-$('todo').innerHTML='<div class="grid">'+'<div class="skel"></div>'.repeat(8)+'</div>';
-CZ.load().then(ev=>{EV=ev;pinta();CZ.abrirHash(EV,ficha);
-  $('pie').innerHTML=`Datos: Agenda de Zaragoza, La Ganzúa${CZ.sources.Ticketmaster!=null?', Ticketmaster':''}. Fotos de artistas sin foto propia: Deezer. Actualizado ${new Date(CZ.updated).toLocaleString('es-ES',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}.`;
-}).catch(()=>{$('sub').textContent='No se ha podido cargar la agenda.';$('todo').innerHTML='<div class="vacio">Revisa tu conexión y recarga la página.<br><button class="btn" onclick="location.reload()">Reintentar</button></div>'});
+$('hoy').insertAdjacentHTML('afterbegin',CZ.skyline());
+$('todo').innerHTML='<div class="filas">'+'<div class="skel"></div>'.repeat(8)+'</div>';
+CZ.load().then(ev=>{EV=ev;SALAS=CZ.salas(EV);
+  // si hoy no hay nada, abre en mañana o en el finde
+  const rs=rangos();if(!EV.some(rs[0].f))S.r=EV.some(rs[1].f)?'man':'finde';
+  pinta();pintaSalas();CZ.abrirHash(EV,ficha);
+  const u=new Date(CZ.updated);$('upd').textContent=(CZ.iso(u)===CZ.hoy?'hoy ':CZ.fecha(CZ.iso(u),{day:'numeric',month:'short'})+' ')+u.toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'});
+  $('pie').innerHTML=`Datos: Agenda de Zaragoza (datos abiertos) y La Ganzúa${CZ.sources.Ticketmaster!=null?', Ticketmaster':''} · fotos sin propia: Deezer · ${EV.length} conciertos · <a href="./">otras maquetas</a>`;
+}).catch(()=>{$('lead').textContent='No se ha podido cargar la agenda.';$('prox').innerHTML='';$('todo').innerHTML='<div class="vacio"><b>Sin conexión</b>Revisa la red y vuelve a intentarlo.<br><button class="btn" onclick="location.reload()">Reintentar</button></div>'});
 </script>
 </body>
 </html>

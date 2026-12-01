@@ -2,96 +2,102 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="color-scheme" content="light dark">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f2ebe3">
 <title>Direcciones de diseño · Conciertos Zaragoza</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Anton&family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Archivo:wdth,wght@62..125,900&family=Inter+Tight:wght@800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="zgz.css?v=2613">
 <style>
-:root{--bg:#f4f4f4;--card:#fff;--ink:#111;--mut:#555;--m:clamp(16px,4vw,56px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d0d0d;--card:#181818;--ink:#f2f2f2;--mut:#a5a5a5}}
-:root[data-theme=dark]{--bg:#0d0d0d;--card:#181818;--ink:#f2f2f2;--mut:#a5a5a5}
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--bg);color:var(--ink);font:17px/1.5 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-a{color:inherit}
-:focus-visible{outline:3px solid #2347ff;outline-offset:3px}
-header{padding:48px var(--m) 8px;max-width:1280px;margin:auto}
-h1{font-size:clamp(36px,5vw,64px);font-weight:800;letter-spacing:-.04em;line-height:1}
-.lead{font-size:clamp(18px,1.6vw,21px);color:var(--mut);max-width:62ch;margin-top:14px}
-.audit{max-width:1280px;margin:32px auto 0;padding:0 var(--m);display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.audit div{background:var(--card);border-radius:18px;padding:22px}
-.audit b{display:block;font-size:34px;font-weight:800;letter-spacing:-.03em}
-.audit p{color:var(--mut);font-size:15px}
-main{max-width:1280px;margin:auto;padding:40px var(--m) 60px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-@media (max-width:1100px){main{grid-template-columns:1fr 1fr}}
-.op{background:var(--card);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
-.muestra{aspect-ratio:16/8;display:flex;flex-direction:column;justify-content:flex-end;padding:26px;text-decoration:none;position:relative}
-.muestra:hover .ir{transform:translateX(4px)}
-.ir{position:absolute;top:20px;right:22px;font-weight:600;font-size:15px;transition:transform .15s}
-.a{background:#fff;color:#1c1c1c;box-shadow:inset 0 0 0 1px #eadfe0}.a .t{font-family:"Inter Tight";font-weight:800;font-size:clamp(34px,4vw,54px);letter-spacing:-.04em;line-height:.95}.a .t b{color:#C8102E}
-.b{background:#C8102E;color:#fff}.b .t{font-family:Anton;font-size:clamp(40px,5vw,72px);line-height:.9;text-transform:uppercase}.b .t b{color:#fff;font-weight:400;text-decoration:underline;text-decoration-thickness:.06em;text-underline-offset:.1em}
-.c{background:#fff;color:#111;box-shadow:inset 0 0 0 2px #e6e6e6}.c .t{font-family:"Bricolage Grotesque";font-weight:800;font-size:clamp(34px,4vw,56px);letter-spacing:-.045em;line-height:.92}.c .t b{color:#2347ff}
-.d{background:#000;color:#fff}.d .t{font-family:Archivo;font-weight:900;font-stretch:70%;font-size:clamp(44px,5.4vw,80px);text-transform:uppercase;line-height:.86}.d .t b{color:#ff3347;font-weight:900}
-.txt{padding:22px 26px 26px;display:grid;gap:12px}
-.txt h2{font-size:24px;font-weight:800;letter-spacing:-.02em}
-.txt h2 span{color:var(--mut);font-weight:600}
-.txt p{color:var(--mut)}
-.pc{display:grid;grid-template-columns:1fr 1fr;gap:14px;font-size:15px}
-.pc h3{font-size:13px;font-weight:600;color:var(--mut);margin-bottom:4px}
-.pc ul{padding-left:18px}
-.abrir{justify-self:start;height:46px;padding:0 22px;border-radius:999px;background:var(--ink);color:var(--bg);display:inline-flex;align-items:center;font-weight:600;text-decoration:none}
-.nota{max-width:1280px;margin:0 auto 60px;padding:0 var(--m);color:var(--mut);font-size:15px}
-.nota h2{color:var(--ink);font-size:22px;margin-bottom:8px;letter-spacing:-.02em}
-.nota ul{padding-left:20px;display:grid;gap:6px}
-@media (max-width:860px){main,.audit{grid-template-columns:1fr}.pc{grid-template-columns:1fr}}
+body{padding-bottom:40px}
+.w{max-width:1240px;margin:0 auto;padding:0 var(--m)}
+header{position:relative;padding:clamp(34px,6vw,72px) 0 10px}
+header .skyline{top:0}
+h1{font-size:clamp(46px,9vw,128px);line-height:.86;text-transform:uppercase;letter-spacing:-.02em;position:relative}
+h1 em{font-style:normal;color:var(--rojo)}
+.lead{position:relative;font-family:var(--mono);font-size:13px;color:var(--gris);max-width:60ch;margin-top:18px}
+.cifras{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px;position:relative}
+.cifra{background:var(--tinta);color:#fff;border-radius:14px;padding:10px 16px 11px;min-width:120px}
+.cifra b{display:block;font-family:var(--rotulo);font-stretch:70%;font-weight:900;font-size:36px;line-height:1;color:var(--ambar)}
+.cifra small{font:500 10px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--led-gris)}
+main.g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px}
+.op{display:flex;flex-direction:column;border-radius:var(--r);overflow:hidden;box-shadow:var(--sombra);background:var(--carta)}
+.muestra{display:flex;flex-direction:column;justify-content:space-between;gap:30px;padding:22px 22px 24px;text-decoration:none;min-height:230px;position:relative;transition:transform .15s var(--sale)}
+.muestra:active{transform:scale(.985)}
+.muestra .mono{display:flex;justify-content:space-between;opacity:.9;font-size:11px;font-weight:700}
+.muestra .t{font-family:var(--rotulo);font-stretch:68%;font-weight:900;font-size:clamp(44px,4.8vw,70px);line-height:.88;text-transform:uppercase;letter-spacing:-.02em}
+.m1{background:var(--rojo);color:#fff}
+.m2{background:var(--papel2);color:var(--tinta);box-shadow:inset 0 0 0 2px var(--tinta)}.m2 .t em{font-style:normal;color:var(--rojo)}
+.m3{background:#070b0b;color:#fff}.m3 .t em{font-style:normal;color:#ff5361}
+.txt{padding:20px 22px 24px;display:grid;gap:14px;flex:1;align-content:start}
+.txt h2{font-size:26px}
+.txt h2 span{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--gris);font-weight:500;margin-left:6px;font-stretch:100%}
+.txt p{color:var(--gris);font-size:15px}
+.pc{display:grid;grid-template-columns:1fr 1fr;gap:14px;font-size:14px}
+.pc h3{font:700 10px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--rojo2);margin-bottom:6px}
+.pc ul{padding-left:16px;display:grid;gap:3px}
+.abrir{justify-self:start;margin-top:auto}
+@media (max-width:1000px){main.g{grid-template-columns:1fr}.pc{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.pc{grid-template-columns:1fr}.cifra{flex:1;min-width:0}}
+.nota{margin:44px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.nota>div{background:var(--carta);border-radius:var(--r);box-shadow:var(--sombra);padding:22px}
+.nota h2{font-size:28px;margin-bottom:10px}
+.nota ul{padding-left:18px;display:grid;gap:7px;color:var(--gris);font-size:15px}
+.nota li b{color:var(--tinta)}
+@media (max-width:800px){.nota{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
+<div class="w">
 <header>
-  <h1>Tres direcciones para la agenda</h1>
-  <p class="lead">Las tres funcionan con los datos reales de cada día: buscar, filtrar por estilo, seguir artistas y recibir avisos, ficha con entradas, calendario y compartir. Pensadas sobre todo para el móvil: ábrelas desde el teléfono.</p>
+  <div id="sky"></div>
+  <h1 class="rot">Tres formas<br><em>de ver Zaragoza</em></h1>
+  <p class="lead">Las tres usan los mismos datos reales de cada día y la misma identidad: papel cálido, rojo de billete, panel LED y rotulación condensada. Cambia la manera de recorrer la agenda. Ábrelas desde el móvil y desde el ordenador.</p>
+  <div class="cifras" aria-label="Estado de la agenda">
+    <div class="cifra"><b id="n-total" class="num">—</b><small>conciertos</small></div>
+    <div class="cifra"><b id="n-salas" class="num">—</b><small>salas</small></div>
+    <div class="cifra"><b id="n-foto" class="num">—</b><small>con foto</small></div>
+  </div>
 </header>
-<section class="audit" aria-label="Qué ha cambiado">
-  <div><b id="n-total">232</b><p>conciertos y festivales en agenda (salas, auditorios, Inverfest…), sin actos culturales municipales ni duplicados.</p></div>
-  <div><b id="n-foto">57 %</b><p>con foto real del artista o cartel propio; los que no la traen se buscan cada día en Deezer.</p></div>
-  <div><b>0 grises</b><p>Los que siguen sin foto salen como cartel tipográfico con el nombre en grande y un color fijo por estilo o por artista.</p></div>
-</section>
-<main>
+<main class="g">
   <article class="op">
-    <a class="muestra a" href="taquilla.html"><span class="ir">Abrir →</span><span class="t">Taquilla <b>ZGZ</b></span></a>
-    <div class="txt"><h2>A · Taquilla <span>· app de entradas</span></h2>
-      <p>Negro, fichas verticales a sangre como DICE o Ticketmaster. Arriba, un carrusel grande «Este finde» con lo más destacado; debajo, toda la agenda en rejilla.</p>
-      <div class="pc"><div><h3>Va bien para</h3><ul><li>Descubrir por la foto</li><li>Comprar rápido</li><li>Móvil: dos fichas por fila</li></ul></div><div><h3>Pega</h3><ul><li>Es la más convencional</li><li>Sin foto pierde fuerza</li></ul></div></div>
-      <a class="abrir" href="taquilla.html">Abrir Taquilla</a></div>
+    <a class="muestra m1" href="taquilla.html" aria-label="Abrir Taquilla"><span class="mono"><span>A · Agenda</span><span>Abrir →</span></span><span class="t rot">Taquilla<br>ZGZ</span></a>
+    <div class="txt"><h2 class="rot">Taquilla <span>app de planes</span></h2>
+      <p>Lo próximo primero: hoy, mañana, el finde. Billete grande con cuenta atrás y línea de tiempo del día, panel LED «Cartelera», salas, gráfico de la semana y «Mis planes» con calendario.</p>
+      <div class="pc"><div><h3>Va bien para</h3><ul><li>Decidir qué hacer hoy</li><li>Comprar y llegar</li><li>Guardar tu plan</li></ul></div><div><h3>Pega</h3><ul><li>Menos foto por concierto</li><li>Mucha información junta</li></ul></div></div>
+      <a class="btn btn-p abrir" href="taquilla.html">Abrir Taquilla</a></div>
   </article>
   <article class="op">
-    <a class="muestra b" href="cartel.html"><span class="ir">Abrir →</span><span class="t">Zaragoza <b>en directo</b></span></a>
-    <div class="txt"><h2>B · Cartel <span>· festival</span></h2>
-      <p>Cada mes es un cartel de festival: cuatro cabezas de cartel con foto y, debajo, el line-up día a día con los nombres más grandes cuanto más importante es el concierto.</p>
-      <div class="pc"><div><h3>Va bien para</h3><ul><li>Ver un mes de un vistazo</li><li>La más reconocible y con personalidad</li><li>Funciona aunque falten fotos</li></ul></div><div><h3>Pega</h3><ul><li>Hay que pulsar para ver sala y hora</li><li>Menos foto por concierto</li></ul></div></div>
-      <a class="abrir" href="cartel.html">Abrir Cartel</a></div>
+    <a class="muestra m2" href="cartel.html" aria-label="Abrir Cartel"><span class="mono"><span>B · Mes a mes</span><span>Abrir →</span></span><span class="t rot">Zaragoza<br><em>en directo</em></span></a>
+    <div class="txt"><h2 class="rot">Cartel <span>festival</span></h2>
+      <p>Cada mes es un cartel: cabezas de cartel con foto, calendario con mapa de calor y el line-up día a día con los nombres más grandes cuanto más pesan. Se puede imprimir.</p>
+      <div class="pc"><div><h3>Va bien para</h3><ul><li>Ver un mes de un vistazo</li><li>La más reconocible</li><li>Funciona sin fotos</li></ul></div><div><h3>Pega</h3><ul><li>Poca foto fuera de las cabezas</li><li>Pide pulsar para el detalle</li></ul></div></div>
+      <a class="btn btn-p abrir" href="cartel.html">Abrir Cartel</a></div>
   </article>
   <article class="op">
-    <a class="muestra d" href="descubre.html"><span class="ir">Abrir →</span><span class="t">Descubre <b>ZGZ</b></span></a>
-    <div class="txt"><h2>D · Descubre <span>· un concierto por pantalla</span></h2>
-      <p>Como un feed vertical: un concierto ocupa toda la pantalla con su foto. «Para ti» ordena por los artistas que sigues y sus estilos; «No me interesa» lo quita.</p>
+    <a class="muestra m3" href="descubre.html" aria-label="Abrir Descubre"><span class="mono"><span>C · Descubrir</span><span>Abrir →</span></span><span class="t rot">Descubre<br><em>ZGZ</em></span></a>
+    <div class="txt"><h2 class="rot">Descubre <span>una por pantalla</span></h2>
+      <p>Feed vertical en oscuro: cada concierto ocupa la pantalla con su foto, cuenta atrás, sala y precio. «Para ti» aprende de lo que sigues; hay modo gratis y «Pasar» para descartar.</p>
       <div class="pc"><div><h3>Va bien para</h3><ul><li>Descubrir grupos nuevos</li><li>Móvil, con el pulgar</li><li>Aprende de lo que sigues</li></ul></div><div><h3>Pega</h3><ul><li>Lenta para buscar algo concreto</li><li>Pide foto para lucir</li></ul></div></div>
-      <a class="abrir" href="descubre.html">Abrir Descubre</a></div>
+      <a class="btn btn-p abrir" href="descubre.html">Abrir Descubre</a></div>
   </article>
 </main>
-<section class="nota" aria-labelledby="h-av">
-  <h2 id="h-av">Avisos de tus artistas</h2>
-  <ul>
-    <li>Pulsa <b>Seguir</b> en un concierto y luego <b>«Avisarme por correo o WhatsApp»</b>: se abre GitHub con el aviso ya escrito y solo tienes que confirmarlo.</li>
-    <li>Cada mañana, si ese artista anuncia fecha en Zaragoza, te llega un <b>correo</b> (y un <b>WhatsApp</b> o una <b>notificación</b> si los activas en el repo).</li>
-    <li>Para dejar de recibirlos, cierra el issue de ese artista.</li>
-  </ul>
+<section class="nota" aria-label="Qué incluyen las tres">
+  <div><h2 class="rot">En las tres</h2>
+    <ul><li><b>Buscar</b> por artista, sala o estilo, y filtrar gratis, nuevos o tus artistas.</li><li><b>Guardar</b> conciertos en «Mis planes» (sin cuenta) y exportarlos al calendario.</li><li><b>Cómo llegar</b> en tranvía o bus con un toque.</li><li>Ficha con entradas, cuenta atrás, compartir y enlace directo a cada concierto.</li></ul></div>
+  <div><h2 class="rot">Avisos de tus artistas</h2>
+    <ul><li>Pulsa <b>Seguir</b> en un concierto y escribe tu correo en <b>«Avisarme»</b>.</li><li>Te llega un correo para confirmar (una sola vez) y después un aviso cuando ese artista anuncie fecha en Zaragoza.</li><li>Cada correo trae un enlace para darte de baja con un toque.</li></ul></div>
 </section>
+</div>
+<script>window.CZ_DATOS="../events.json"</script>
+<script src="datos.js?v=2613"></script>
 <script>
-fetch((window.CZ_DATOS||'events.json')+'?'+Date.now()).then(r=>r.json()).then(d=>{
-  const hoy=new Date().toLocaleDateString('sv'),ev=d.events.filter(e=>e.date>=hoy),u={};ev.forEach(e=>e.img&&(u[e.img]??=new Set()).add((e.artists||[e.title])[0]));
+CZ.load().then(ev=>{
+  document.getElementById('sky').innerHTML=CZ.skyline('skyline');
   document.getElementById('n-total').textContent=ev.length;
-  document.getElementById('n-foto').textContent=Math.round(ev.filter(e=>e.img&&u[e.img].size<2).length/ev.length*100)+' %';
+  document.getElementById('n-salas').textContent=CZ.salas(ev).length;
+  document.getElementById('n-foto').textContent=Math.round(ev.filter(e=>e.img).length/ev.length*100)+' %';
 }).catch(()=>{});
 </script>
 </body>
