@@ -17,13 +17,15 @@
     h+='<text class="dtx" x="'+(ini+sel*pas)+'" y="373">EL PILAR</text>';
     dots.innerHTML=h}
   ajusta();addEventListener('resize',ajusta);
-  var salta=false;el.addEventListener('pointerdown',function(){salta=true;quita()});addEventListener('keydown',function(){salta=true;quita()});
-  var corto=matchMedia('(prefers-reduced-motion:reduce)').matches;
-  function quita(){if(fin)return;fin=true;
-    requestAnimationFrame(function(){requestAnimationFrame(function(){
-      var min=(corto||salta)?0:Number(s&&s.getAttribute('data-min'))||6800,esp=Math.max(0,min-(performance.now()-t0));
-      setTimeout(function(){if(corto||salta)el.classList.add('rapido');el.classList.add('fuera');el.setAttribute('aria-hidden','true');
-        setTimeout(function(){el.remove();st.remove()},1400)},esp)})})}
-  addEventListener('cz:listo',quita);setTimeout(quita,12000);
+  var salta=false,tf=false,listo=false,corto=matchMedia('(prefers-reduced-motion:reduce)').matches,tram=sv.querySelector('.tram');
+  /* la salida espera a que el tranvía haya cruzado entero (animationend), no a un temporizador */
+  function intenta(){if(fin||!listo||!(tf||corto||salta))return;fin=true;
+    setTimeout(function(){requestAnimationFrame(function(){requestAnimationFrame(function(){
+      if(corto||salta)el.classList.add('rapido');el.classList.add('fuera');el.setAttribute('aria-hidden','true');
+      setTimeout(function(){el.remove();st.remove()},1400)})})},(corto||salta)?0:350)}
+  function quita(){listo=true;intenta()}
+  tram.addEventListener('animationend',function(e){if(e.target===tram&&e.animationName==='czpasa'){tf=true;intenta()}});
+  el.addEventListener('pointerdown',function(){salta=true;quita()});addEventListener('keydown',function(){salta=true;quita()});
+  addEventListener('cz:listo',quita);setTimeout(function(){tf=true;quita()},14000);
   window.czIntro={quita:quita};
 })();
