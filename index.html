@@ -214,24 +214,49 @@ body.vv :is(.flechas,.pista){display:none}
 .stm{position:absolute;right:8px;top:8px;z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:rgba(7,11,11,.55);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#fff;cursor:pointer;display:grid;place-items:center}
 .stm svg{width:20px;height:20px}
 .stm[aria-pressed=true]{background:var(--rojo)}.stm[aria-pressed=true] path{fill:currentColor}
-.listado{max-width:1100px;margin-left:auto;margin-right:auto}
-.gh{position:sticky;top:var(--bh,100px);z-index:2;background:var(--negro);padding:16px 2px 10px;margin:0;font:700 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ambar);border-bottom:2px solid var(--rojo);display:flex;justify-content:space-between}
-.gh span{color:var(--mut);font-weight:500}
-.fl{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 52px;align-items:center;border-bottom:2px dotted rgba(255,255,255,.14)}
-.fl .abre{display:grid;grid-template-columns:60px minmax(0,1fr) auto;gap:16px;align-items:center;min-height:76px;padding:10px 4px;border:0;background:none;color:inherit;text-align:left;cursor:pointer;font:inherit}
+.listado{max-width:1400px;margin-left:auto;margin-right:auto}
+.lcols,.dia{display:grid;grid-template-columns:128px minmax(0,1fr);column-gap:28px}
+.lcols{padding-bottom:8px;position:sticky;top:var(--bh,100px);z-index:3;background:var(--negro)}
+.lc,.fl .abre{display:grid;grid-template-columns:64px 64px minmax(0,1.5fr) minmax(0,1fr) minmax(0,.8fr) 120px;column-gap:18px;align-items:center}
+.lc{padding:12px 4px 0;font:700 10px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin-right:52px}
+.lc span:last-child{text-align:right}
+.dia{border-top:2px solid var(--rojo);margin-top:6px}
+.gh{align-self:start;position:sticky;top:calc(var(--bh,100px) + 36px);margin:0;padding:18px 0;display:grid;grid-template-columns:auto 1fr;grid-template-areas:"n w" "n m" "c c";column-gap:12px;align-items:center;font-weight:400}
+.gh .dn{grid-area:n;font:900 clamp(52px,5vw,72px)/.9 var(--rotulo);font-stretch:70%;color:#fff}
+.gh .dw{grid-area:w;align-self:end;font:700 13px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ambar)}
+.gh .dm{grid-area:m;align-self:start;font:700 13px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+.gh em{grid-area:c;font:500 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mut);font-style:normal;margin-top:8px}
+.fl{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 52px;align-items:center;border-bottom:1px solid rgba(255,255,255,.1)}
+.fl:last-child{border-bottom:0}
+.fl .abre{min-height:84px;padding:10px 4px;border:0;background:none;color:inherit;text-align:left;cursor:pointer;font:inherit}
 .fl .abre:active{background:rgba(255,255,255,.06)}
-.th{width:60px;height:60px;border-radius:12px;overflow:hidden;background:#111}
+.th{width:64px;height:64px;border-radius:12px;overflow:hidden;background:#111}
+.fl .hr{font:700 16px var(--mono);letter-spacing:.04em;color:var(--ambar)}
+.fl .hm,.fl .vm{display:none}
 .fl .q{display:grid;gap:3px;min-width:0}
-.fl .q b{font-family:var(--rotulo);font-weight:800;font-stretch:78%;text-transform:uppercase;font-size:clamp(20px,2vw,28px);line-height:1.05;padding-top:.14em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.fl .q small{color:var(--mut);font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.fl .pr{font:700 12px var(--mono);letter-spacing:.05em;text-transform:uppercase;background:rgba(255,255,255,.1);border-radius:999px;padding:6px 12px;white-space:nowrap}
+.fl .q b{font-family:var(--rotulo);font-weight:800;font-stretch:78%;text-transform:uppercase;font-size:clamp(21px,1.9vw,28px);line-height:1.05;padding-top:.14em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.fl .q small,.fl .sa small{color:var(--mut);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fl .sa{display:grid;gap:2px;min-width:0}
+.fl .sa b{font-weight:600;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fl .es{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.fl .es i{font:600 11px var(--mono);letter-spacing:.06em;text-transform:uppercase;font-style:normal;border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:4px 10px;white-space:nowrap;color:#d6dcda}
+.fl .es i.nv{background:var(--rojo);border-color:var(--rojo);color:#fff}
+.fl .pr{justify-self:end;font:700 12px var(--mono);letter-spacing:.05em;text-transform:uppercase;background:rgba(255,255,255,.1);border-radius:999px;padding:7px 12px;white-space:nowrap}
 .fl .pr.gr{background:#1d4d2c;color:#bdf0cc}
 .fl .stm{position:static;background:none;justify-self:center}
 .fl .stm[aria-pressed=true]{background:var(--rojo)}
+@media (max-width:1100px){.lc,.fl .abre{grid-template-columns:60px 60px minmax(0,1.5fr) minmax(0,1fr) 110px}.lc span:nth-child(5),.fl .es{display:none}.lcols,.dia{grid-template-columns:104px minmax(0,1fr);column-gap:20px}}
+@media (max-width:760px){
+  .lcols{display:none}.dia{display:block;border-top:0;margin-top:0}
+  .gh{position:sticky;top:var(--bh,100px);z-index:2;background:var(--negro);display:flex;align-items:baseline;gap:8px;padding:16px 2px 10px;border-bottom:2px solid var(--rojo)}
+  .gh .dw,.gh .dm{align-self:auto}.gh .dn{font:900 22px/1 var(--rotulo);font-stretch:70%}.gh em{margin:0 0 0 auto}
+  .fl .abre{grid-template-columns:52px minmax(0,1fr);column-gap:12px;min-height:76px}.fl .hr,.fl .sa,.fl .es{display:none}
+  .fl .hm{display:block;font:700 11px var(--mono);letter-spacing:.07em;color:var(--ambar)}.fl .vm{display:block}.th{width:52px;height:52px}.fl .pr{display:none}
+}
 .vac{max-width:520px;margin-left:auto;margin-right:auto;text-align:center}
 .vac h2{font-family:var(--rotulo);font-weight:900;font-stretch:70%;text-transform:uppercase;font-size:clamp(38px,6vw,64px);line-height:.9}
 .vac p{color:var(--mut);margin:12px 0 22px}
-@media (max-width:560px){.fl .abre{grid-template-columns:52px minmax(0,1fr);gap:12px}.th{width:52px;height:52px}.fl .pr{display:none}.mosaico{grid-template-columns:repeat(2,1fr)}.tarj .sh b{font-size:22px}}
+@media (max-width:560px){.mosaico{grid-template-columns:repeat(2,1fr)}.tarj .sh b{font-size:22px}}
 
 /* selector de fechas: billete con panel LED */
 dialog.cal{border:0;padding:0;margin:auto;background:#0d1313;color:#fff;border-radius:26px;width:min(820px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;box-shadow:0 40px 90px -20px #000,0 0 0 1px rgba(255,255,255,.1);overscroll-behavior:contain}
@@ -479,14 +504,19 @@ const cuando=e=>CZ.fecha(e.date,{weekday:'short',day:'numeric',month:'short'}).r
 function tarj(e){const T=CZ.titular(e);return `<article class="tarj"><div class="img" aria-hidden="true">${CZ.portada(e,'',500)}</div>
   <button class="abre" data-abre="${esc(e.id)}" aria-label="${esc(T.h)}, ${esc(cuando(e))}"><span class="etq">${e.nuevo?'<span>Nuevo</span>':''}${CZ.gratis(e)?'<span class="gr">Gratis</span>':''}</span>
   <span class="sh"><span class="mono">${esc(cuando(e))}${CZ.hora(e)?' · '+esc(CZ.hora(e)):''}</span><b>${esc(T.h)}</b><small>${esc(e.venue||'Por confirmar')}</small></span></button>${stm(e)}</article>`}
-function fila(e){const T=CZ.titular(e);return `<article class="fl"><button class="abre" data-abre="${esc(e.id)}"><span class="th" aria-hidden="true">${CZ.portada(e,'',140)}</span>
-  <span class="q"><span class="mono">${esc(CZ.hora(e)||'Hora por confirmar')}</span><b>${esc(T.h)}</b><small>${esc(e.venue||'Por confirmar')}</small></span>
+function fila(e){const T=CZ.titular(e),m=/^(.*?)\s*\(([^)]+)\)$/.exec(e.venue||''),sala=m?m[1]:(e.venue||'Por confirmar'),pueblo=m?m[2]:'',hr=CZ.hora(e)||'—';
+  const es=e.genres.filter(g=>g!=='Otros').slice(0,2).map(g=>`<i>${esc(g)}</i>`).join('');
+  return `<article class="fl"><button class="abre" data-abre="${esc(e.id)}"><span class="hr">${esc(hr)}</span><span class="th" aria-hidden="true">${CZ.portada(e,'',140)}</span>
+  <span class="q"><span class="hm">${esc(hr)}</span><b>${esc(T.h)}</b>${T.sub?`<small>${esc(T.sub)}</small>`:''}<small class="vm">${esc(e.venue||'Por confirmar')}</small></span>
+  <span class="sa"><b>${esc(sala)}</b>${pueblo?`<small>${esc(pueblo)}</small>`:''}</span>
+  <span class="es">${e.nuevo?'<i class="nv">Nuevo</i>':''}${es}</span>
   <span class="pr ${CZ.gratis(e)?'gr':''}">${esc(precio(e))}</span></button>${stm(e)}</article>`}
 function pintaVista(){
   const v=$('vista');if(!L.length){v.innerHTML=`<div class="vac">${vacio()}</div>`;return}
   if(S.vista==='mosaico'){v.innerHTML=`<div class="mosaico">${L.map(tarj).join('')}</div>`;return}
   const g={};L.forEach(e=>(g[e.date]??=[]).push(e));
-  v.innerHTML=`<div class="listado">${Object.keys(g).sort().map(d=>`<h3 class="gh"><b>${esc(CZ.cap?CZ.cap(CZ.fecha(d,{weekday:'long',day:'numeric',month:'long'})):CZ.fecha(d,{weekday:'long',day:'numeric',month:'long'}))}</b><span>${g[d].length} ${g[d].length===1?'concierto':'conciertos'}</span></h3>${g[d].map(fila).join('')}`).join('')}</div>`;
+  const f=(d,o)=>CZ.fecha(d,o).replace(/\./g,'');
+  v.innerHTML=`<div class="listado"><div class="lcols" aria-hidden="true"><i></i><div class="lc"><span>Hora</span><span></span><span>Concierto</span><span>Sala</span><span>Estilo</span><span>Entrada</span></div></div>${Object.keys(g).sort().map(d=>`<section class="dia"><h3 class="gh" aria-label="${esc(f(d,{weekday:'long',day:'numeric',month:'long'}))}, ${g[d].length} ${g[d].length===1?'concierto':'conciertos'}"><span class="dw">${esc(f(d,{weekday:'short'}))}</span><b class="dn">${+d.slice(8)}</b><span class="dm">${esc(f(d,{month:'short'}))}</span><em>${g[d].length} ${g[d].length===1?'concierto':'conciertos'}</em></h3><div class="fls">${g[d].map(fila).join('')}</div></section>`).join('')}</div>`;
 }
 // Solo las primeras pantallas se pintan completas; el resto son huecos de la misma altura que se rellenan al acercarte (menos de 1.500 nodos en vez de 11.000).
 const HIDRATA=5;
