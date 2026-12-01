@@ -8,7 +8,7 @@
   (document.body||document.documentElement).insertBefore(el,(document.body||document.documentElement).firstChild);
   var sv=el.querySelector('.cz-i-svg'),dots=sv.querySelector('#cz-dots'),NS='http://www.w3.org/2000/svg';
   function ajusta(){var W=el.clientWidth||innerWidth,k=Math.min(W*.94,1040)/960,vw=W/k,x=485-vw/2,x0=x-470,x1=x+vw+20,stop=730,N=25,ini=x+24,pas=(vw-48)/(N-1),sel=0,mejor=1e9,h='';
-    sv.setAttribute('viewBox',x+' 0 '+vw+' 380');sv.style.height=(380*k)+'px';sv.style.setProperty('--x0',x0+'px');sv.style.setProperty('--x1',x1+'px');
+    sv.setAttribute('viewBox',x+' 0 '+vw+' 380');sv.style.height=(380*k)+'px';var sc=sv.getBoundingClientRect().height/380,U=sc>0?Math.max(vw,W/sc):vw;x0=485-U/2-470;x1=485+U/2+20;sv.style.setProperty('--x0',x0+'px');sv.style.setProperty('--x1',x1+'px');
     for(var i=0;i<N;i++){var dx=Math.abs(ini+i*pas-stop);if(dx<mejor){mejor=dx;sel=i}}
     h+='<path class="dl" d="M'+ini+',352 H'+(ini+(N-1)*pas)+'"/>';
     for(i=0;i<N;i++){var cx=ini+i*pas,c0=x0+210,p,d;
