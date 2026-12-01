@@ -23,7 +23,7 @@ button,.modo,.rail{-webkit-user-select:none;user-select:none;-webkit-touch-callo
 .num{font-variant-numeric:tabular-nums}
 
 /* barra superior flotante */
-.barra{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;align-items:center;gap:14px;padding:14px var(--m);padding-top:max(14px,env(safe-area-inset-top))}
+.barra{position:fixed;top:0;left:0;right:0;z-index:7;display:flex;align-items:center;gap:14px;padding:14px var(--m);padding-top:max(14px,env(safe-area-inset-top))}
 .marca{display:flex;align-items:center;gap:9px;font-family:var(--rotulo);font-weight:800;font-stretch:80%;font-size:22px;letter-spacing:-.01em;white-space:nowrap}
 .marca i{width:32px;height:32px;border-radius:10px;background:var(--rojo);display:grid;place-items:center}.marca i svg{width:19px;height:19px}
 .modos{display:flex;gap:4px;background:rgba(7,11,11,.62);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-radius:999px;padding:4px}
@@ -164,6 +164,133 @@ button,.modo,.rail{-webkit-user-select:none;user-select:none;-webkit-touch-callo
 .avisod[open] summary{background:var(--rojo)}
 .avisod .avisar{margin-top:10px;background:rgba(0,0,0,.6)}
 .avisar{--f-bg:rgba(0,0,0,.6);--f-btn:var(--rojo);--f-btn-ink:#fff;--f-err:var(--acc)}
+
+/* ===== buscador, vistas, selector de fechas, foto a sangre en ordenador ===== */
+.herr{display:flex;align-items:center;gap:8px;margin-left:auto}
+.herr select{margin-left:0}
+.busca{position:relative;flex:0 1 300px;min-width:0;transition:flex-basis .25s var(--sale)}
+.busca:focus-within{flex-basis:380px}
+.busca>svg{position:absolute;left:14px;top:50%;width:18px;height:18px;margin-top:-9px;color:var(--mut);pointer-events:none}
+.busca input{width:100%;height:44px;border:0;border-radius:999px;background:rgba(7,11,11,.62);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);color:#fff;padding:0 40px 0 40px;font-size:16px;font-family:inherit;-webkit-appearance:none;appearance:none}
+.busca input::placeholder{color:#9aa3a0}
+.busca input::-webkit-search-cancel-button{display:none}
+.busca input:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.qx{position:absolute;right:4px;top:50%;margin-top:-18px;width:36px;height:36px;border:0;border-radius:50%;background:none;color:#fff;font-size:22px;line-height:1;cursor:pointer}
+.qx[hidden],.sug[hidden]{display:none}
+.sug{position:absolute;top:calc(100% + 8px);left:0;right:0;min-width:min(300px,86vw);background:#0d1313;border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:6px;box-shadow:0 24px 50px -16px #000;z-index:8}
+.sug button{display:flex;width:100%;align-items:center;justify-content:space-between;gap:12px;min-height:44px;padding:0 12px;border:0;border-radius:12px;background:none;text-align:left;cursor:pointer;font-weight:600}
+.sug button small{font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--ambar);font-weight:700;flex:none}
+.sug button span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sug p{padding:12px;color:var(--mut);font-size:14px}
+.sug button:active{background:var(--rojo)}
+@media (hover:hover) and (pointer:fine){.sug button:hover{background:rgba(255,255,255,.09)}.vb:not([aria-pressed=true]):hover{color:#fff}.tarj:hover .img{transform:scale(1.04)}.fl .abre:hover b{color:var(--acc)}.cal-d:not(:disabled):not(.c-i):not(.c-f):hover{background:rgba(255,255,255,.12)}.pre:hover{background:rgba(255,255,255,.2)}}
+.vistas{display:flex;gap:2px;background:rgba(7,11,11,.62);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-radius:999px;padding:4px}
+.vb{width:40px;height:36px;border:0;border-radius:999px;background:none;color:#ddd;cursor:pointer;display:grid;place-items:center;transition:background .18s var(--sale)}
+.vb svg{width:20px;height:20px}
+.vb[aria-pressed=true]{background:var(--rojo);color:#fff}
+.modo.rango{font-family:var(--mono);font-size:13px;letter-spacing:.02em;text-transform:uppercase}
+
+/* mosaico y lista */
+.vista{scroll-padding-top:calc(var(--bh,100px) + 70px);position:fixed;inset:0;overflow-y:auto;overscroll-behavior:contain;padding:0 var(--m) 72px;scrollbar-width:thin}
+.vista>.mosaico,.vista>.listado{margin-top:calc(var(--bh,100px) + 16px)}
+.vista>.vac{margin-top:calc(var(--bh,100px) + 12vh)}
+.vista[hidden]{display:none}
+body.vv .barra{background:rgba(7,11,11,.94);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+body.vv :is(.flechas,.ayuda,.pista){display:none}
+.mosaico{display:grid;grid-template-columns:repeat(auto-fill,minmax(clamp(150px,17vw,250px),1fr));gap:clamp(10px,1.3vw,20px);max-width:2400px;margin-left:auto;margin-right:auto}
+.tarj{position:relative;aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:#111;box-shadow:0 18px 40px -26px #000}
+.tarj .abre{position:absolute;inset:0;width:100%;height:100%;display:block;border:0;background:none;padding:0;text-align:left;color:inherit;cursor:pointer}
+.tarj .abre:focus-visible,.fl .abre:focus-visible{outline:3px solid var(--acc);outline-offset:-3px}
+.tarj .img{position:absolute;inset:0;transition:transform .5s var(--sale)}
+.img .foto,.img .cartel{width:100%;height:100%;object-fit:cover;display:block}
+.tarj .cartel span,.tarj .cartel small,.th .cartel span,.th .cartel small{display:none}
+.tarj .abre::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 38%,rgba(7,11,11,.95))}
+.tarj .sh{position:absolute;left:14px;right:14px;bottom:13px;z-index:1;display:grid;gap:4px}
+.tarj .sh .mono,.fl .mono{font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--ambar)}
+.tarj .sh b{font-family:var(--rotulo);font-weight:900;font-stretch:70%;text-transform:uppercase;font-size:clamp(22px,2.1vw,32px);line-height:.9;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.tarj .sh small{font-size:13px;color:#d3d8d6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.etq{position:absolute;left:12px;top:12px;z-index:1;display:flex;gap:6px}
+.etq span{background:var(--ambar);color:#111;border-radius:999px;padding:4px 10px;font:700 10px var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.etq .gr{background:#1d4d2c;color:#bdf0cc}
+.stm{position:absolute;right:8px;top:8px;z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:rgba(7,11,11,.55);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#fff;cursor:pointer;display:grid;place-items:center}
+.stm svg{width:20px;height:20px}
+.stm[aria-pressed=true]{background:var(--rojo)}.stm[aria-pressed=true] path{fill:currentColor}
+.listado{max-width:1100px;margin-left:auto;margin-right:auto}
+.gh{position:sticky;top:var(--bh,100px);z-index:2;background:var(--negro);padding:16px 2px 10px;margin:0;font:700 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ambar);border-bottom:2px solid var(--rojo);display:flex;justify-content:space-between}
+.gh span{color:var(--mut);font-weight:500}
+.fl{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 52px;align-items:center;border-bottom:2px dotted rgba(255,255,255,.14)}
+.fl .abre{display:grid;grid-template-columns:60px minmax(0,1fr) auto;gap:16px;align-items:center;min-height:76px;padding:10px 4px;border:0;background:none;color:inherit;text-align:left;cursor:pointer;font:inherit}
+.fl .abre:active{background:rgba(255,255,255,.06)}
+.th{width:60px;height:60px;border-radius:12px;overflow:hidden;background:#111}
+.fl .q{display:grid;gap:3px;min-width:0}
+.fl .q b{font-family:var(--rotulo);font-weight:800;font-stretch:78%;text-transform:uppercase;font-size:clamp(20px,2vw,28px);line-height:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fl .q small{color:var(--mut);font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fl .pr{font:700 12px var(--mono);letter-spacing:.05em;text-transform:uppercase;background:rgba(255,255,255,.1);border-radius:999px;padding:6px 12px;white-space:nowrap}
+.fl .pr.gr{background:#1d4d2c;color:#bdf0cc}
+.fl .stm{position:static;background:none;justify-self:center}
+.fl .stm[aria-pressed=true]{background:var(--rojo)}
+.vac{max-width:520px;margin-left:auto;margin-right:auto;text-align:center}
+.vac h2{font-family:var(--rotulo);font-weight:900;font-stretch:70%;text-transform:uppercase;font-size:clamp(38px,6vw,64px);line-height:.9}
+.vac p{color:var(--mut);margin:12px 0 22px}
+@media (max-width:560px){.fl .abre{grid-template-columns:52px minmax(0,1fr);gap:12px}.th{width:52px;height:52px}.fl .pr{display:none}.mosaico{grid-template-columns:repeat(2,1fr)}.tarj .sh b{font-size:22px}}
+
+/* selector de fechas: billete con panel LED */
+dialog.cal{border:0;padding:0;margin:auto;background:#0d1313;color:#fff;border-radius:26px;width:min(820px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;box-shadow:0 40px 90px -20px #000,0 0 0 1px rgba(255,255,255,.1);overscroll-behavior:contain}
+dialog.cal::backdrop{background:rgba(0,0,0,.68);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+dialog.cal[open]{animation:sube .26s var(--sale)}
+@keyframes sube{from{opacity:0;transform:translateY(24px) scale(.98)}}
+.cal-h{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;padding:20px 24px 16px;background:#000;border-bottom:2px dotted rgba(255,255,255,.3);position:relative}
+.cal-h::before,.cal-h::after{content:"";position:absolute;bottom:-11px;width:20px;height:20px;border-radius:50%;background:#070b0b;z-index:1}
+.cal-h::before{left:-10px}.cal-h::after{right:-10px}
+.cal-h small{display:block;font:500 10px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin-bottom:6px}
+.cal-h output{display:block;font:700 clamp(22px,4vw,34px)/1 var(--mono);color:var(--ambar);text-shadow:0 0 14px rgba(245,184,46,.45);letter-spacing:.02em;text-transform:uppercase}
+.cal-x{flex:none;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:#fff;font-size:24px;cursor:pointer}
+.pres{display:flex;gap:8px;flex-wrap:wrap;padding:16px 24px 4px}
+.pre{height:38px;padding:0 16px;border:0;border-radius:999px;background:rgba(255,255,255,.1);font-weight:600;font-size:14px;cursor:pointer;transition:background .15s,transform .1s}
+.pre:active{transform:scale(.96)}
+.pre[aria-pressed=true]{background:var(--rojo)}
+.meses{display:grid;grid-template-columns:repeat(var(--nm,1),minmax(0,1fr));gap:26px;padding:12px 24px 8px;position:relative}
+.mes h3{font-family:var(--rotulo);font-weight:900;font-stretch:70%;text-transform:uppercase;font-size:30px;line-height:1;margin:6px 0 12px;display:flex;align-items:baseline;gap:8px;min-height:44px}
+.mes h3 span{font:500 12px var(--mono);color:var(--mut);letter-spacing:.1em}
+.nav{position:absolute;top:12px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:#fff;font-size:20px;cursor:pointer;z-index:1}
+.nav:disabled{opacity:.3;cursor:default}
+.nav.ant{right:calc(24px + 52px)}.nav.sig2{right:24px}
+.sem7,.dias{display:grid;grid-template-columns:repeat(7,1fr)}
+.sem7 span{text-align:center;font:700 10px var(--mono);letter-spacing:.1em;color:var(--mut);padding-bottom:8px}
+.cal-d{position:relative;height:44px;border:0;background:none;color:#fff;font:600 15px Inter,sans-serif;cursor:pointer;font-variant-numeric:tabular-nums;border-radius:0}
+.cal-d:disabled{color:#555d5a;cursor:default}
+.cal-d.hay::after{content:"";position:absolute;left:50%;bottom:6px;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:var(--ambar)}
+.cal-d.hoy{font-weight:800;color:var(--ambar)}
+.cal-d.en{background:rgba(210,26,43,.42)}
+.cal-d.c-i,.cal-d.c-f{background:var(--rojo);color:#fff;font-weight:800}
+.cal-d.c-i{border-radius:999px 0 0 999px}.cal-d.c-f{border-radius:0 999px 999px 0}
+.cal-d.c-i.c-f{border-radius:999px}
+.cal-d.c-i::after,.cal-d.c-f::after{background:#fff}
+.cal-f{display:flex;align-items:center;gap:10px;padding:16px 24px calc(20px + env(safe-area-inset-bottom,0px));border-top:2px dotted rgba(255,255,255,.2);margin-top:10px}
+.cal-f .ayuda2{flex:1;font:500 11px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
+.cal-f .btn{height:50px}
+@media (max-width:700px){
+  dialog.cal{margin:auto 0 0;width:100%;max-width:none;border-radius:26px 26px 0 0;max-height:92dvh}
+  .meses{padding:12px 14px 4px}.pres,.cal-h,.cal-f{padding-left:16px;padding-right:16px}
+  .nav.ant{right:calc(14px + 52px)}.nav.sig2{right:14px}
+  .cal-f .ayuda2{display:none}.cal-f .btn-p{flex:1;justify-content:center}
+  .busca{flex:1 1 150px}.busca:focus-within{flex-basis:150px}
+  .herr{display:contents}
+  .vistas{order:3}.busca{order:2}
+  .barra select{order:4;flex:1 1 140px}.cuenta{order:5}
+}
+
+/* ordenador: la foto ocupa la mitad izquierda a toda altura */
+@media (min-width:821px){
+  .slide{grid-template-columns:minmax(0,5fr) minmax(0,6fr);padding:0 calc(var(--m) + 76px) 0 0;gap:clamp(32px,5vw,110px)}
+  .media{position:relative;justify-self:stretch;align-self:stretch;width:auto;height:100%;aspect-ratio:auto;border-radius:0 34px 34px 0;box-shadow:30px 0 80px -30px #000}
+  .media::before{content:"";position:absolute;left:0;right:0;top:0;height:150px;background:linear-gradient(rgba(7,11,11,.72),transparent);z-index:1;pointer-events:none}
+  .info{padding:104px 0 44px;align-self:center;max-width:680px;width:100%}
+  .media{container-type:inline-size}
+  .media .cartel{padding:clamp(28px,4vw,64px)}
+  .media .cartel span{font-size:calc(clamp(40px,15cqw,130px) * var(--k,1))}
+  .media .cartel small{font-size:13px}
+}
 </style>
 </head>
 <body>
@@ -175,14 +302,34 @@ button,.modo,.rail{-webkit-user-select:none;user-select:none;-webkit-touch-callo
     <button class="modo" data-modo="gratis" aria-pressed="false">Gratis</button>
     <button class="modo" data-modo="todo" aria-pressed="false">Por fecha</button>
   </div>
-  <select id="g" aria-label="Estilo"><option value="">Todos los estilos</option></select>
-  <span class="cuenta num" id="cuenta" aria-live="polite"></span>
+  <div class="busca" role="search">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+    <input id="q" type="search" placeholder="Busca artista, sala o estilo" aria-label="Buscar artista, sala o estilo" aria-controls="sug" enterkeyhint="search" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false">
+    <button class="qx" id="qx" aria-label="Borrar búsqueda" hidden>×</button>
+    <div class="sug" id="sug" hidden></div>
+  </div>
+  <div class="herr">
+    <div class="vistas" role="group" aria-label="Disposición">
+      <button class="vb" data-vista="feed" aria-pressed="true" aria-label="Una por pantalla" title="Una por pantalla"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M10 17h4" stroke-linecap="round"/></svg></button>
+      <button class="vb" data-vista="mosaico" aria-pressed="false" aria-label="Mosaico" title="Mosaico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg></button>
+      <button class="vb" data-vista="lista" aria-pressed="false" aria-label="Listado" title="Listado"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r=".6"/><circle cx="4.5" cy="12" r=".6"/><circle cx="4.5" cy="18" r=".6"/></svg></button>
+    </div>
+    <select id="g" aria-label="Estilo"><option value="">Todos los estilos</option></select>
+    <span class="cuenta num" id="cuenta" aria-live="polite"></span>
+  </div>
 </header>
 <h1 style="position:absolute;left:-9999px">Descubre conciertos en Zaragoza</h1>
 <main class="feed" id="feed" tabindex="-1" aria-label="Conciertos, uno por pantalla"><section class="slide"><div class="info"><h2>Cargando…</h2></div></section></main>
+<main class="vista" id="vista" tabindex="-1" aria-label="Conciertos" hidden></main>
 <nav class="flechas" aria-label="Navegar"><button id="up" aria-label="Concierto anterior">↑</button><button id="down" aria-label="Concierto siguiente">↓</button></nav>
 <p class="ayuda">Usa ↑ ↓ o desliza</p>
 <div class="toast" id="toast" role="status"></div>
+<dialog class="cal" id="cal" aria-labelledby="cal-t">
+  <div class="cal-h"><div><small id="cal-t">Elige día o rango</small><output id="cal-o" aria-live="polite"></output></div><button class="cal-x" data-cal-x aria-label="Cerrar">×</button></div>
+  <div class="pres" id="pres"></div>
+  <div class="meses" id="meses"></div>
+  <div class="cal-f"><button class="btn" data-cal-borrar>Borrar</button><span class="ayuda2">Toca un día, o dos para un rango</span><button class="btn btn-p" data-cal-ok id="cal-ok">Ver conciertos</button></div>
+</dialog>
 <script>window.CZ_DATOS="../events.json"</script>
 <script src="firebase-config.js?v=2611"></script>
 <script src="datos.js?v=2613"></script>
@@ -191,7 +338,8 @@ const {esc,safe}=CZ,$=id=>document.getElementById(id);
 const HEART='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>';
 const STAR='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>';
 const TK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16v3a2 2 0 0 0 0 4v3H4v-3a2 2 0 0 0 0-4z"/></svg>';
-let EV=[],L=[],S={modo:'parati',g:''},actual=0;
+let EV=[],L=[],S={modo:'parati',g:'',q:'',vista:CZ.store.get('vista','feed'),desde:'',hasta:''},actual=0;
+if(!['feed','mosaico','lista'].includes(S.vista))S.vista='feed';
 const precio=e=>CZ.gratis(e)?'Gratis':CZ.euros(e)!=null?'Desde '+String(CZ.euros(e)).replace('.',',')+' €':'En la web';
 const paso=new Set(CZ.store.get('paso',[]));
 
@@ -208,6 +356,8 @@ function orden(l){
 
 function lista(){
   let l=EV.filter(e=>!S.g||e.genres.includes(S.g));
+  if(S.q)return CZ.busca(l,S.q); // buscando se mira en toda la agenda, sin modo ni fechas
+  if(S.modo==='todo'&&S.desde)l=l.filter(e=>e.date>=S.desde&&e.date<=(S.hasta||S.desde));
   if(S.modo==='semana')l=l.filter(e=>e.date<=CZ.addDays(6));
   if(S.modo==='gratis')l=l.filter(CZ.gratis);
   return S.modo==='parati'?orden(l):l;
@@ -239,19 +389,53 @@ function slide(e,i){
     </div></section>`;
 }
 
+const corto=d=>CZ.fecha(d,{day:'numeric',month:'short'}).replace(/\./g,'');
+function rangoTxt(a,b){if(!a)return'';if(!b||b===a)return corto(a);const [x,y]=[a,b].map(d=>corto(d).split(' '));return x[1]===y[1]?`${x[0]}–${y[0]} ${y[1]}`:`${corto(a)} – ${corto(b)}`}
+const vacio=()=>S.q?`<h2>Nada con «${esc(S.q)}»</h2><p>Prueba con otro nombre, una sala o un estilo.</p><button class="btn btn-p" data-limpiaq>Borrar búsqueda</button>`
+  :`<h2>Sin conciertos</h2><p>${S.modo==='todo'&&S.desde?'No hay nada en esas fechas.':'No hay nada con estos filtros.'}</p><button class="btn btn-p" data-modo="todo">Elegir otras fechas</button>`;
+const stm=e=>`<button class="stm" data-plan="${esc(e.id)}" aria-pressed="${CZ.plan.has(e.id)}" aria-label="Guardar ${esc(e.title)} en mis planes">${STAR}</button>`;
+const cuando=e=>CZ.fecha(e.date,{weekday:'short',day:'numeric',month:'short'}).replace(/\./g,'');
+function tarj(e){const T=CZ.titular(e);return `<article class="tarj"><div class="img" aria-hidden="true">${CZ.portada(e,'',500)}</div>
+  <button class="abre" data-abre="${esc(e.id)}" aria-label="${esc(T.h)}, ${esc(cuando(e))}"><span class="etq">${e.nuevo?'<span>Nuevo</span>':''}${CZ.gratis(e)?'<span class="gr">Gratis</span>':''}</span>
+  <span class="sh"><span class="mono">${esc(cuando(e))}${CZ.hora(e)?' · '+esc(CZ.hora(e)):''}</span><b>${esc(T.h)}</b><small>${esc(e.venue||'Por confirmar')}</small></span></button>${stm(e)}</article>`}
+function fila(e){const T=CZ.titular(e);return `<article class="fl"><button class="abre" data-abre="${esc(e.id)}"><span class="th" aria-hidden="true">${CZ.portada(e,'',140)}</span>
+  <span class="q"><span class="mono">${esc(CZ.hora(e)||'Hora por confirmar')}</span><b>${esc(T.h)}</b><small>${esc(e.venue||'Por confirmar')}</small></span>
+  <span class="pr ${CZ.gratis(e)?'gr':''}">${esc(precio(e))}</span></button>${stm(e)}</article>`}
+function pintaVista(){
+  const v=$('vista');if(!L.length){v.innerHTML=`<div class="vac">${vacio()}</div>`;return}
+  if(S.vista==='mosaico'){v.innerHTML=`<div class="mosaico">${L.map(tarj).join('')}</div>`;return}
+  const g={};L.forEach(e=>(g[e.date]??=[]).push(e));
+  v.innerHTML=`<div class="listado">${Object.keys(g).sort().map(d=>`<h3 class="gh"><b>${esc(CZ.cap?CZ.cap(CZ.fecha(d,{weekday:'long',day:'numeric',month:'long'})):CZ.fecha(d,{weekday:'long',day:'numeric',month:'long'}))}</b><span>${g[d].length} ${g[d].length===1?'concierto':'conciertos'}</span></h3>${g[d].map(fila).join('')}`).join('')}</div>`;
+}
 function pinta(){
   L=lista();actual=0;
-  $('feed').innerHTML=L.map(slide).join('')+`<section class="fin">${CZ.skyline('skyline')}<div><h2>Ya lo has visto todo</h2><p>${S.modo==='parati'&&paso.size?`Has descartado ${paso.size}. `:''}Cambia de estilo o mira la agenda por fecha.</p>
-    <button class="btn btn-p" data-modo="todo">Ver por fecha</button>${paso.size?' <button class="btn" data-reset>Recuperar descartados</button>':''}</div></section>`;
-  $('feed').scrollTo({top:0});cuenta();
-  document.querySelectorAll('.modo').forEach(b=>b.setAttribute('aria-pressed',b.dataset.modo===S.modo));
+  const f=S.vista==='feed';
+  document.body.classList.toggle('vv',!f);$('feed').hidden=!f;$('vista').hidden=f;
+  if(f){
+    $('feed').innerHTML=L.map(slide).join('')+`<section class="fin">${CZ.skyline('skyline')}<div>${L.length?`<h2>Ya lo has visto todo</h2><p>${S.modo==='parati'&&paso.size?`Has descartado ${paso.size}. `:''}Cambia de estilo o mira la agenda por fecha.</p>
+    <button class="btn btn-p" data-modo="todo">Ver por fecha</button>${paso.size?' <button class="btn" data-reset>Recuperar descartados</button>':''}`:vacio()}</div></section>`;
+    $('feed').scrollTo({top:0});
+  }else{pintaVista();$('vista').scrollTo({top:0})}
+  cuenta();
+  document.querySelectorAll('.modo').forEach(b=>b.setAttribute('aria-pressed',!S.q&&b.dataset.modo===S.modo));
+  document.querySelectorAll('.vb').forEach(b=>b.setAttribute('aria-pressed',b.dataset.vista===S.vista));
+  const pf=document.querySelector('.modo[data-modo=todo]');pf.textContent=S.desde?rangoTxt(S.desde,S.hasta):'Por fecha';pf.classList.toggle('rango',!!S.desde);
 }
-function cuenta(){$('cuenta').textContent=L.length?`${Math.min(actual+1,L.length)} / ${L.length}`:'0'}
+function cuenta(){$('cuenta').textContent=S.vista!=='feed'?`${L.length} ${L.length===1?'concierto':'conciertos'}`:L.length?`${Math.min(actual+1,L.length)} / ${L.length}`:'0'}
 function ir(d){const h=$('feed').clientHeight;$('feed').scrollTo({top:(Math.round($('feed').scrollTop/h)+d)*h,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
 
 document.addEventListener('click',ev=>{const t=ev.target.closest('button');if(!t)return;const d=t.dataset;
   if(t.id==='up')return ir(-1);if(t.id==='down')return ir(1);
-  if('modo' in d){S.modo=d.modo;pinta();return}
+  if('modo' in d){if(d.modo==='todo'){abreCal();return}S.modo=d.modo;if(S.q)limpiaQ(true);pinta();return}
+  if('vista' in d){S.vista=d.vista;CZ.store.set('vista',d.vista);pinta();return}
+  if('limpiaq' in d){limpiaQ();return}
+  if('abre' in d){S.vista='feed';pinta();document.getElementById('s-'+d.abre)?.scrollIntoView();cuenta();return}
+  if('calX' in d){$('cal').close();return}
+  if('calBorrar' in d){cal.a=cal.b='';pintaCal();return}
+  if('calOk' in d){S.desde=cal.a;S.hasta=cal.b;S.modo='todo';if(S.q)limpiaQ(true);$('cal').close();pinta();return}
+  if('pre' in d){const r=presets()[d.pre];cal.a=r[0];cal.b=r[1]===r[0]?'':r[1];cal.mes=cal.a.slice(0,7);pintaCal();return}
+  if('nav' in d){cal.mes=mesMas(cal.mes,+d.nav);pintaCal();return}
+  if('dia' in d){const f=d.dia;if(!cal.a||cal.b){cal.a=f;cal.b=''}else if(f<cal.a){cal.b=cal.a;cal.a=f}else if(f>cal.a)cal.b=f;pintaCal();return}
   if('reset' in d){paso.clear();CZ.store.set('paso',[]);pinta();return}
   if('fav' in d){const on=CZ.toggleSigo(d.fav);toast(on?`Sigues a ${d.fav}`:`Ya no sigues a ${d.fav}`);
     document.querySelectorAll(`[data-fav="${CSS.escape(d.fav)}"]`).forEach(b=>{b.setAttribute('aria-pressed',on);b.querySelector('.t').textContent=on?'Siguiendo':'Seguir'});CZ.vibra();return}
@@ -260,6 +444,57 @@ document.addEventListener('click',ev=>{const t=ev.target.closest('button');if(!t
   if('paso' in d){paso.add(d.paso);CZ.store.set('paso',[...paso]);const sl=t.closest('.slide');toast('Vale, te lo quito');ir(1);setTimeout(()=>{const y=$('feed').scrollTop;sl.remove();L=L.filter(e=>e.id!==d.paso);$('feed').scrollTop=Math.max(0,y-$('feed').clientHeight);cuenta()},450);return}
 });
 $('g').addEventListener('change',e=>{S.g=e.target.value;pinta()});
+
+// ---- buscador con sugerencias de artista, sala y estilo
+const q=$('q'),sug=$('sug');let tq;
+function limpiaQ(sinPintar){q.value='';S.q='';$('qx').hidden=true;sug.hidden=true;if(!sinPintar)pinta()}
+function sugiere(){
+  const v=q.value.trim();if(!v||document.activeElement!==q){sug.hidden=true;return}
+  const n=CZ.norm(v),vistos=new Set(),out=[];
+  const add=(t,k)=>{const c=CZ.norm(t);if(!c.includes(n)||vistos.has(k+c))return;vistos.add(k+c);out.push({t,k,s:c.startsWith(n)?0:c.includes(' '+n)?1:2})};
+  EV.forEach(e=>{e.artists.forEach(a=>add(a,'Artista'));if(e.venue)add(e.venue,'Sala');e.genres.forEach(g=>g!=='Otros'&&add(g,'Estilo'))});
+  out.sort((a,b)=>a.s-b.s||a.t.length-b.t.length);
+  sug.innerHTML=out.length?out.slice(0,7).map(o=>`<button type="button" data-sug="${esc(o.t)}"><span>${esc(o.t)}</span><small>${o.k}</small></button>`).join(''):`<p>Sin coincidencias. Prueba otra grafía.</p>`;
+  sug.hidden=false;
+}
+q.addEventListener('input',()=>{$('qx').hidden=!q.value;sugiere();clearTimeout(tq);tq=setTimeout(()=>{S.q=q.value.trim();pinta()},160)});
+q.addEventListener('focus',sugiere);
+q.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();clearTimeout(tq);S.q=q.value.trim();pinta();sug.hidden=true;q.blur()}if(e.key==='Escape'){if(q.value)limpiaQ();else{sug.hidden=true;q.blur()}}});
+document.addEventListener('pointerdown',e=>{if(!e.target.closest('.busca'))sug.hidden=true});
+sug.addEventListener('pointerdown',e=>e.preventDefault()); // no robar el foco al input antes del clic
+sug.addEventListener('click',e=>{const b=e.target.closest('[data-sug]');if(!b)return;q.value=b.dataset.sug;S.q=q.value;$('qx').hidden=false;sug.hidden=true;q.blur();pinta()});
+$('qx').addEventListener('click',()=>{limpiaQ();q.focus()});
+document.addEventListener('keydown',e=>{if(e.key==='/'&&!['INPUT','SELECT','TEXTAREA'].includes(e.target.tagName)){e.preventDefault();q.focus()}});
+
+// ---- selector de fechas (un día o un rango)
+const cal={a:'',b:'',mes:''};
+const ym=d=>d.slice(0,7),mesMas=(m,n)=>{const [y,x]=m.split('-').map(Number),d=new Date(y,x-1+n,1);return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}`};
+const iso2=(y,m,d)=>`${y}-${String(m+1).padStart(2,'0')}-${String(d).padStart(2,'0')}`;
+function presets(){const fi=CZ.finde(),hoy=CZ.hoy,ult=new Date(+hoy.slice(0,4),+hoy.slice(5,7),0).getDate();
+  return {hoy:[hoy,hoy],man:[CZ.addDays(1),CZ.addDays(1)],finde:[fi[0]<hoy?hoy:fi[0],fi[2]],sem:[hoy,CZ.addDays(6)],mes:[hoy,iso2(+hoy.slice(0,4),+hoy.slice(5,7)-1,ult)],t30:[hoy,CZ.addDays(29)]}}
+const PRE_T={hoy:'Hoy',man:'Mañana',finde:'Finde',sem:'7 días',mes:'Este mes',t30:'30 días'};
+function mesHTML(m){
+  const [y,x]=m.split('-').map(Number),pri=new Date(y,x-1,1),n=new Date(y,x,0).getDate(),off=(pri.getDay()+6)%7,lo=cal.a,hi=cal.b||cal.a;
+  const cnt={};EV.forEach(e=>{if(!S.g||e.genres.includes(S.g))cnt[e.date]=(cnt[e.date]||0)+1});
+  let h=`<div class="mes"><h3>${esc(pri.toLocaleDateString('es-ES',{month:'long'}))} <span>${y}</span></h3><div class="sem7" aria-hidden="true">${[...'LMXJVSD'].map(c=>`<span>${c}</span>`).join('')}</div><div class="dias">`+'<span></span>'.repeat(off);
+  for(let d=1;d<=n;d++){const f=iso2(y,x-1,d),c=cnt[f]||0,pas=f<CZ.hoy;
+    const cl=['cal-d',c?'hay':'',f===CZ.hoy?'hoy':'',lo&&f>=lo&&f<=hi?'en':'',f===lo?'c-i':'',f===hi?'c-f':''].filter(Boolean).join(' ');
+    h+=`<button class="${cl}" data-dia="${f}" ${pas?'disabled':''} aria-pressed="${f>=lo&&f<=hi&&!!lo}" aria-label="${d} de ${esc(pri.toLocaleDateString('es-ES',{month:'long'}))}: ${c} ${c===1?'concierto':'conciertos'}">${d}</button>`}
+  return h+'</div></div>';
+}
+function pintaCal(){
+  const nm=innerWidth>=900?2:1,fin=EV.length?EV[EV.length-1].date:CZ.hoy;
+  $('meses').style.setProperty('--nm',nm);
+  $('meses').innerHTML=`<button class="nav ant" data-nav="-1" aria-label="Mes anterior" ${cal.mes<=ym(CZ.hoy)?'disabled':''}>←</button><button class="nav sig2" data-nav="1" aria-label="Mes siguiente" ${mesMas(cal.mes,nm)>ym(fin)?'disabled':''}>→</button>`+[...Array(nm)].map((_,i)=>mesHTML(mesMas(cal.mes,i))).join('');
+  const P=presets();$('pres').innerHTML=Object.keys(PRE_T).map(k=>`<button class="pre" data-pre="${k}" aria-pressed="${cal.a===P[k][0]&&(cal.b||cal.a)===P[k][1]}">${PRE_T[k]}</button>`).join('');
+  const hi=cal.b||cal.a,n=EV.filter(e=>(!S.g||e.genres.includes(S.g))&&(!cal.a||(e.date>=cal.a&&e.date<=hi))).length;
+  $('cal-o').textContent=cal.a?rangoTxt(cal.a,cal.b):'Todas las fechas';
+  const ok=$('cal-ok');ok.textContent=n?`Ver ${n} ${n===1?'concierto':'conciertos'}`:'Sin conciertos';ok.disabled=!n;ok.style.opacity=n?1:.5;
+}
+function abreCal(){cal.a=S.desde;cal.b=S.hasta;cal.mes=ym(cal.a||CZ.hoy);pintaCal();$('cal').showModal()}
+$('cal').addEventListener('click',e=>{if(e.target===$('cal'))$('cal').close()});
+addEventListener('resize',()=>{if($('cal').open)pintaCal()});
+new ResizeObserver(()=>document.documentElement.style.setProperty('--bh',document.querySelector('.barra').offsetHeight+'px')).observe(document.querySelector('.barra'));
 // doble toque en la foto = seguir (como en las apps de vídeo); un toque suelto no hace nada
 let ult={t:0,x:0,y:0};
 $('feed').addEventListener('pointerup',ev=>{const m=ev.target.closest('[data-media]');if(!m)return;
@@ -268,7 +503,7 @@ $('feed').addEventListener('pointerup',ev=>{const m=ev.target.closest('[data-med
     if(!CZ.sigo.has(CZ.norm(nombre)))document.querySelector(`.sig[data-fav="${CSS.escape(nombre)}"]`)?.click();else toast(`Ya sigues a ${nombre}`);
     const c=m.closest('.slide').querySelector('.corazon');c.classList.remove('on');void c.offsetWidth;c.classList.add('on');}
   else ult={t:ahora,x:ev.clientX,y:ev.clientY};});
-document.addEventListener('keydown',e=>{if(['INPUT','SELECT'].includes(e.target.tagName))return;
+document.addEventListener('keydown',e=>{if(['INPUT','SELECT'].includes(e.target.tagName)||S.vista!=='feed'||$('cal').open)return;
   if(['ArrowDown','j','PageDown'].includes(e.key)||(e.key===' '&&e.target.tagName!=='BUTTON')){ir(1);e.preventDefault()}
   if(['ArrowUp','k','PageUp'].includes(e.key)){ir(-1);e.preventDefault()}});
 $('feed').addEventListener('scroll',()=>{actual=Math.round($('feed').scrollTop/$('feed').clientHeight);cuenta()},{passive:true});
@@ -278,7 +513,7 @@ CZ.load().then(ev=>{EV=ev;const cnt={};ev.forEach(e=>e.genres.forEach(g=>cnt[g]=
   pinta();
   // enlace directo #id: ir a ese concierto (si estaba descartado, se busca en "Por fecha")
   const id=decodeURIComponent(location.hash.slice(1));
-  if(id&&EV.some(e=>e.id===id)){if(!L.some(e=>e.id===id)){S.modo='todo';pinta()}document.getElementById('s-'+id)?.scrollIntoView()}
+  if(id&&EV.some(e=>e.id===id)){S.vista='feed';if(!L.some(e=>e.id===id)){S.modo='todo';S.desde=S.hasta='';pinta()}else pinta();document.getElementById('s-'+id)?.scrollIntoView()}
   // pista de deslizar, solo la primera vez y solo en táctil
   if(!CZ.store.get('pista',false)&&matchMedia('(pointer:coarse)').matches){document.body.insertAdjacentHTML('beforeend','<p class="pista" aria-hidden="true">Desliza hacia arriba ↑</p>');CZ.store.set('pista',true);
     $('feed').addEventListener('scroll',()=>document.querySelector('.pista')?.remove(),{once:true,passive:true});setTimeout(()=>document.querySelector('.pista')?.remove(),6000)}

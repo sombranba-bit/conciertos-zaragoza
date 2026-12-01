@@ -9,7 +9,7 @@
 <meta name="description" content="Qué hay hoy, mañana y este finde en las salas de Zaragoza, con cuenta atrás, cómo llegar y tus planes guardados.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="zgz.css?v=2614">
+<link rel="stylesheet" href="zgz.css?v=2613">
 <style>
 /* ---- cabecera ---- */
 .top{position:sticky;top:0;z-index:10;background:rgba(242,235,227,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .2s}
@@ -65,7 +65,7 @@ h1{font-size:clamp(44px,6.4vw,84px)}
 .linea .t{position:absolute;top:0;transform:translateX(-50%);border:0;background:none;color:#fff;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:5px;padding:0 4px;font-family:var(--mono);font-size:10px;font-weight:700}
 .linea .t i{width:13px;height:13px;border-radius:50%;background:#fff;box-shadow:0 0 0 3px var(--rojo2);margin-top:2px}
 .linea .t.yo i{background:var(--ambar)}
-.linea .t small{font-weight:500;opacity:.8;white-space:nowrap;max-width:86px;overflow:hidden;text-overflow:ellipsis}
+.linea .t small{font-weight:500;opacity:.8;white-space:nowrap;max-width:96px;overflow:hidden;text-overflow:ellipsis}
 .linea .ya{position:absolute;top:22px;width:2px;height:18px;background:var(--ambar);transform:translateX(-50%)}
 .linea .ya::after{content:"AHORA";position:absolute;top:22px;left:50%;transform:translateX(-50%);font:700 9px var(--mono);color:var(--ambar);letter-spacing:.08em}
 .prox.vacia .arr{display:block;padding:26px 22px}
@@ -332,7 +332,9 @@ function linea(l,r){
     ini=Math.min(17,...hs);fin=Math.max(24,...hs.map(h=>h+1));pos=e=>CZ.hora(e)?((+CZ.hora(e).slice(0,2)+CZ.hora(e).slice(3)/60)-ini)/(fin-ini):.02;}
   else{const ds=[...new Set(l.map(e=>e.date))].sort();ini=0;fin=Math.max(1,ds.length-1);pos=e=>ds.length<2?.5:ds.indexOf(e.date)/fin;}
   // como mucho 6 marcas: las de más peso (el resto está en el tablero)
-  const marcas=[...l].sort((a,b)=>b.peso-a.peso).slice(0,6);
+  // y separadas: dos marcas a menos de ~100px se pisan los nombres, así que se queda la de más peso
+  const ancho=Math.max(280,(document.querySelector('#prox')||document.body).clientWidth-60),sep=Math.max(.12,104/ancho),px=e=>Math.min(.97,Math.max(.03,pos(e)));
+  const marcas=[];[...l].sort((a,b)=>b.peso-a.peso).forEach(e=>{if(marcas.length<6&&marcas.every(m=>Math.abs(px(m)-px(e))>=sep))marcas.push(e)});
   let ya='';if(r.k==='hoy'){const n=new Date(),h=n.getHours()+n.getMinutes()/60;if(h>=ini&&h<=fin)ya=`<span class="ya" style="left:${((h-ini)/(fin-ini)*100).toFixed(1)}%"></span>`}
   const cab=unDia?[`${String(Math.floor(ini)).padStart(2,'0')}:00`,`${String(Math.floor(fin)%24).padStart(2,'0')}:00`]:[corto(l[0].date),corto(l.at(-1).date)];
   return `<div class="cab"><span>${unDia?'La noche, hora a hora':'Día a día'}</span><span>${l.length} ${l.length===1?'concierto':'conciertos'}</span></div>
