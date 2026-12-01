@@ -215,6 +215,39 @@ body.vv :is(.flechas,.pista){display:none}
 .stm svg{width:20px;height:20px}
 .stm[aria-pressed=true]{background:var(--rojo)}.stm[aria-pressed=true] path{fill:currentColor}
 .listado{max-width:1400px;margin-left:auto;margin-right:auto}
+.lat{display:none}
+.vista>.lwrap{margin-top:calc(var(--bh,100px) + 16px)}
+@media (min-width:1280px){
+  .lwrap{max-width:1840px;margin:0 auto;display:grid;grid-template-columns:268px minmax(0,1fr) 268px;column-gap:36px}
+  .lwrap>.listado{max-width:none;min-width:0}
+  .lat{display:grid;gap:16px;align-content:start;position:sticky;top:calc(var(--bh,100px) + 16px);align-self:start}
+}
+.pan{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:16px}
+.pan h4{margin:0 0 12px;font:700 10px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ambar)}
+.pan .ay{margin:12px 0 0;font-size:12px;color:var(--mut)}
+.mch{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+.mch b{font-size:15px;display:inline-block}.mch b::first-letter{text-transform:uppercase}
+.mch button{width:36px;height:36px;border:0;border-radius:50%;background:rgba(255,255,255,.08);color:#fff;font-size:20px;cursor:pointer}.mch button:disabled{opacity:.25;cursor:default}
+.mcg,.mcd{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;text-align:center}
+.mcg span{font:700 10px var(--mono);color:var(--mut);padding:4px 0}
+.mcd>*{height:34px;display:grid;place-items:center;border-radius:10px;font:600 13px var(--mono);border:0;background:none;color:#5f6866;position:relative}
+.mcd button.has{color:#fff;background:rgba(245,184,46,.14);cursor:pointer}
+.mcd button.has small{position:absolute;right:3px;bottom:1px;font:700 8px var(--mono);color:var(--ambar)}
+.mcd .hoy{outline:1px solid var(--rojo);outline-offset:-1px}
+.mcd button.has:active{background:var(--rojo)}
+.res{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0}
+.res div{background:rgba(255,255,255,.05);border-radius:12px;padding:10px 12px}
+.res dt{font:500 10px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+.res dd{margin:2px 0 0;font:900 28px/1 var(--rotulo);font-stretch:70%}
+.ch2{display:flex;flex-wrap:wrap;gap:6px}
+.ch2 button{min-height:36px;padding:0 12px;border-radius:999px;border:1px solid rgba(255,255,255,.18);background:none;color:#fff;font:600 13px var(--mono);cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.ch2 button small,.sl small{color:var(--mut);font:600 11px var(--mono)}
+.ch2 button[aria-pressed=true]{background:var(--rojo);border-color:var(--rojo)}.ch2 button[aria-pressed=true] small{color:#fff}
+.sl{list-style:none;margin:0;padding:0}
+.sl button{display:flex;width:100%;align-items:center;justify-content:space-between;gap:10px;min-height:40px;padding:0 6px;border:0;border-radius:10px;background:none;color:#fff;font-size:14px;cursor:pointer;text-align:left}
+.sl button span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sl button:active,.ch2 button:active{background:var(--rojo)}
+@media (hover:hover) and (pointer:fine){.sl button:hover,.mcd button.has:hover{background:rgba(255,255,255,.1)}.ch2 button:not([aria-pressed=true]):hover{border-color:#fff}}
 .lcols,.dia{display:grid;grid-template-columns:128px minmax(0,1fr);column-gap:28px}
 .lcols{padding-bottom:8px;position:sticky;top:var(--bh,100px);z-index:3;background:var(--negro)}
 .lc,.fl .abre{display:grid;grid-template-columns:64px 64px minmax(0,1.5fr) minmax(0,1fr) minmax(0,.8fr) 120px;column-gap:18px;align-items:center}
@@ -511,12 +544,38 @@ function fila(e){const T=CZ.titular(e),m=/^(.*?)\s*\(([^)]+)\)$/.exec(e.venue||'
   <span class="sa"><b>${esc(sala)}</b>${pueblo?`<small>${esc(pueblo)}</small>`:''}</span>
   <span class="es">${e.nuevo?'<i class="nv">Nuevo</i>':''}${es}</span>
   <span class="pr ${CZ.gratis(e)?'gr':''}">${esc(precio(e))}</span></button>${stm(e)}</article>`}
+// ---- paneles laterales de la lista (solo se ven en pantallas anchas)
+let mesCal='';
+const cntDias=()=>{const c={};L.forEach(e=>c[e.date]=(c[e.date]||0)+1);return c};
+function miniCal(){
+  const c=cntDias(),ds=Object.keys(c).sort();if(!ds.length)return'';
+  if(!mesCal||mesCal<ds[0].slice(0,7)||mesCal>ds[ds.length-1].slice(0,7))mesCal=ds[0].slice(0,7);
+  const [y,m]=mesCal.split('-').map(Number),pri=(new Date(y,m-1,1).getDay()+6)%7,n=new Date(y,m,0).getDate(),hoy=CZ.hoy||'';
+  const ant=mesCal>ds[0].slice(0,7),sig=mesCal<ds[ds.length-1].slice(0,7),mm=k=>{const d=new Date(y,m-1+k,1);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')};
+  let g='';for(let i=0;i<pri;i++)g+='<i></i>';
+  for(let d=1;d<=n;d++){const f=`${mesCal}-${String(d).padStart(2,'0')}`,k=c[f];
+    g+=k?`<button data-gd="${f}" class="has${f===hoy?' hoy':''}" aria-label="${d}: ${k} ${k===1?'concierto':'conciertos'}">${d}<small>${k}</small></button>`:`<span class="${f===hoy?'hoy':''}">${d}</span>`}
+  const t=CZ.fecha(mesCal+'-01',{month:'long',year:'numeric'});
+  return `<div class="mch"><button data-cm="${mm(-1)}" aria-label="Mes anterior" ${ant?'':'disabled'}>‹</button><b>${esc(t)}</b><button data-cm="${mm(1)}" aria-label="Mes siguiente" ${sig?'':'disabled'}>›</button></div>
+    <div class="mcg" aria-hidden="true"><span>L</span><span>M</span><span>X</span><span>J</span><span>V</span><span>S</span><span>D</span></div><div class="mcd">${g}</div>`;
+}
+function panIzq(){
+  const gr=L.filter(CZ.gratis).length,nu=L.filter(e=>e.nuevo).length,dias=Object.keys(cntDias()).length;
+  return `<section class="pan"><h4>Calendario</h4><div id="mc">${miniCal()}</div><p class="ay">Toca un día con conciertos para ir a él.</p></section>
+  <section class="pan"><h4>Resumen</h4><dl class="res"><div><dt>Conciertos</dt><dd>${L.length}</dd></div><div><dt>Días con música</dt><dd>${dias}</dd></div><div><dt>Entrada libre</dt><dd>${gr}</dd></div><div><dt>Nuevos</dt><dd>${nu}</dd></div></dl></section>`;
+}
+function panDer(){
+  const top=(f,k)=>{const c={};L.forEach(e=>f(e).forEach(x=>x&&x!=='Otros'&&(c[x]=(c[x]||0)+1)));return Object.entries(c).sort((a,b)=>b[1]-a[1]).slice(0,k)};
+  const es=top(e=>e.genres,10),sa=top(e=>[(e.venue||'').replace(/\s*\([^)]*\)$/,'')],8);
+  return `<section class="pan"><h4>Estilos</h4><div class="ch2">${es.map(([g,n])=>`<button data-gg="${esc(g)}" aria-pressed="${S.g===g}">${esc(g)}<small>${n}</small></button>`).join('')}</div></section>
+  <section class="pan"><h4>Salas con más conciertos</h4><ol class="sl">${sa.map(([g,n])=>`<li><button data-gs="${esc(g)}"><span>${esc(g)}</span><small>${n}</small></button></li>`).join('')}</ol></section>`;
+}
 function pintaVista(){
   const v=$('vista');if(!L.length){v.innerHTML=`<div class="vac">${vacio()}</div>`;return}
   if(S.vista==='mosaico'){v.innerHTML=`<div class="mosaico">${L.map(tarj).join('')}</div>`;return}
   const g={};L.forEach(e=>(g[e.date]??=[]).push(e));
   const f=(d,o)=>CZ.fecha(d,o).replace(/\./g,'');
-  v.innerHTML=`<div class="listado"><div class="lcols" aria-hidden="true"><i></i><div class="lc"><span>Hora</span><span></span><span>Concierto</span><span>Sala</span><span>Estilo</span><span>Entrada</span></div></div>${Object.keys(g).sort().map(d=>`<section class="dia"><h3 class="gh" aria-label="${esc(f(d,{weekday:'long',day:'numeric',month:'long'}))}, ${g[d].length} ${g[d].length===1?'concierto':'conciertos'}"><span class="dw">${esc(f(d,{weekday:'short'}))}</span><b class="dn">${+d.slice(8)}</b><span class="dm">${esc(f(d,{month:'short'}))}</span><em>${g[d].length} ${g[d].length===1?'concierto':'conciertos'}</em></h3><div class="fls">${g[d].map(fila).join('')}</div></section>`).join('')}</div>`;
+  v.innerHTML=`<div class="lwrap"><aside class="lat" aria-label="Calendario y resumen">${panIzq()}</aside><div class="listado"><div class="lcols" aria-hidden="true"><i></i><div class="lc"><span>Hora</span><span></span><span>Concierto</span><span>Sala</span><span>Estilo</span><span>Entrada</span></div></div>${Object.keys(g).sort().map(d=>`<section class="dia" id="d-${d}"><h3 class="gh" aria-label="${esc(f(d,{weekday:'long',day:'numeric',month:'long'}))}, ${g[d].length} ${g[d].length===1?'concierto':'conciertos'}"><span class="dw">${esc(f(d,{weekday:'short'}))}</span><b class="dn">${+d.slice(8)}</b><span class="dm">${esc(f(d,{month:'short'}))}</span><em>${g[d].length} ${g[d].length===1?'concierto':'conciertos'}</em></h3><div class="fls">${g[d].map(fila).join('')}</div></section>`).join('')}</div><aside class="lat" aria-label="Filtros rápidos">${panDer()}</aside></div>`;
 }
 // Solo las primeras pantallas se pintan completas; el resto son huecos de la misma altura que se rellenan al acercarte (menos de 1.500 nodos en vez de 11.000).
 const HIDRATA=5;
@@ -552,6 +611,10 @@ document.addEventListener('click',ev=>{const t=ev.target.closest('button');if(!t
   if('modo' in d){if(d.modo==='todo'){abreCal();return}S.modo=d.modo;if(S.q)limpiaQ(true);pinta();return}
   if('vista' in d){S.vista=d.vista;CZ.store.set('vista',d.vista);pinta();return}
   if('limpiaq' in d){limpiaQ();return}
+  if('gd' in d){const el=document.getElementById('d-'+d.gd);el&&el.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});return}
+  if('cm' in d){mesCal=d.cm;$('mc').innerHTML=miniCal();return}
+  if('gg' in d){S.g=S.g===d.gg?'':d.gg;$('g').value=S.g;etiquetaG();pinta();return}
+  if('gs' in d){aplicaQ(d.gs);return}
   if('abre' in d){S.vista='feed';pinta();document.getElementById('s-'+d.abre)?.scrollIntoView();cuenta();return}
   if('calX' in d){$('cal').close();return}
   if('calBorrar' in d){cal.a=cal.b='';pintaCal();return}
