@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Conciertos Zaragoza</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ground:#000;--surface:#111;--raised:#2a2a2a;--rule:#1a1a1a;--control:#444;
+  --text:#fff;--muted:#b4b4b4;--faint:#949494;--nav:#bbb;
+  --accent:#f2b33d; /* ámbar de foco de escenario: único color de datos */
+  --pill-new-bg:#2b2414;--pill-new-ink:#f2b33d;--pill-bg:#222;
+  --r-card:20px;--r-ctl:999px;--gap:14px;--pad:22px;--side:220px;
+  --fs-title:20px;--fs-sec:16px;--fs-kpi:24px;--fs-body:14px;--fs-small:12px;
+}
+*{box-sizing:border-box;margin:0}
+html,body{background:var(--ground);color:var(--text)}
+body{font:var(--fs-body)/1.45 "Inter",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--text);outline-offset:2px;border-radius:6px}
+.num{font-variant-numeric:tabular-nums}
+
+/* shell */
+.top{position:sticky;top:0;z-index:2;height:64px;display:flex;align-items:center;gap:20px;padding:0 29px;background:var(--ground);border-bottom:1px solid var(--rule)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px;text-decoration:none;min-width:calc(var(--side) - 29px)}
+.brand svg{flex:none}
+.search{flex:1;max-width:420px;height:36px;border-radius:var(--r-ctl);border:0;background:var(--surface);padding:0 16px}
+.search::placeholder{color:var(--faint)}
+.upd{margin-left:auto;color:var(--faint);font-size:var(--fs-small);padding-left:20px;border-left:1px solid var(--rule);height:64px;display:flex;align-items:center}
+.wrap{display:grid;grid-template-columns:var(--side) 1fr;min-height:calc(100vh - 64px)}
+.side{border-right:1px solid var(--rule);padding:22px 14px 40px 29px;position:sticky;top:64px;height:calc(100vh - 64px);overflow:auto}
+.side h2{font-size:var(--fs-small);font-weight:500;color:var(--faint);margin:20px 0 6px}
+.side h2:first-child{margin-top:0}
+.nav{display:flex;justify-content:space-between;width:100%;height:34px;align-items:center;background:none;border:0;color:var(--nav);cursor:pointer;text-align:left;padding:0 8px 0 0;border-radius:8px}
+.nav:hover{color:var(--text)}
+.nav[aria-pressed=true]{color:var(--text);font-weight:500}
+.nav .n{color:var(--faint);font-size:var(--fs-small)}
+main{padding:28px 29px 60px;min-width:0}
+
+/* title row */
+.title{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap}
+h1{font-size:var(--fs-title);font-weight:600;letter-spacing:-.01em}
+.finding{color:var(--muted);margin-top:4px}
+.finding b{color:var(--accent);font-weight:500}
+.btn{height:36px;padding:0 16px;border-radius:var(--r-ctl);display:inline-flex;align-items:center;gap:6px;font-weight:500;text-decoration:none;cursor:pointer;border:0;white-space:nowrap;transition:transform .12s ease,background-color .12s ease}
+.btn:active{transform:scale(.97)}
+.btn-primary{background:var(--text);color:#000}
+.btn-primary:hover{background:#e6e6e6}
+.btn-ghost{background:none;color:var(--text);border:1px solid var(--control)}
+.btn-ghost:hover{background:var(--surface)}
+
+/* franja de 14 días */
+.strip{display:grid;grid-template-columns:repeat(14,1fr);gap:6px;margin:22px 0 0;background:var(--surface);border-radius:var(--r-card);padding:16px 16px 12px}
+.day{background:none;border:0;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;padding:4px 0;border-radius:10px;color:var(--muted)}
+.day:hover{background:var(--raised)}
+.day .bar{width:60%;max-width:28px;background:var(--raised);border-radius:4px;height:var(--h);min-height:3px;align-self:center;margin-top:auto;transition:height .3s ease}
+.day .bars{height:56px;display:flex;align-items:flex-end;width:100%;justify-content:center}
+.day.has .bar{background:#6b6b6b}
+.day.we .bar{background:#8a8a8a}
+.day[aria-pressed=true] .bar,.day.today .bar{background:var(--accent)}
+.day[aria-pressed=true]{color:var(--text);background:var(--raised)}
+.day small{font-size:11px;color:var(--faint)}
+.day span{font-size:13px;font-weight:500}
+.day .c{font-size:11px;color:var(--faint)}
+
+/* tabs + toolbar */
+.tabs{display:flex;gap:24px;border-bottom:1px solid var(--rule);margin-top:24px;overflow-x:auto;scrollbar-width:none}
+.tab{background:none;border:0;border-bottom:2px solid transparent;padding:10px 0;color:var(--muted);cursor:pointer;white-space:nowrap}
+.tab[aria-selected=true]{color:var(--text);border-bottom-color:var(--text)}
+.tab .n{color:var(--faint);margin-left:4px;font-size:var(--fs-small)}
+.tools{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:22px 0 6px;color:var(--muted);flex-wrap:wrap}
+.tools select{background:var(--surface);border:0;border-radius:var(--r-ctl);height:32px;padding:0 12px}
+
+/* filas */
+.month{font-size:var(--fs-sec);font-weight:600;margin:26px 0 4px}
+.row{display:grid;grid-template-columns:64px 56px minmax(0,1fr) auto;gap:16px;align-items:center;min-height:88px;padding:12px 0;border-bottom:1px solid var(--rule)}
+.thumb{width:64px;height:64px;border-radius:12px;background:var(--surface);object-fit:cover;display:block}
+.thumb.none{display:flex;align-items:center;justify-content:center;color:var(--faint);font-size:11px;text-align:center}
+.date{text-align:center;line-height:1.1}
+.date small{display:block;color:var(--faint);font-size:var(--fs-small);text-transform:capitalize}
+.date b{display:block;font-size:var(--fs-kpi);font-weight:600}
+.info{min-width:0}
+.name{font-weight:600;font-size:15px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.name a{text-decoration:none}
+.name a:hover{text-decoration:underline}
+.meta{color:var(--muted);margin-top:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.pill{font-size:var(--fs-small);padding:2px 9px;border-radius:var(--r-ctl);background:var(--pill-bg);color:var(--text);border:0;cursor:pointer;font-weight:400}
+.pill:hover{background:var(--raised)}
+.pill-new{background:var(--pill-new-bg);color:var(--pill-new-ink);font-weight:500;cursor:default}
+.acts{display:flex;gap:8px;align-items:center}
+.follow{width:36px;height:36px;border-radius:50%;border:0;background:none;border:1px solid var(--control);cursor:pointer;display:flex;align-items:center;justify-content:center;color:var(--muted);transition:transform .12s ease}
+.follow:hover{color:var(--text)}
+.follow:active{transform:scale(.92)}
+.follow[aria-pressed=true]{color:var(--accent);border-color:var(--accent)}
+.follow svg{width:16px;height:16px}
+.follow[aria-pressed=true] svg path{fill:currentColor}
+.cal{color:var(--faint);font-size:var(--fs-small);text-decoration:none;padding:0 6px}
+.cal:hover{color:var(--text)}
+.also{color:var(--faint)}
+.also a{color:var(--muted)}
+
+/* vistas artistas / salas */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:var(--gap);margin-top:22px}
+.card{background:var(--surface);border-radius:var(--r-card);padding:18px var(--pad);display:flex;flex-direction:column;gap:4px;min-height:104px}
+.card .t{font-weight:600;display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.card .s{color:var(--muted)}
+.card .go{background:none;border:0;color:var(--text);padding:0;cursor:pointer;text-align:left;font-weight:600}
+.card .go:hover{text-decoration:underline}
+.empty{background:var(--surface);border-radius:var(--r-card);padding:40px var(--pad);color:var(--muted);margin-top:22px}
+footer{margin-top:48px;color:var(--faint);font-size:var(--fs-small);line-height:1.7}
+footer a{color:var(--muted)}
+.err{color:#e5566f}
+
+.gsel{display:none}
+@media (max-width:860px){
+  .wrap{grid-template-columns:1fr}
+  .side{display:none}
+  .top{padding:0 16px;gap:12px;height:56px}
+  .brand{min-width:0}.brand span{display:none}
+  .upd{display:none}
+  main{padding:20px 16px 48px}
+  .gsel{display:flex;align-items:center;gap:10px;margin-top:16px;color:var(--muted)}
+  .gsel select{flex:1;height:40px;border:0;border-radius:var(--r-ctl);background:var(--surface);padding:0 14px}
+  .strip{grid-template-columns:repeat(14,44px);overflow-x:auto;padding:12px}
+  .row{grid-template-columns:48px minmax(0,1fr) auto;gap:12px;min-height:76px}
+  .row .thumb-cell{display:none}
+  .date b{font-size:20px}
+  .cal{display:none}
+  .btn-sm{padding:0 12px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./" aria-label="Conciertos Zaragoza, inicio">
+    <!-- marca: entrada con muesca, en el ámbar de datos -->
+    <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 6h20v4a3 3 0 0 0 0 6v4H3v-4a3 3 0 0 0 0-6z" fill="#f2b33d"/><path d="M10 9v8M16 13h-3" stroke="#000" stroke-width="2" stroke-linecap="round"/></svg>
+    <span>Conciertos Zaragoza</span>
+  </a>
+  <input id="q" class="search" type="search" placeholder="Buscar artista, sala o género" aria-label="Buscar conciertos">
+  <div class="upd num" id="upd">Cargando…</div>
+</header>
+<div class="wrap">
+  <nav class="side" aria-label="Vistas y géneros">
+    <h2>Vistas</h2>
+    <div id="views"></div>
+    <h2>Géneros</h2>
+    <div id="genres"></div>
+  </nav>
+  <main>
+    <div class="title">
+      <div>
+        <h1>Conciertos en Zaragoza</h1>
+        <p class="finding" id="finding">&nbsp;</p>
+      </div>
+      <a class="btn btn-ghost" id="alerts" href="#" target="_blank" rel="noopener">Recibir avisos de novedades</a>
+    </div>
+    <label class="gsel">Género <select id="gsel"></select></label>
+    <div class="strip" id="strip" aria-label="Próximos 14 días"></div>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div id="out"></div>
+    <footer id="foot"></footer>
+  </main>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safe=u=>/^https?:\/\//i.test(u||'')?u:'#'; // los datos vienen de fuera: nada de javascript:
+const norm=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().trim();
+const iso=d=>d.toLocaleDateString('sv'); // YYYY-MM-DD en hora local
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
+
+const STAR='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>';
+const HOY=new Date(),hoy=iso(HOY);
+const addDays=n=>{const d=new Date(HOY);d.setDate(d.getDate()+n);return iso(d)};
+const wd=HOY.getDay(); // 0 dom
+const finde=[addDays(wd===0?0:Math.max(0,5-wd)),addDays(wd===0?0:7-wd)];
+const hace7=addDays(-7),en7=addDays(6);
+
+let EV=[],sigo=new Set(store.get('sigo',[]));
+const S={view:'agenda',tab:'todos',genre:'',day:'',q:'',sort:'fecha'};
+
+const TABS=[
+  ['todos','Todos',e=>true],
+  ['semana','Próximos 7 días',e=>e.date<=en7],
+  ['finde','Este fin de semana',e=>e.date>=finde[0]&&e.date<=finde[1]],
+  ['nuevos','Nuevos',e=>e.first_seen>=hace7],
+  ['sigo','Siguiendo',e=>e.artists.some(a=>sigo.has(norm(a)))],
+];
+
+fetch('../events.json?'+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+  const usos={};d.events.forEach(e=>e.img&&(usos[e.img]=(usos[e.img]||0)+1));
+  d.events.forEach(e=>{if(usos[e.img]>3)e.img=''});
+  const alta=d.events.reduce((m,e)=>e.first_seen<m?e.first_seen:m,'9999'); // día de la carga inicial: no es novedad
+  d.events.forEach(e=>{if(e.first_seen===alta)e.first_seen='0000-00-00'});
+  EV=d.events.filter(e=>e.date>=hoy).map(e=>({...e,artists:e.artists?.length?e.artists:[e.title],genres:e.genres?.length?e.genres:['Otros'],
+    _q:norm([e.title,e.venue,...(e.artists||[]),...(e.genres||[]),...(e.tags||[])].join(' '))}));
+  $('upd').textContent='Actualizado '+new Date(d.updated).toLocaleString('es-ES',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
+  pie(d.sources||{});
+  try{const p=location.hostname.split('.')[0],r=location.pathname.split('/')[1];
+    if(location.hostname.endsWith('github.io')&&r)$('alerts').href=`https://github.com/${p}/${r}/issues?q=label%3Anovedades`;
+    else $('alerts').hidden=true}catch{$('alerts').hidden=true}
+  pintar();
+}).catch(()=>{$('upd').textContent='Sin datos';$('out').innerHTML='<p class="empty">Aún no hay datos. En GitHub, abre la pestaña Actions y lanza el workflow «Conciertos Zaragoza».</p>';$('alerts').hidden=true});
+
+function pie(src){
+  const n=Object.entries(src).map(([k,v])=>v==null?`<span class="err">${esc(k)}: sin respuesta en la última pasada</span>`:`${esc(k)}: ${v}`).join(' · ');
+  $('foot').innerHTML=`Fuentes: <a href="https://www.zaragoza.es/sede/servicio/cultura/evento" target="_blank" rel="noopener">Agenda de Zaragoza</a> (datos abiertos del Ayuntamiento), <a href="https://www.laganzua.net/conciertos/zaragoza" target="_blank" rel="noopener">La Ganzúa</a> y Ticketmaster. ${n?'<br>Última pasada — '+n:''}<br>Confirma fecha y precio en la web de venta antes de comprar.`;
+}
+
+function base(){ // filtros comunes salvo la pestaña
+  return EV.filter(e=>(!S.genre||e.genres.includes(S.genre))&&(!S.day||e.date===S.day)&&(!S.q||norm(S.q).split(/\s+/).every(w=>e._q.includes(w))));
+}
+
+function pintar(){
+  // repintar destruye el botón con el foco: lo recuperamos por su data-* para no perder el sitio con teclado
+  const a=document.activeElement,k=a?.dataset&&Object.keys(a.dataset)[0],zona=a?.closest?.('[id]')?.id;
+  dibujar();
+  if(k&&zona)document.getElementById(zona)?.querySelector(`[data-${k}="${CSS.escape(a.dataset[k])}"]`)?.focus();
+}
+function dibujar(){
+  const b=base(), tabFn=TABS.find(t=>t[0]===S.tab)[2], lista=b.filter(tabFn);
+  // vistas
+  const vistas=[['agenda','Agenda',EV.length],['artistas','Artistas',new Set(EV.flatMap(e=>e.artists.map(norm))).size],['salas','Salas',new Set(EV.map(e=>e.venue).filter(Boolean)).size]];
+  $('views').innerHTML=vistas.map(([k,l,n])=>`<button class="nav" data-view="${k}" aria-pressed="${S.view===k}">${l}<span class="n num">${n}</span></button>`).join('');
+  // géneros con recuento (sobre lo filtrado por día/búsqueda, no por género)
+  const sinG=EV.filter(e=>(!S.day||e.date===S.day)&&(!S.q||norm(S.q).split(/\s+/).every(w=>e._q.includes(w))));
+  const cnt={};sinG.forEach(e=>e.genres.forEach(g=>cnt[g]=(cnt[g]||0)+1));
+  const gs=Object.keys(cnt).sort((a,b)=>a==='Otros'?1:b==='Otros'?-1:cnt[b]-cnt[a]);
+  const gBtn=(cls)=>[`<button class="${cls}" data-genre="" aria-pressed="${!S.genre}">Todos<span class="n num">${sinG.length}</span></button>`]
+    .concat(gs.map(g=>`<button class="${cls}" data-genre="${esc(g)}" aria-pressed="${S.genre===g}">${esc(g==='Otros'?'Sin clasificar':g)}<span class="n num">${cnt[g]}</span></button>`)).join('');
+  $('genres').innerHTML=gBtn('nav');
+  $('gsel').innerHTML=`<option value="">Todos (${sinG.length})</option>`+gs.map(g=>`<option value="${esc(g)}"${S.genre===g?' selected':''}>${esc(g==='Otros'?'Sin clasificar':g)} (${cnt[g]})</option>`).join('');
+  // hallazgo
+  const nuevos7=EV.filter(e=>e.first_seen>=hace7).length, fin=EV.filter(e=>e.date>=finde[0]&&e.date<=finde[1]).length;
+  $('finding').innerHTML=`<b class="num">${nuevos7} ${nuevos7===1?'concierto nuevo':'conciertos nuevos'}</b> esta semana · <span class="num">${fin}</span> este fin de semana · <span class="num">${EV.length}</span> en agenda`;
+  // franja 14 días
+  const porDia={};EV.filter(e=>(!S.genre||e.genres.includes(S.genre))).forEach(e=>porDia[e.date]=(porDia[e.date]||0)+1);
+  const dias=[...Array(14)].map((_,i)=>addDays(i)), max=Math.max(1,...dias.map(d=>porDia[d]||0));
+  $('strip').innerHTML=dias.map(d=>{const dt=new Date(d+'T12:00'),n=porDia[d]||0,we=[0,5,6].includes(dt.getDay());
+    return `<button class="day ${n?'has':''} ${we?'we':''} ${d===hoy&&!S.day?'today':''}" data-day="${d}" aria-pressed="${S.day===d}" aria-label="${dt.toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long'})}: ${n} conciertos">
+      <div class="bars"><div class="bar" style="--h:${Math.round(n/max*56)}px"></div></div><span class="c num">${n||'–'}</span><span class="num">${dt.getDate()}</span><small>${d===hoy?'hoy':dt.toLocaleDateString('es-ES',{weekday:'short'}).replace('.','')}</small></button>`}).join('');
+  // pestañas
+  $('tabs').innerHTML=S.view!=='agenda'?'':TABS.map(([k,l,f])=>`<button class="tab" role="tab" data-tab="${k}" aria-selected="${S.tab===k}">${l}<span class="n num">${b.filter(f).length}</span></button>`).join('');
+  $('tabs').style.display=S.view==='agenda'?'':'none';
+  ({agenda,artistas,salas})[S.view](S.view==='agenda'?lista:b);
+}
+
+function filtrosActivos(){
+  const f=[];if(S.genre)f.push(S.genre==='Otros'?'sin clasificar':S.genre);if(S.day)f.push(new Date(S.day+'T12:00').toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long'}));if(S.q)f.push('“'+S.q+'”');
+  return f.length?` · ${esc(f.join(' · '))} <button class="pill" data-clear>Quitar filtros</button>`:'';
+}
+
+function agenda(l){
+  l=[...l].sort(S.sort==='nuevos'?(a,b)=>b.first_seen.localeCompare(a.first_seen)||a.date.localeCompare(b.date):(a,b)=>a.date.localeCompare(b.date)||(a.time||'99').localeCompare(b.time||'99'));
+  let h=`<div class="tools"><span class="num">${l.length} ${l.length===1?'concierto':'conciertos'}${filtrosActivos()}</span>
+    <label>Ordenar <select id="sort"><option value="fecha"${S.sort==='fecha'?' selected':''}>por fecha</option><option value="nuevos"${S.sort==='nuevos'?' selected':''}>recién añadidos</option></select></label></div>`;
+  if(!l.length){$('out').innerHTML=h+`<p class="empty">${S.tab==='sigo'&&!sigo.size?'Aún no sigues a nadie. Pulsa la estrella de un concierto para seguir a ese artista.':'No hay conciertos con estos filtros.'}</p>`;return}
+  let mes='';
+  for(const e of l){
+    const dt=new Date(e.date+'T12:00'),m=dt.toLocaleDateString('es-ES',{month:'long',year:'numeric'});
+    if(S.sort==='fecha'&&m!==mes){h+=`<h2 class="month">${m[0].toUpperCase()+m.slice(1)}</h2>`;mes=m}
+    const sig=e.artists.some(a=>sigo.has(norm(a))), a0=e.artists[0];
+    const cal=`https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(e.title)}&dates=${calDates(e)}&ctz=Europe/Madrid&location=${encodeURIComponent((e.venue?e.venue+', ':'')+'Zaragoza')}`;
+    h+=`<article class="row">
+      <div class="thumb-cell">${e.img?`<img class="thumb" src="${esc(safe(e.img))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'thumb none'}))">`:'<div class="thumb none"></div>'}</div>
+      <div class="date"><small>${dt.toLocaleDateString('es-ES',{weekday:'short'}).replace('.','')}</small><b class="num">${dt.getDate()}</b><small>${dt.toLocaleDateString('es-ES',{month:'short'}).replace('.','')}</small></div>
+      <div class="info">
+        <h3 class="name"><a href="${esc(safe(e.url))}" target="_blank" rel="noopener">${esc(e.title)}</a>${e.first_seen>=hace7?'<span class="pill pill-new">Nuevo</span>':''}</h3>
+        <p class="meta">${[e.venue,e.time&&e.time+' h',e.price].filter(Boolean).map(esc).join(' · ')||'Detalles en la ficha'}</p>
+        <div class="tags">${e.genres.filter(g=>g!=='Otros').map(g=>`<button class="pill" data-genre="${esc(g)}">${esc(g)}</button>`).join('')}${e.also?.length?`<span class="also">También en ${e.also.map(x=>`<a href="${esc(safe(x.url))}" target="_blank" rel="noopener">${esc(x.src)}</a>`).join(', ')}</span>`:''}</div>
+      </div>
+      <div class="acts">
+        <a class="cal" href="${esc(cal)}" target="_blank" rel="noopener">+ Calendario</a>
+        <button class="follow" data-follow="${esc(norm(a0))}" aria-pressed="${sig}" aria-label="${sig?'Dejar de seguir':'Seguir'} a ${esc(a0)}" title="${sig?'Siguiendo':'Seguir'} a ${esc(a0)}">${STAR}</button>
+        <a class="btn btn-primary btn-sm" href="${esc(safe(e.url))}" target="_blank" rel="noopener">Entradas</a>
+      </div></article>`;
+  }
+  $('out').innerHTML=h;
+}
+
+function calDates(e){ // con hora: 2 h de duración; sin hora: día completo
+  const f=d=>iso(d).replace(/-/g,'')+(e.time?'T'+d.toTimeString().slice(0,5).replace(':','')+'00':'');
+  const ini=new Date(e.date+'T'+(/^\d\d:\d\d$/.test(e.time)?e.time:'00:00'));
+  return f(ini)+'/'+f(new Date(ini.getTime()+(e.time?2*36e5:864e5)));
+}
+console.assert(calDates({date:'2026-12-12',time:'23:00'})==='20261212T230000/20261213T010000','calDates cruza medianoche');
+console.assert(calDates({date:'2026-12-12',time:''})==='20261212/20261213','calDates día completo');
+
+function artistas(l){
+  const m={};l.forEach(e=>e.artists.forEach(a=>{const k=norm(a);(m[k]??={name:a,ev:[]}).ev.push(e)}));
+  const xs=Object.entries(m).sort((a,b)=>(sigo.has(b[0])-sigo.has(a[0]))||a[1].name.localeCompare(b[1].name,'es'));
+  $('out').innerHTML=`<div class="tools"><span class="num">${xs.length} artistas${filtrosActivos()}</span><span>Los que sigues salen primero</span></div>`+
+    (xs.length?`<div class="grid">${xs.map(([k,a])=>{const p=a.ev[0],dt=new Date(p.date+'T12:00'),s=sigo.has(k);return `<div class="card">
+      <div class="t"><button class="go" data-q="${esc(a.name)}">${esc(a.name)}</button><button class="follow" data-follow="${esc(k)}" aria-pressed="${s}" aria-label="${s?'Dejar de seguir':'Seguir'} a ${esc(a.name)}">${STAR}</button></div>
+      <span class="s">${esc([...new Set(a.ev.flatMap(e=>e.genres))].filter(g=>g!=='Otros').join(', ')||'Sin clasificar')}</span>
+      <span class="s num">${a.ev.length>1?a.ev.length+' fechas · ':''}próxima ${dt.toLocaleDateString('es-ES',{day:'numeric',month:'short'})}${p.venue?' en '+esc(p.venue):''}</span></div>`}).join('')}</div>`:'<p class="empty">No hay artistas con estos filtros.</p>');
+}
+
+function salas(l){
+  const m={};l.forEach(e=>{if(e.venue)(m[e.venue]??=[]).push(e)});
+  const xs=Object.entries(m).sort((a,b)=>b[1].length-a[1].length);
+  $('out').innerHTML=`<div class="tools"><span class="num">${xs.length} salas${filtrosActivos()}</span></div>`+
+    (xs.length?`<div class="grid">${xs.map(([v,ev])=>`<div class="card"><div class="t"><button class="go" data-q="${esc(v)}">${esc(v)}</button><span class="num s">${ev.length}</span></div>
+      <span class="s">Próximo: ${esc(ev[0].title)} · ${new Date(ev[0].date+'T12:00').toLocaleDateString('es-ES',{day:'numeric',month:'short'})}</span></div>`).join('')}</div>`:'<p class="empty">No hay salas con estos filtros.</p>');
+}
+
+document.addEventListener('click',ev=>{
+  const t=ev.target.closest('button');if(!t)return;
+  const d=t.dataset;
+  if('view' in d){S.view=d.view;}
+  else if('tab' in d){S.tab=d.tab;}
+  else if('genre' in d){S.genre=S.genre===d.genre&&t.closest('.tags')?'':d.genre;}
+  else if('day' in d){S.day=S.day===d.day?'':d.day;}
+  else if('clear' in d){S.genre=S.day=S.q='';$('q').value='';}
+  else if('q' in d){S.q=d.q;$('q').value=d.q;S.view='agenda';S.tab='todos';}
+  else if('follow' in d){sigo.has(d.follow)?sigo.delete(d.follow):sigo.add(d.follow);store.set('sigo',[...sigo]);}
+  else return;
+  pintar();
+});
+document.addEventListener('change',e=>{if(e.target.id==='sort'){S.sort=e.target.value;pintar()}if(e.target.id==='gsel'){S.genre=e.target.value;pintar()}});
+let tq;$('q').addEventListener('input',e=>{clearTimeout(tq);tq=setTimeout(()=>{S.q=e.target.value.trim();pintar()},120)});
+</script>
+</body>
+</html>
