@@ -336,7 +336,7 @@ def enlaces(s, e, repo):
         "action": "TEMPLATE", "text": e["title"], "dates": f"{ini}/{fin}", "ctz": "Europe/Madrid",
         "location": (e.get("venue") + ", " if e.get("venue") else "") + "Zaragoza", "details": e["url"]})
     return {"entradas": e["url"], "calendario": cal,
-            "ficha": f"https://{usuario}.github.io/{nombre}/maquetas/taquilla.html#{urllib.parse.quote(e['id'])}" if repo else e["url"],
+            "ficha": f"https://{usuario}.github.io/{nombre}/#{urllib.parse.quote(e['id'])}" if repo else e["url"],
             "dejar": f"https://github.com/{repo}/issues/{s['n']}" if repo else ""}
 
 

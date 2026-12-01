@@ -64,7 +64,7 @@ Puesta en marcha (una vez):
 2. **Firebase**: en https://console.firebase.google.com crea un proyecto → *Firestore Database* → Crear (modo producción,
    ubicación `eur3`). En la pestaña *Reglas* pega el contenido de `firestore.rules` y publica.
 3. **Datos públicos de la web**: *Configuración del proyecto → Tus apps → Web (</>)* → registra la app y copia `projectId`
-   y `apiKey` en `maquetas/firebase-config.js`. No son secretos: lo que protege los datos son las reglas.
+   y `apiKey` en `firebase-config.js`. No son secretos: lo que protege los datos son las reglas.
 4. **Llave del robot**: *Configuración del proyecto → Cuentas de servicio → Generar nueva clave privada*. Pega el JSON
    entero como secret `FIREBASE_SA` y borra el fichero descargado.
 5. **Actions → Suscripciones por correo → Run workflow** para probar.
@@ -82,3 +82,10 @@ Gmail admite unos 500 correos al día; el robot manda como mucho 120 por pasada 
 5. En el log mira «N de Agenda Zaragoza» y «N de La Ganzúa». Si alguna sale con ERROR, pásame el log.
 
 Pruebas sin red: `python3 test_scraper.py` (el workflow las ejecuta antes de cada pasada).
+
+## Versión final y archivo
+
+La página pública es **Descubre** (`index.html`, con `datos.js`, `zgz.css` e `intro.js`). Las otras direcciones de diseño
+(Taquilla, Cartel, el selector de las tres y la primera versión de `index.html`) siguen en `maquetas/` para el futuro:
+`maquetas/taquilla.html`, `maquetas/cartel.html`, `maquetas/descubre.html`, `maquetas/original-v1.html`.
+Los enlaces de baja y confirmación de correos ya enviados (`maquetas/baja.html`, `maquetas/confirmar.html`) siguen funcionando.

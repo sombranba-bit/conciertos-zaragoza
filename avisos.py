@@ -102,14 +102,14 @@ def procesar(fs, eventos, base, repo, enviar=scraper.enviar_correo, ahora=None):
         par = (email.lower(), d.get("clave"))
         if estado == "baja" or not EMAIL.match(email) or not artista:
             borrar(d); continue
-        url_baja = f"{base}/maquetas/baja.html?d={urllib.parse.quote(d['id'])}"
+        url_baja = f"{base}/baja.html?d={urllib.parse.quote(d['id'])}"
         if estado == "pendiente":
             if d.get("creado", "") < caduca or par in confirmadas:  # sin confirmar en 7 días, o ya suscrito
                 borrar(d); continue
             if not d.get("conf_enviada") and enviados < MAX_CORREOS:
                 token = secrets.token_urlsafe(18)  # solo viaja en el correo: quien dio de alta el correo no puede confirmarlo
                 try:
-                    enviar(*correo_confirmacion(artista, f"{base}/maquetas/confirmar.html?d={urllib.parse.quote(d['id'])}&t={token}", url_baja), para=email, baja=url_baja)
+                    enviar(*correo_confirmacion(artista, f"{base}/confirmar.html?d={urllib.parse.quote(d['id'])}&t={token}", url_baja), para=email, baja=url_baja)
                 except Exception as ex:  # se reintenta en la próxima pasada
                     print(f"Aviso: confirmación de {artista}: {ex}", file=sys.stderr)
                     continue
