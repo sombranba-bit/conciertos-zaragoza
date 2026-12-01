@@ -65,7 +65,7 @@
       return ev;
       } finally { dispatchEvent(new Event('cz:listo')); } // la intro se retira cuando la agenda ya está pintada
     },
-    busca(ev, q) { const w = norm(q).split(/\s+/).filter(Boolean); return w.length ? ev.filter(e => w.every(x => e._q.includes(x))) : ev; },
+    busca(ev, q) { const pn = t => norm(t).replace(/[^a-z0-9]+/g, ' ').trim(), w = pn(q).split(' ').filter(Boolean); return w.length ? ev.filter(e => { const t = e._p ??= pn(e._q); return w.every(x => t.includes(x)) || t.replace(/ /g, '').includes(w.join('')); }) : ev; }, // sin tildes ni signos: «ac dc» encuentra AC/DC
     calDates(e) { // con hora: 2 h; sin hora: día completo
       const t = /^\d\d:\d\d$/.test(e.time) ? e.time : '';
       const f = d => iso(d).replace(/-/g, '') + (t ? 'T' + d.toTimeString().slice(0, 5).replace(':', '') + '00' : '');
