@@ -1,12 +1,13 @@
 {
- "updated": "2026-12-02T07:03+00:00",
+ "updated": "2026-12-02T08:00+00:00",
  "sources": {
-  "Agenda Zaragoza": null,
+  "Agenda Zaragoza": 131,
   "La Ganzúa": 86,
   "Auditorio de Zaragoza": 66,
   "Conciertos.Club": 192,
   "Taquilla": 16,
-  "Songkick": 68
+  "Songkick": 68,
+  "Bandsintown": null
  },
  "events": [
   {
@@ -432,7 +433,7 @@
    "venue": "Sala Utopía",
    "price": "desde 10 €",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317581",
-   "img": "https://doc.conciertos.club/doc/c/2026/wargutopia5d_20261205.jpg",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": [],
    "also": [
@@ -1003,7 +1004,7 @@
    "venue": "Moliner 7 (Zaragoza)",
    "price": "desde 10 €",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317573",
-   "img": "https://doc.conciertos.club/doc/c/2026/elultimoping_20261212.jpg",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": [],
    "also": [
@@ -1056,6 +1057,10 @@
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/bunbury-2026.jpg",
    "first_seen": "2026-11-28",
    "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/308165"
+    },
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/114264-bunbury"
@@ -1273,7 +1278,7 @@
    "venue": "CaixaForum Zaragoza",
    "price": "15 €",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317723",
-   "img": "https://images.sk-static.com/images/media/profile_images/artists/8336953/huge_avatar",
+   "img": "",
    "first_seen": "2026-11-30",
    "tags": [],
    "also": [
@@ -1519,6 +1524,10 @@
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/fernandocosta-2025.jpg",
    "first_seen": "2026-11-28",
    "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/304387"
+    },
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/123992-fernandocosta"
@@ -1882,7 +1891,7 @@
    "venue": "Sala Rock and Blues",
    "price": "desde 15 €",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317495",
-   "img": "https://conciertos.club/doc/a/2020/a_lostorontos.jpg",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": [],
    "also": [
@@ -2065,7 +2074,7 @@
    "venue": "Sala Rock and Blues",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317497",
-   "img": "https://doc.conciertos.club/doc/c/2026/seven_20261222.jpg",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": [],
    "also": [
@@ -2170,7 +2179,7 @@
    "venue": "Sala Rock and Blues",
    "price": "desde 14 €",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317500",
-   "img": "https://doc.conciertos.club/doc/c/2026/callesesen_20261226.jpg",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": [],
    "also": [
@@ -2608,6 +2617,25 @@
    "tags": []
   },
   {
+   "id": "zgz-317727-317585",
+   "src": "Agenda Zaragoza",
+   "title": "La aldea del sol",
+   "artists": [
+    "La aldea del sol"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "date": "2027-01-02",
+   "time": "11:00",
+   "venue": "CaixaForum Zaragoza",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
+   "img": "",
+   "first_seen": "2026-11-30",
+   "tags": []
+  },
+  {
    "id": "zgz-317565-317334",
    "src": "Agenda Zaragoza",
    "title": "Vermuticº Swing de Año Nuevo",
@@ -2624,25 +2652,6 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317565",
    "img": "",
    "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317727-317585",
-   "src": "Agenda Zaragoza",
-   "title": "La aldea del sol",
-   "artists": [
-    "La aldea del sol"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2027-01-02",
-   "time": "16:00",
-   "venue": "CaixaForum Zaragoza",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
-   "img": "",
-   "first_seen": "2026-11-30",
    "tags": []
   },
   {
@@ -2903,6 +2912,10 @@
    "first_seen": "2026-11-28",
    "also": [
     {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317607"
+    },
+    {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/130384-drugos"
     }
@@ -3147,6 +3160,10 @@
    "first_seen": "2026-11-28",
    "also": [
     {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317609"
+    },
+    {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/130365-carino"
     }
@@ -3220,6 +3237,10 @@
    "first_seen": "2026-11-28",
    "also": [
     {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317610"
+    },
+    {
      "src": "Auditorio de Zaragoza",
      "url": "https://auditoriozaragoza.com/programacion/sho-hai/"
     },
@@ -3252,6 +3273,10 @@
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/los-enemigos-2026.jpg",
    "first_seen": "2026-11-28",
    "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317611"
+    },
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/123948-los-enemigos"
@@ -3329,6 +3354,10 @@
    "first_seen": "2026-11-28",
    "also": [
     {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317614"
+    },
+    {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/130493-funambulista"
     },
@@ -3382,6 +3411,10 @@
    "first_seen": "2026-11-28",
    "also": [
     {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317612"
+    },
+    {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/125865-la-bien-querida"
     }
@@ -3408,6 +3441,10 @@
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/yerai-cortes-2027.jpg",
    "first_seen": "2026-11-28",
    "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317616"
+    },
     {
      "src": "Auditorio de Zaragoza",
      "url": "https://auditoriozaragoza.com/programacion/luis-fercan-2/"
@@ -3476,6 +3513,10 @@
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/xoel-lopez-2026.jpg",
    "first_seen": "2026-11-28",
    "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317618"
+    },
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/130494-xoel-lopez"
@@ -3554,6 +3595,10 @@
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/ruben-pozo-2026.jpg",
    "first_seen": "2026-11-28",
    "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317615"
+    },
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/130495-ruben-pozo"
@@ -4096,6 +4141,10 @@
    "first_seen": "2026-11-28",
    "also": [
     {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317624"
+    },
+    {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/123996-tanxugueiras"
     },
@@ -4152,6 +4201,10 @@
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/tu-otra-bonita-2026.jpg",
    "first_seen": "2026-11-28",
    "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317625"
+    },
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/130363-tu-otra-bonita"
@@ -4272,6 +4325,10 @@
    "first_seen": "2026-11-28",
    "also": [
     {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317630"
+    },
+    {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/125867-puno-dragon"
     },
@@ -4304,6 +4361,10 @@
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/ninos-2027.jpg",
    "first_seen": "2026-11-28",
    "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317629"
+    },
     {
      "src": "Songkick",
      "url": "https://www.songkick.com/concerts/43451635-ninos-bravos-at-la-lata-de-bombillas"
@@ -4377,6 +4438,10 @@
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/la-cabra-mecanica-2026.jpg",
    "first_seen": "2026-11-28",
    "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317631"
+    },
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/130362-la-cabra-mecanica"
@@ -4487,6 +4552,10 @@
    "first_seen": "2026-11-28",
    "also": [
     {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317633"
+    },
+    {
      "src": "Auditorio de Zaragoza",
      "url": "https://auditoriozaragoza.com/programacion/luis-fercan-2-2/"
     },
@@ -4520,7 +4589,13 @@
    "price": "desde 22 €",
    "url": "https://www.laganzua.net/conciertos/laaza-zaragoza-1018625",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/laaza-2027.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317634"
+    }
+   ]
   },
   {
    "id": "gz-1018212",
@@ -4548,6 +4623,10 @@
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/carlangas-2026.jpg",
    "first_seen": "2026-11-28",
    "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317636"
+    },
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/130361-carlangas"
@@ -4645,6 +4724,10 @@
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/standstill-2027.jpg",
    "first_seen": "2026-11-28",
    "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317638"
+    },
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/130124-standstill"
@@ -4802,6 +4885,10 @@
    "first_seen": "2026-11-28",
    "also": [
     {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317639"
+    },
+    {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/129190-begut"
     }
@@ -4853,6 +4940,10 @@
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/carlos-sadness-2026.jpg",
    "first_seen": "2026-11-28",
    "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317641"
+    },
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/130360-carlos-sadness"
@@ -4949,6 +5040,10 @@
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/kase-o-2027.jpg",
    "first_seen": "2026-11-28",
    "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/315793"
+    },
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/120749-kase-o"
@@ -5307,6 +5402,10 @@
    "first_seen": "2026-11-28",
    "also": [
     {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317643"
+    },
+    {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/130383-gara-duran"
     }
@@ -5360,6 +5459,10 @@
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/dvalentino-2027.jpg",
    "first_seen": "2026-11-28",
    "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317644"
+    },
     {
      "src": "Auditorio de Zaragoza",
      "url": "https://auditoriozaragoza.com/programacion/d-valentino/"
@@ -5512,6 +5615,10 @@
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/rodrigo-cuevas-2026.jpg",
    "first_seen": "2026-11-28",
    "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317645"
+    },
     {
      "src": "Auditorio de Zaragoza",
      "url": "https://auditoriozaragoza.com/programacion/rodrigo-cuevas/"
@@ -7395,12 +7502,12 @@
      "url": "https://conciertos.club/zaragoza/conciertos/128249-siloe"
     },
     {
-     "src": "Songkick",
-     "url": "https://www.songkick.com/concerts/43501826-siloe-at-pabellon-principe-felipe"
-    },
-    {
      "src": "Taquilla",
      "url": "https://www.taquilla.com/entradas/siloe"
+    },
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43501826-siloe-at-pabellon-principe-felipe"
     }
    ]
   },
@@ -7939,6 +8046,10 @@
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/david-bisbal-2027.jpg",
    "first_seen": "2026-11-28",
    "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/315795"
+    },
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/128269-david-bisbal"
