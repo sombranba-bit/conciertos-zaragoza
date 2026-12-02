@@ -277,11 +277,6 @@ def songkick():
     return out
 
 
-def bandsintown():
-    """Una sola página con ~36 conciertos y hora local. Puede responder 403 a servidores: entonces la fuente cae sola."""
-    return jsonld_musica(get("https://www.bandsintown.com/c/zaragoza-spain", as_json=False), "Bandsintown", "bit-", True)
-
-
 # ---------------------------------------------------------------- Taquilla.com (artistas con fecha en Zaragoza)
 MES_ES = {m: i + 1 for i, m in enumerate("enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split())}
 
@@ -623,7 +618,7 @@ def enviar_avisos(eventos, ruta="avisados.json"):
 
 
 # ---------------------------------------------------------------- fusión
-PRIORIDAD = {"La Ganzúa": 0, "Ticketmaster": 1, "Agenda Zaragoza": 2, "Auditorio de Zaragoza": 3, "Conciertos.Club": 4, "Taquilla": 5, "Songkick": 6, "Bandsintown": 7}
+PRIORIDAD = {"La Ganzúa": 0, "Ticketmaster": 1, "Agenda Zaragoza": 2, "Auditorio de Zaragoza": 3, "Conciertos.Club": 4, "Taquilla": 5, "Songkick": 6}
 
 
 GENERICOS = {"navidad", "concierto", "conciertos", "villancicos", "festival", "openmic", "jam", "jamsession", "recital", "gala", "musica", "tributo"}
@@ -681,7 +676,7 @@ def main():
     viejos = anterior.get("events", [])
     # sin datos previos, o datos de la v1 (otros ids): no avisar de todo como "nuevo"
     primera = not viejos or "sources" not in anterior
-    fuentes = [("Agenda Zaragoza", zaragoza), ("La Ganzúa", ganzua), ("Auditorio de Zaragoza", auditorio), ("Conciertos.Club", conciertos_club), ("Taquilla", taquilla), ("Songkick", songkick), ("Bandsintown", bandsintown)]
+    fuentes = [("Agenda Zaragoza", zaragoza), ("La Ganzúa", ganzua), ("Auditorio de Zaragoza", auditorio), ("Conciertos.Club", conciertos_club), ("Taquilla", taquilla), ("Songkick", songkick)]
     if os.environ.get("TM_KEY"):
         fuentes.append(("Ticketmaster", lambda: ticketmaster(os.environ["TM_KEY"])))
     recogidos, fallos, resumen = [], [], {}
