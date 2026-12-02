@@ -271,6 +271,42 @@ def songkick():
     return out
 
 
+# ---------------------------------------------------------------- Taquilla.com (artistas con fecha en Zaragoza)
+MES_ES = {m: i + 1 for i, m in enumerate("enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split())}
+
+
+def taquilla():
+    """El listado /conciertos/zaragoza da los artistas; la página de cada uno lista «Zaragoza: Sala - 2 de Diciembre de 2026»."""
+    base = "https://www.taquilla.com"
+    cajas = re.findall(r'<div class="d-mosaic__box[^"]*"\s+data-link="/entradas/([\w-]+)[^"]*">(.*?)<h3 class="d-mosaic__title">([^<]+)</h3>(.*?)(?=<div class="d-mosaic__box|$)',
+                       get(base + "/conciertos/zaragoza", as_json=False), re.S)
+    artistas = {}
+    for slug, antes, nombre, despues in cajas:
+        img = re.search(r'<img src="(https://[^"]+)"', antes)
+        tag = re.search(r'd-mosaic__bubble[^>]*>([^<]+)<', despues)
+        artistas.setdefault(slug, (html.unescape(nombre).strip(), img[1] if img else "", html.unescape(tag[1]).strip() if tag else ""))
+
+    def uno(item):
+        slug, (nombre, img, tag) = item
+        try:
+            body = get(f"{base}/entradas/{slug}", as_json=False, timeout=15)
+        except Exception as ex:  # un artista roto o lento no tumba los demás
+            print("  ! taquilla", slug, ex)
+            return []
+        out = []
+        for sala, d, mes, a in re.findall(r'<li><a href="#[^"]*-en-zaragoza">Zaragoza</a>:\s*(.+?)\s+-\s+(\d{1,2}) de (\w+) de (\d{4})\s*</li>', body):
+            if mes.lower() not in MES_ES:
+                continue
+            fecha = f"{a}-{MES_ES[mes.lower()]:02d}-{int(d):02d}"
+            out.append({"id": f"tq-{slug}-{fecha}", "src": "Taquilla", "title": nombre, "artists": [nombre], "genres": clasificar(nombre, tag),
+                        "tags": [tag] if tag else [], "date": fecha, "time": "", "venue": html.unescape(sala).strip(), "price": "",
+                        "url": f"{base}/entradas/{slug}", "img": img})
+        return out
+
+    with concurrent.futures.ThreadPoolExecutor(6) as pool:
+        return [e for lote in pool.map(uno, artistas.items()) for e in lote]
+
+
 # ---------------------------------------------------------------- Conciertos.Club (provincia de Zaragoza)
 def _meta(bloque, nombre):
     m = re.search(r'itemprop="%s"\s+content="([^"]*)"|content="([^"]*)"\s+itemprop="%s"' % (nombre, nombre), bloque)
@@ -576,7 +612,7 @@ def enviar_avisos(eventos, ruta="avisados.json"):
 
 
 # ---------------------------------------------------------------- fusión
-PRIORIDAD = {"La Ganzúa": 0, "Ticketmaster": 1, "Agenda Zaragoza": 2, "Auditorio de Zaragoza": 3, "Conciertos.Club": 4, "Songkick": 5}
+PRIORIDAD = {"La Ganzúa": 0, "Ticketmaster": 1, "Agenda Zaragoza": 2, "Auditorio de Zaragoza": 3, "Conciertos.Club": 4, "Taquilla": 5, "Songkick": 6}
 
 
 GENERICOS = {"navidad", "concierto", "conciertos", "villancicos", "festival", "openmic", "jam", "jamsession", "recital", "gala", "musica", "tributo"}
@@ -634,7 +670,7 @@ def main():
     viejos = anterior.get("events", [])
     # sin datos previos, o datos de la v1 (otros ids): no avisar de todo como "nuevo"
     primera = not viejos or "sources" not in anterior
-    fuentes = [("Agenda Zaragoza", zaragoza), ("La Ganzúa", ganzua), ("Auditorio de Zaragoza", auditorio), ("Conciertos.Club", conciertos_club), ("Songkick", songkick)]
+    fuentes = [("Agenda Zaragoza", zaragoza), ("La Ganzúa", ganzua), ("Auditorio de Zaragoza", auditorio), ("Conciertos.Club", conciertos_club), ("Taquilla", taquilla), ("Songkick", songkick)]
     if os.environ.get("TM_KEY"):
         fuentes.append(("Ticketmaster", lambda: ticketmaster(os.environ["TM_KEY"])))
     recogidos, fallos, resumen = [], [], {}

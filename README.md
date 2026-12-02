@@ -21,6 +21,7 @@ suscríbete a ese issue y GitHub te avisa por email o en la app.
 | La Ganzúa (agenda musical) | Giras y salas grandes, con género y foto del artista | No |
 | Auditorio de Zaragoza (web oficial: agenda + API de WordPress + iCal) | Salas del Auditorio con su fecha y hora exactas (p. ej. Pignoise); prevalece sobre Conciertos.Club si coinciden | No |
 | Conciertos.Club (buscador por provincia) | Conciertos de pueblos de la provincia (Épila, etc.) con foto y precio | No |
+| Taquilla.com (artistas del listado de Zaragoza → su fecha en Zaragoza) | Giras con fecha en Zaragoza; sin hora ni precio | No |
 | Songkick (agenda del área de Zaragoza, JSON-LD) | Conciertos de salas pequeñas; se omite su hora porque no es fiable | No |
 | Ticketmaster Discovery API | Opcional: más giras grandes | Secret `TM_KEY` |
 
