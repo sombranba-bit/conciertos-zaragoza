@@ -209,6 +209,14 @@ def auditorio():
     for i in range(0, len(slugs), 40):
         lote = get(f"{base}/wp-json/wp/v2/mec-events?per_page=100&_fields=id,slug,link,mec_category&slug=" + ",".join(slugs[i:i + 40]))
         conciertos += [e for e in lote if 169 in (e.get("mec_category") or [])]
+    # la agenda solo muestra lo más próximo: se añaden los últimos 200 conciertos publicados (los de más adelante)
+    for pag in (1, 2):
+        try:
+            conciertos += [e for e in get(f"{base}/wp-json/wp/v2/mec-events?per_page=100&page={pag}&mec_category=169&orderby=date&order=desc&_fields=id,slug,link,mec_category")
+                           if 169 in (e.get("mec_category") or [])]
+        except Exception as ex:
+            print("  ! auditorio lista", pag, ex)
+    conciertos = list({e["id"]: e for e in conciertos}.values())
 
     def uno(e):
         try:
@@ -220,7 +228,7 @@ def auditorio():
     out = []
     with concurrent.futures.ThreadPoolExecutor(8) as pool:  # shortcut: sin límite global, 12 s por acto y 8 a la vez bastan
         for e, v in pool.map(uno, conciertos):
-            if not v:
+            if not v or v["date"] < dt.date.today().isoformat():
                 continue
             t = v["title"].title() if v["title"].isupper() else v["title"]
             out.append({"id": f"au-{e['id']}", "src": "Auditorio de Zaragoza", "title": t, "artists": artistas_de_titulo(t) or [t],
