@@ -9,6 +9,11 @@
   "t": "2026-12-01",
   "v": 2
  },
+ "9ocertamenpoprock": {
+  "img": null,
+  "t": "2026-12-02",
+  "v": 2
+ },
  "alaunayaladobeatbox": {
   "img": null,
   "t": "2026-11-30",
@@ -43,6 +48,12 @@
   "t": "2026-11-30",
   "v": 2
  },
+ "arnautomas": {
+  "img": "https://cdn-images.dzcdn.net/images/artist/455a2400f2248ae2670587c57cfb32a1/1000x1000-000000-80-0-0.jpg",
+  "link": "https://www.deezer.com/artist/7059913",
+  "t": "2026-12-02",
+  "v": 2
+ },
  "asociacionculturalecuatorianaelcondor": {
   "img": null,
   "t": "2026-11-30",
@@ -56,6 +67,22 @@
  "atroz": {
   "img": null,
   "t": "2026-11-30",
+  "v": 2
+ },
+ "bandasinfonicadelconservatoriosuperiordemusicadearagon": {
+  "img": null,
+  "t": "2026-12-02",
+  "v": 2
+ },
+ "belqufestival": {
+  "img": null,
+  "t": "2026-12-02",
+  "v": 2
+ },
+ "biellanuei": {
+  "img": "https://cdn-images.dzcdn.net/images/artist/677bc196d2d33787381e7dfef7783b24/1000x1000-000000-80-0-0.jpg",
+  "link": "https://www.deezer.com/artist/356164",
+  "t": "2026-12-02",
   "v": 2
  },
  "billywoodcrackers": {
@@ -104,6 +131,11 @@
   "t": "2026-11-30",
   "v": 2
  },
+ "clasicainmersiva": {
+  "img": null,
+  "t": "2026-12-02",
+  "v": 2
+ },
  "contraelviento": {
   "img": null,
   "t": "2026-11-30",
@@ -139,6 +171,11 @@
   "t": "2026-11-30",
   "v": 2
  },
+ "cuartetoszymanowsk": {
+  "img": null,
+  "t": "2026-12-02",
+  "v": 2
+ },
  "cyrilkamer": {
   "img": null,
   "t": "2026-12-01",
@@ -153,6 +190,11 @@
  "daragon": {
   "img": null,
   "t": "2026-11-30",
+  "v": 2
+ },
+ "decimocertamenpoprock90s": {
+  "img": null,
+  "t": "2026-12-02",
   "v": 2
  },
  "delto": {
@@ -176,6 +218,11 @@
   "t": "2026-11-30",
   "v": 2
  },
+ "djsymphonic": {
+  "img": null,
+  "t": "2026-12-02",
+  "v": 2
+ },
  "duocumanos": {
   "img": null,
   "t": "2026-11-30",
@@ -197,9 +244,24 @@
   "t": "2026-11-30",
   "v": 2
  },
+ "elprimerconciertodelano": {
+  "img": null,
+  "t": "2026-12-02",
+  "v": 2
+ },
+ "enchiriadis": {
+  "img": null,
+  "t": "2026-12-02",
+  "v": 2
+ },
  "erikromerodj": {
   "img": null,
   "t": "2026-11-30",
+  "v": 2
+ },
+ "esenzia": {
+  "img": null,
+  "t": "2026-12-02",
   "v": 2
  },
  "fedh": {
@@ -235,6 +297,12 @@
  "giuliomercati": {
   "img": null,
   "t": "2026-11-30",
+  "v": 2
+ },
+ "grupoenigma": {
+  "img": "https://cdn-images.dzcdn.net/images/artist/3c829fde6623c3f83ad46e89cad96b57/1000x1000-000000-80-0-0.jpg",
+  "link": "https://www.deezer.com/artist/469321",
+  "t": "2026-12-02",
   "v": 2
  },
  "gruporocieroaromasdelrocio": {
@@ -287,6 +355,11 @@
   "t": "2026-12-01",
   "v": 2
  },
+ "juanpardolarisatedtoeva": {
+  "img": null,
+  "t": "2026-12-02",
+  "v": 2
+ },
  "kosmetica": {
   "img": null,
   "t": "2026-11-30",
@@ -316,6 +389,11 @@
   "img": "https://cdn-images.dzcdn.net/images/artist/d728dea86a6cde694048e2becb8fdab9/1000x1000-000000-80-0-0.jpg",
   "link": "https://www.deezer.com/artist/209269587",
   "t": "2026-11-30",
+  "v": 2
+ },
+ "leodemariazornitsailarionova": {
+  "img": null,
+  "t": "2026-12-02",
   "v": 2
  },
  "linaymarcomezquida": {
@@ -433,9 +511,19 @@
   "t": "2026-11-30",
   "v": 2
  },
+ "orquestasinfonicauniversitariadezaragoza": {
+  "img": null,
+  "t": "2026-12-02",
+  "v": 2
+ },
  "partygoodfhader": {
   "img": null,
   "t": "2026-11-30",
+  "v": 2
+ },
+ "philharmonischesstreichquintettberlin": {
+  "img": null,
+  "t": "2026-12-02",
   "v": 2
  },
  "policarpo318": {
