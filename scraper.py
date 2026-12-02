@@ -8,7 +8,7 @@ Fuentes:
   - Ticketmaster Discovery API (opcional, secret TM_KEY).
 Solo librería estándar. Escribe new.txt con los conciertos nuevos de esta pasada.
 """
-import zoneinfo
+import concurrent.futures, zoneinfo
 import datetime as dt, html, json, os, re, smtplib, sys, unicodedata, urllib.error, urllib.parse, urllib.request
 from email.message import EmailMessage
 
@@ -48,9 +48,9 @@ def sin_html(s):
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
 
 
-def get(url, as_json=True):
+def get(url, as_json=True, timeout=40):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json" if as_json else "text/html"})
-    with urllib.request.urlopen(req, timeout=40) as r:
+    with urllib.request.urlopen(req, timeout=timeout) as r:
         body = r.read().decode("utf-8", "replace")
     return json.loads(body) if as_json else body
 
@@ -205,17 +205,21 @@ def auditorio():
     """La agenda lista los próximos actos; la API de WordPress da id y categoría (solo «Concierto» = 169)."""
     base = "https://auditoriozaragoza.com"
     slugs = sorted(set(re.findall(r'/programacion/([a-z0-9-]+)/', get(base + "/agenda/", as_json=False))))
-    out = []
+    conciertos = []
     for i in range(0, len(slugs), 40):
         lote = get(f"{base}/wp-json/wp/v2/mec-events?per_page=100&_fields=id,slug,link,mec_category&slug=" + ",".join(slugs[i:i + 40]))
-        for e in lote:
-            if 169 not in (e.get("mec_category") or []):
-                continue
-            try:
-                v = ical_auditorio(get(f"{e['link']}?method=ical&id={e['id']}", as_json=False))
-            except Exception as ex:  # un acto roto no tumba los demás
-                print("  ! auditorio", e["slug"], ex)
-                continue
+        conciertos += [e for e in lote if 169 in (e.get("mec_category") or [])]
+
+    def uno(e):
+        try:
+            return e, ical_auditorio(get(f"{e['link']}?method=ical&id={e['id']}", as_json=False, timeout=12))
+        except Exception as ex:  # un acto roto o lento no tumba los demás
+            print("  ! auditorio", e["slug"], ex)
+            return e, None
+
+    out = []
+    with concurrent.futures.ThreadPoolExecutor(8) as pool:  # shortcut: sin límite global, 12 s por acto y 8 a la vez bastan
+        for e, v in pool.map(uno, conciertos):
             if not v:
                 continue
             t = v["title"].title() if v["title"].isupper() else v["title"]

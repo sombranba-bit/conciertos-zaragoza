@@ -67,7 +67,7 @@ REST = [{"id": 14064, "slug": "pignoise", "link": "https://auditoriozaragoza.com
 ICS = f"BEGIN:VEVENT\r\nSUMMARY:PIGNOISE\r\nDTSTART:{fut_ics}T200000Z\r\nEND:VEVENT"  # UTC: en Zaragoza son las 21:00 o las 22:00 según la época
 
 
-def fake_get(url, as_json=True):
+def fake_get(url, as_json=True, timeout=40):
     if "auditoriozaragoza" in url:
         return ICS if "method=ical" in url else REST if "wp-json" in url else AG
     if "conciertos.club" in url:
@@ -102,10 +102,10 @@ assert g[1]["genres"] == ["Rock", "Indie"] and g[1]["price"] == "" and g[1]["tag
 
 # pasada la última página La Ganzúa responde 404: fin del listado, no fallo; en la página 1 sí es fallo
 import urllib.error
-def get_404(url, as_json=True):
+def get_404(url, as_json=True, timeout=40):
     if "pagina-2" in url or ("laganzua" in url and url.endswith("/zaragoza") and get_404.p1):
         raise urllib.error.HTTPError(url, 404, "Not Found", {}, None)
-    return fake_get(url, as_json)
+    return fake_get(url, as_json, timeout)
 get_404.p1 = False
 scraper.get = get_404
 assert [e["title"] for e in scraper.ganzua()] == ["Bunbury", "Drugos"]
@@ -238,7 +238,7 @@ scraper.main()  # otra pasada el mismo día sin cambios: nada nuevo
 assert open("new.txt", encoding="utf-8").read() == ""
 
 # si una fuente cae, sus conciertos conocidos se conservan sin duplicarse
-scraper.get = lambda url, as_json=True: (_ for _ in ()).throw(OSError("caído")) if "laganzua" in url else fake_get(url)
+scraper.get = lambda url, as_json=True, timeout=40: (_ for _ in ()).throw(OSError("caído")) if "laganzua" in url else fake_get(url, as_json, timeout)
 scraper.main()
 d3 = json.load(open("events.json", encoding="utf-8"))
 assert len(d3["events"]) == 6 and any(e["src"] == "La Ganzúa" for e in d3["events"]), [e["title"] for e in d3["events"]]
