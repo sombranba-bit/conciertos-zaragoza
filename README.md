@@ -19,6 +19,7 @@ suscríbete a ese issue y GitHub te avisa por email o en la app.
 | --- | --- | --- |
 | Agenda de Zaragoza (datos abiertos del Ayuntamiento) | ~120 conciertos y festivales: Rock & Blues, Creedence, Zeta, Oasis, Auditorio, Inverfest… (sin coros, villancicos ni actos de centros cívicos) | No |
 | La Ganzúa (agenda musical) | Giras y salas grandes, con género y foto del artista | No |
+| Auditorio de Zaragoza (web oficial: agenda + API de WordPress + iCal) | Salas del Auditorio con su fecha y hora exactas (p. ej. Pignoise); prevalece sobre Conciertos.Club si coinciden | No |
 | Conciertos.Club (buscador por provincia) | Conciertos de pueblos de la provincia (Épila, etc.) con foto y precio | No |
 | Ticketmaster Discovery API | Opcional: más giras grandes | Secret `TM_KEY` |
 

@@ -3,10 +3,12 @@
 Fuentes:
   - Agenda de Zaragoza (API de datos abiertos del Ayuntamiento), sin clave.
   - La Ganzúa (agenda musical; lee el JSON-LD MusicEvent de su listado).
+  - Auditorio de Zaragoza (WordPress/MEC: API pública + iCal de cada acto).
   - Conciertos.Club (buscador por provincia: cubre pueblos como Épila, Calatayud o Tarazona).
   - Ticketmaster Discovery API (opcional, secret TM_KEY).
 Solo librería estándar. Escribe new.txt con los conciertos nuevos de esta pasada.
 """
+import zoneinfo
 import datetime as dt, html, json, os, re, smtplib, sys, unicodedata, urllib.error, urllib.parse, urllib.request
 from email.message import EmailMessage
 
@@ -183,6 +185,43 @@ def ganzua():
         if not pagina:
             break
         out += pagina
+    return out
+
+
+# ---------------------------------------------------------------- Auditorio de Zaragoza
+def ical_auditorio(txt):
+    """Un VEVENT de MEC -> campos básicos. La hora viene en UTC (acabada en Z) y se pasa a hora de Madrid."""
+    campo = lambda k: (re.search(r"^%s[^:\r\n]*:(.*)$" % k, txt, re.M) or [None, ""])[1].strip()
+    ini = re.match(r"(\d{4})(\d\d)(\d\d)T(\d\d)(\d\d)", campo("DTSTART"))
+    if not ini:
+        return None
+    d = dt.datetime(*map(int, ini.groups()))
+    if campo("DTSTART").endswith("Z"):
+        d = d.replace(tzinfo=dt.timezone.utc).astimezone(zoneinfo.ZoneInfo("Europe/Madrid"))
+    return {"title": html.unescape(campo("SUMMARY").replace("\\,", ",")), "date": d.strftime("%Y-%m-%d"), "time": d.strftime("%H:%M")}
+
+
+def auditorio():
+    """La agenda lista los próximos actos; la API de WordPress da id y categoría (solo «Concierto» = 169)."""
+    base = "https://auditoriozaragoza.com"
+    slugs = sorted(set(re.findall(r'/programacion/([a-z0-9-]+)/', get(base + "/agenda/", as_json=False))))
+    out = []
+    for i in range(0, len(slugs), 40):
+        lote = get(f"{base}/wp-json/wp/v2/mec-events?per_page=100&_fields=id,slug,link,mec_category&slug=" + ",".join(slugs[i:i + 40]))
+        for e in lote:
+            if 169 not in (e.get("mec_category") or []):
+                continue
+            try:
+                v = ical_auditorio(get(f"{e['link']}?method=ical&id={e['id']}", as_json=False))
+            except Exception as ex:  # un acto roto no tumba los demás
+                print("  ! auditorio", e["slug"], ex)
+                continue
+            if not v:
+                continue
+            t = v["title"].title() if v["title"].isupper() else v["title"]
+            out.append({"id": f"au-{e['id']}", "src": "Auditorio de Zaragoza", "title": t, "artists": artistas_de_titulo(t) or [t],
+                        "genres": clasificar(t), "tags": [], "date": v["date"], "time": v["time"],
+                        "venue": "Auditorio de Zaragoza", "price": "", "url": e["link"], "img": ""})
     return out
 
 
@@ -491,7 +530,7 @@ def enviar_avisos(eventos, ruta="avisados.json"):
 
 
 # ---------------------------------------------------------------- fusión
-PRIORIDAD = {"La Ganzúa": 0, "Ticketmaster": 1, "Agenda Zaragoza": 2, "Conciertos.Club": 3}
+PRIORIDAD = {"La Ganzúa": 0, "Ticketmaster": 1, "Agenda Zaragoza": 2, "Auditorio de Zaragoza": 3, "Conciertos.Club": 4}
 
 
 GENERICOS = {"navidad", "concierto", "conciertos", "villancicos", "festival", "openmic", "jam", "jamsession", "recital", "gala", "musica", "tributo"}
@@ -549,7 +588,7 @@ def main():
     viejos = anterior.get("events", [])
     # sin datos previos, o datos de la v1 (otros ids): no avisar de todo como "nuevo"
     primera = not viejos or "sources" not in anterior
-    fuentes = [("Agenda Zaragoza", zaragoza), ("La Ganzúa", ganzua), ("Conciertos.Club", conciertos_club)]
+    fuentes = [("Agenda Zaragoza", zaragoza), ("La Ganzúa", ganzua), ("Auditorio de Zaragoza", auditorio), ("Conciertos.Club", conciertos_club)]
     if os.environ.get("TM_KEY"):
         fuentes.append(("Ticketmaster", lambda: ticketmaster(os.environ["TM_KEY"])))
     recogidos, fallos, resumen = [], [], {}

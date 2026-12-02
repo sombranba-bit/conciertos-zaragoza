@@ -60,7 +60,16 @@ CC = f'''<ul><li itemscope itemprop="itemListElement" itemtype="https://schema.o
 CC = CC + CC.replace("<ul>", "")
 
 
+fut_ics = fut.replace("-", "")
+AG = '<a href="https://auditoriozaragoza.com/programacion/pignoise/">x</a><a href="/programacion/otro-acto/">y</a>'
+REST = [{"id": 14064, "slug": "pignoise", "link": "https://auditoriozaragoza.com/programacion/pignoise/", "mec_category": [169]},
+        {"id": 5, "slug": "otro-acto", "link": "https://auditoriozaragoza.com/programacion/otro-acto/", "mec_category": [12]}]
+ICS = f"BEGIN:VEVENT\r\nSUMMARY:PIGNOISE\r\nDTSTART:{fut_ics}T200000Z\r\nEND:VEVENT"  # UTC: en Zaragoza son las 21:00 o las 22:00 según la época
+
+
 def fake_get(url, as_json=True):
+    if "auditoriozaragoza" in url:
+        return ICS if "method=ical" in url else REST if "wp-json" in url else AG
     if "conciertos.club" in url:
         return CC
     if "ticketmaster" in url:
@@ -210,7 +219,10 @@ titulos = [e["title"] for e in d["events"]]
 assert len(d["events"]) == 5, titulos  # Bunbury de Zaragoza y de La Ganzúa fusionados
 bun = next(e for e in d["events"] if e["artists"] == ["Bunbury"])
 assert bun["src"] == "La Ganzúa" and bun["also"][0]["src"] == "Agenda Zaragoza"
-assert d["sources"] == {"Agenda Zaragoza": 2, "La Ganzúa": 2, "Conciertos.Club": 1, "Ticketmaster": 1}
+assert d["sources"] == {"Agenda Zaragoza": 2, "La Ganzúa": 2, "Auditorio de Zaragoza": 1, "Conciertos.Club": 1, "Ticketmaster": 1}, d["sources"]
+pig = next(e for e in d["events"] if e["artists"] == ["Pignoise"])
+assert pig["src"] == "Auditorio de Zaragoza" and pig["venue"] == "Auditorio de Zaragoza" and pig["time"] == "21:00", pig  # gana al dato erróneo de Épila
+assert pig["also"][0]["src"] == "Conciertos.Club"
 assert open("new.txt", encoding="utf-8").read() == ""  # primera pasada no avisa
 
 # segunda pasada: uno nuevo avisa; los conocidos conservan first_seen
@@ -235,6 +247,6 @@ scraper.main()  # segundo día con la fuente caída: sin enlaces repetidos
 bun = next(e for e in json.load(open("events.json", encoding="utf-8"))["events"] if e["artists"] == ["Bunbury"])
 assert len(bun["also"]) == 1, bun["also"]
 pig = next(e for e in json.load(open("events.json", encoding="utf-8"))["events"] if e["artists"] == ["Pignoise"])
-assert pig["venue"] == "Sala Multiusos de Ëpila (Épila)" and pig["price"] == "desde 37 €" and pig["src"] == "Conciertos.Club" and pig["img"].endswith("pignoise_20270220.jpg"), pig
+assert pig["venue"] == "Auditorio de Zaragoza" and pig["price"] == "desde 37 €" and pig["src"] == "Auditorio de Zaragoza" and pig["img"].endswith("pignoise_20270220.jpg"), pig  # sala del Auditorio, precio y foto de Conciertos.Club
 assert len(scraper.conciertos_club_pagina(CC)) == 1  # tarjeta duplicada = un concierto
 print("OK")
