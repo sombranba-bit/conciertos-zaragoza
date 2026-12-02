@@ -237,38 +237,49 @@ def auditorio():
     return out
 
 
-# ---------------------------------------------------------------- Songkick (JSON-LD de la agenda del área de Zaragoza)
+# ---------------------------------------------------------------- JSON-LD MusicEvent (Songkick, Bandsintown)
+def jsonld_musica(body, src, prefijo, hora):
+    """MusicEvent del JSON-LD de la página. `hora`: usar la que traiga (Bandsintown) u omitirla (Songkick, no es fiable)."""
+    out = []
+    for blob in re.findall(r'<script type="application/ld\+json">(.*?)</script>', body, re.S):
+        try:
+            j = json.loads(blob)
+        except ValueError:
+            continue
+        for e in (j if isinstance(j, list) else [j]):
+            if not isinstance(e, dict) or "Event" not in str(e.get("@type")) or str(e.get("eventStatus", "")).endswith("EventCancelled"):
+                continue
+            m = re.match(r"(\d{4}-\d\d-\d\d)(?:T(\d\d:\d\d))?", e.get("startDate") or "")
+            url = (e.get("url") or "").split("?")[0]
+            if not m or url in {x["url"] for x in out}:
+                continue
+            loc = e.get("location") or {}
+            perf = e.get("performer") or []
+            perf = [p.get("name") for p in (perf if isinstance(perf, list) else [perf]) if isinstance(p, dict) and p.get("name")]
+            titulo = html.unescape((e.get("name") or "").split(" @ ")[0]).strip()
+            out.append({"id": prefijo + ((re.search(r"/(?:concerts|e)/(\d+)", url) or [None, url])[1]), "src": src, "title": titulo,
+                        "artists": [html.unescape(a) for a in perf] or [titulo], "genres": clasificar(titulo), "tags": [],
+                        "date": m[1], "time": (m[2] or "") if hora and m[2] != "00:00" else "", "venue": html.unescape(loc.get("name") or ""),
+                        "price": "", "url": url, "img": e.get("image") if isinstance(e.get("image"), str) else ""})
+    return out
+
+
 def songkick():
-    """Cada página trae ~50 MusicEvent en JSON-LD. La hora no es fiable (Pignoise sale a las 19:00 y es a las 21:00): se omite."""
+    """~50 por página. La hora no es fiable (Pignoise sale a las 19:00 y es a las 21:00): se omite."""
     out, vistos = [], set()
     for pag in range(1, 7):
-        body = get(f"https://www.songkick.com/en/metro-areas/28809-spain-zaragoza?page={pag}", as_json=False)
-        n = 0
-        for blob in re.findall(r'<script type="application/ld\+json">(.*?)</script>', body, re.S):
-            try:
-                j = json.loads(blob)
-            except ValueError:
-                continue
-            for e in (j if isinstance(j, list) else [j]):
-                if not isinstance(e, dict) or "Event" not in str(e.get("@type")) or e.get("eventStatus", "").endswith("EventCancelled"):
-                    continue
-                m = re.match(r"\d{4}-\d\d-\d\d", e.get("startDate") or "")
-                url = (e.get("url") or "").split("?")[0]
-                if not m or url in vistos:
-                    continue
-                n += 1
-                vistos.add(url)
-                loc = e.get("location") or {}
-                perf = [p.get("name") for p in e.get("performer") or [] if isinstance(p, dict) and p.get("name")]
-                titulo = html.unescape((e.get("name") or "").split(" @ ")[0]).strip()
-                art = perf or [titulo]
-                out.append({"id": "sk-" + (re.search(r"/concerts/(\d+)", url) or [None, url])[1], "src": "Songkick", "title": titulo,
-                            "artists": [html.unescape(a) for a in art], "genres": clasificar(titulo), "tags": [],
-                            "date": m[0], "time": "", "venue": html.unescape(loc.get("name") or ""), "price": "", "url": url,
-                            "img": e.get("image") if isinstance(e.get("image"), str) else ""})
-        if not n:
+        nuevos = [e for e in jsonld_musica(get(f"https://www.songkick.com/en/metro-areas/28809-spain-zaragoza?page={pag}", as_json=False), "Songkick", "sk-", False)
+                  if e["url"] not in vistos]
+        vistos |= {e["url"] for e in nuevos}
+        out += nuevos
+        if not nuevos:
             break
     return out
+
+
+def bandsintown():
+    """Una sola página con ~36 conciertos y hora local. Puede responder 403 a servidores: entonces la fuente cae sola."""
+    return jsonld_musica(get("https://www.bandsintown.com/c/zaragoza-spain", as_json=False), "Bandsintown", "bit-", True)
 
 
 # ---------------------------------------------------------------- Taquilla.com (artistas con fecha en Zaragoza)
@@ -612,7 +623,7 @@ def enviar_avisos(eventos, ruta="avisados.json"):
 
 
 # ---------------------------------------------------------------- fusión
-PRIORIDAD = {"La Ganzúa": 0, "Ticketmaster": 1, "Agenda Zaragoza": 2, "Auditorio de Zaragoza": 3, "Conciertos.Club": 4, "Taquilla": 5, "Songkick": 6}
+PRIORIDAD = {"La Ganzúa": 0, "Ticketmaster": 1, "Agenda Zaragoza": 2, "Auditorio de Zaragoza": 3, "Conciertos.Club": 4, "Taquilla": 5, "Songkick": 6, "Bandsintown": 7}
 
 
 GENERICOS = {"navidad", "concierto", "conciertos", "villancicos", "festival", "openmic", "jam", "jamsession", "recital", "gala", "musica", "tributo"}
@@ -670,7 +681,7 @@ def main():
     viejos = anterior.get("events", [])
     # sin datos previos, o datos de la v1 (otros ids): no avisar de todo como "nuevo"
     primera = not viejos or "sources" not in anterior
-    fuentes = [("Agenda Zaragoza", zaragoza), ("La Ganzúa", ganzua), ("Auditorio de Zaragoza", auditorio), ("Conciertos.Club", conciertos_club), ("Taquilla", taquilla), ("Songkick", songkick)]
+    fuentes = [("Agenda Zaragoza", zaragoza), ("La Ganzúa", ganzua), ("Auditorio de Zaragoza", auditorio), ("Conciertos.Club", conciertos_club), ("Taquilla", taquilla), ("Songkick", songkick), ("Bandsintown", bandsintown)]
     if os.environ.get("TM_KEY"):
         fuentes.append(("Ticketmaster", lambda: ticketmaster(os.environ["TM_KEY"])))
     recogidos, fallos, resumen = [], [], {}

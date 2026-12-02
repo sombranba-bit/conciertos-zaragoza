@@ -23,6 +23,7 @@ suscríbete a ese issue y GitHub te avisa por email o en la app.
 | Conciertos.Club (buscador por provincia) | Conciertos de pueblos de la provincia (Épila, etc.) con foto y precio | No |
 | Taquilla.com (artistas del listado de Zaragoza → su fecha en Zaragoza) | Giras con fecha en Zaragoza; sin hora ni precio | No |
 | Songkick (agenda del área de Zaragoza, JSON-LD) | Conciertos de salas pequeñas; se omite su hora porque no es fiable | No |
+| Bandsintown (Zaragoza, JSON-LD) | ~36 conciertos con hora local; puede dar 403 a los servidores de GitHub (entonces cae sola) | No |
 | Ticketmaster Discovery API | Opcional: más giras grandes | Secret `TM_KEY` |
 
 Si una fuente falla un día, se conservan sus conciertos conocidos y el pie de la página lo indica.

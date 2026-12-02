@@ -91,6 +91,8 @@ TQ = {"mocedades": tqp(("zaragoza", "Zaragoza", "Auditorio de Zaragoza", f"{_f.d
 def fake_get(url, as_json=True, timeout=40):
     if "taquilla" in url:
         return TQL if url.endswith("/conciertos/zaragoza") else TQ[url.rsplit("/", 1)[1]]
+    if "bandsintown" in url:
+        return sk("Pignoise", fut, "Sala Multiusos", hora="T21:00:00", n=21).replace("/concerts/", "/e/") + sk("Cyril Kamer", fut, "Sala Oasis", hora="T00:00:00", n=22).replace("/concerts/", "/e/")
     if "songkick" in url:
         return SK if "page=1" in url else "<html></html>"
     if "auditoriozaragoza" in url:
@@ -241,13 +243,13 @@ os.remove("events.json")
 scraper.main()
 d = json.load(open("events.json", encoding="utf-8"))
 titulos = [e["title"] for e in d["events"]]
-assert len(d["events"]) == 7, titulos  # Bunbury de Zaragoza y de La Ganzúa fusionados
+assert len(d["events"]) == 8, titulos  # Bunbury de Zaragoza y de La Ganzúa fusionados
 bun = next(e for e in d["events"] if e["artists"] == ["Bunbury"])
 assert bun["src"] == "La Ganzúa" and bun["also"][0]["src"] == "Agenda Zaragoza"
-assert d["sources"] == {"Agenda Zaragoza": 2, "La Ganzúa": 2, "Auditorio de Zaragoza": 1, "Conciertos.Club": 1, "Taquilla": 1, "Songkick": 2, "Ticketmaster": 1}, d["sources"]
+assert d["sources"] == {"Agenda Zaragoza": 2, "La Ganzúa": 2, "Auditorio de Zaragoza": 1, "Conciertos.Club": 1, "Taquilla": 1, "Songkick": 2, "Bandsintown": 2, "Ticketmaster": 1}, d["sources"]
 pig = next(e for e in d["events"] if e["artists"] == ["Pignoise"])
 assert pig["src"] == "Auditorio de Zaragoza" and pig["venue"] == "Auditorio de Zaragoza" and pig["time"] == "21:00", pig  # gana al dato erróneo de Épila
-assert {a["src"] for a in pig["also"]} == {"Conciertos.Club", "Songkick"}  # Songkick (hora 19:00 no fiable) se funde igualmente
+assert {a["src"] for a in pig["also"]} == {"Conciertos.Club", "Songkick", "Bandsintown"}  # Songkick (hora 19:00 no fiable) se funde igualmente
 mo = next(e for e in d["events"] if e["src"] == "Taquilla")
 assert mo["title"] == "Mocedades" and mo["venue"] == "Auditorio de Zaragoza" and mo["date"] == fut and mo["tags"] == ["Autor/Folk"] and mo["img"].endswith("mocedades.webp"), mo  # solo la fecha de Zaragoza, no la de Madrid
 ko = next(e for e in d["events"] if e["src"] == "Songkick")
@@ -261,7 +263,7 @@ json.dump(d, open("events.json", "w", encoding="utf-8"))
 TM["_embedded"]["events"].append({"id": "C", "name": "Nuevo", "dates": {"start": {"localDate": fut}}, "url": "u"})
 scraper.main()
 d2 = json.load(open("events.json", encoding="utf-8"))
-assert sum(e["first_seen"] == "2000-01-01" for e in d2["events"]) == 7
+assert sum(e["first_seen"] == "2000-01-01" for e in d2["events"]) == 8
 assert "Nuevo" in open("new.txt", encoding="utf-8").read()
 scraper.main()  # otra pasada el mismo día sin cambios: nada nuevo
 assert open("new.txt", encoding="utf-8").read() == ""
@@ -270,7 +272,7 @@ assert open("new.txt", encoding="utf-8").read() == ""
 scraper.get = lambda url, as_json=True, timeout=40: (_ for _ in ()).throw(OSError("caído")) if "laganzua" in url else fake_get(url, as_json, timeout)
 scraper.main()
 d3 = json.load(open("events.json", encoding="utf-8"))
-assert len(d3["events"]) == 8 and any(e["src"] == "La Ganzúa" for e in d3["events"]), [e["title"] for e in d3["events"]]
+assert len(d3["events"]) == 9 and any(e["src"] == "La Ganzúa" for e in d3["events"]), [e["title"] for e in d3["events"]]
 assert d3["sources"]["La Ganzúa"] is None
 scraper.main()  # segundo día con la fuente caída: sin enlaces repetidos
 bun = next(e for e in json.load(open("events.json", encoding="utf-8"))["events"] if e["artists"] == ["Bunbury"])
