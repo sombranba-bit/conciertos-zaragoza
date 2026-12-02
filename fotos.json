@@ -19,6 +19,12 @@
   "t": "2026-11-30",
   "v": 2
  },
+ "alayreespanol": {
+  "img": "https://cdn-images.dzcdn.net/images/artist/51dc403cfd512641eb037eb4ff1e30ae/1000x1000-000000-80-0-0.jpg",
+  "link": "https://www.deezer.com/artist/76178",
+  "t": "2026-12-02",
+  "v": 2
+ },
  "aledevo": {
   "img": null,
   "t": "2026-11-30",
@@ -40,6 +46,11 @@
   "img": "https://cdn-images.dzcdn.net/images/artist/5e57eb8864e0454bcf3b3a9cde292125/1000x1000-000000-80-0-0.jpg",
   "link": "https://www.deezer.com/artist/142206822",
   "t": "2026-11-30",
+  "v": 2
+ },
+ "anonuevo2027dezaragoza": {
+  "img": null,
+  "t": "2026-12-02",
   "v": 2
  },
  "ariadnaredondo": {
@@ -79,6 +90,12 @@
   "t": "2026-12-02",
   "v": 2
  },
+ "bernersymphonieorchester": {
+  "img": "https://cdn-images.dzcdn.net/images/artist/d9654088e309c2308cf57d906c09c777/1000x1000-000000-80-0-0.jpg",
+  "link": "https://www.deezer.com/artist/4778679",
+  "t": "2026-12-02",
+  "v": 2
+ },
  "biellanuei": {
   "img": "https://cdn-images.dzcdn.net/images/artist/677bc196d2d33787381e7dfef7783b24/1000x1000-000000-80-0-0.jpg",
   "link": "https://www.deezer.com/artist/356164",
@@ -106,9 +123,19 @@
   "t": "2026-11-30",
   "v": 2
  },
+ "brennoambrosini": {
+  "img": null,
+  "t": "2026-12-02",
+  "v": 2
+ },
  "callesesenora": {
   "img": null,
   "t": "2026-11-30",
+  "v": 2
+ },
+ "cameratavirtuosi": {
+  "img": null,
+  "t": "2026-12-02",
   "v": 2
  },
  "candela": {
@@ -213,6 +240,12 @@
   "t": "2026-11-30",
   "v": 2
  },
+ "diegoramos": {
+  "img": "https://cdn-images.dzcdn.net/images/artist/d0fc0202e72d1982855e680d2da75371/1000x1000-000000-80-0-0.jpg",
+  "link": "https://www.deezer.com/artist/370202842",
+  "t": "2026-12-02",
+  "v": 2
+ },
  "direi": {
   "img": null,
   "t": "2026-11-30",
@@ -250,6 +283,11 @@
   "v": 2
  },
  "enchiriadis": {
+  "img": null,
+  "t": "2026-12-02",
+  "v": 2
+ },
+ "englishchamberorchestra": {
   "img": null,
   "t": "2026-12-02",
   "v": 2
@@ -330,6 +368,11 @@
   "t": "2026-11-30",
   "v": 2
  },
+ "iberotango": {
+  "img": null,
+  "t": "2026-12-02",
+  "v": 2
+ },
  "jambass": {
   "img": null,
   "t": "2026-11-30",
@@ -348,6 +391,17 @@
  "joselordbeyronyelrocknavideno": {
   "img": null,
   "t": "2026-11-30",
+  "v": 2
+ },
+ "jovenorquestanacionaldeespana": {
+  "img": "https://cdn-images.dzcdn.net/images/artist/b143ce8fd11e8928e7f8c625b2769e8f/1000x1000-000000-80-0-0.jpg",
+  "link": "https://www.deezer.com/artist/99265",
+  "t": "2026-12-02",
+  "v": 2
+ },
+ "jovenorquestaycorodebandassonoras": {
+  "img": null,
+  "t": "2026-12-02",
   "v": 2
  },
  "juakomalavirgenymarcosmas": {
@@ -373,6 +427,11 @@
  "labandasabinera": {
   "img": null,
   "t": "2026-12-01",
+  "v": 2
+ },
+ "laguirlande": {
+  "img": null,
+  "t": "2026-12-02",
   "v": 2
  },
  "laparrandasentimientocanario": {
@@ -413,9 +472,20 @@
   "t": "2026-11-30",
   "v": 2
  },
+ "losmusicosdesualteza": {
+  "img": "https://cdn-images.dzcdn.net/images/artist/7da6e5b2d89c574b4a13fd31c52e5eba/1000x1000-000000-80-0-0.jpg",
+  "link": "https://www.deezer.com/artist/539412",
+  "t": "2026-12-02",
+  "v": 2
+ },
  "luzycandela": {
   "img": null,
   "t": "2026-11-30",
+  "v": 2
+ },
+ "malwinamasternakgradus": {
+  "img": null,
+  "t": "2026-12-02",
   "v": 2
  },
  "mananaviejaenpuertovenecia": {
@@ -454,6 +524,21 @@
   "t": "2026-11-30",
   "v": 2
  },
+ "morriconey100anosdecine": {
+  "img": null,
+  "t": "2026-12-02",
+  "v": 2
+ },
+ "motown": {
+  "img": null,
+  "t": "2026-12-02",
+  "v": 2
+ },
+ "musicaeterna": {
+  "img": null,
+  "t": "2026-12-02",
+  "v": 2
+ },
  "musicasdeayerydehoy": {
   "img": null,
   "t": "2026-11-30",
@@ -478,6 +563,12 @@
  "navidadrock": {
   "img": null,
   "t": "2026-11-30",
+  "v": 2
+ },
+ "netherlandsphilharmonicorchestra": {
+  "img": "https://cdn-images.dzcdn.net/images/artist/6e7f29264191cdb60b4b3c8fe0604610/1000x1000-000000-80-0-0.jpg",
+  "link": "https://www.deezer.com/artist/1602792",
+  "t": "2026-12-02",
   "v": 2
  },
  "newyeareveparty": {
@@ -506,13 +597,64 @@
   "t": "2026-12-01",
   "v": 2
  },
+ "opera": {
+  "img": null,
+  "t": "2026-12-02",
+  "v": 2
+ },
  "oracion": {
   "img": null,
   "t": "2026-11-30",
   "v": 2
  },
+ "orquestaescuela": {
+  "img": null,
+  "t": "2026-12-02",
+  "v": 2
+ },
+ "orquestalaudisticaharmonia": {
+  "img": null,
+  "t": "2026-12-02",
+  "v": 2
+ },
+ "orquestareinoaragon": {
+  "img": null,
+  "t": "2026-12-02",
+  "v": 2
+ },
+ "orquestasinfonicaciudaddezaragoza": {
+  "img": null,
+  "t": "2026-12-02",
+  "v": 2
+ },
+ "orquestasinfonicacsma": {
+  "img": null,
+  "t": "2026-12-02",
+  "v": 2
+ },
+ "orquestasinfonicadeamberes": {
+  "img": null,
+  "t": "2026-12-02",
+  "v": 2
+ },
+ "orquestasinfonicareinodearagon": {
+  "img": null,
+  "t": "2026-12-02",
+  "v": 2
+ },
+ "orquestasinfonicareinodearagonycorosinfonicoamicimusicae": {
+  "img": null,
+  "t": "2026-12-02",
+  "v": 2
+ },
  "orquestasinfonicauniversitariadezaragoza": {
   "img": null,
+  "t": "2026-12-02",
+  "v": 2
+ },
+ "orquestrafilharmonicadelauniversitatdevalencia": {
+  "img": "https://cdn-images.dzcdn.net/images/artist/0cad1e92d86f019b64cbbb6153f92da1/1000x1000-000000-80-0-0.jpg",
+  "link": "https://www.deezer.com/artist/4367768",
   "t": "2026-12-02",
   "v": 2
  },
@@ -601,6 +743,11 @@
  "shakearoundlostorontos": {
   "img": null,
   "t": "2026-11-30",
+  "v": 2
+ },
+ "solistasycorosinfonicoamicimusicae": {
+  "img": null,
+  "t": "2026-12-02",
   "v": 2
  },
  "somardascomedy": {
@@ -700,6 +847,11 @@
   "t": "2026-11-30",
   "v": 2
  },
+ "vienaenanonuevo": {
+  "img": null,
+  "t": "2026-12-02",
+  "v": 2
+ },
  "vikiandthechristmasjazzband": {
   "img": null,
   "t": "2026-11-30",
@@ -713,6 +865,12 @@
  "warg": {
   "img": null,
   "t": "2026-11-30",
+  "v": 2
+ },
+ "wdrfunkhausorchester": {
+  "img": "https://cdn-images.dzcdn.net/images/artist/355372282131fd2a490339c355b93ad6/1000x1000-000000-80-0-0.jpg",
+  "link": "https://www.deezer.com/artist/6926279",
+  "t": "2026-12-02",
   "v": 2
  },
  "winston": {
@@ -734,6 +892,11 @@
  "zambombadaflamenca": {
   "img": null,
   "t": "2026-11-30",
+  "v": 2
+ },
+ "zaragozarockfest": {
+  "img": null,
+  "t": "2026-12-02",
   "v": 2
  },
  "zonazhiphopskillz": {
