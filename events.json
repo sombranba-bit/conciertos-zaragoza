@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-02T08:00+00:00",
+ "updated": "2026-12-02T08:15+00:00",
  "sources": {
   "Agenda Zaragoza": 131,
   "La Ganzúa": 86,
   "Auditorio de Zaragoza": 66,
   "Conciertos.Club": 192,
   "Taquilla": 16,
-  "Songkick": 68,
-  "Bandsintown": null
+  "Fever": 32,
+  "Songkick": 68
  },
  "events": [
   {
@@ -738,6 +738,25 @@
    "tags": []
   },
   {
+   "id": "fv-474875-2026-12-11",
+   "src": "Fever",
+   "title": "The Jury Experience - Muerte por IA",
+   "artists": [
+    "The Jury Experience - Muerte por IA"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2026-12-11",
+   "time": "18:00",
+   "venue": "Sala Galve - Auditorio de Zaragoza",
+   "price": "desde 9.2 €",
+   "url": "https://feverup.com/m/474875",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/8d859624-90e0-11f1-a9d4-a233f6906938.jpg",
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "zgz-317816-317674",
    "src": "Agenda Zaragoza",
    "title": "Daniel Higiénico",
@@ -1264,6 +1283,25 @@
    }
   },
   {
+   "id": "fv-781292-2026-12-13",
+   "src": "Fever",
+   "title": "Candlelight: Lo Mejor de Hans Zimmer",
+   "artists": [
+    "Candlelight: Lo Mejor de Hans Zimmer"
+   ],
+   "genres": [
+    "Candlelight"
+   ],
+   "tags": [],
+   "date": "2026-12-13",
+   "time": "18:30",
+   "venue": "Acuario de Zaragoza",
+   "price": "desde 20.7 €",
+   "url": "https://feverup.com/m/781292",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/5c755a1c-0b29-11f0-827c-a2cfe8261701.jpg",
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "zgz-317723-317553",
    "src": "Agenda Zaragoza",
    "title": "Lina y Marco Mezquida",
@@ -1688,13 +1726,32 @@
     "Otros"
    ],
    "date": "2026-12-19",
-   "time": "16:00",
+   "time": "11:00",
    "venue": "CaixaForum Zaragoza",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
    "img": "",
    "first_seen": "2026-11-30",
    "tags": []
+  },
+  {
+   "id": "fv-785613-2026-12-19",
+   "src": "Fever",
+   "title": "Candlelight: Ed Sheeran y Coldplay",
+   "artists": [
+    "Candlelight: Ed Sheeran y Coldplay"
+   ],
+   "genres": [
+    "Candlelight"
+   ],
+   "tags": [],
+   "date": "2026-12-19",
+   "time": "18:00",
+   "venue": "Acuario de Zaragoza",
+   "price": "desde 20.7 €",
+   "url": "https://feverup.com/m/785613",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/0451bf8e-148d-11f0-8cde-be12cc90078e.jpg",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "gz-1015250",
@@ -1923,6 +1980,27 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "fv-785612-2026-12-19",
+   "src": "Fever",
+   "title": "Candlelight: Clásicos Navideños",
+   "artists": [
+    "Candlelight: Clásicos Navideños"
+   ],
+   "genres": [
+    "Candlelight",
+    "Clásica",
+    "Navidad"
+   ],
+   "tags": [],
+   "date": "2026-12-19",
+   "time": "22:00",
+   "venue": "Acuario de Zaragoza",
+   "price": "desde 18.45 €",
+   "url": "https://feverup.com/m/785612",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/52a3d270-3f95-11f0-8e93-ca060e10daed.jpg",
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "zgz-317558-317328",
    "src": "Agenda Zaragoza",
    "title": "Shake-A-Round",
@@ -1980,6 +2058,46 @@
    "price": "",
    "url": "https://conciertos.club/zaragoza/conciertos/130307-red-cactus",
    "img": "https://doc.conciertos.club/doc/c/2026/redcactus_20261220.jpg",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "fv-785612-2026-12-20",
+   "src": "Fever",
+   "title": "Candlelight: Clásicos Navideños",
+   "artists": [
+    "Candlelight: Clásicos Navideños"
+   ],
+   "genres": [
+    "Candlelight",
+    "Clásica",
+    "Navidad"
+   ],
+   "tags": [],
+   "date": "2026-12-20",
+   "time": "",
+   "venue": "Acuario de Zaragoza",
+   "price": "desde 18.45 €",
+   "url": "https://feverup.com/m/785612",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/52a3d270-3f95-11f0-8e93-ca060e10daed.jpg",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "fv-781292-2026-12-20",
+   "src": "Fever",
+   "title": "Candlelight: Lo Mejor de Hans Zimmer",
+   "artists": [
+    "Candlelight: Lo Mejor de Hans Zimmer"
+   ],
+   "genres": [
+    "Candlelight"
+   ],
+   "tags": [],
+   "date": "2026-12-20",
+   "time": "",
+   "venue": "Acuario de Zaragoza",
+   "price": "desde 20.7 €",
+   "url": "https://feverup.com/m/781292",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/5c755a1c-0b29-11f0-827c-a2cfe8261701.jpg",
    "first_seen": "2026-12-02"
   },
   {
@@ -2095,7 +2213,7 @@
     "Otros"
    ],
    "date": "2026-12-23",
-   "time": "11:00",
+   "time": "16:00",
    "venue": "CaixaForum Zaragoza",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
@@ -2247,6 +2365,26 @@
    "first_seen": "2026-12-02"
   },
   {
+   "id": "fv-781293-2026-12-26",
+   "src": "Fever",
+   "title": "Candlelight: Tributo a Michael Jackson",
+   "artists": [
+    "Candlelight: Tributo a Michael Jackson"
+   ],
+   "genres": [
+    "Candlelight",
+    "Tributos"
+   ],
+   "tags": [],
+   "date": "2026-12-26",
+   "time": "20:00",
+   "venue": "Acuario de Zaragoza",
+   "price": "desde 22.5 €",
+   "url": "https://feverup.com/m/781293",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/73893830-1917-11f0-af90-de92939c34e1.jpg",
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "zgz-317512-317271",
    "src": "Agenda Zaragoza",
    "title": "La Séptima Farola",
@@ -2287,6 +2425,27 @@
    "img": "",
    "first_seen": "2026-11-28",
    "tags": []
+  },
+  {
+   "id": "fv-785612-2026-12-26",
+   "src": "Fever",
+   "title": "Candlelight: Clásicos Navideños",
+   "artists": [
+    "Candlelight: Clásicos Navideños"
+   ],
+   "genres": [
+    "Candlelight",
+    "Clásica",
+    "Navidad"
+   ],
+   "tags": [],
+   "date": "2026-12-26",
+   "time": "",
+   "venue": "Acuario de Zaragoza",
+   "price": "desde 18.45 €",
+   "url": "https://feverup.com/m/785612",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/52a3d270-3f95-11f0-8e93-ca060e10daed.jpg",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "sk-43418831",
@@ -2331,6 +2490,25 @@
    "img": "",
    "first_seen": "2026-11-28",
    "tags": []
+  },
+  {
+   "id": "fv-788951-2026-12-27",
+   "src": "Fever",
+   "title": "Candlelight: Lo Mejor de Ludovico Einaudi",
+   "artists": [
+    "Candlelight: Lo Mejor de Ludovico Einaudi"
+   ],
+   "genres": [
+    "Candlelight"
+   ],
+   "tags": [],
+   "date": "2026-12-27",
+   "time": "18:00",
+   "venue": "Acuario de Zaragoza",
+   "price": "desde 20.7 €",
+   "url": "https://feverup.com/m/788951",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/e03b23d8-1a9a-11f0-beec-c2689c0ee367.jpg",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "zgz-317819-317679",
@@ -2409,6 +2587,26 @@
    "img": "",
    "first_seen": "2026-11-28",
    "tags": []
+  },
+  {
+   "id": "fv-788949-2026-12-27",
+   "src": "Fever",
+   "title": "Candlelight: Tributo a Phil Collins",
+   "artists": [
+    "Candlelight: Tributo a Phil Collins"
+   ],
+   "genres": [
+    "Candlelight",
+    "Tributos"
+   ],
+   "tags": [],
+   "date": "2026-12-27",
+   "time": "22:00",
+   "venue": "Acuario de Zaragoza",
+   "price": "desde 20.7 €",
+   "url": "https://feverup.com/m/788949",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/b4f0a438-08f5-11f1-9e4e-862fd8ee10a6.jpg",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "au-14132",
@@ -3015,6 +3213,25 @@
    "first_seen": "2026-12-02"
   },
   {
+   "id": "fv-319940-2027-01-10",
+   "src": "Fever",
+   "title": "Candlelight: Queen vs. The Beatles",
+   "artists": [
+    "Candlelight: Queen vs. The Beatles"
+   ],
+   "genres": [
+    "Candlelight"
+   ],
+   "tags": [],
+   "date": "2027-01-10",
+   "time": "19:00",
+   "venue": "Hotel NH Collection Gran Hotel de Zaragoza",
+   "price": "desde 20.5 €",
+   "url": "https://feverup.com/m/319940",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/f5a8f292-d326-11ef-90c0-f633ea2c90e7.jpg",
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "cc-130301",
    "src": "Conciertos.Club",
    "title": "Beefhead",
@@ -3035,6 +3252,44 @@
    "url": "https://conciertos.club/zaragoza/conciertos/130301-beefhead",
    "img": "https://doc.conciertos.club/doc/c/2027/beefhead_20270110.jpg",
    "first_seen": "2026-12-01"
+  },
+  {
+   "id": "fv-151500-2027-01-10",
+   "src": "Fever",
+   "title": "Candlelight: Coldplay & Imagine Dragons",
+   "artists": [
+    "Candlelight: Coldplay & Imagine Dragons"
+   ],
+   "genres": [
+    "Candlelight"
+   ],
+   "tags": [],
+   "date": "2027-01-10",
+   "time": "21:00",
+   "venue": "Hotel NH Collection Gran Hotel de Zaragoza",
+   "price": "desde 14.8 €",
+   "url": "https://feverup.com/m/151500",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/53777c04-1157-11f0-bc63-0ee885ccc32f.jpg",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "fv-474875-2027-01-10",
+   "src": "Fever",
+   "title": "The Jury Experience - Muerte por IA",
+   "artists": [
+    "The Jury Experience - Muerte por IA"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-01-10",
+   "time": "",
+   "venue": "Sala Galve - Auditorio de Zaragoza",
+   "price": "desde 9.2 €",
+   "url": "https://feverup.com/m/474875",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/8d859624-90e0-11f1-a9d4-a233f6906938.jpg",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "zgz-317608-317381",
@@ -3308,6 +3563,44 @@
    "price": "",
    "url": "https://www.taquilla.com/entradas/mescalina-banda-tributo",
    "img": "https://cd1.taquilla.com/data/images/t/3f/radio-futura-el-ultimo-de-la-fila-y-heroes-del-silencio-por-mescalina__330x275.jpeg",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "fv-119457-2027-01-17",
+   "src": "Fever",
+   "title": "Candlelight: Lo Mejor de Hans Zimmer",
+   "artists": [
+    "Candlelight: Lo Mejor de Hans Zimmer"
+   ],
+   "genres": [
+    "Candlelight"
+   ],
+   "tags": [],
+   "date": "2027-01-17",
+   "time": "19:00",
+   "venue": "Hotel NH Collection Gran Hotel de Zaragoza",
+   "price": "desde 18 €",
+   "url": "https://feverup.com/m/119457",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/5c755a1c-0b29-11f0-827c-a2cfe8261701.jpg",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "fv-642348-2027-01-17",
+   "src": "Fever",
+   "title": "Candlelight: La ley innata",
+   "artists": [
+    "Candlelight: La ley innata"
+   ],
+   "genres": [
+    "Candlelight"
+   ],
+   "tags": [],
+   "date": "2027-01-17",
+   "time": "21:00",
+   "venue": "Hotel NH Collection Gran Hotel de Zaragoza",
+   "price": "desde 18 €",
+   "url": "https://feverup.com/m/642348",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/9d5a5d2a-4976-11f1-84bc-82f2e50db35b.jpg",
    "first_seen": "2026-12-02"
   },
   {
@@ -3800,6 +4093,10 @@
      "url": "https://conciertos.club/zaragoza/conciertos/123726-cupido"
     },
     {
+     "src": "Fever",
+     "url": "https://feverup.com/m/677114"
+    },
+    {
      "src": "Songkick",
      "url": "https://www.songkick.com/concerts/43323262-cupido-at-oasis-club-teatro"
     }
@@ -3868,7 +4165,7 @@
    ],
    "date": "2027-01-30",
    "time": "21:00",
-   "venue": "Sala La Lata de Bombillas",
+   "venue": "Sala La Lata De Bombillas",
    "price": "desde 17.6 €",
    "url": "https://www.laganzua.net/conciertos/levitants-zaragoza-1016647",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/the-levitants-2026.jpg",
@@ -4800,6 +5097,25 @@
    }
   },
   {
+   "id": "fv-589876-2027-02-18",
+   "src": "Fever",
+   "title": "Mujeres en Sala Oasis, Zaragoza 2027",
+   "artists": [
+    "Mujeres en Sala Oasis, Zaragoza 2027"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-02-18",
+   "time": "20:30",
+   "venue": "Sala Oasis",
+   "price": "desde 18 €",
+   "url": "https://feverup.com/m/589876",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/c297ba70-aae1-11f1-8a2f-463a66c88310.png",
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "gz-1017489",
    "src": "La Ganzúa",
    "title": "Rupatrupa",
@@ -5083,6 +5399,10 @@
      "url": "https://conciertos.club/zaragoza/conciertos/130631-los-estanques"
     },
     {
+     "src": "Fever",
+     "url": "https://feverup.com/m/835509"
+    },
+    {
      "src": "Songkick",
      "url": "https://www.songkick.com/concerts/43523886-los-estanques-at-rock-and-blues-cafe"
     }
@@ -5235,6 +5555,44 @@
    "first_seen": "2026-12-02"
   },
   {
+   "id": "fv-319940-2027-02-21",
+   "src": "Fever",
+   "title": "Candlelight: Queen vs. The Beatles",
+   "artists": [
+    "Candlelight: Queen vs. The Beatles"
+   ],
+   "genres": [
+    "Candlelight"
+   ],
+   "tags": [],
+   "date": "2027-02-21",
+   "time": "",
+   "venue": "Hotel NH Collection Gran Hotel de Zaragoza",
+   "price": "desde 20.5 €",
+   "url": "https://feverup.com/m/319940",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/f5a8f292-d326-11ef-90c0-f633ea2c90e7.jpg",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "fv-642348-2027-02-21",
+   "src": "Fever",
+   "title": "Candlelight: La ley innata",
+   "artists": [
+    "Candlelight: La ley innata"
+   ],
+   "genres": [
+    "Candlelight"
+   ],
+   "tags": [],
+   "date": "2027-02-21",
+   "time": "",
+   "venue": "Hotel NH Collection Gran Hotel de Zaragoza",
+   "price": "desde 18 €",
+   "url": "https://feverup.com/m/642348",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/9d5a5d2a-4976-11f1-84bc-82f2e50db35b.jpg",
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "cc-123837",
    "src": "Conciertos.Club",
    "title": "The Monsters",
@@ -5352,6 +5710,10 @@
    "img": "https://doc.conciertos.club/doc/c/2026/macaco20270404.jpg",
    "first_seen": "2026-12-01",
    "also": [
+    {
+     "src": "Fever",
+     "url": "https://feverup.com/m/652055"
+    },
     {
      "src": "Songkick",
      "url": "https://www.songkick.com/concerts/43235625-macaco-at-oasis-club-teatro"
@@ -5686,6 +6048,44 @@
    }
   },
   {
+   "id": "fv-151500-2027-02-28",
+   "src": "Fever",
+   "title": "Candlelight: Coldplay & Imagine Dragons",
+   "artists": [
+    "Candlelight: Coldplay & Imagine Dragons"
+   ],
+   "genres": [
+    "Candlelight"
+   ],
+   "tags": [],
+   "date": "2027-02-28",
+   "time": "",
+   "venue": "Hotel NH Collection Gran Hotel de Zaragoza",
+   "price": "desde 14.8 €",
+   "url": "https://feverup.com/m/151500",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/53777c04-1157-11f0-bc63-0ee885ccc32f.jpg",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "fv-119457-2027-02-28",
+   "src": "Fever",
+   "title": "Candlelight: Lo Mejor de Hans Zimmer",
+   "artists": [
+    "Candlelight: Lo Mejor de Hans Zimmer"
+   ],
+   "genres": [
+    "Candlelight"
+   ],
+   "tags": [],
+   "date": "2027-02-28",
+   "time": "",
+   "venue": "Hotel NH Collection Gran Hotel de Zaragoza",
+   "price": "desde 18 €",
+   "url": "https://feverup.com/m/119457",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/5c755a1c-0b29-11f0-827c-a2cfe8261701.jpg",
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "au-13784",
    "src": "Auditorio de Zaragoza",
    "title": "Orquesta Sinfónica de Amberes",
@@ -5729,6 +6129,10 @@
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/122273-balkan-paradise-orchestra"
+    },
+    {
+     "src": "Fever",
+     "url": "https://feverup.com/m/669475"
     },
     {
      "src": "Songkick",
@@ -5884,9 +6288,7 @@
     "Rock",
     "Pop"
    ],
-   "tags": [
-    "Pop Rock"
-   ],
+   "tags": [],
    "date": "2027-03-06",
    "time": "20:00",
    "venue": "Sala López",
@@ -6026,6 +6428,25 @@
    "first_seen": "2026-12-02"
   },
   {
+   "id": "fv-642348-2027-03-07",
+   "src": "Fever",
+   "title": "Candlelight: La ley innata",
+   "artists": [
+    "Candlelight: La ley innata"
+   ],
+   "genres": [
+    "Candlelight"
+   ],
+   "tags": [],
+   "date": "2027-03-07",
+   "time": "",
+   "venue": "Hotel NH Collection Gran Hotel de Zaragoza",
+   "price": "desde 18 €",
+   "url": "https://feverup.com/m/642348",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/9d5a5d2a-4976-11f1-84bc-82f2e50db35b.jpg",
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "au-13931",
    "src": "Auditorio de Zaragoza",
    "title": "Leo De María & Zornitsa Ilarionova",
@@ -6064,6 +6485,31 @@
    "first_seen": "2026-12-02"
   },
   {
+   "id": "fv-645834-2027-03-11",
+   "src": "Fever",
+   "title": "Las Petunias en Sala López, Zaragoza 2027",
+   "artists": [
+    "Las Petunias en Sala López, Zaragoza 2027"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-03-11",
+   "time": "20:30",
+   "venue": "Sala López",
+   "price": "desde 16 €",
+   "url": "https://feverup.com/m/645834",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/8c3f5b7c-2783-4a56-8461-74c05f22d9be.png",
+   "first_seen": "2026-12-02",
+   "also": [
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43502886-las-petunias-at-sala-lopez"
+    }
+   ]
+  },
+  {
    "id": "cc-127818",
    "src": "Conciertos.Club",
    "title": "Elliott Murphy",
@@ -6084,25 +6530,6 @@
    "url": "https://conciertos.club/zaragoza/conciertos/127818-elliott-murphy",
    "img": "https://doc.conciertos.club/doc/c/2027/elliottmur_20270122.jpg",
    "first_seen": "2026-12-01"
-  },
-  {
-   "id": "sk-43502886",
-   "src": "Songkick",
-   "title": "Las Petunias",
-   "artists": [
-    "Las Petunias"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "tags": [],
-   "date": "2027-03-11",
-   "time": "",
-   "venue": "Sala López",
-   "price": "",
-   "url": "https://www.songkick.com/concerts/43502886-las-petunias-at-sala-lopez",
-   "img": "https://images.sk-static.com/images/media/profile_images/artists/10233943/huge_avatar",
-   "first_seen": "2026-12-02"
   },
   {
    "id": "gz-1018283",
@@ -6333,16 +6760,15 @@
     "Pop",
     "Tributos"
    ],
-   "tags": [
-    "Pop Rock"
-   ],
+   "tags": [],
    "date": "2027-03-19",
    "time": "21:00",
-   "venue": "Sala Multiusos Auditorio De Zaragoza",
+   "venue": "Sala Multiusos Auditorio de Zaragoza",
    "price": "desde 38.5 €",
    "url": "https://www.laganzua.net/conciertos/siempre-heroes-tributo-a-heroes-del-silencio-zaragoza-1017855",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/siempre-heroes-2027.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": []
   },
   {
    "id": "cc-129099",
@@ -6512,6 +6938,10 @@
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/barry-b-2026.jpg",
    "first_seen": "2026-11-28",
    "also": [
+    {
+     "src": "Fever",
+     "url": "https://feverup.com/m/796813"
+    },
     {
      "src": "Songkick",
      "url": "https://www.songkick.com/concerts/43515590-barry-b-at-oasis-club-teatro"
@@ -6913,6 +7343,25 @@
    "url": "https://conciertos.club/zaragoza/conciertos/123928-amor-liquido",
    "img": "https://conciertos.club/doc/a/2026/a_amorliquido.jpg",
    "first_seen": "2026-12-01"
+  },
+  {
+   "id": "fv-119457-2027-04-11",
+   "src": "Fever",
+   "title": "Candlelight: Lo Mejor de Hans Zimmer",
+   "artists": [
+    "Candlelight: Lo Mejor de Hans Zimmer"
+   ],
+   "genres": [
+    "Candlelight"
+   ],
+   "tags": [],
+   "date": "2027-04-11",
+   "time": "",
+   "venue": "Hotel NH Collection Gran Hotel de Zaragoza",
+   "price": "desde 18 €",
+   "url": "https://feverup.com/m/119457",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/5c755a1c-0b29-11f0-827c-a2cfe8261701.jpg",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "cc-130335",
@@ -7638,6 +8087,10 @@
      "url": "https://conciertos.club/zaragoza/conciertos/130639-viva-belgrado"
     },
     {
+     "src": "Fever",
+     "url": "https://feverup.com/m/796799"
+    },
+    {
      "src": "Songkick",
      "url": "https://www.songkick.com/concerts/43469889-viva-belgrado-at-oasis-club-teatro"
     }
@@ -7705,6 +8158,10 @@
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/los-punsetes-2027.jpg",
    "first_seen": "2026-11-28",
    "also": [
+    {
+     "src": "Fever",
+     "url": "https://feverup.com/m/677161"
+    },
     {
      "src": "Songkick",
      "url": "https://www.songkick.com/concerts/43468110-los-punsetes-at-oasis-club-teatro"
@@ -8068,10 +8525,7 @@
     "Indie",
     "Metal y punk"
    ],
-   "tags": [
-    "Indie Rock",
-    "Post Punk"
-   ],
+   "tags": [],
    "date": "2027-06-19",
    "time": "21:00",
    "venue": "Pabellón Príncipe Felipe",
@@ -8083,6 +8537,10 @@
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/131586-ultraligera"
+    },
+    {
+     "src": "Fever",
+     "url": "https://feverup.com/m/850845"
     }
    ]
   },
@@ -8152,9 +8610,7 @@
     "Rock",
     "Pop"
    ],
-   "tags": [
-    "Pop Rock"
-   ],
+   "tags": [],
    "date": "2027-07-02",
    "time": "22:00",
    "venue": "Estadio Ibercaja",
@@ -8403,10 +8859,16 @@
    "date": "2027-11-03",
    "time": "21:30",
    "venue": "Oasis Club Teatro (Zaragoza)",
-   "price": "",
+   "price": "desde 28 €",
    "url": "https://conciertos.club/zaragoza/conciertos/130647-robert-jon-the-wreck",
    "img": "https://conciertos.club/doc/a/2023/a_robertjonandthewreck.jpg",
-   "first_seen": "2026-12-01"
+   "first_seen": "2026-12-01",
+   "also": [
+    {
+     "src": "Fever",
+     "url": "https://feverup.com/m/796810"
+    }
+   ]
   },
   {
    "id": "sk-43509623",
