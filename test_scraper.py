@@ -66,8 +66,29 @@ REST = [{"id": 14064, "slug": "pignoise", "link": "https://auditoriozaragoza.com
         {"id": 5, "slug": "otro-acto", "link": "https://auditoriozaragoza.com/programacion/otro-acto/", "mec_category": [12]}]
 ICS = f"BEGIN:VEVENT\r\nSUMMARY:PIGNOISE\r\nDTSTART:{fut_ics}T200000Z\r\nEND:VEVENT"  # UTC: en Zaragoza son las 21:00 o las 22:00 según la época
 
+def sk(nombre, fecha, sala, hora="T19:00:00", estado="EventScheduled", n=1):
+    return '<script type="application/ld+json">' + json.dumps({"@type": "MusicEvent", "name": f"{nombre} @ {sala}", "url": f"https://www.songkick.com/concerts/{n}-x?utm_medium=organic",
+        "image": "https://images.sk-static.com/a.jpg", "eventStatus": "https://schema.org/" + estado, "startDate": fecha + hora,
+        "location": {"@type": "Place", "name": sala}, "performer": [{"@type": "MusicGroup", "name": nombre}]}) + "</script>"
+
+SK = "<script type=\"application/ld+json\">{\"@type\":\"WebPage\"}</script>" + sk("Pignoise", fut, "Sala Multiusos", n=11) + sk("Kosmetika", fut, "Sala Creedence", n=12) \
+     + sk("Cancelados", fut, "X", estado="EventCancelled", n=13) + sk("Kosmetika", fut, "Sala Creedence", n=12)  # repetido: uno
+
+def tt(href, titulo, fecha, precio):
+    return (f'<a href="{href}" class="eventtt eventos_TM" itemscope="" itemtype="https://schema.org/Event" itemprop="url"><div class="col span_1_of_4">'
+            f'<img data-src="https://images.tomaticket.com/x.jpg" class="lazy" itemprop="image" src="https://images.tomaticket.com/x.jpg"><div class="evento">'
+            f'<h2 class="bottommargin-xs" title="{titulo}" itemprop="name"> {titulo[:20]}... </h2><div class="fecha"><meta itemprop="startDate" content="{fecha} 22:33:47">'
+            f'</div><p itemprop="offers" itemscope="" itemtype="https://schema.org/AggregateOffer"><meta itemprop="lowPrice" content="{precio}"></p></div></div></a>')
+
+TT = (tt("entradas-winston-zaragoza", "WINSTON + MARIO BAILÓN en SALA CREEDENCE - en Zaragoza", fut, "8,50") + tt("entradas-winston-zaragoza", "Repetido", fut, "1")
+      + tt("entradas-cocina", "Cocina tailandesa, con airfryer", fut, "5"))
+
 
 def fake_get(url, as_json=True, timeout=40):
+    if "songkick" in url:
+        return SK if "page=1" in url else "<html></html>"
+    if "tomaticket" in url:
+        return TT
     if "auditoriozaragoza" in url:
         return ICS if "method=ical" in url else REST if "wp-json" in url else AG
     if "conciertos.club" in url:
@@ -216,13 +237,17 @@ os.remove("events.json")
 scraper.main()
 d = json.load(open("events.json", encoding="utf-8"))
 titulos = [e["title"] for e in d["events"]]
-assert len(d["events"]) == 5, titulos  # Bunbury de Zaragoza y de La Ganzúa fusionados
+assert len(d["events"]) == 7, titulos  # Bunbury de Zaragoza y de La Ganzúa fusionados
 bun = next(e for e in d["events"] if e["artists"] == ["Bunbury"])
 assert bun["src"] == "La Ganzúa" and bun["also"][0]["src"] == "Agenda Zaragoza"
-assert d["sources"] == {"Agenda Zaragoza": 2, "La Ganzúa": 2, "Auditorio de Zaragoza": 1, "Conciertos.Club": 1, "Ticketmaster": 1}, d["sources"]
+assert d["sources"] == {"Agenda Zaragoza": 2, "La Ganzúa": 2, "Auditorio de Zaragoza": 1, "Conciertos.Club": 1, "Tomaticket": 1, "Songkick": 2, "Ticketmaster": 1}, d["sources"]
 pig = next(e for e in d["events"] if e["artists"] == ["Pignoise"])
 assert pig["src"] == "Auditorio de Zaragoza" and pig["venue"] == "Auditorio de Zaragoza" and pig["time"] == "21:00", pig  # gana al dato erróneo de Épila
-assert pig["also"][0]["src"] == "Conciertos.Club"
+assert {a["src"] for a in pig["also"]} == {"Conciertos.Club", "Songkick"}  # Songkick (hora 19:00 no fiable) se funde igualmente
+wn = next(e for e in d["events"] if e["src"] == "Tomaticket")
+assert wn["venue"] == "Sala Creedence" and wn["time"] == "" and wn["price"] == "8.5 €" and wn["title"] == "WINSTON + MARIO BAILÓN", wn
+ko = next(e for e in d["events"] if e["src"] == "Songkick")
+assert ko["title"] == "Kosmetika" and ko["venue"] == "Sala Creedence" and ko["time"] == "" and ko["url"].endswith("12-x"), ko
 assert open("new.txt", encoding="utf-8").read() == ""  # primera pasada no avisa
 
 # segunda pasada: uno nuevo avisa; los conocidos conservan first_seen
@@ -232,7 +257,7 @@ json.dump(d, open("events.json", "w", encoding="utf-8"))
 TM["_embedded"]["events"].append({"id": "C", "name": "Nuevo", "dates": {"start": {"localDate": fut}}, "url": "u"})
 scraper.main()
 d2 = json.load(open("events.json", encoding="utf-8"))
-assert sum(e["first_seen"] == "2000-01-01" for e in d2["events"]) == 5
+assert sum(e["first_seen"] == "2000-01-01" for e in d2["events"]) == 7
 assert "Nuevo" in open("new.txt", encoding="utf-8").read()
 scraper.main()  # otra pasada el mismo día sin cambios: nada nuevo
 assert open("new.txt", encoding="utf-8").read() == ""
@@ -241,7 +266,7 @@ assert open("new.txt", encoding="utf-8").read() == ""
 scraper.get = lambda url, as_json=True, timeout=40: (_ for _ in ()).throw(OSError("caído")) if "laganzua" in url else fake_get(url, as_json, timeout)
 scraper.main()
 d3 = json.load(open("events.json", encoding="utf-8"))
-assert len(d3["events"]) == 6 and any(e["src"] == "La Ganzúa" for e in d3["events"]), [e["title"] for e in d3["events"]]
+assert len(d3["events"]) == 8 and any(e["src"] == "La Ganzúa" for e in d3["events"]), [e["title"] for e in d3["events"]]
 assert d3["sources"]["La Ganzúa"] is None
 scraper.main()  # segundo día con la fuente caída: sin enlaces repetidos
 bun = next(e for e in json.load(open("events.json", encoding="utf-8"))["events"] if e["artists"] == ["Bunbury"])
