@@ -1,10 +1,12 @@
 {
- "updated": "2026-12-02T06:42+00:00",
+ "updated": "2026-12-02T06:52+00:00",
  "sources": {
   "Agenda Zaragoza": 131,
   "La Ganzúa": 86,
   "Auditorio de Zaragoza": 66,
-  "Conciertos.Club": 192
+  "Conciertos.Club": 192,
+  "Tomaticket": null,
+  "Songkick": 68
  },
  "events": [
   {
@@ -67,6 +69,25 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "sk-43482935",
+   "src": "Songkick",
+   "title": "Kosmetika",
+   "artists": [
+    "Kosmetika"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2026-12-02",
+   "time": "",
+   "venue": "Sala Creedence",
+   "price": "",
+   "url": "https://www.songkick.com/concerts/43482935-kosmetika-at-sala-creedence",
+   "img": "https://images.sk-static.com/images/media/profile_images/artists/9794859/huge_avatar",
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "zgz-317487-317245",
    "src": "Agenda Zaragoza",
    "title": "Laranna",
@@ -104,12 +125,14 @@
    "venue": "La Lata de Bombillas (Zaragoza)",
    "price": "",
    "url": "https://conciertos.club/zaragoza/conciertos/123930-little-barrie",
-   "img": "https://cdn-images.dzcdn.net/images/artist/f262ad938f12a4103f8ba0818ee2525b/1000x1000-000000-80-0-0.jpg",
+   "img": "https://images.sk-static.com/images/media/profile_images/artists/292122/huge_avatar",
    "first_seen": "2026-12-01",
-   "img_credit": {
-    "src": "Deezer",
-    "url": "https://www.deezer.com/artist/8542"
-   }
+   "also": [
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43267552-little-barrie-at-la-lata-de-bombillas"
+    }
+   ]
   },
   {
    "id": "zgz-317568-317342",
@@ -206,7 +229,13 @@
    "price": "desde 20 €",
    "url": "https://conciertos.club/zaragoza/conciertos/124003-los-coronas",
    "img": "https://doc.conciertos.club/doc/c/2026/loscoronas_20261204.jpg",
-   "first_seen": "2026-12-01"
+   "first_seen": "2026-12-01",
+   "also": [
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43319835-los-coronas-at-rock-and-blues-cafe"
+    }
+   ]
   },
   {
    "id": "cc-125229",
@@ -250,6 +279,26 @@
    "url": "https://conciertos.club/zaragoza/conciertos/130512-evo",
    "img": "https://doc.conciertos.club/doc/c/2026/evo4dediciem_20261204.jpg",
    "first_seen": "2026-12-01"
+  },
+  {
+   "id": "sk-https://www.songkick.com/festivals/3813865-urban-femme-fest/id/43515595-urban-femme-fest-2026",
+   "src": "Songkick",
+   "title": "Urban Femme Fest 2026",
+   "artists": [
+    "Julia Cry",
+    "Cecilia Zango"
+   ],
+   "genres": [
+    "Urbano y rap"
+   ],
+   "tags": [],
+   "date": "2026-12-04",
+   "time": "",
+   "venue": "Sala López",
+   "price": "",
+   "url": "https://www.songkick.com/festivals/3813865-urban-femme-fest/id/43515595-urban-femme-fest-2026",
+   "img": "https://images.sk-static.com/images/media/profile_images/events/43515595/huge_avatar?series_id=3813865",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "au-13820",
@@ -635,7 +684,13 @@
    "price": "",
    "url": "https://conciertos.club/zaragoza/conciertos/117395-the-sadies",
    "img": "https://conciertos.club/doc/c/2026/c_thesadies2611.jpg",
-   "first_seen": "2026-12-01"
+   "first_seen": "2026-12-01",
+   "also": [
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43224549-sadies-at-la-lata-de-bombillas"
+    }
+   ]
   },
   {
    "id": "zgz-317517-317276",
@@ -1002,6 +1057,10 @@
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/114264-bunbury"
+    },
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43030538-bunbury-at-pabellon-principe-felipe"
     }
    ]
   },
@@ -1066,7 +1125,13 @@
    "price": "",
    "url": "https://conciertos.club/zaragoza/conciertos/116377-apartamentos-acapulco",
    "img": "https://conciertos.club/doc/a/2024/a_apartamentosacapulco.jpg",
-   "first_seen": "2026-12-01"
+   "first_seen": "2026-12-01",
+   "also": [
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43017135-apartamentos-acapulco-at-la-lata-de-bombillas"
+    }
+   ]
   },
   {
    "id": "zgz-317821-317682",
@@ -1204,7 +1269,13 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317723",
    "img": "",
    "first_seen": "2026-11-30",
-   "tags": []
+   "tags": [],
+   "also": [
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43395393-marco-mezquida-at-caixaforum-zaragoza"
+    }
+   ]
   },
   {
    "id": "au-13477",
@@ -1542,6 +1613,10 @@
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/130308-sex-museum"
+    },
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43484624-sex-museum-at-rock-and-blues-cafe"
     }
    ],
    "img_credit": {
@@ -1704,7 +1779,13 @@
    "price": "desde 30 €",
    "url": "https://conciertos.club/zaragoza/conciertos/117223-depedro",
    "img": "https://doc.conciertos.club/doc/c/2026/depedro_20261219.jpg",
-   "first_seen": "2026-12-01"
+   "first_seen": "2026-12-01",
+   "also": [
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43186580-depedro-at-teatro-de-las-esquinas"
+    }
+   ]
   },
   {
    "id": "zgz-317584-317356",
@@ -2003,7 +2084,7 @@
     "Otros"
    ],
    "date": "2026-12-23",
-   "time": "16:00",
+   "time": "11:00",
    "venue": "CaixaForum Zaragoza",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
@@ -2054,6 +2135,25 @@
    "tags": []
   },
   {
+   "id": "zgz-317727-317587",
+   "src": "Agenda Zaragoza",
+   "title": "La aldea del sol",
+   "artists": [
+    "La aldea del sol"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "date": "2026-12-26",
+   "time": "11:00",
+   "venue": "CaixaForum Zaragoza",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
+   "img": "",
+   "first_seen": "2026-11-30",
+   "tags": []
+  },
+  {
    "id": "zgz-317500-317258",
    "src": "Agenda Zaragoza",
    "title": "Callese Señora",
@@ -2095,25 +2195,6 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317577",
    "img": "",
    "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317727-317587",
-   "src": "Agenda Zaragoza",
-   "title": "La aldea del sol",
-   "artists": [
-    "La aldea del sol"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-26",
-   "time": "16:00",
-   "venue": "CaixaForum Zaragoza",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
-   "img": "",
-   "first_seen": "2026-11-30",
    "tags": []
   },
   {
@@ -2195,6 +2276,31 @@
    "img": "",
    "first_seen": "2026-11-28",
    "tags": []
+  },
+  {
+   "id": "sk-43418831",
+   "src": "Songkick",
+   "title": "Múltipla",
+   "artists": [
+    "Múltipla"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2026-12-26",
+   "time": "",
+   "venue": "La Lata de Bombillas",
+   "price": "",
+   "url": "https://www.songkick.com/concerts/43418831-multipla-at-la-lata-de-bombillas",
+   "img": "https://images.sk-static.com/images/media/profile_images/artists/10308440/huge_avatar",
+   "first_seen": "2026-12-02",
+   "also": [
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43544165-multipla-at-la-lata-de-bombillas"
+    }
+   ]
   },
   {
    "id": "zgz-317578-317350",
@@ -2500,25 +2606,6 @@
    "tags": []
   },
   {
-   "id": "zgz-317727-317585",
-   "src": "Agenda Zaragoza",
-   "title": "La aldea del sol",
-   "artists": [
-    "La aldea del sol"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2027-01-02",
-   "time": "11:00",
-   "venue": "CaixaForum Zaragoza",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
-   "img": "",
-   "first_seen": "2026-11-30",
-   "tags": []
-  },
-  {
    "id": "zgz-317565-317334",
    "src": "Agenda Zaragoza",
    "title": "Vermuticº Swing de Año Nuevo",
@@ -2535,6 +2622,25 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317565",
    "img": "",
    "first_seen": "2026-11-28",
+   "tags": []
+  },
+  {
+   "id": "zgz-317727-317585",
+   "src": "Agenda Zaragoza",
+   "title": "La aldea del sol",
+   "artists": [
+    "La aldea del sol"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "date": "2027-01-02",
+   "time": "16:00",
+   "venue": "CaixaForum Zaragoza",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
+   "img": "",
+   "first_seen": "2026-11-30",
    "tags": []
   },
   {
@@ -2574,6 +2680,25 @@
    "img": "",
    "first_seen": "2026-11-28",
    "tags": []
+  },
+  {
+   "id": "sk-43465563",
+   "src": "Songkick",
+   "title": "CantaJuego",
+   "artists": [
+    "CantaJuego"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-01-02",
+   "time": "",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://www.songkick.com/concerts/43465563-cantajuego-at-auditorio-de-zaragoza",
+   "img": "https://images.sk-static.com/images/media/profile_images/artists/9112944/huge_avatar",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "au-14155",
@@ -2812,6 +2937,10 @@
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/128554-modelo"
+    },
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43220753-modelo-at-smultiusosauditorio-zaragoza"
     }
    ]
   },
@@ -2969,7 +3098,12 @@
    "url": "https://www.laganzua.net/conciertos/axolotes-mexicanos-zaragoza-1018577",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/axolotes-mexicanos-2026.jpg",
    "first_seen": "2026-11-28",
-   "also": []
+   "also": [
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43540916-axolotes-mexicanos-at-la-lata-de-bombillas"
+    }
+   ]
   },
   {
    "id": "cc-130299",
@@ -3276,6 +3410,10 @@
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/130435-yerai-cortes"
+    },
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43521636-yerai-cortes-at-sala-mozart"
     }
    ]
   },
@@ -3304,6 +3442,10 @@
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/116666-reality"
+    },
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43145323-reality-at-sala-lopez"
     }
    ]
   },
@@ -3336,6 +3478,10 @@
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/130494-xoel-lopez"
+    },
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43402169-xoel-lopez-at-teatro-de-las-esquinas"
     }
    ]
   },
@@ -3527,7 +3673,13 @@
    "price": "desde 18.56 €",
    "url": "https://conciertos.club/zaragoza/conciertos/123846-el-altar-del-holocausto",
    "img": "https://doc.conciertos.club/doc/c/2027/elaltardel_20270129.jpg",
-   "first_seen": "2026-12-01"
+   "first_seen": "2026-12-01",
+   "also": [
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43316062-el-altar-del-holocausto-at-sala-lopez"
+    }
+   ]
   },
   {
    "id": "cc-123929",
@@ -3600,6 +3752,10 @@
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/123726-cupido"
+    },
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43323262-cupido-at-oasis-club-teatro"
     }
    ]
   },
@@ -3675,6 +3831,10 @@
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/124139-levitants"
+    },
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43289857-levitants-at-la-lata-de-bombillas"
     }
    ]
   },
@@ -3740,7 +3900,13 @@
    "price": "",
    "url": "https://conciertos.club/zaragoza/conciertos/130364-elyella",
    "img": "https://doc.conciertos.club/doc/c/2027/elyella_20270130.jpg",
-   "first_seen": "2026-12-01"
+   "first_seen": "2026-12-01",
+   "also": [
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43466660-elyella-at-oasis-club-teatro"
+    }
+   ]
   },
   {
    "id": "au-14165",
@@ -4105,6 +4271,10 @@
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/125867-puno-dragon"
+    },
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43456048-puno-dragon-at-teatro-de-las-esquinas"
     }
    ]
   },
@@ -4134,6 +4304,10 @@
     {
      "src": "Agenda Zaragoza",
      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317629"
+    },
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43451635-ninos-bravos-at-la-lata-de-bombillas"
     }
    ]
   },
@@ -4460,7 +4634,13 @@
    "price": "desde 18.92 €",
    "url": "https://conciertos.club/zaragoza/conciertos/130400-el-ultimo-vecino",
    "img": "https://conciertos.club/doc/a/2026/a_elultimovecino.jpg",
-   "first_seen": "2026-12-01"
+   "first_seen": "2026-12-01",
+   "also": [
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43427761-el-ultimo-vecino-at-la-lata-de-bombillas"
+    }
+   ]
   },
   {
    "id": "gz-1018138",
@@ -4515,6 +4695,26 @@
    "url": "https://conciertos.club/zaragoza/conciertos/130315-uncle-sal",
    "img": "https://doc.conciertos.club/doc/c/2027/unclesal_20270213.jpg",
    "first_seen": "2026-12-01"
+  },
+  {
+   "id": "sk-43537639",
+   "src": "Songkick",
+   "title": "Ensaña",
+   "artists": [
+    "Ensaña",
+    "Milton"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-02-13",
+   "time": "",
+   "venue": "AVV Arrebato",
+   "price": "",
+   "url": "https://www.songkick.com/concerts/43537639-ensana-at-avv-arrebato",
+   "img": "https://images.sk-static.com/images/media/profile_images/artists/10194812/huge_avatar",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "au-14169",
@@ -4593,6 +4793,10 @@
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/120718-mujeres-go-cactus"
+    },
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43108310-mujeres-at-oasis-club-teatro"
     }
    ]
   },
@@ -4714,6 +4918,26 @@
    ]
   },
   {
+   "id": "sk-43426477",
+   "src": "Songkick",
+   "title": "El niño de la hipoteca",
+   "artists": [
+    "El niño de la hipoteca",
+    "guiu cortés"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-02-19",
+   "time": "",
+   "venue": "Zaragoza",
+   "price": "",
+   "url": "https://www.songkick.com/concerts/43426477-el-nino-de-la-hipoteca-at-unknown-venue",
+   "img": "https://images.sk-static.com/images/media/profile_images/artists/2252057/huge_avatar",
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "cc-125949",
    "src": "Conciertos.Club",
    "title": "Tributo a Creedence Clearwater Revival",
@@ -4763,6 +4987,10 @@
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/120749-kase-o"
+    },
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43436559-kaseo-at-pabellon-principe-felipe"
     }
    ]
   },
@@ -4793,6 +5021,10 @@
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/130631-los-estanques"
+    },
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43523886-los-estanques-at-rock-and-blues-cafe"
     }
    ]
   },
@@ -4839,6 +5071,10 @@
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/128612-pignoise"
+    },
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43488809-pignoise-at-sala-multiusos"
     }
    ]
   },
@@ -4861,7 +5097,13 @@
    "price": "",
    "url": "https://conciertos.club/zaragoza/conciertos/130632-lendakaris-muertos",
    "img": "https://conciertos.club/doc/a/2017/a_lendakarismuertos.jpg",
-   "first_seen": "2026-12-01"
+   "first_seen": "2026-12-01",
+   "also": [
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43537288-lendakaris-muertos-at-teatro-de-las-esquinas"
+    }
+   ]
   },
   {
    "id": "cc-130359",
@@ -4884,6 +5126,25 @@
    "url": "https://conciertos.club/zaragoza/conciertos/130359-la-frontera",
    "img": "https://doc.conciertos.club/doc/c/2027/lafrontera_20270220.jpg",
    "first_seen": "2026-12-01"
+  },
+  {
+   "id": "sk-43468758",
+   "src": "Songkick",
+   "title": "Belén Aguilera",
+   "artists": [
+    "Belén Aguilera"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-02-20",
+   "time": "",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://www.songkick.com/concerts/43468758-belen-aguilera-at-auditorio-de-zaragoza",
+   "img": "https://images.sk-static.com/images/media/profile_images/artists/9155339/huge_avatar",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "au-14172",
@@ -4923,7 +5184,13 @@
    "price": "desde 14 €",
    "url": "https://conciertos.club/zaragoza/conciertos/123837-the-monsters",
    "img": "https://doc.conciertos.club/doc/c/2027/themonster_20270222.jpg",
-   "first_seen": "2026-12-01"
+   "first_seen": "2026-12-01",
+   "also": [
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43334247-monsters-at-sala-creedence"
+    }
+   ]
   },
   {
    "id": "au-13781",
@@ -4987,7 +5254,13 @@
    "price": "desde 17.51 €",
    "url": "https://conciertos.club/zaragoza/conciertos/130399-winona-riders",
    "img": "https://conciertos.club/doc/a/2026/a_winonariders.jpg",
-   "first_seen": "2026-12-01"
+   "first_seen": "2026-12-01",
+   "also": [
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43476694-winona-riders-at-la-lata-de-bombillas"
+    }
+   ]
   },
   {
    "id": "cc-121345",
@@ -5008,7 +5281,13 @@
    "price": "desde 25 €",
    "url": "https://conciertos.club/zaragoza/conciertos/121345-macaco",
    "img": "https://doc.conciertos.club/doc/c/2026/macaco20270404.jpg",
-   "first_seen": "2026-12-01"
+   "first_seen": "2026-12-01",
+   "also": [
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43235625-macaco-at-oasis-club-teatro"
+    }
+   ]
   },
   {
    "id": "cc-130328",
@@ -5150,6 +5429,10 @@
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/119663-ginebras"
+    },
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43198473-ginebras-at-oasis-club-teatro"
     }
    ]
   },
@@ -5303,6 +5586,10 @@
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/130358-metrika"
+    },
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43408108-metrika-at-oasis-club-teatro"
     }
    ]
   },
@@ -5373,8 +5660,31 @@
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/122273-balkan-paradise-orchestra"
+    },
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43289908-balkan-paradise-orchestra-at-sala-lopez"
     }
    ]
+  },
+  {
+   "id": "sk-43474217",
+   "src": "Songkick",
+   "title": "Leif De Leeuw Band",
+   "artists": [
+    "Leif De Leeuw Band"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-03-04",
+   "time": "",
+   "venue": "Rock & Blues Café",
+   "price": "",
+   "url": "https://www.songkick.com/concerts/43474217-leif-de-leeuw-band-at-rock-and-blues-cafe",
+   "img": "https://images.sk-static.com/images/media/profile_images/artists/3961471/huge_avatar",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "cc-129065",
@@ -5519,6 +5829,10 @@
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/130381-inigo-quintero"
+    },
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43475966-inigo-quintero-at-sala-lopez"
     }
    ]
   },
@@ -5550,6 +5864,10 @@
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/129005-anabel-lee"
+    },
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43427335-anabel-lee-at-la-lata-de-bombillas"
     }
    ]
   },
@@ -5658,6 +5976,25 @@
    "first_seen": "2026-12-02"
   },
   {
+   "id": "sk-43545974",
+   "src": "Songkick",
+   "title": "Johnny Mafia",
+   "artists": [
+    "Johnny Mafia"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-03-10",
+   "time": "",
+   "venue": "Rock & Blues Café",
+   "price": "",
+   "url": "https://www.songkick.com/concerts/43545974-johnny-mafia-at-rock-and-blues-cafe",
+   "img": "https://images.sk-static.com/images/media/profile_images/artists/7113374/huge_avatar",
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "cc-127818",
    "src": "Conciertos.Club",
    "title": "Elliott Murphy",
@@ -5678,6 +6015,25 @@
    "url": "https://conciertos.club/zaragoza/conciertos/127818-elliott-murphy",
    "img": "https://doc.conciertos.club/doc/c/2027/elliottmur_20270122.jpg",
    "first_seen": "2026-12-01"
+  },
+  {
+   "id": "sk-43502886",
+   "src": "Songkick",
+   "title": "Las Petunias",
+   "artists": [
+    "Las Petunias"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-03-11",
+   "time": "",
+   "venue": "Sala López",
+   "price": "",
+   "url": "https://www.songkick.com/concerts/43502886-las-petunias-at-sala-lopez",
+   "img": "https://images.sk-static.com/images/media/profile_images/artists/10233943/huge_avatar",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "gz-1018283",
@@ -5804,7 +6160,13 @@
    "price": "",
    "url": "https://conciertos.club/zaragoza/conciertos/130635-sons-of-aguirre-scila",
    "img": "https://conciertos.club/doc/a/2017/a_sonsofaguirre.jpg",
-   "first_seen": "2026-12-01"
+   "first_seen": "2026-12-01",
+   "also": [
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43477156-sons-of-aguirre-at-oasis-club-teatro"
+    }
+   ]
   },
   {
    "id": "au-14176",
@@ -6079,7 +6441,13 @@
    "price": "desde 28 €",
    "url": "https://www.laganzua.net/conciertos/barry-b-segunda-fecha-zaragoza-zaragoza-1018452",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/barry-b-2026.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43515590-barry-b-at-oasis-club-teatro"
+    }
+   ]
   },
   {
    "id": "gz-1017624",
@@ -6102,7 +6470,13 @@
    "price": "",
    "url": "https://www.laganzua.net/conciertos/barry-b-zaragoza-1017624",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/barry-b-2026.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43453360-barry-b-at-oasis-club-teatro"
+    }
+   ]
   },
   {
    "id": "gz-1018248",
@@ -6124,7 +6498,13 @@
    "price": "desde 19.8 €",
    "url": "https://www.laganzua.net/conciertos/zetazen-zaragoza-1018248",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/zetazen-2027.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43511404-zetazen-at-sala-lopez"
+    }
+   ]
   },
   {
    "id": "cc-130338",
@@ -6215,6 +6595,10 @@
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/130504-foyone"
+    },
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43488009-foyone-at-sala-lopez"
     }
    ]
   },
@@ -6238,7 +6622,32 @@
    "price": "desde 16.5 €",
    "url": "https://conciertos.club/zaragoza/conciertos/130398-holywater",
    "img": "https://doc.conciertos.club/doc/c/2027/holywater_20270403.jpg",
-   "first_seen": "2026-12-01"
+   "first_seen": "2026-12-01",
+   "also": [
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43478683-holywater-at-la-lata-de-bombillas"
+    }
+   ]
+  },
+  {
+   "id": "sk-43488909",
+   "src": "Songkick",
+   "title": "MDA",
+   "artists": [
+    "MDA"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-04-04",
+   "time": "",
+   "venue": "Oasis Club Teatro",
+   "price": "",
+   "url": "https://www.songkick.com/concerts/43488909-mda-at-oasis-club-teatro",
+   "img": "https://images.sk-static.com/images/media/profile_images/artists/8653719/huge_avatar",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "cc-130637",
@@ -6328,7 +6737,13 @@
    "price": "desde 24.5 €",
    "url": "https://conciertos.club/zaragoza/conciertos/130477-mercedes-canas",
    "img": "https://doc.conciertos.club/doc/c/2027/mercedescana_20270409.jpg",
-   "first_seen": "2026-12-01"
+   "first_seen": "2026-12-01",
+   "also": [
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43523977-mercedes-canas-at-la-casa-del-loco"
+    }
+   ]
   },
   {
    "id": "cc-125952",
@@ -6399,7 +6814,13 @@
    "price": "",
    "url": "https://www.laganzua.net/conciertos/izaro-zaragoza-1018516",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/izaro-2027.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43273863-izaro-at-sala-lopez"
+    }
+   ]
   },
   {
    "id": "cc-123928",
@@ -6603,6 +7024,10 @@
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/126006-talco"
+    },
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43211490-talco-at-teatro-de-las-esquinas"
     }
    ]
   },
@@ -6752,6 +7177,25 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "sk-https://www.songkick.com/festivals/3813771-lagata-reggae-spring-edition-zaragoza/id/43521153-lagata-reggae-festival--spring-edition-zaragoza-2027",
+   "src": "Songkick",
+   "title": "Lagata Reggae Festival - Spring Edition Zaragoza 2027",
+   "artists": [
+    "L'entourloop"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-04-24",
+   "time": "",
+   "venue": "Lagata Reggae Festival - Spring Edition Zaragoza 2027",
+   "price": "",
+   "url": "https://www.songkick.com/festivals/3813771-lagata-reggae-spring-edition-zaragoza/id/43521153-lagata-reggae-festival--spring-edition-zaragoza-2027",
+   "img": "https://images.sk-static.com/images/media/profile_images/events/43521153/huge_avatar?series_id=3813771",
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "au-13935",
    "src": "Auditorio de Zaragoza",
    "title": "Juan Pardo & Larisa Tedtoeva",
@@ -6796,8 +7240,31 @@
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/130641-nerve-agent"
+    },
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43467584-nerve-agent-at-la-casa-del-loco"
     }
    ]
+  },
+  {
+   "id": "sk-43541524",
+   "src": "Songkick",
+   "title": "El Kanka",
+   "artists": [
+    "El Kanka"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-04-30",
+   "time": "",
+   "venue": "Oasis Club Teatro",
+   "price": "",
+   "url": "https://www.songkick.com/concerts/43541524-el-kanka-at-oasis-club-teatro",
+   "img": "https://images.sk-static.com/images/media/profile_images/artists/7502769/huge_avatar",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "au-13825",
@@ -6956,6 +7423,10 @@
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/128249-siloe"
+    },
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43501826-siloe-at-pabellon-principe-felipe"
     }
    ]
   },
@@ -7084,6 +7555,10 @@
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/130639-viva-belgrado"
+    },
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43469889-viva-belgrado-at-oasis-club-teatro"
     }
    ]
   },
@@ -7147,7 +7622,32 @@
    "price": "desde 20 €",
    "url": "https://www.laganzua.net/conciertos/los-punsetes-zaragoza-1017886",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/los-punsetes-2027.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43468110-los-punsetes-at-oasis-club-teatro"
+    }
+   ]
+  },
+  {
+   "id": "sk-43550311",
+   "src": "Songkick",
+   "title": "David Rees",
+   "artists": [
+    "David Rees"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-05-21",
+   "time": "",
+   "venue": "La Casa del Loco",
+   "price": "",
+   "url": "https://www.songkick.com/concerts/43550311-david-rees-at-la-casa-del-loco",
+   "img": "https://images.sk-static.com/images/media/profile_images/artists/2625411/huge_avatar",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "au-14200",
@@ -7194,6 +7694,10 @@
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/128825-mago-de-oz-obus-stratovarius"
+    },
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/festivals/1034-rock/id/43540032-rock-festival-2027"
     }
    ]
   },
@@ -7263,6 +7767,25 @@
    "url": "https://conciertos.club/zaragoza/conciertos/130654-los-punsetes",
    "img": "https://conciertos.club/doc/a/2019/a_lospunsetes.jpg",
    "first_seen": "2026-12-01"
+  },
+  {
+   "id": "sk-43501686",
+   "src": "Songkick",
+   "title": "Cecilio G",
+   "artists": [
+    "Cecilio G"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-05-22",
+   "time": "",
+   "venue": "Sala López",
+   "price": "",
+   "url": "https://www.songkick.com/concerts/43501686-cecilio-g-at-sala-lopez",
+   "img": "https://images.sk-static.com/images/media/profile_images/artists/9339304/huge_avatar",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "au-13797",
@@ -7526,6 +8049,10 @@
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/131091-alejandro-sanz"
+    },
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43532840-alejandro-sanz-at-ibercaja-estadio"
     }
    ]
   },
@@ -7785,6 +8312,25 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "sk-43509623",
+   "src": "Songkick",
+   "title": "Robert Jon and the Wreck",
+   "artists": [
+    "Robert Jon and the Wreck"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-11-03",
+   "time": "",
+   "venue": "Oasis Club Teatro",
+   "price": "",
+   "url": "https://www.songkick.com/concerts/43509623-robert-jon-and-the-wreck-at-oasis-club-teatro",
+   "img": "https://images.sk-static.com/images/media/profile_images/artists/4620523/huge_avatar",
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "cc-130646",
    "src": "Conciertos.Club",
    "title": "PuroIndie. Tributo al Indie Español",
@@ -7832,6 +8378,10 @@
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/130505-tierra-santa"
+    },
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43445411-tierra-santa-at-la-casa-del-loco"
     }
    ]
   },
@@ -7861,6 +8411,10 @@
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/127503-al-safir"
+    },
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43405644-al-safir-at-oasis-club-teatro"
     }
    ]
   },
@@ -7890,6 +8444,25 @@
      "url": "https://conciertos.club/zaragoza/conciertos/130993-pecos"
     }
    ]
+  },
+  {
+   "id": "sk-43534877",
+   "src": "Songkick",
+   "title": "Guxo",
+   "artists": [
+    "Guxo"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-11-20",
+   "time": "",
+   "venue": "Sala López",
+   "price": "",
+   "url": "https://www.songkick.com/concerts/43534877-guxo-at-sala-lopez",
+   "img": "https://images.sk-static.com/images/media/profile_images/artists/10395928/huge_avatar",
+   "first_seen": "2026-12-02"
   }
  ]
 }
