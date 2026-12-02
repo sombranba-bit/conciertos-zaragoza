@@ -15,7 +15,7 @@
   const GENEROS = {
     'Rock': '#c8202f', 'Pop': '#b4436c', 'Indie': '#1a5a52', 'Metal y punk': '#1d2424', 'Urbano y rap': '#2b4a7e',
     'Electrónica': '#23707e', 'Flamenco': '#8f1222', 'Jazz, blues y soul': '#c48a1b', 'Clásica': '#55606b',
-    'Folk y autor': '#5f6f2a', 'Latina': '#c4622a', 'Tributos': '#7d3a5f', 'Navidad': '#2c6b3a', 'Otros': '#6b6461'
+    'Folk y autor': '#5f6f2a', 'Latina': '#c4622a', 'Tributos': '#7d3a5f', 'Navidad': '#2c6b3a', 'Candlelight': '#b8791f', 'Otros': '#6b6461'
   };
   const VARIOS = ['#c8202f', '#1a5a52', '#2b4a7e', '#23707e', '#c48a1b', '#8f1222', '#7d3a5f', '#c4622a', '#2c6b3a', '#5f6f2a'];
   const hash = s => [...String(s)].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);

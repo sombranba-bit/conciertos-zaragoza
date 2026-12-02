@@ -17,6 +17,7 @@ UA = "Mozilla/5.0 (compatible; conciertos-zaragoza/2.0; +https://github.com)"
 
 # Géneros normalizados para los filtros de la página: (nombre, regex sobre texto sin tildes)
 GENEROS = [(g, re.compile(r)) for g, r in [
+    ("Candlelight", r"\bcandlelight"),
     ("Rock", r"\brock|\bgrunge"),
     ("Pop", r"\bpop\b"),
     ("Indie", r"\bindie|\balternativ"),
@@ -311,6 +312,47 @@ def taquilla():
 
     with concurrent.futures.ThreadPoolExecutor(6) as pool:
         return [e for lote in pool.map(uno, artistas.items()) for e in lote]
+
+
+# ---------------------------------------------------------------- Fever (listado de conciertos + JSON-LD de cada plan)
+def fever():
+    """El listado trae los planes (/m/ID); cada plan tiene un Event (sala, precio, primera y última sesión) y un selector con los días."""
+    base = "https://feverup.com"
+    ids = list(dict.fromkeys(re.findall(r'href="(?:https://feverup\.com)?/m/(\d+)', get(base + "/es/zaragoza/conciertos-festivales", as_json=False))))
+
+    def uno(pid):
+        try:
+            body = get(f"{base}/m/{pid}", as_json=False, timeout=20)
+        except Exception as ex:  # un plan roto o lento no tumba los demás
+            print("  ! fever", pid, ex)
+            return []
+        ev = None
+        for blob in re.findall(r'<script type="application/ld\+json">(.*?)</script>', body, re.S):
+            try:
+                j = json.loads(blob)
+            except ValueError:
+                continue
+            if isinstance(j, dict) and "Event" in str(j.get("@type")):
+                ev = j
+                break
+        if not ev or re.search(r"(?i)tarjeta regalo|gift card", ev.get("name") or ""):
+            return []
+        ini = re.match(r"(\d{4}-\d\d-\d\d)T(\d\d:\d\d)", ev.get("startDate") or "")
+        if not ini:
+            return []
+        fin = (ev.get("endDate") or "")[:10]
+        dias = list(dict.fromkeys(re.findall(r'<fv-level-item[^>]*aria-label="(20\d\d-\d\d-\d\d)"', body))) or list(dict.fromkeys([ini[1], fin] if fin else [ini[1]]))
+        precios = [o.get("price") for o in ev.get("offers") or [] if isinstance(o, dict) and o.get("price") is not None]
+        img = ev.get("image")
+        img = img[0] if isinstance(img, list) and img else img if isinstance(img, str) else ""
+        titulo = html.unescape(ev.get("name") or "").strip()
+        sala = html.unescape((ev.get("location") or {}).get("name") or "")
+        return [{"id": f"fv-{pid}-{d}", "src": "Fever", "title": titulo, "artists": [titulo], "genres": clasificar(titulo), "tags": [],
+                 "date": d, "time": ini[2] if d == ini[1] else "", "venue": sala, "price": ("desde " + euros(min(precios))) if precios and min(precios) else "",
+                 "url": f"{base}/m/{pid}", "img": img} for d in dias]
+
+    with concurrent.futures.ThreadPoolExecutor(6) as pool:
+        return [e for lote in pool.map(uno, ids) for e in lote]
 
 
 # ---------------------------------------------------------------- Conciertos.Club (provincia de Zaragoza)
@@ -618,7 +660,7 @@ def enviar_avisos(eventos, ruta="avisados.json"):
 
 
 # ---------------------------------------------------------------- fusión
-PRIORIDAD = {"La Ganzúa": 0, "Ticketmaster": 1, "Agenda Zaragoza": 2, "Auditorio de Zaragoza": 3, "Conciertos.Club": 4, "Taquilla": 5, "Songkick": 6}
+PRIORIDAD = {"La Ganzúa": 0, "Ticketmaster": 1, "Agenda Zaragoza": 2, "Auditorio de Zaragoza": 3, "Conciertos.Club": 4, "Taquilla": 5, "Fever": 6, "Songkick": 7}
 
 
 GENERICOS = {"navidad", "concierto", "conciertos", "villancicos", "festival", "openmic", "jam", "jamsession", "recital", "gala", "musica", "tributo"}
@@ -676,7 +718,7 @@ def main():
     viejos = anterior.get("events", [])
     # sin datos previos, o datos de la v1 (otros ids): no avisar de todo como "nuevo"
     primera = not viejos or "sources" not in anterior
-    fuentes = [("Agenda Zaragoza", zaragoza), ("La Ganzúa", ganzua), ("Auditorio de Zaragoza", auditorio), ("Conciertos.Club", conciertos_club), ("Taquilla", taquilla), ("Songkick", songkick)]
+    fuentes = [("Agenda Zaragoza", zaragoza), ("La Ganzúa", ganzua), ("Auditorio de Zaragoza", auditorio), ("Conciertos.Club", conciertos_club), ("Taquilla", taquilla), ("Fever", fever), ("Songkick", songkick)]
     if os.environ.get("TM_KEY"):
         fuentes.append(("Ticketmaster", lambda: ticketmaster(os.environ["TM_KEY"])))
     recogidos, fallos, resumen = [], [], {}
