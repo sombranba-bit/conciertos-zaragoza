@@ -1,32 +1,11 @@
 {
- "updated": "2026-12-01T19:45+00:00",
+ "updated": "2026-12-02T03:28+00:00",
  "sources": {
-  "Agenda Zaragoza": 134,
+  "Agenda Zaragoza": 131,
   "La Ganzúa": 86,
-  "Conciertos.Club": 193
+  "Conciertos.Club": 192
  },
  "events": [
-  {
-   "id": "cc-123993",
-   "src": "Conciertos.Club",
-   "title": "Francisco",
-   "artists": [
-    "Francisco"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "tags": [
-    "Música ligera"
-   ],
-   "date": "2026-12-01",
-   "time": "20:00",
-   "venue": "Teatro de las Esquinas (Zaragoza)",
-   "price": "desde 38 €",
-   "url": "https://conciertos.club/zaragoza/conciertos/123993-francisco",
-   "img": "https://doc.conciertos.club/doc/c/2026/francisco_20261201.jpg",
-   "first_seen": "2026-12-01"
-  },
   {
    "id": "zgz-317818-317677",
    "src": "Agenda Zaragoza",
@@ -1391,7 +1370,7 @@
    ],
    "date": "2026-12-18",
    "time": "21:00",
-   "venue": "Sala Multiusos Auditorio de Zaragoza",
+   "venue": "Sala Multiusos Auditorio De Zaragoza",
    "price": "desde 38.5 €",
    "url": "https://www.laganzua.net/conciertos/fernandocosta-zaragoza-1015770",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/fernandocosta-2025.jpg",
@@ -1805,46 +1784,8 @@
    "tags": []
   },
   {
-   "id": "zgz-317559-317329",
-   "src": "Agenda Zaragoza",
-   "title": "Vermú Solidario",
-   "artists": [
-    "Vermú Solidario"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-20",
-   "time": "12:00",
-   "venue": "Sala Creedence",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317559",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317576-317348",
-   "src": "Agenda Zaragoza",
-   "title": "Vaqueros Rotos",
-   "artists": [
-    "Vaqueros Rotos"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-20",
-   "time": "13:00",
-   "venue": "",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317576",
-   "img": "",
-   "first_seen": "2026-11-30",
-   "tags": []
-  },
-  {
-   "id": "zgz-317496-317254",
-   "src": "Agenda Zaragoza",
+   "id": "cc-130307",
+   "src": "Conciertos.Club",
    "title": "Red Cactus",
    "artists": [
     "Red Cactus"
@@ -1853,24 +1794,16 @@
     "Rock",
     "Folk y autor"
    ],
+   "tags": [
+    "Americana/Folk Rock/Country"
+   ],
    "date": "2026-12-20",
    "time": "20:00",
-   "venue": "Sala Rock and Blues",
+   "venue": "Rock & Blues Café (Zaragoza)",
    "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317496",
-   "img": "https://cdn-images.dzcdn.net/images/artist/04ad6977ffe3243ddba735850eaa94a6/1000x1000-000000-80-0-0.jpg",
-   "first_seen": "2026-11-28",
-   "tags": [],
-   "also": [
-    {
-     "src": "Conciertos.Club",
-     "url": "https://conciertos.club/zaragoza/conciertos/130307-red-cactus"
-    }
-   ],
-   "img_credit": {
-    "src": "Deezer",
-    "url": "https://www.deezer.com/artist/152789242"
-   }
+   "url": "https://conciertos.club/zaragoza/conciertos/130307-red-cactus",
+   "img": "https://doc.conciertos.club/doc/c/2026/redcactus_20261220.jpg",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "zgz-317749-317590",
@@ -2016,25 +1949,6 @@
    "tags": []
   },
   {
-   "id": "zgz-317727-317587",
-   "src": "Agenda Zaragoza",
-   "title": "La aldea del sol",
-   "artists": [
-    "La aldea del sol"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-26",
-   "time": "11:00",
-   "venue": "CaixaForum Zaragoza",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
-   "img": "",
-   "first_seen": "2026-11-30",
-   "tags": []
-  },
-  {
    "id": "zgz-317500-317258",
    "src": "Agenda Zaragoza",
    "title": "Callese Señora",
@@ -2076,6 +1990,25 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317577",
    "img": "",
    "first_seen": "2026-11-28",
+   "tags": []
+  },
+  {
+   "id": "zgz-317727-317587",
+   "src": "Agenda Zaragoza",
+   "title": "La aldea del sol",
+   "artists": [
+    "La aldea del sol"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "date": "2026-12-26",
+   "time": "16:00",
+   "venue": "CaixaForum Zaragoza",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
+   "img": "",
+   "first_seen": "2026-11-30",
    "tags": []
   },
   {
@@ -2785,12 +2718,11 @@
    ],
    "date": "2027-01-15",
    "time": "20:30",
-   "venue": "Sala La Lata de Bombillas",
+   "venue": "Sala La Lata De Bombillas",
    "price": "desde 16.5 €",
    "url": "https://www.laganzua.net/conciertos/axolotes-mexicanos-zaragoza-1018577",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/axolotes-mexicanos-2026.jpg",
-   "first_seen": "2026-11-28",
-   "also": []
+   "first_seen": "2026-11-28"
   },
   {
    "id": "cc-130299",
@@ -2969,7 +2901,7 @@
    ],
    "date": "2027-01-22",
    "time": "21:00",
-   "venue": "Teatro De Las Esquinas",
+   "venue": "Teatro de las Esquinas",
    "price": "desde 27.5 €",
    "url": "https://www.laganzua.net/conciertos/funambulista-zaragoza-1018131",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/funambulista-2026.jpg",
@@ -3622,13 +3554,10 @@
    "genres": [
     "Folk y autor"
    ],
-   "tags": [
-    "Folk",
-    "Música Celta"
-   ],
+   "tags": [],
    "date": "2027-02-05",
    "time": "21:00",
-   "venue": "Teatro De Las Esquinas",
+   "venue": "Teatro de las Esquinas",
    "price": "desde 26.5 €",
    "url": "https://www.laganzua.net/conciertos/tanxugueiras-zaragoza-1018135",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/tanxugueiras-2026.jpg",
@@ -3957,14 +3886,10 @@
     "Pop",
     "Flamenco"
    ],
-   "tags": [
-    "Pop Rock",
-    "Rumba",
-    "Flamenco Rock"
-   ],
+   "tags": [],
    "date": "2027-02-12",
    "time": "20:00",
-   "venue": "Auditorio De Zaragoza - Sala Mozart",
+   "venue": "Auditorio de Zaragoza - Sala Mozart",
    "price": "desde 28 €",
    "url": "https://www.laganzua.net/conciertos/kiko-veneno-zaragoza-1018137",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/kiko-veneno-2026.jpg",
@@ -6579,15 +6504,16 @@
     "Rock",
     "Pop"
    ],
-   "tags": [],
+   "tags": [
+    "Pop Rock"
+   ],
    "date": "2027-07-02",
    "time": "22:00",
    "venue": "Estadio Ibercaja",
    "price": "desde 60 €",
    "url": "https://www.laganzua.net/conciertos/dani-martin-zaragoza-1018234",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/dani-martin-2027.jpg",
-   "first_seen": "2026-11-28",
-   "also": []
+   "first_seen": "2026-11-28"
   },
   {
    "id": "gz-1017829",
