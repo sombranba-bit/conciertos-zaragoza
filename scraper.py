@@ -271,36 +271,6 @@ def songkick():
     return out
 
 
-# ---------------------------------------------------------------- Tomaticket (listado /zaragoza con microdatos)
-def tomaticket():
-    """Mezcla conciertos con cursos, cómic o teatro; sin sala ni hora fiable (la hora 22:33:47 es la de la página). Solo música."""
-    body = get("https://www.tomaticket.es/zaragoza", as_json=False)
-    out, vistos = [], set()
-    for bloque in re.findall(r'<a [^>]*itemtype="https://schema.org/Event".*?</a>', body, re.S):
-        f = re.search(r'itemprop="startDate"\s+content="(\d{4}-\d\d-\d\d)(?: (\d\d:\d\d):(\d\d))?', bloque)
-        href = re.match(r'<a [^>]*href="([^"]+)"', bloque)
-        nom = re.search(r'<h2[^>]*itemprop="name"[^>]*>', bloque)
-        if not (f and href and nom):
-            continue
-        titulo = (re.search(r'title="([^"]+)"', nom[0]) or [None, ""])[1] or sin_html(bloque[nom.end():].split("</h2>")[0])
-        titulo = re.sub(r"\s*-?\s*en Zaragoza\s*$", "", html.unescape(titulo), flags=re.I).strip()
-        sala = (re.search(r"\ben\s+(SALA\s+[\w ]+?)(?:\s+-|$)", titulo, re.I) or [None, ""])[1].title()
-        generos = clasificar(titulo)
-        # sin sala conocida ni género musical reconocible no es un concierto (cursos, cómic, visitas…)
-        if (generos == ["Otros"] and not sala) or href[1] in vistos:
-            continue
-        vistos.add(href[1])
-        url = href[1] if href[1].startswith("http") else "https://www.tomaticket.es/" + href[1].lstrip("/")
-        p = re.search(r'itemprop="(?:low)?[pP]rice"\s+content="([\d.,]+)"|content="([\d.,]+)"\s+itemprop="(?:low)?[pP]rice"', bloque)
-        precio = euros((p[1] or p[2]).replace(",", ".")) if p else ""
-        img = re.search(r'itemprop="image"[^>]*\ssrc="(https://[^"]+)"|\ssrc="(https://[^"]+)"[^>]*itemprop="image"', bloque)
-        tit = re.sub(r"\s+en\s+SALA\s+.*$", "", titulo, flags=re.I)
-        out.append({"id": "tt-" + re.sub(r"\W+", "-", href[1])[-60:], "src": "Tomaticket", "title": tit, "artists": artistas_de_titulo(tit) or [tit],
-                    "genres": generos, "tags": [], "date": f[1], "time": f[2] if f[3] == "00" else "", "venue": sala, "price": precio,
-                    "url": url, "img": (img[1] or img[2]) if img else ""})
-    return out
-
-
 # ---------------------------------------------------------------- Conciertos.Club (provincia de Zaragoza)
 def _meta(bloque, nombre):
     m = re.search(r'itemprop="%s"\s+content="([^"]*)"|content="([^"]*)"\s+itemprop="%s"' % (nombre, nombre), bloque)
@@ -606,7 +576,7 @@ def enviar_avisos(eventos, ruta="avisados.json"):
 
 
 # ---------------------------------------------------------------- fusión
-PRIORIDAD = {"La Ganzúa": 0, "Ticketmaster": 1, "Agenda Zaragoza": 2, "Auditorio de Zaragoza": 3, "Conciertos.Club": 4, "Tomaticket": 5, "Songkick": 6}
+PRIORIDAD = {"La Ganzúa": 0, "Ticketmaster": 1, "Agenda Zaragoza": 2, "Auditorio de Zaragoza": 3, "Conciertos.Club": 4, "Songkick": 5}
 
 
 GENERICOS = {"navidad", "concierto", "conciertos", "villancicos", "festival", "openmic", "jam", "jamsession", "recital", "gala", "musica", "tributo"}
@@ -664,7 +634,7 @@ def main():
     viejos = anterior.get("events", [])
     # sin datos previos, o datos de la v1 (otros ids): no avisar de todo como "nuevo"
     primera = not viejos or "sources" not in anterior
-    fuentes = [("Agenda Zaragoza", zaragoza), ("La Ganzúa", ganzua), ("Auditorio de Zaragoza", auditorio), ("Conciertos.Club", conciertos_club), ("Tomaticket", tomaticket), ("Songkick", songkick)]
+    fuentes = [("Agenda Zaragoza", zaragoza), ("La Ganzúa", ganzua), ("Auditorio de Zaragoza", auditorio), ("Conciertos.Club", conciertos_club), ("Songkick", songkick)]
     if os.environ.get("TM_KEY"):
         fuentes.append(("Ticketmaster", lambda: ticketmaster(os.environ["TM_KEY"])))
     recogidos, fallos, resumen = [], [], {}
