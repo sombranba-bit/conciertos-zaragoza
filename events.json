@@ -1,117 +1,41 @@
 {
- "updated": "2026-12-02T08:15+00:00",
+ "updated": "2026-12-03T08:12+00:00",
  "sources": {
-  "Agenda Zaragoza": 131,
-  "La Ganzúa": 86,
-  "Auditorio de Zaragoza": 66,
-  "Conciertos.Club": 192,
-  "Taquilla": 16,
-  "Fever": 32,
-  "Songkick": 68
+  "Agenda Zaragoza": 132,
+  "La Ganzúa": 87,
+  "Auditorio de Zaragoza": 67,
+  "Conciertos.Club": 191,
+  "Taquilla": 15,
+  "Fever": 28,
+  "Songkick": 70
  },
  "events": [
   {
-   "id": "zgz-317818-317677",
+   "id": "zgz-317884-317748",
    "src": "Agenda Zaragoza",
-   "title": "Somardas Open Mic de Comedia",
+   "title": "Larannà",
    "artists": [
-    "Somardas Open Mic de Comedia"
+    "Larannà"
    ],
    "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-02",
-   "time": "20:00",
-   "venue": "Sala El refugio del crápula.",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317818",
-   "img": "",
-   "first_seen": "2026-12-01",
-   "tags": []
-  },
-  {
-   "id": "zgz-317530-317289",
-   "src": "Agenda Zaragoza",
-   "title": "Kosmetica (Australia)",
-   "artists": [
-    "Kosmetica"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-02",
-   "time": "21:00",
-   "venue": "Sala Creedence",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317530",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "cc-130446",
-   "src": "Conciertos.Club",
-   "title": "Mocedades + Los Panchos",
-   "artists": [
-    "Mocedades + Los Panchos"
-   ],
-   "genres": [
-    "Folk y autor"
-   ],
-   "tags": [
-    "Música ligera"
-   ],
-   "date": "2026-12-02",
-   "time": "21:00",
-   "venue": "Auditorio de Zaragoza - Sala Mozart (Zaragoza)",
-   "price": "desde 40 €",
-   "url": "https://conciertos.club/zaragoza/conciertos/130446-mocedades-los-panchos",
-   "img": "https://doc.conciertos.club/doc/c/2026/mocedadesylo_20261202.jpg",
-   "first_seen": "2026-12-01",
-   "also": [
-    {
-     "src": "Taquilla",
-     "url": "https://www.taquilla.com/entradas/mocedades"
-    }
-   ]
-  },
-  {
-   "id": "sk-43482935",
-   "src": "Songkick",
-   "title": "Kosmetika",
-   "artists": [
-    "Kosmetika"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "tags": [],
-   "date": "2026-12-02",
-   "time": "",
-   "venue": "Sala Creedence",
-   "price": "",
-   "url": "https://www.songkick.com/concerts/43482935-kosmetika-at-sala-creedence",
-   "img": "https://images.sk-static.com/images/media/profile_images/artists/9794859/huge_avatar",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "zgz-317487-317245",
-   "src": "Agenda Zaragoza",
-   "title": "Laranna",
-   "artists": [
-    "Laranna"
-   ],
-   "genres": [
-    "Otros"
+    "Rock",
+    "Jazz, blues y soul",
+    "Clásica"
    ],
    "date": "2026-12-03",
    "time": "21:00",
    "venue": "Sala Rock and Blues",
    "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317487",
-   "img": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317884",
+   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/foto__3_.png",
    "first_seen": "2026-11-28",
-   "tags": []
+   "tags": [],
+   "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317487"
+    }
+   ]
   },
   {
    "id": "cc-123930",
@@ -159,6 +83,31 @@
    "img": "",
    "first_seen": "2026-11-28",
    "tags": []
+  },
+  {
+   "id": "zgz-317867-317729",
+   "src": "Agenda Zaragoza",
+   "title": "UFF! Urban Femme Fest en Zaragoza: Julia Cry, Cecilia Zango y PolloK",
+   "artists": [
+    "UFF! Urban Femme Fest"
+   ],
+   "genres": [
+    "Urbano y rap"
+   ],
+   "date": "2026-12-04",
+   "time": "20:30",
+   "venue": "Sala López",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317867",
+   "img": "https://www.zaragoza.es/cont/paginas/actividades/icon/musica.png",
+   "first_seen": "2026-12-02",
+   "tags": [],
+   "also": [
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/festivals/3813865-urban-femme-fest/id/43515595-urban-femme-fest-2026"
+    }
+   ]
   },
   {
    "id": "zgz-317515-317274",
@@ -286,26 +235,6 @@
    "url": "https://conciertos.club/zaragoza/conciertos/130512-evo",
    "img": "https://doc.conciertos.club/doc/c/2026/evo4dediciem_20261204.jpg",
    "first_seen": "2026-12-01"
-  },
-  {
-   "id": "sk-https://www.songkick.com/festivals/3813865-urban-femme-fest/id/43515595-urban-femme-fest-2026",
-   "src": "Songkick",
-   "title": "Urban Femme Fest 2026",
-   "artists": [
-    "Julia Cry",
-    "Cecilia Zango"
-   ],
-   "genres": [
-    "Urbano y rap"
-   ],
-   "tags": [],
-   "date": "2026-12-04",
-   "time": "",
-   "venue": "Sala López",
-   "price": "",
-   "url": "https://www.songkick.com/festivals/3813865-urban-femme-fest/id/43515595-urban-femme-fest-2026",
-   "img": "https://images.sk-static.com/images/media/profile_images/events/43515595/huge_avatar?series_id=3813865",
-   "first_seen": "2026-12-02"
   },
   {
    "id": "au-13820",
@@ -751,7 +680,7 @@
    "date": "2026-12-11",
    "time": "18:00",
    "venue": "Sala Galve - Auditorio de Zaragoza",
-   "price": "desde 9.2 €",
+   "price": "desde 11.5 €",
    "url": "https://feverup.com/m/474875",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/8d859624-90e0-11f1-a9d4-a233f6906938.jpg",
    "first_seen": "2026-12-02"
@@ -1296,7 +1225,7 @@
    "date": "2026-12-13",
    "time": "18:30",
    "venue": "Acuario de Zaragoza",
-   "price": "desde 20.7 €",
+   "price": "desde 22.5 €",
    "url": "https://feverup.com/m/781292",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/5c755a1c-0b29-11f0-827c-a2cfe8261701.jpg",
    "first_seen": "2026-12-02"
@@ -1748,7 +1677,7 @@
    "date": "2026-12-19",
    "time": "18:00",
    "venue": "Acuario de Zaragoza",
-   "price": "desde 20.7 €",
+   "price": "desde 22.5 €",
    "url": "https://feverup.com/m/785613",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/0451bf8e-148d-11f0-8cde-be12cc90078e.jpg",
    "first_seen": "2026-12-02"
@@ -1995,7 +1924,7 @@
    "date": "2026-12-19",
    "time": "22:00",
    "venue": "Acuario de Zaragoza",
-   "price": "desde 18.45 €",
+   "price": "desde 20 €",
    "url": "https://feverup.com/m/785612",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/52a3d270-3f95-11f0-8e93-ca060e10daed.jpg",
    "first_seen": "2026-12-02"
@@ -2039,8 +1968,8 @@
    "first_seen": "2026-12-02"
   },
   {
-   "id": "cc-130307",
-   "src": "Conciertos.Club",
+   "id": "zgz-317496-317254",
+   "src": "Agenda Zaragoza",
    "title": "Red Cactus",
    "artists": [
     "Red Cactus"
@@ -2049,16 +1978,24 @@
     "Rock",
     "Folk y autor"
    ],
-   "tags": [
-    "Americana/Folk Rock/Country"
-   ],
    "date": "2026-12-20",
    "time": "20:00",
-   "venue": "Rock & Blues Café (Zaragoza)",
+   "venue": "Sala Rock and Blues",
    "price": "",
-   "url": "https://conciertos.club/zaragoza/conciertos/130307-red-cactus",
-   "img": "https://doc.conciertos.club/doc/c/2026/redcactus_20261220.jpg",
-   "first_seen": "2026-12-02"
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317496",
+   "img": "https://cdn-images.dzcdn.net/images/artist/04ad6977ffe3243ddba735850eaa94a6/1000x1000-000000-80-0-0.jpg",
+   "first_seen": "2026-12-02",
+   "tags": [],
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130307-red-cactus"
+    }
+   ],
+   "img_credit": {
+    "src": "Deezer",
+    "url": "https://www.deezer.com/artist/152789242"
+   }
   },
   {
    "id": "fv-785612-2026-12-20",
@@ -2076,7 +2013,7 @@
    "date": "2026-12-20",
    "time": "",
    "venue": "Acuario de Zaragoza",
-   "price": "desde 18.45 €",
+   "price": "desde 20 €",
    "url": "https://feverup.com/m/785612",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/52a3d270-3f95-11f0-8e93-ca060e10daed.jpg",
    "first_seen": "2026-12-02"
@@ -2095,7 +2032,7 @@
    "date": "2026-12-20",
    "time": "",
    "venue": "Acuario de Zaragoza",
-   "price": "desde 20.7 €",
+   "price": "desde 22.5 €",
    "url": "https://feverup.com/m/781292",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/5c755a1c-0b29-11f0-827c-a2cfe8261701.jpg",
    "first_seen": "2026-12-02"
@@ -2119,6 +2056,25 @@
    "url": "https://auditoriozaragoza.com/programacion/orquesta-laudistica-harmonia-concierto-de-navidad/",
    "img": "",
    "first_seen": "2026-12-02"
+  },
+  {
+   "id": "au-14218",
+   "src": "Auditorio de Zaragoza",
+   "title": "CARMINA BURANA Amici Musicae",
+   "artists": [
+    "CARMINA BURANA Amici Musicae"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2026-12-21",
+   "time": "20:00",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/carmina-burana-amici-musicae/",
+   "img": "",
+   "first_seen": "2026-12-03"
   },
   {
    "id": "zgz-317749-317590",
@@ -2213,7 +2169,7 @@
     "Otros"
    ],
    "date": "2026-12-23",
-   "time": "16:00",
+   "time": "11:00",
    "venue": "CaixaForum Zaragoza",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
@@ -2264,25 +2220,6 @@
    "tags": []
   },
   {
-   "id": "zgz-317727-317587",
-   "src": "Agenda Zaragoza",
-   "title": "La aldea del sol",
-   "artists": [
-    "La aldea del sol"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-26",
-   "time": "11:00",
-   "venue": "CaixaForum Zaragoza",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
-   "img": "",
-   "first_seen": "2026-11-30",
-   "tags": []
-  },
-  {
    "id": "zgz-317500-317258",
    "src": "Agenda Zaragoza",
    "title": "Callese Señora",
@@ -2324,6 +2261,25 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317577",
    "img": "",
    "first_seen": "2026-11-28",
+   "tags": []
+  },
+  {
+   "id": "zgz-317727-317587",
+   "src": "Agenda Zaragoza",
+   "title": "La aldea del sol",
+   "artists": [
+    "La aldea del sol"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "date": "2026-12-26",
+   "time": "16:00",
+   "venue": "CaixaForum Zaragoza",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
+   "img": "",
+   "first_seen": "2026-11-30",
    "tags": []
   },
   {
@@ -2442,7 +2398,7 @@
    "date": "2026-12-26",
    "time": "",
    "venue": "Acuario de Zaragoza",
-   "price": "desde 18.45 €",
+   "price": "desde 20 €",
    "url": "https://feverup.com/m/785612",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/52a3d270-3f95-11f0-8e93-ca060e10daed.jpg",
    "first_seen": "2026-12-02"
@@ -2505,7 +2461,7 @@
    "date": "2026-12-27",
    "time": "18:00",
    "venue": "Acuario de Zaragoza",
-   "price": "desde 20.7 €",
+   "price": "desde 22.5 €",
    "url": "https://feverup.com/m/788951",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/e03b23d8-1a9a-11f0-beec-c2689c0ee367.jpg",
    "first_seen": "2026-12-02"
@@ -2603,7 +2559,7 @@
    "date": "2026-12-27",
    "time": "22:00",
    "venue": "Acuario de Zaragoza",
-   "price": "desde 20.7 €",
+   "price": "desde 22.5 €",
    "url": "https://feverup.com/m/788949",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/b4f0a438-08f5-11f1-9e4e-862fd8ee10a6.jpg",
    "first_seen": "2026-12-02"
@@ -3267,7 +3223,7 @@
    "date": "2027-01-10",
    "time": "21:00",
    "venue": "Hotel NH Collection Gran Hotel de Zaragoza",
-   "price": "desde 14.8 €",
+   "price": "desde 18 €",
    "url": "https://feverup.com/m/151500",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/53777c04-1157-11f0-bc63-0ee885ccc32f.jpg",
    "first_seen": "2026-12-02"
@@ -3286,7 +3242,7 @@
    "date": "2027-01-10",
    "time": "",
    "venue": "Sala Galve - Auditorio de Zaragoza",
-   "price": "desde 9.2 €",
+   "price": "desde 11.5 €",
    "url": "https://feverup.com/m/474875",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/8d859624-90e0-11f1-a9d4-a233f6906938.jpg",
    "first_seen": "2026-12-02"
@@ -3341,7 +3297,13 @@
    "price": "desde 22.7 €",
    "url": "https://conciertos.club/zaragoza/conciertos/130474-miguel-costas",
    "img": "https://doc.conciertos.club/doc/c/2027/miguelcostas_20270115.jpg",
-   "first_seen": "2026-12-01"
+   "first_seen": "2026-12-01",
+   "also": [
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43552468-miguel-costas-at-sala-lopez"
+    }
+   ]
   },
   {
    "id": "gz-1018577",
@@ -3563,25 +3525,6 @@
    "price": "",
    "url": "https://www.taquilla.com/entradas/mescalina-banda-tributo",
    "img": "https://cd1.taquilla.com/data/images/t/3f/radio-futura-el-ultimo-de-la-fila-y-heroes-del-silencio-por-mescalina__330x275.jpeg",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "fv-119457-2027-01-17",
-   "src": "Fever",
-   "title": "Candlelight: Lo Mejor de Hans Zimmer",
-   "artists": [
-    "Candlelight: Lo Mejor de Hans Zimmer"
-   ],
-   "genres": [
-    "Candlelight"
-   ],
-   "tags": [],
-   "date": "2027-01-17",
-   "time": "19:00",
-   "venue": "Hotel NH Collection Gran Hotel de Zaragoza",
-   "price": "desde 18 €",
-   "url": "https://feverup.com/m/119457",
-   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/5c755a1c-0b29-11f0-827c-a2cfe8261701.jpg",
    "first_seen": "2026-12-02"
   },
   {
@@ -4487,9 +4430,7 @@
     "Pop",
     "Indie"
    ],
-   "tags": [
-    "Indie Pop"
-   ],
+   "tags": [],
    "date": "2027-02-05",
    "time": "22:00",
    "venue": "Sala Oasis",
@@ -5188,10 +5129,7 @@
     "Pop",
     "Folk y autor"
    ],
-   "tags": [
-    "Pop Rock",
-    "Música de Autor"
-   ],
+   "tags": [],
    "date": "2027-02-19",
    "time": "20:00",
    "venue": "Sala López",
@@ -6061,28 +5999,9 @@
    "date": "2027-02-28",
    "time": "",
    "venue": "Hotel NH Collection Gran Hotel de Zaragoza",
-   "price": "desde 14.8 €",
+   "price": "desde 18 €",
    "url": "https://feverup.com/m/151500",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/53777c04-1157-11f0-bc63-0ee885ccc32f.jpg",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "fv-119457-2027-02-28",
-   "src": "Fever",
-   "title": "Candlelight: Lo Mejor de Hans Zimmer",
-   "artists": [
-    "Candlelight: Lo Mejor de Hans Zimmer"
-   ],
-   "genres": [
-    "Candlelight"
-   ],
-   "tags": [],
-   "date": "2027-02-28",
-   "time": "",
-   "venue": "Hotel NH Collection Gran Hotel de Zaragoza",
-   "price": "desde 18 €",
-   "url": "https://feverup.com/m/119457",
-   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/5c755a1c-0b29-11f0-827c-a2cfe8261701.jpg",
    "first_seen": "2026-12-02"
   },
   {
@@ -6288,7 +6207,9 @@
     "Rock",
     "Pop"
    ],
-   "tags": [],
+   "tags": [
+    "Pop Rock"
+   ],
    "date": "2027-03-06",
    "time": "20:00",
    "venue": "Sala López",
@@ -6939,10 +6860,6 @@
    "first_seen": "2026-11-28",
    "also": [
     {
-     "src": "Fever",
-     "url": "https://feverup.com/m/796813"
-    },
-    {
      "src": "Songkick",
      "url": "https://www.songkick.com/concerts/43515590-barry-b-at-oasis-club-teatro"
     }
@@ -7185,12 +7102,14 @@
    "venue": "Auditorio de Zaragoza",
    "price": "",
    "url": "https://auditoriozaragoza.com/programacion/netherlands-philharmonic-orchestra/",
-   "img": "https://cdn-images.dzcdn.net/images/artist/6e7f29264191cdb60b4b3c8fe0604610/1000x1000-000000-80-0-0.jpg",
+   "img": "https://images.sk-static.com/images/media/profile_images/artists/2244020/huge_avatar",
    "first_seen": "2026-12-02",
-   "img_credit": {
-    "src": "Deezer",
-    "url": "https://www.deezer.com/artist/1602792"
-   }
+   "also": [
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43552319-gautier-capucon-at-auditorio-de-zaragoza"
+    }
+   ]
   },
   {
    "id": "au-13933",
@@ -7343,25 +7262,6 @@
    "url": "https://conciertos.club/zaragoza/conciertos/123928-amor-liquido",
    "img": "https://conciertos.club/doc/a/2026/a_amorliquido.jpg",
    "first_seen": "2026-12-01"
-  },
-  {
-   "id": "fv-119457-2027-04-11",
-   "src": "Fever",
-   "title": "Candlelight: Lo Mejor de Hans Zimmer",
-   "artists": [
-    "Candlelight: Lo Mejor de Hans Zimmer"
-   ],
-   "genres": [
-    "Candlelight"
-   ],
-   "tags": [],
-   "date": "2027-04-11",
-   "time": "",
-   "venue": "Hotel NH Collection Gran Hotel de Zaragoza",
-   "price": "desde 18 €",
-   "url": "https://feverup.com/m/119457",
-   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/5c755a1c-0b29-11f0-827c-a2cfe8261701.jpg",
-   "first_seen": "2026-12-02"
   },
   {
    "id": "cc-130335",
@@ -7766,26 +7666,33 @@
    ]
   },
   {
-   "id": "tq-el-kanka-2027-04-30",
-   "src": "Taquilla",
+   "id": "gz-1018678",
+   "src": "La Ganzúa",
    "title": "El Kanka",
    "artists": [
     "El Kanka"
    ],
    "genres": [
+    "Rock",
+    "Pop",
     "Folk y autor"
    ],
    "tags": [
-    "Autor/Folk"
+    "Pop Rock",
+    "Música de Autor"
    ],
    "date": "2027-04-30",
-   "time": "",
-   "venue": "Sala Oasis Club",
-   "price": "",
-   "url": "https://www.taquilla.com/entradas/el-kanka",
-   "img": "https://cd1.taquilla.com/data/images/t/8a/el-kanka__330x275.webp",
+   "time": "22:00",
+   "venue": "Sala Oasis",
+   "price": "desde 38.5 €",
+   "url": "https://www.laganzua.net/conciertos/el-kanka-zaragoza-1018678",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/el-kanka-2026.jpg",
    "first_seen": "2026-12-02",
    "also": [
+    {
+     "src": "Taquilla",
+     "url": "https://www.taquilla.com/entradas/el-kanka"
+    },
     {
      "src": "Songkick",
      "url": "https://www.songkick.com/concerts/43541524-el-kanka-at-oasis-club-teatro"
@@ -8541,6 +8448,10 @@
     {
      "src": "Fever",
      "url": "https://feverup.com/m/850845"
+    },
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43551292-ultraligera-at-pabellon-principe-felipe"
     }
    ]
   },
@@ -8610,7 +8521,9 @@
     "Rock",
     "Pop"
    ],
-   "tags": [],
+   "tags": [
+    "Pop Rock"
+   ],
    "date": "2027-07-02",
    "time": "22:00",
    "venue": "Estadio Ibercaja",
