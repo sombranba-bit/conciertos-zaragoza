@@ -1,70 +1,15 @@
 {
- "updated": "2026-12-03T08:12+00:00",
+ "updated": "2026-12-04T15:21+00:00",
  "sources": {
-  "Agenda Zaragoza": 132,
-  "La Ganzúa": 87,
+  "Agenda Zaragoza": 135,
+  "La Ganzúa": 88,
   "Auditorio de Zaragoza": 67,
   "Conciertos.Club": 191,
-  "Taquilla": 15,
-  "Fever": 28,
+  "Taquilla": 16,
+  "Fever": 30,
   "Songkick": 70
  },
  "events": [
-  {
-   "id": "zgz-317884-317748",
-   "src": "Agenda Zaragoza",
-   "title": "Larannà",
-   "artists": [
-    "Larannà"
-   ],
-   "genres": [
-    "Rock",
-    "Jazz, blues y soul",
-    "Clásica"
-   ],
-   "date": "2026-12-03",
-   "time": "21:00",
-   "venue": "Sala Rock and Blues",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317884",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/foto__3_.png",
-   "first_seen": "2026-11-28",
-   "tags": [],
-   "also": [
-    {
-     "src": "Agenda Zaragoza",
-     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317487"
-    }
-   ]
-  },
-  {
-   "id": "cc-123930",
-   "src": "Conciertos.Club",
-   "title": "Little Barrie",
-   "artists": [
-    "Little Barrie"
-   ],
-   "genres": [
-    "Rock",
-    "Indie"
-   ],
-   "tags": [
-    "Rock/Rock Alternativo"
-   ],
-   "date": "2026-12-03",
-   "time": "21:00",
-   "venue": "La Lata de Bombillas (Zaragoza)",
-   "price": "",
-   "url": "https://conciertos.club/zaragoza/conciertos/123930-little-barrie",
-   "img": "https://images.sk-static.com/images/media/profile_images/artists/292122/huge_avatar",
-   "first_seen": "2026-12-01",
-   "also": [
-    {
-     "src": "Songkick",
-     "url": "https://www.songkick.com/concerts/43267552-little-barrie-at-la-lata-de-bombillas"
-    }
-   ]
-  },
   {
    "id": "zgz-317568-317342",
    "src": "Agenda Zaragoza",
@@ -462,25 +407,31 @@
    "first_seen": "2026-12-01"
   },
   {
-   "id": "zgz-317490-317248",
-   "src": "Agenda Zaragoza",
+   "id": "gz-1018693",
+   "src": "La Ganzúa",
    "title": "Billywood Crackers",
    "artists": [
     "Billywood Crackers"
    ],
    "genres": [
     "Rock",
-    "Folk y autor"
+    "Jazz, blues y soul"
+   ],
+   "tags": [
+    "Rockabilly"
    ],
    "date": "2026-12-06",
    "time": "20:00",
-   "venue": "Sala Rock and Blues",
+   "venue": "Rock & Blues",
    "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317490",
+   "url": "https://www.laganzua.net/conciertos/billywood-crackers-zaragoza-1018693",
    "img": "https://cdn-images.dzcdn.net/images/artist/84661dbb93ea9308d67cb64574155757/1000x1000-000000-80-0-0.jpg",
    "first_seen": "2026-11-28",
-   "tags": [],
    "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317490"
+    },
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/130310-billywood-crackers"
@@ -680,7 +631,7 @@
    "date": "2026-12-11",
    "time": "18:00",
    "venue": "Sala Galve - Auditorio de Zaragoza",
-   "price": "desde 11.5 €",
+   "price": "desde 9.2 €",
    "url": "https://feverup.com/m/474875",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/8d859624-90e0-11f1-a9d4-a233f6906938.jpg",
    "first_seen": "2026-12-02"
@@ -1351,7 +1302,7 @@
    "venue": "Auditorio de Zaragoza Princesa Leonor",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317256",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -1370,7 +1321,7 @@
    "venue": "Auditorio de Zaragoza Princesa Leonor",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317259",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
+   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -1655,7 +1606,7 @@
     "Otros"
    ],
    "date": "2026-12-19",
-   "time": "11:00",
+   "time": "16:00",
    "venue": "CaixaForum Zaragoza",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
@@ -1949,6 +1900,45 @@
    "tags": []
   },
   {
+   "id": "zgz-317907-317771",
+   "src": "Agenda Zaragoza",
+   "title": "Flamencuras",
+   "artists": [
+    "Flamencuras"
+   ],
+   "genres": [
+    "Flamenco",
+    "Clásica"
+   ],
+   "date": "2026-12-19",
+   "time": "",
+   "venue": "Centro de Historias",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317907",
+   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/gavarnie_ensemble_cartel_2_1.png",
+   "first_seen": "2026-12-04",
+   "tags": []
+  },
+  {
+   "id": "zgz-317559-317329",
+   "src": "Agenda Zaragoza",
+   "title": "Vermú Solidario",
+   "artists": [
+    "Vermú Solidario"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "date": "2026-12-20",
+   "time": "12:00",
+   "venue": "Sala Creedence",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317559",
+   "img": "",
+   "first_seen": "2026-12-04",
+   "tags": []
+  },
+  {
    "id": "au-14215",
    "src": "Auditorio de Zaragoza",
    "title": "Orquesta Escuela: 10 años tocando y luchando",
@@ -1966,6 +1956,25 @@
    "url": "https://auditoriozaragoza.com/programacion/orquesta-escuela-10-anos-tocando-y-luchando/",
    "img": "",
    "first_seen": "2026-12-02"
+  },
+  {
+   "id": "zgz-317576-317348",
+   "src": "Agenda Zaragoza",
+   "title": "Vaqueros Rotos",
+   "artists": [
+    "Vaqueros Rotos"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "date": "2026-12-20",
+   "time": "13:00",
+   "venue": "",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317576",
+   "img": "",
+   "first_seen": "2026-12-04",
+   "tags": []
   },
   {
    "id": "zgz-317496-317254",
@@ -2220,6 +2229,44 @@
    "tags": []
   },
   {
+   "id": "zgz-317727-317587",
+   "src": "Agenda Zaragoza",
+   "title": "La aldea del sol",
+   "artists": [
+    "La aldea del sol"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "date": "2026-12-26",
+   "time": "11:00",
+   "venue": "CaixaForum Zaragoza",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
+   "img": "",
+   "first_seen": "2026-11-30",
+   "tags": []
+  },
+  {
+   "id": "zgz-317930-317801",
+   "src": "Agenda Zaragoza",
+   "title": "Ramiro Vergaz. White Bottom",
+   "artists": [
+    "Ramiro Vergaz"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "date": "2026-12-26",
+   "time": "12:00",
+   "venue": "Andador Ignacio Menaya Reinoso. Almozara",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317930",
+   "img": "",
+   "first_seen": "2026-12-04",
+   "tags": []
+  },
+  {
    "id": "zgz-317500-317258",
    "src": "Agenda Zaragoza",
    "title": "Callese Señora",
@@ -2264,22 +2311,22 @@
    "tags": []
   },
   {
-   "id": "zgz-317727-317587",
+   "id": "zgz-317930-317837",
    "src": "Agenda Zaragoza",
-   "title": "La aldea del sol",
+   "title": "Ramiro Vergaz. White Bottom",
    "artists": [
-    "La aldea del sol"
+    "Ramiro Vergaz"
    ],
    "genres": [
     "Otros"
    ],
    "date": "2026-12-26",
-   "time": "16:00",
-   "venue": "CaixaForum Zaragoza",
+   "time": "17:30",
+   "venue": "Plaza del Castillo (Casetas)",
    "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317930",
    "img": "",
-   "first_seen": "2026-11-30",
+   "first_seen": "2026-12-04",
    "tags": []
   },
   {
@@ -3242,7 +3289,7 @@
    "date": "2027-01-10",
    "time": "",
    "venue": "Sala Galve - Auditorio de Zaragoza",
-   "price": "desde 11.5 €",
+   "price": "desde 9.2 €",
    "url": "https://feverup.com/m/474875",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/8d859624-90e0-11f1-a9d4-a233f6906938.jpg",
    "first_seen": "2026-12-02"
@@ -3503,29 +3550,6 @@
      "url": "https://www.taquilla.com/entradas/los-enemigos"
     }
    ]
-  },
-  {
-   "id": "tq-mescalina-banda-tributo-2027-01-16",
-   "src": "Taquilla",
-   "title": "Mescalina - Banda Tributo",
-   "artists": [
-    "Mescalina - Banda Tributo"
-   ],
-   "genres": [
-    "Rock",
-    "Pop",
-    "Tributos"
-   ],
-   "tags": [
-    "Pop/Rock"
-   ],
-   "date": "2027-01-16",
-   "time": "",
-   "venue": "Sala Lopez",
-   "price": "",
-   "url": "https://www.taquilla.com/entradas/mescalina-banda-tributo",
-   "img": "https://cd1.taquilla.com/data/images/t/3f/radio-futura-el-ultimo-de-la-fila-y-heroes-del-silencio-por-mescalina__330x275.jpeg",
-   "first_seen": "2026-12-02"
   },
   {
    "id": "fv-642348-2027-01-17",
@@ -4108,7 +4132,7 @@
    ],
    "date": "2027-01-30",
    "time": "21:00",
-   "venue": "Sala La Lata De Bombillas",
+   "venue": "Sala La Lata de Bombillas",
    "price": "desde 17.6 €",
    "url": "https://www.laganzua.net/conciertos/levitants-zaragoza-1016647",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/the-levitants-2026.jpg",
@@ -4430,7 +4454,9 @@
     "Pop",
     "Indie"
    ],
-   "tags": [],
+   "tags": [
+    "Indie Pop"
+   ],
    "date": "2027-02-05",
    "time": "22:00",
    "venue": "Sala Oasis",
@@ -4901,7 +4927,8 @@
     "ANTOÑITO MOLINA"
    ],
    "genres": [
-    "Otros"
+    "Rock",
+    "Pop"
    ],
    "date": "2027-02-13",
    "time": "20:00",
@@ -4910,7 +4937,13 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317637",
    "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/zg27molina1mozart_web.png",
    "first_seen": "2026-11-28",
-   "tags": []
+   "tags": [],
+   "also": [
+    {
+     "src": "Taquilla",
+     "url": "https://www.taquilla.com/entradas/antonito-molina"
+    }
+   ]
   },
   {
    "id": "cc-130400",
@@ -5129,7 +5162,10 @@
     "Pop",
     "Folk y autor"
    ],
-   "tags": [],
+   "tags": [
+    "Pop Rock",
+    "Música de Autor"
+   ],
    "date": "2027-02-19",
    "time": "20:00",
    "venue": "Sala López",
@@ -5690,9 +5726,7 @@
     "Pop",
     "Indie"
    ],
-   "tags": [
-    "Indie Pop"
-   ],
+   "tags": [],
    "date": "2027-02-26",
    "time": "20:00",
    "venue": "Sala López",
@@ -5893,6 +5927,35 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "gz-1017032",
+   "src": "La Ganzúa",
+   "title": "Metrika",
+   "artists": [
+    "Metrika"
+   ],
+   "genres": [
+    "Urbano y rap"
+   ],
+   "tags": [],
+   "date": "2027-02-27",
+   "time": "21:00",
+   "venue": "Sala Oasis",
+   "price": "desde 24 €",
+   "url": "https://www.laganzua.net/conciertos/metrika-zaragoza-1017032",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/metrika-2027.jpg",
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130358-metrika"
+    },
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43408108-metrika-at-oasis-club-teatro"
+    }
+   ]
+  },
+  {
    "id": "gz-1018140",
    "src": "La Ganzúa",
    "title": "Rodrigo Cuevas",
@@ -5926,39 +5989,6 @@
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/123962-rodrigo-cuevas"
-    }
-   ]
-  },
-  {
-   "id": "gz-1017032",
-   "src": "La Ganzúa",
-   "title": "Metrika",
-   "artists": [
-    "Metrika"
-   ],
-   "genres": [
-    "Urbano y rap"
-   ],
-   "tags": [
-    "Urbana",
-    "Reguetón",
-    "Trap"
-   ],
-   "date": "2027-02-27",
-   "time": "21:00",
-   "venue": "Sala Oasis",
-   "price": "desde 24 €",
-   "url": "https://www.laganzua.net/conciertos/metrika-zaragoza-1017032",
-   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/metrika-2027.jpg",
-   "first_seen": "2026-11-28",
-   "also": [
-    {
-     "src": "Conciertos.Club",
-     "url": "https://conciertos.club/zaragoza/conciertos/130358-metrika"
-    },
-    {
-     "src": "Songkick",
-     "url": "https://www.songkick.com/concerts/43408108-metrika-at-oasis-club-teatro"
     }
    ]
   },
@@ -6681,15 +6711,16 @@
     "Pop",
     "Tributos"
    ],
-   "tags": [],
+   "tags": [
+    "Pop Rock"
+   ],
    "date": "2027-03-19",
    "time": "21:00",
-   "venue": "Sala Multiusos Auditorio de Zaragoza",
+   "venue": "Sala Multiusos Auditorio De Zaragoza",
    "price": "desde 38.5 €",
    "url": "https://www.laganzua.net/conciertos/siempre-heroes-tributo-a-heroes-del-silencio-zaragoza-1017855",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/siempre-heroes-2027.jpg",
-   "first_seen": "2026-11-28",
-   "also": []
+   "first_seen": "2026-11-28"
   },
   {
    "id": "cc-129099",
@@ -8432,7 +8463,10 @@
     "Indie",
     "Metal y punk"
    ],
-   "tags": [],
+   "tags": [
+    "Indie Rock",
+    "Post Punk"
+   ],
    "date": "2027-06-19",
    "time": "21:00",
    "venue": "Pabellón Príncipe Felipe",
@@ -8444,6 +8478,10 @@
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/131586-ultraligera"
+    },
+    {
+     "src": "Taquilla",
+     "url": "https://www.taquilla.com/entradas/ultraligera"
     },
     {
      "src": "Fever",
@@ -8485,9 +8523,7 @@
     "Rock",
     "Pop"
    ],
-   "tags": [
-    "Pop Rock"
-   ],
+   "tags": [],
    "date": "2027-06-26",
    "time": "21:00",
    "venue": "Estadio Ibercaja",
@@ -8895,6 +8931,25 @@
    ]
   },
   {
+   "id": "fv-796834-2027-11-18",
+   "src": "Fever",
+   "title": "LA PERRA BLANCO ZARAGOZA 2027",
+   "artists": [
+    "LA PERRA BLANCO ZARAGOZA 2027"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-11-18",
+   "time": "21:00",
+   "venue": "Sala Oasis",
+   "price": "desde 24 €",
+   "url": "https://feverup.com/m/796834",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/a68b74bf-7cda-4a47-8b8e-5385399d007e.jpeg",
+   "first_seen": "2026-12-04"
+  },
+  {
    "id": "gz-1018355",
    "src": "La Ganzúa",
    "title": "Pecos",
@@ -8939,6 +8994,37 @@
    "url": "https://www.songkick.com/concerts/43534877-guxo-at-sala-lopez",
    "img": "https://images.sk-static.com/images/media/profile_images/artists/10395928/huge_avatar",
    "first_seen": "2026-12-02"
+  },
+  {
+   "id": "cc-132484",
+   "src": "Conciertos.Club",
+   "title": "La Pegatina",
+   "artists": [
+    "La Pegatina"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [
+    "Mestizaje/Fusión"
+   ],
+   "date": "2027-12-17",
+   "time": "21:00",
+   "venue": "Oasis Club Teatro (Zaragoza)",
+   "price": "desde 28 €",
+   "url": "https://conciertos.club/zaragoza/conciertos/132484-la-pegatina",
+   "img": "https://doc.conciertos.club/doc/c/2026/jimmy-jazz-gasteiz20271106.jpg",
+   "first_seen": "2026-12-04",
+   "also": [
+    {
+     "src": "Fever",
+     "url": "https://feverup.com/m/859676"
+    },
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43555554-la-pegatina-at-oasis-club-teatro"
+    }
+   ]
   }
  ]
 }
