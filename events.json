@@ -1,186 +1,15 @@
 {
- "updated": "2026-12-04T15:21+00:00",
+ "updated": "2026-12-05T15:58+00:00",
  "sources": {
-  "Agenda Zaragoza": 135,
-  "La Ganzúa": 88,
+  "Agenda Zaragoza": 131,
+  "La Ganzúa": 89,
   "Auditorio de Zaragoza": 67,
-  "Conciertos.Club": 191,
+  "Conciertos.Club": 188,
   "Taquilla": 16,
   "Fever": 30,
   "Songkick": 70
  },
  "events": [
-  {
-   "id": "zgz-317568-317342",
-   "src": "Agenda Zaragoza",
-   "title": "MoliSSesion",
-   "artists": [
-    "MoliSSesion"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-04",
-   "time": "20:00",
-   "venue": "",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317568",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317867-317729",
-   "src": "Agenda Zaragoza",
-   "title": "UFF! Urban Femme Fest en Zaragoza: Julia Cry, Cecilia Zango y PolloK",
-   "artists": [
-    "UFF! Urban Femme Fest"
-   ],
-   "genres": [
-    "Urbano y rap"
-   ],
-   "date": "2026-12-04",
-   "time": "20:30",
-   "venue": "Sala López",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317867",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/icon/musica.png",
-   "first_seen": "2026-12-02",
-   "tags": [],
-   "also": [
-    {
-     "src": "Songkick",
-     "url": "https://www.songkick.com/festivals/3813865-urban-femme-fest/id/43515595-urban-femme-fest-2026"
-    }
-   ]
-  },
-  {
-   "id": "zgz-317515-317274",
-   "src": "Agenda Zaragoza",
-   "title": "Atroz + Dr. Saxo",
-   "artists": [
-    "Atroz"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-04",
-   "time": "20:30",
-   "venue": "Sala Zeta",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317515",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317580-317352",
-   "src": "Agenda Zaragoza",
-   "title": "EVO",
-   "artists": [
-    "EVO"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-04",
-   "time": "21:00",
-   "venue": "Sala Utopía",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317580",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317507-317266",
-   "src": "Agenda Zaragoza",
-   "title": "Black Suits, Duro y Crudo",
-   "artists": [
-    "Black Suits, Duro y Crudo"
-   ],
-   "genres": [
-    "Tributos"
-   ],
-   "date": "2026-12-04",
-   "time": "21:00",
-   "venue": "Sala La Ley Seca",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317507",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "cc-124003",
-   "src": "Conciertos.Club",
-   "title": "Los Coronas",
-   "artists": [
-    "Los Coronas"
-   ],
-   "genres": [
-    "Rock"
-   ],
-   "tags": [
-    "Rock and roll/Garage"
-   ],
-   "date": "2026-12-04",
-   "time": "21:00",
-   "venue": "Rock & Blues Café (Zaragoza)",
-   "price": "desde 20 €",
-   "url": "https://conciertos.club/zaragoza/conciertos/124003-los-coronas",
-   "img": "https://doc.conciertos.club/doc/c/2026/loscoronas_20261204.jpg",
-   "first_seen": "2026-12-01",
-   "also": [
-    {
-     "src": "Songkick",
-     "url": "https://www.songkick.com/concerts/43319835-los-coronas-at-rock-and-blues-cafe"
-    }
-   ]
-  },
-  {
-   "id": "cc-125229",
-   "src": "Conciertos.Club",
-   "title": "Cyril Kamer",
-   "artists": [
-    "Cyril Kamer"
-   ],
-   "genres": [
-    "Urbano y rap"
-   ],
-   "tags": [
-    "Hip-Hop"
-   ],
-   "date": "2026-12-04",
-   "time": "22:00",
-   "venue": "Oasis Club Teatro (Zaragoza)",
-   "price": "desde 27.5 €",
-   "url": "https://conciertos.club/zaragoza/conciertos/125229-cyril-kamer",
-   "img": "",
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "cc-130512",
-   "src": "Conciertos.Club",
-   "title": "Evo",
-   "artists": [
-    "Evo"
-   ],
-   "genres": [
-    "Rock",
-    "Metal y punk"
-   ],
-   "tags": [
-    "Metal/Rock duro"
-   ],
-   "date": "2026-12-04",
-   "time": "22:00",
-   "venue": "Sala Utopía (Zaragoza)",
-   "price": "desde 15 €",
-   "url": "https://conciertos.club/zaragoza/conciertos/130512-evo",
-   "img": "https://doc.conciertos.club/doc/c/2026/evo4dediciem_20261204.jpg",
-   "first_seen": "2026-12-01"
-  },
   {
    "id": "au-13820",
    "src": "Auditorio de Zaragoza",
@@ -332,6 +161,25 @@
    "venue": "Sala Zeta",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317516",
+   "img": "",
+   "first_seen": "2026-11-28",
+   "tags": []
+  },
+  {
+   "id": "zgz-317507-317266",
+   "src": "Agenda Zaragoza",
+   "title": "Black Suits, Duro y Crudo",
+   "artists": [
+    "Black Suits, Duro y Crudo"
+   ],
+   "genres": [
+    "Tributos"
+   ],
+   "date": "2026-12-05",
+   "time": "21:00",
+   "venue": "Sala La Ley Seca",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317507",
    "img": "",
    "first_seen": "2026-11-28",
    "tags": []
@@ -1628,7 +1476,7 @@
    "date": "2026-12-19",
    "time": "18:00",
    "venue": "Acuario de Zaragoza",
-   "price": "desde 22.5 €",
+   "price": "desde 24.5 €",
    "url": "https://feverup.com/m/785613",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/0451bf8e-148d-11f0-8cde-be12cc90078e.jpg",
    "first_seen": "2026-12-02"
@@ -1875,7 +1723,7 @@
    "date": "2026-12-19",
    "time": "22:00",
    "venue": "Acuario de Zaragoza",
-   "price": "desde 20 €",
+   "price": "desde 22 €",
    "url": "https://feverup.com/m/785612",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/52a3d270-3f95-11f0-8e93-ca060e10daed.jpg",
    "first_seen": "2026-12-02"
@@ -2022,7 +1870,7 @@
    "date": "2026-12-20",
    "time": "",
    "venue": "Acuario de Zaragoza",
-   "price": "desde 20 €",
+   "price": "desde 22 €",
    "url": "https://feverup.com/m/785612",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/52a3d270-3f95-11f0-8e93-ca060e10daed.jpg",
    "first_seen": "2026-12-02"
@@ -2178,7 +2026,7 @@
     "Otros"
    ],
    "date": "2026-12-23",
-   "time": "11:00",
+   "time": "16:00",
    "venue": "CaixaForum Zaragoza",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
@@ -2382,7 +2230,7 @@
    "date": "2026-12-26",
    "time": "20:00",
    "venue": "Acuario de Zaragoza",
-   "price": "desde 22.5 €",
+   "price": "desde 24.5 €",
    "url": "https://feverup.com/m/781293",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/73893830-1917-11f0-af90-de92939c34e1.jpg",
    "first_seen": "2026-12-02"
@@ -2445,7 +2293,7 @@
    "date": "2026-12-26",
    "time": "",
    "venue": "Acuario de Zaragoza",
-   "price": "desde 20 €",
+   "price": "desde 22 €",
    "url": "https://feverup.com/m/785612",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/52a3d270-3f95-11f0-8e93-ca060e10daed.jpg",
    "first_seen": "2026-12-02"
@@ -2508,7 +2356,7 @@
    "date": "2026-12-27",
    "time": "18:00",
    "venue": "Acuario de Zaragoza",
-   "price": "desde 22.5 €",
+   "price": "desde 24.5 €",
    "url": "https://feverup.com/m/788951",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/e03b23d8-1a9a-11f0-beec-c2689c0ee367.jpg",
    "first_seen": "2026-12-02"
@@ -2606,7 +2454,7 @@
    "date": "2026-12-27",
    "time": "22:00",
    "venue": "Acuario de Zaragoza",
-   "price": "desde 22.5 €",
+   "price": "desde 24.5 €",
    "url": "https://feverup.com/m/788949",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/b4f0a438-08f5-11f1-9e4e-862fd8ee10a6.jpg",
    "first_seen": "2026-12-02"
@@ -3494,7 +3342,7 @@
    ],
    "date": "2027-01-16",
    "time": "21:00",
-   "venue": "Sala Multiusos Auditorio De Zaragoza",
+   "venue": "Sala Multiusos Auditorio de Zaragoza",
    "price": "desde 27.5 €",
    "url": "https://www.laganzua.net/conciertos/sho-hai-zaragoza-1018130",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/sho-hai-2026.jpg",
@@ -3849,7 +3697,7 @@
    ],
    "date": "2027-01-23",
    "time": "22:00",
-   "venue": "Sala La Lata De Bombillas",
+   "venue": "Sala La Lata de Bombillas",
    "price": "desde 22 €",
    "url": "https://www.laganzua.net/conciertos/ruben-pozo-zaragoza-1018134",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/ruben-pozo-2026.jpg",
@@ -4132,7 +3980,7 @@
    ],
    "date": "2027-01-30",
    "time": "21:00",
-   "venue": "Sala La Lata de Bombillas",
+   "venue": "Sala La Lata De Bombillas",
    "price": "desde 17.6 €",
    "url": "https://www.laganzua.net/conciertos/levitants-zaragoza-1016647",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/the-levitants-2026.jpg",
@@ -5218,10 +5066,7 @@
     "Indie",
     "Folk y autor"
    ],
-   "tags": [
-    "Indie Pop",
-    "Música de Autor"
-   ],
+   "tags": [],
    "date": "2027-02-19",
    "time": "22:00",
    "venue": "Sala Oasis",
@@ -5726,7 +5571,9 @@
     "Pop",
     "Indie"
    ],
-   "tags": [],
+   "tags": [
+    "Indie Pop"
+   ],
    "date": "2027-02-26",
    "time": "20:00",
    "venue": "Sala López",
@@ -5927,35 +5774,6 @@
    "first_seen": "2026-12-01"
   },
   {
-   "id": "gz-1017032",
-   "src": "La Ganzúa",
-   "title": "Metrika",
-   "artists": [
-    "Metrika"
-   ],
-   "genres": [
-    "Urbano y rap"
-   ],
-   "tags": [],
-   "date": "2027-02-27",
-   "time": "21:00",
-   "venue": "Sala Oasis",
-   "price": "desde 24 €",
-   "url": "https://www.laganzua.net/conciertos/metrika-zaragoza-1017032",
-   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/metrika-2027.jpg",
-   "first_seen": "2026-11-28",
-   "also": [
-    {
-     "src": "Conciertos.Club",
-     "url": "https://conciertos.club/zaragoza/conciertos/130358-metrika"
-    },
-    {
-     "src": "Songkick",
-     "url": "https://www.songkick.com/concerts/43408108-metrika-at-oasis-club-teatro"
-    }
-   ]
-  },
-  {
    "id": "gz-1018140",
    "src": "La Ganzúa",
    "title": "Rodrigo Cuevas",
@@ -5989,6 +5807,39 @@
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/123962-rodrigo-cuevas"
+    }
+   ]
+  },
+  {
+   "id": "gz-1017032",
+   "src": "La Ganzúa",
+   "title": "Metrika",
+   "artists": [
+    "Metrika"
+   ],
+   "genres": [
+    "Urbano y rap"
+   ],
+   "tags": [
+    "Urbana",
+    "Reguetón",
+    "Trap"
+   ],
+   "date": "2027-02-27",
+   "time": "21:00",
+   "venue": "Sala Oasis",
+   "price": "desde 24 €",
+   "url": "https://www.laganzua.net/conciertos/metrika-zaragoza-1017032",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/metrika-2027.jpg",
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130358-metrika"
+    },
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43408108-metrika-at-oasis-club-teatro"
     }
    ]
   },
@@ -8323,6 +8174,25 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "sk-43556513",
+   "src": "Songkick",
+   "title": "Lörihen",
+   "artists": [
+    "Lörihen"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-05-27",
+   "time": "",
+   "venue": "Pub Utopia",
+   "price": "",
+   "url": "https://www.songkick.com/concerts/43556513-lorihen-at-pub-utopia",
+   "img": "https://images.sk-static.com/images/media/profile_images/artists/8882769/huge_avatar",
+   "first_seen": "2026-12-05"
+  },
+  {
    "id": "cc-130653",
    "src": "Conciertos.Club",
    "title": "Burning",
@@ -8523,7 +8393,9 @@
     "Rock",
     "Pop"
    ],
-   "tags": [],
+   "tags": [
+    "Pop Rock"
+   ],
    "date": "2027-06-26",
    "time": "21:00",
    "venue": "Estadio Ibercaja",
@@ -8947,7 +8819,13 @@
    "price": "desde 24 €",
    "url": "https://feverup.com/m/796834",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/a68b74bf-7cda-4a47-8b8e-5385399d007e.jpeg",
-   "first_seen": "2026-12-04"
+   "first_seen": "2026-12-04",
+   "also": [
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43557766-la-perra-blanco-at-oasis-club-teatro"
+    }
+   ]
   },
   {
    "id": "gz-1018355",
