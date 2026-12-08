@@ -1,35 +1,15 @@
 {
- "updated": "2026-12-07T20:13+00:00",
+ "updated": "2026-12-08T19:03+00:00",
  "sources": {
-  "Agenda Zaragoza": 123,
+  "Agenda Zaragoza": 121,
   "La Ganzúa": 86,
   "Auditorio de Zaragoza": 66,
   "Conciertos.Club": 181,
-  "Taquilla": 16,
+  "Taquilla": 15,
   "Fever": 30,
   "Songkick": 70
  },
  "events": [
-  {
-   "id": "zgz-317533-317292",
-   "src": "Agenda Zaragoza",
-   "title": "Winston + Mario Bailón",
-   "artists": [
-    "Winston",
-    "Mario Bailón"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-07",
-   "time": "21:00",
-   "venue": "Sala Creedence",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317533",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
   {
    "id": "au-13771",
    "src": "Auditorio de Zaragoza",
@@ -1607,25 +1587,6 @@
    "first_seen": "2026-12-03"
   },
   {
-   "id": "zgz-317749-317590",
-   "src": "Agenda Zaragoza",
-   "title": "Yo canto en familia a la Navidad",
-   "artists": [
-    "Yo canto en familia a la Navidad"
-   ],
-   "genres": [
-    "Navidad"
-   ],
-   "date": "2026-12-22",
-   "time": "17:30",
-   "venue": "CaixaForum Zaragoza",
-   "price": "4 €",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317749",
-   "img": "",
-   "first_seen": "2026-11-30",
-   "tags": []
-  },
-  {
    "id": "zgz-308306-306487",
    "src": "Agenda Zaragoza",
    "title": "El Lago de los Cisnes",
@@ -1641,25 +1602,6 @@
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/308306",
    "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/el_lago_de_los_cisnesh.png",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317498-317256",
-   "src": "Agenda Zaragoza",
-   "title": "Con V De Voz",
-   "artists": [
-    "Con V De Voz"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-22",
-   "time": "20:00",
-   "venue": "Sala Rock and Blues",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317498",
-   "img": "",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -2791,7 +2733,7 @@
    "date": "2027-01-10",
    "time": "21:00",
    "venue": "Hotel NH Collection Gran Hotel de Zaragoza",
-   "price": "desde 18 €",
+   "price": "desde 19 €",
    "url": "https://feverup.com/m/151500",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/53777c04-1157-11f0-bc63-0ee885ccc32f.jpg",
    "first_seen": "2026-12-02"
@@ -2889,7 +2831,7 @@
    ],
    "date": "2027-01-15",
    "time": "20:30",
-   "venue": "Sala La Lata de Bombillas",
+   "venue": "Sala La Lata De Bombillas",
    "price": "desde 16.5 €",
    "url": "https://www.laganzua.net/conciertos/axolotes-mexicanos-zaragoza-1018577",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/axolotes-mexicanos-2026.jpg",
@@ -3135,6 +3077,10 @@
    "first_seen": "2026-11-28",
    "also": [
     {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317614"
+    },
+    {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/130493-funambulista"
     },
@@ -3212,7 +3158,7 @@
    ],
    "date": "2027-01-23",
    "time": "20:00",
-   "venue": "Auditorio de Zaragoza - Sala Mozart",
+   "venue": "Auditorio De Zaragoza - Sala Mozart",
    "price": "desde 39 €",
    "url": "https://www.laganzua.net/conciertos/yerai-cortes-zaragoza-1018132",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/yerai-cortes-2027.jpg",
@@ -3626,8 +3572,8 @@
    ],
    "date": "2027-01-30",
    "time": "20:00",
-   "venue": "Sala Multiusos (Épila)",
-   "price": "desde 24.2 €",
+   "venue": "Sala Multiusos del Auditorio (Zaragoza)",
+   "price": "desde 22 €",
    "url": "https://conciertos.club/zaragoza/conciertos/130483-molan-los-90",
    "img": "https://doc.conciertos.club/doc/c/2027/molanlos90_20270130.jpg",
    "first_seen": "2026-12-01"
@@ -3939,10 +3885,6 @@
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/130498-tanxugueiras"
-    },
-    {
-     "src": "Taquilla",
-     "url": "https://www.taquilla.com/entradas/tanxugueiras"
     }
    ]
   },
@@ -4326,14 +4268,10 @@
     "Pop",
     "Flamenco"
    ],
-   "tags": [
-    "Pop Rock",
-    "Rumba",
-    "Flamenco Rock"
-   ],
+   "tags": [],
    "date": "2027-02-12",
    "time": "20:00",
-   "venue": "Auditorio De Zaragoza - Sala Mozart",
+   "venue": "Auditorio de Zaragoza - Sala Mozart",
    "price": "desde 28 €",
    "url": "https://www.laganzua.net/conciertos/kiko-veneno-zaragoza-1018137",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/kiko-veneno-2026.jpg",
@@ -5551,7 +5489,7 @@
    "date": "2027-02-28",
    "time": "",
    "venue": "Hotel NH Collection Gran Hotel de Zaragoza",
-   "price": "desde 18 €",
+   "price": "desde 19 €",
    "url": "https://feverup.com/m/151500",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/53777c04-1157-11f0-bc63-0ee885ccc32f.jpg",
    "first_seen": "2026-12-02"
@@ -6421,6 +6359,10 @@
    "first_seen": "2026-11-28",
    "also": [
     {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130638-barry-b/1806523200"
+    },
+    {
      "src": "Songkick",
      "url": "https://www.songkick.com/concerts/43515590-barry-b-at-oasis-club-teatro"
     }
@@ -6524,27 +6466,6 @@
    "price": "desde 12 €",
    "url": "https://conciertos.club/zaragoza/conciertos/130405-la-azotea",
    "img": "https://conciertos.club/doc/a/2024/a_laazotea.jpg",
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "cc-130638",
-   "src": "Conciertos.Club",
-   "title": "Barry B",
-   "artists": [
-    "Barry B"
-   ],
-   "genres": [
-    "Urbano y rap"
-   ],
-   "tags": [
-    "Urbana/Reggaeton/Trap"
-   ],
-   "date": "2027-04-02",
-   "time": "22:00",
-   "venue": "Oasis Club Teatro (Zaragoza)",
-   "price": "",
-   "url": "https://conciertos.club/zaragoza/conciertos/130638-barry-b",
-   "img": "https://conciertos.club/doc/a/2025/a_barryb.jpg",
    "first_seen": "2026-12-01"
   },
   {
@@ -6713,7 +6634,7 @@
    "date": "2027-04-09",
    "time": "22:00",
    "venue": "La Casa Del Loco (Zaragoza)",
-   "price": "desde 24.5 €",
+   "price": "desde 22 €",
    "url": "https://conciertos.club/zaragoza/conciertos/130477-mercedes-canas",
    "img": "https://doc.conciertos.club/doc/c/2027/mercedescana_20270409.jpg",
    "first_seen": "2026-12-01",
@@ -7204,10 +7125,13 @@
     "Metal y punk",
     "Electrónica"
    ],
-   "tags": [],
+   "tags": [
+    "Electrónica",
+    "Punk"
+   ],
    "date": "2027-04-30",
    "time": "21:30",
-   "venue": "Sala La Casa del Loco",
+   "venue": "Sala La Casa Del Loco",
    "price": "desde 19.8 €",
    "url": "https://www.laganzua.net/conciertos/nerve-agent-zaragoza-1017815",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/nerve-agent-2026.jpg",
@@ -7612,9 +7536,7 @@
     "Pop",
     "Indie"
    ],
-   "tags": [
-    "Indie Pop"
-   ],
+   "tags": [],
    "date": "2027-05-21",
    "time": "22:00",
    "venue": "Sala Oasis",
@@ -7623,6 +7545,10 @@
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/los-punsetes-2027.jpg",
    "first_seen": "2026-11-28",
    "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130654-los-punsetes"
+    },
     {
      "src": "Fever",
      "url": "https://feverup.com/m/677161"
@@ -7747,29 +7673,6 @@
    "url": "https://auditoriozaragoza.com/programacion/decimo-certamen-pop-rock-90s/",
    "img": "",
    "first_seen": "2026-12-02"
-  },
-  {
-   "id": "cc-130654",
-   "src": "Conciertos.Club",
-   "title": "Los Punsetes",
-   "artists": [
-    "Los Punsetes"
-   ],
-   "genres": [
-    "Rock",
-    "Pop",
-    "Indie"
-   ],
-   "tags": [
-    "Pop-rock/Indie"
-   ],
-   "date": "2027-05-22",
-   "time": "22:00",
-   "venue": "Oasis Club Teatro (Zaragoza)",
-   "price": "",
-   "url": "https://conciertos.club/zaragoza/conciertos/130654-los-punsetes",
-   "img": "https://conciertos.club/doc/a/2019/a_lospunsetes.jpg",
-   "first_seen": "2026-12-01"
   },
   {
    "id": "sk-43501686",
@@ -7976,7 +7879,9 @@
     "Rock",
     "Pop"
    ],
-   "tags": [],
+   "tags": [
+    "Pop Rock"
+   ],
    "date": "2027-06-12",
    "time": "21:00",
    "venue": "Pabellón Príncipe Felipe",
@@ -8007,10 +7912,7 @@
     "Indie",
     "Metal y punk"
    ],
-   "tags": [
-    "Indie Rock",
-    "Post Punk"
-   ],
+   "tags": [],
    "date": "2027-06-19",
    "time": "21:00",
    "venue": "Pabellón Príncipe Felipe",
@@ -8416,14 +8318,10 @@
     "Rock",
     "Metal y punk"
    ],
-   "tags": [
-    "Hard Rock",
-    "Metal",
-    "Heavy Metal"
-   ],
+   "tags": [],
    "date": "2027-11-12",
    "time": "21:00",
-   "venue": "Sala La Casa Del Loco",
+   "venue": "Sala La Casa del Loco",
    "price": "desde 27 €",
    "url": "https://www.laganzua.net/conciertos/tierra-santa-zaragoza-1017502",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/tierra-santa-2027.jpg",
