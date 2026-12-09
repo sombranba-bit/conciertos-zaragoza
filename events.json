@@ -1,38 +1,15 @@
 {
- "updated": "2026-12-08T19:03+00:00",
+ "updated": "2026-12-09T21:42+00:00",
  "sources": {
   "Agenda Zaragoza": 121,
-  "La Ganzúa": 86,
-  "Auditorio de Zaragoza": 66,
-  "Conciertos.Club": 181,
+  "La Ganzúa": 87,
+  "Auditorio de Zaragoza": 65,
+  "Conciertos.Club": 182,
   "Taquilla": 15,
   "Fever": 30,
-  "Songkick": 70
+  "Songkick": 71
  },
  "events": [
-  {
-   "id": "au-13771",
-   "src": "Auditorio de Zaragoza",
-   "title": "Los Músicos de su Alteza",
-   "artists": [
-    "Los Músicos de su Alteza"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "tags": [],
-   "date": "2026-12-08",
-   "time": "19:30",
-   "venue": "Auditorio de Zaragoza",
-   "price": "",
-   "url": "https://auditoriozaragoza.com/programacion/los-musicos-de-su-alteza-4/",
-   "img": "https://cdn-images.dzcdn.net/images/artist/7da6e5b2d89c574b4a13fd31c52e5eba/1000x1000-000000-80-0-0.jpg",
-   "first_seen": "2026-12-02",
-   "img_credit": {
-    "src": "Deezer",
-    "url": "https://www.deezer.com/artist/539412"
-   }
-  },
   {
    "id": "zgz-317491-317249",
    "src": "Agenda Zaragoza",
@@ -903,6 +880,26 @@
    "tags": []
   },
   {
+   "id": "sk-43562881",
+   "src": "Songkick",
+   "title": "Los Sara Fontán",
+   "artists": [
+    "Los Sara Fontán",
+    "Mejor sordo"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2026-12-17",
+   "time": "",
+   "venue": "AVV Arrebato",
+   "price": "",
+   "url": "https://www.songkick.com/concerts/43562881-los-sara-fontan-at-avv-arrebato",
+   "img": "https://images.sk-static.com/images/media/profile_images/artists/10010219/huge_avatar",
+   "first_seen": "2026-12-09"
+  },
+  {
    "id": "zgz-317568-317341",
    "src": "Agenda Zaragoza",
    "title": "MoliSSesion",
@@ -1641,7 +1638,7 @@
     "Otros"
    ],
    "date": "2026-12-23",
-   "time": "16:00",
+   "time": "11:00",
    "venue": "CaixaForum Zaragoza",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
@@ -1958,25 +1955,6 @@
    "tags": []
   },
   {
-   "id": "fv-788951-2026-12-27",
-   "src": "Fever",
-   "title": "Candlelight: Lo Mejor de Ludovico Einaudi",
-   "artists": [
-    "Candlelight: Lo Mejor de Ludovico Einaudi"
-   ],
-   "genres": [
-    "Candlelight"
-   ],
-   "tags": [],
-   "date": "2026-12-27",
-   "time": "18:00",
-   "venue": "Acuario de Zaragoza",
-   "price": "desde 24.5 €",
-   "url": "https://feverup.com/m/788951",
-   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/e03b23d8-1a9a-11f0-beec-c2689c0ee367.jpg",
-   "first_seen": "2026-12-02"
-  },
-  {
    "id": "zgz-317819-317679",
    "src": "Agenda Zaragoza",
    "title": "Somardas Comedy. Especial Fin de Año",
@@ -2053,6 +2031,25 @@
    "img": "",
    "first_seen": "2026-11-28",
    "tags": []
+  },
+  {
+   "id": "fv-788951-2026-12-27",
+   "src": "Fever",
+   "title": "Candlelight: Lo Mejor de Ludovico Einaudi",
+   "artists": [
+    "Candlelight: Lo Mejor de Ludovico Einaudi"
+   ],
+   "genres": [
+    "Candlelight"
+   ],
+   "tags": [],
+   "date": "2026-12-27",
+   "time": "20:00",
+   "venue": "Acuario de Zaragoza",
+   "price": "desde 24.5 €",
+   "url": "https://feverup.com/m/788951",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/e03b23d8-1a9a-11f0-beec-c2689c0ee367.jpg",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "fv-788949-2026-12-27",
@@ -2259,6 +2256,26 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317563",
    "img": "",
    "first_seen": "2026-11-28",
+   "tags": []
+  },
+  {
+   "id": "zgz-317895-317759",
+   "src": "Agenda Zaragoza",
+   "title": "Nochevieja Kroma en Zaragoza",
+   "artists": [
+    "Nochevieja Kroma"
+   ],
+   "genres": [
+    "Pop",
+    "Latina"
+   ],
+   "date": "2026-12-31",
+   "time": "",
+   "venue": "Sala López",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317895",
+   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/eb2ec786-04c4-4af9-9478-853a0ad2dcc7.jpeg",
+   "first_seen": "2026-12-09",
    "tags": []
   },
   {
@@ -2733,7 +2750,7 @@
    "date": "2027-01-10",
    "time": "21:00",
    "venue": "Hotel NH Collection Gran Hotel de Zaragoza",
-   "price": "desde 19 €",
+   "price": "desde 21.5 €",
    "url": "https://feverup.com/m/151500",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/53777c04-1157-11f0-bc63-0ee885ccc32f.jpg",
    "first_seen": "2026-12-02"
@@ -2831,7 +2848,7 @@
    ],
    "date": "2027-01-15",
    "time": "20:30",
-   "venue": "Sala La Lata De Bombillas",
+   "venue": "Sala La Lata de Bombillas",
    "price": "desde 16.5 €",
    "url": "https://www.laganzua.net/conciertos/axolotes-mexicanos-zaragoza-1018577",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/axolotes-mexicanos-2026.jpg",
@@ -3076,10 +3093,6 @@
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/funambulista-2026.jpg",
    "first_seen": "2026-11-28",
    "also": [
-    {
-     "src": "Agenda Zaragoza",
-     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317614"
-    },
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/130493-funambulista"
@@ -3728,11 +3741,12 @@
    ],
    "date": "2027-01-31",
    "time": "20:00",
-   "venue": "Sala Multiusos Auditorio De Zaragoza",
+   "venue": "Sala Multiusos Auditorio de Zaragoza",
    "price": "desde 26 €",
    "url": "https://www.laganzua.net/conciertos/molan-los-90-festival-zaragoza-zaragoza-1017840",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/molan-los-90-zaragoza-2027.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": []
   },
   {
    "id": "gz-1017875",
@@ -4257,6 +4271,29 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "gz-1019329",
+   "src": "La Ganzúa",
+   "title": "C Marí",
+   "artists": [
+    "C Marí"
+   ],
+   "genres": [
+    "Urbano y rap"
+   ],
+   "tags": [
+    "Urbana",
+    "Trap",
+    "Reggaetón"
+   ],
+   "date": "2027-02-10",
+   "time": "21:00",
+   "venue": "Sala Oasis",
+   "price": "",
+   "url": "https://www.laganzua.net/conciertos/c-mari-zaragoza-1019329",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/c-mari-2027.jpg",
+   "first_seen": "2026-12-09"
+  },
+  {
    "id": "gz-1018137",
    "src": "La Ganzúa",
    "title": "Kiko Veneno",
@@ -4268,10 +4305,14 @@
     "Pop",
     "Flamenco"
    ],
-   "tags": [],
+   "tags": [
+    "Pop Rock",
+    "Rumba",
+    "Flamenco Rock"
+   ],
    "date": "2027-02-12",
    "time": "20:00",
-   "venue": "Auditorio de Zaragoza - Sala Mozart",
+   "venue": "Auditorio De Zaragoza - Sala Mozart",
    "price": "desde 28 €",
    "url": "https://www.laganzua.net/conciertos/kiko-veneno-zaragoza-1018137",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/kiko-veneno-2026.jpg",
@@ -4680,10 +4721,7 @@
     "Indie",
     "Folk y autor"
    ],
-   "tags": [
-    "Indie Pop",
-    "Música de Autor"
-   ],
+   "tags": [],
    "date": "2027-02-19",
    "time": "22:00",
    "venue": "Sala Oasis",
@@ -5235,6 +5273,36 @@
    ]
   },
   {
+   "id": "gz-1018175",
+   "src": "La Ganzúa",
+   "title": "D.valentino",
+   "artists": [
+    "D.valentino"
+   ],
+   "genres": [
+    "Urbano y rap",
+    "Jazz, blues y soul"
+   ],
+   "tags": [],
+   "date": "2027-02-26",
+   "time": "21:00",
+   "venue": "Sala Multiusos Auditorio de Zaragoza",
+   "price": "desde 31 €",
+   "url": "https://www.laganzua.net/conciertos/d-valentino-zaragoza-1018175",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/dvalentino-2027.jpg",
+   "first_seen": "2026-12-06",
+   "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317644"
+    },
+    {
+     "src": "Auditorio de Zaragoza",
+     "url": "https://auditoriozaragoza.com/programacion/d-valentino/"
+    }
+   ]
+  },
+  {
    "id": "gz-1015980",
    "src": "La Ganzúa",
    "title": "Ginebras",
@@ -5267,39 +5335,6 @@
     {
      "src": "Songkick",
      "url": "https://www.songkick.com/concerts/43198473-ginebras-at-oasis-club-teatro"
-    }
-   ]
-  },
-  {
-   "id": "gz-1018175",
-   "src": "La Ganzúa",
-   "title": "D.valentino",
-   "artists": [
-    "D.valentino"
-   ],
-   "genres": [
-    "Urbano y rap",
-    "Jazz, blues y soul"
-   ],
-   "tags": [
-    "Urbana",
-    "Rhythm &amp; Blues"
-   ],
-   "date": "2027-02-26",
-   "time": "21:00",
-   "venue": "Sala Multiusos Auditorio De Zaragoza",
-   "price": "desde 31 €",
-   "url": "https://www.laganzua.net/conciertos/d-valentino-zaragoza-1018175",
-   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/dvalentino-2027.jpg",
-   "first_seen": "2026-12-06",
-   "also": [
-    {
-     "src": "Agenda Zaragoza",
-     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317644"
-    },
-    {
-     "src": "Auditorio de Zaragoza",
-     "url": "https://auditoriozaragoza.com/programacion/d-valentino/"
     }
    ]
   },
@@ -5391,6 +5426,43 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "gz-1018140",
+   "src": "La Ganzúa",
+   "title": "Rodrigo Cuevas",
+   "artists": [
+    "Rodrigo Cuevas"
+   ],
+   "genres": [
+    "Electrónica",
+    "Folk y autor"
+   ],
+   "tags": [
+    "Folk",
+    "Electrónica"
+   ],
+   "date": "2027-02-27",
+   "time": "21:00",
+   "venue": "Sala Multiusos Auditorio De Zaragoza",
+   "price": "desde 44 €",
+   "url": "https://www.laganzua.net/conciertos/rodrigo-cuevas-zaragoza-1018140",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/rodrigo-cuevas-2026.jpg",
+   "first_seen": "2026-12-07",
+   "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317645"
+    },
+    {
+     "src": "Auditorio de Zaragoza",
+     "url": "https://auditoriozaragoza.com/programacion/rodrigo-cuevas/"
+    },
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/123962-rodrigo-cuevas"
+    }
+   ]
+  },
+  {
    "id": "gz-1017032",
    "src": "La Ganzúa",
    "title": "Metrika",
@@ -5420,35 +5492,6 @@
     {
      "src": "Songkick",
      "url": "https://www.songkick.com/concerts/43408108-metrika-at-oasis-club-teatro"
-    }
-   ]
-  },
-  {
-   "id": "zgz-317645-317423",
-   "src": "Agenda Zaragoza",
-   "title": "RODRIGO CUEVAS. Inverfest",
-   "artists": [
-    "RODRIGO CUEVAS"
-   ],
-   "genres": [
-    "Folk y autor"
-   ],
-   "date": "2027-02-27",
-   "time": "21:00",
-   "venue": "Auditorio de Zaragoza Princesa Leonor",
-   "price": "desde 44 €",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317645",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/rodrigo_cuevas-1.png",
-   "first_seen": "2026-12-07",
-   "tags": [],
-   "also": [
-    {
-     "src": "Auditorio de Zaragoza",
-     "url": "https://auditoriozaragoza.com/programacion/rodrigo-cuevas/"
-    },
-    {
-     "src": "Conciertos.Club",
-     "url": "https://conciertos.club/zaragoza/conciertos/123962-rodrigo-cuevas"
     }
    ]
   },
@@ -5489,7 +5532,7 @@
    "date": "2027-02-28",
    "time": "",
    "venue": "Hotel NH Collection Gran Hotel de Zaragoza",
-   "price": "desde 19 €",
+   "price": "desde 21.5 €",
    "url": "https://feverup.com/m/151500",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/53777c04-1157-11f0-bc63-0ee885ccc32f.jpg",
    "first_seen": "2026-12-02"
@@ -6419,6 +6462,10 @@
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/zetazen-2027.jpg",
    "first_seen": "2026-11-28",
    "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/133477-zetazen"
+    },
     {
      "src": "Songkick",
      "url": "https://www.songkick.com/concerts/43511404-zetazen-at-sala-lopez"
@@ -7536,7 +7583,9 @@
     "Pop",
     "Indie"
    ],
-   "tags": [],
+   "tags": [
+    "Indie Pop"
+   ],
    "date": "2027-05-21",
    "time": "22:00",
    "venue": "Sala Oasis",
@@ -7912,7 +7961,10 @@
     "Indie",
     "Metal y punk"
    ],
-   "tags": [],
+   "tags": [
+    "Indie Rock",
+    "Post Punk"
+   ],
    "date": "2027-06-19",
    "time": "21:00",
    "venue": "Pabellón Príncipe Felipe",
@@ -8318,10 +8370,14 @@
     "Rock",
     "Metal y punk"
    ],
-   "tags": [],
+   "tags": [
+    "Hard Rock",
+    "Metal",
+    "Heavy Metal"
+   ],
    "date": "2027-11-12",
    "time": "21:00",
-   "venue": "Sala La Casa del Loco",
+   "venue": "Sala La Casa Del Loco",
    "price": "desde 27 €",
    "url": "https://www.laganzua.net/conciertos/tierra-santa-zaragoza-1017502",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/tierra-santa-2027.jpg",
