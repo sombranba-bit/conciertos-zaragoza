@@ -1,81 +1,15 @@
 {
- "updated": "2026-12-09T21:42+00:00",
+ "updated": "2026-12-10T23:30+00:00",
  "sources": {
-  "Agenda Zaragoza": 121,
-  "La Ganzúa": 87,
-  "Auditorio de Zaragoza": 65,
-  "Conciertos.Club": 182,
+  "Agenda Zaragoza": 123,
+  "La Ganzúa": null,
+  "Auditorio de Zaragoza": null,
+  "Conciertos.Club": 181,
   "Taquilla": 15,
   "Fever": 30,
   "Songkick": 71
  },
  "events": [
-  {
-   "id": "zgz-317491-317249",
-   "src": "Agenda Zaragoza",
-   "title": "Noche Flamenco",
-   "artists": [
-    "Noche Flamenco"
-   ],
-   "genres": [
-    "Flamenco"
-   ],
-   "date": "2026-12-09",
-   "time": "21:00",
-   "venue": "Sala Rock and Blues",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317491",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "cc-117395",
-   "src": "Conciertos.Club",
-   "title": "The Sadies",
-   "artists": [
-    "The Sadies"
-   ],
-   "genres": [
-    "Rock",
-    "Folk y autor"
-   ],
-   "tags": [
-    "Americana/Folk Rock/Country"
-   ],
-   "date": "2026-12-09",
-   "time": "21:00",
-   "venue": "La Lata de Bombillas (Zaragoza)",
-   "price": "",
-   "url": "https://conciertos.club/zaragoza/conciertos/117395-the-sadies",
-   "img": "https://conciertos.club/doc/c/2026/c_thesadies2611.jpg",
-   "first_seen": "2026-12-01",
-   "also": [
-    {
-     "src": "Songkick",
-     "url": "https://www.songkick.com/concerts/43224549-sadies-at-la-lata-de-bombillas"
-    }
-   ]
-  },
-  {
-   "id": "zgz-317517-317276",
-   "src": "Agenda Zaragoza",
-   "title": "Jam del Zorro",
-   "artists": [
-    "Jam del Zorro"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-10",
-   "time": "21:00",
-   "venue": "Sala Zeta",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317517",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
   {
    "id": "zgz-316668-316240",
    "src": "Agenda Zaragoza",
@@ -113,6 +47,27 @@
    "url": "https://feverup.com/m/474875",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/8d859624-90e0-11f1-a9d4-a233f6906938.jpg",
    "first_seen": "2026-12-02"
+  },
+  {
+   "id": "zgz-318067-317947",
+   "src": "Agenda Zaragoza",
+   "title": "Eva Mcbel",
+   "artists": [
+    "Eva Mcbel"
+   ],
+   "genres": [
+    "Pop",
+    "Indie",
+    "Folk y autor"
+   ],
+   "date": "2026-12-11",
+   "time": "20:00",
+   "venue": "Sala López",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/318067",
+   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/eva_mcbel_post_scaled_1.png",
+   "first_seen": "2026-12-10",
+   "tags": []
   },
   {
    "id": "zgz-317816-317674",
@@ -1584,6 +1539,25 @@
    "first_seen": "2026-12-03"
   },
   {
+   "id": "zgz-317749-317590",
+   "src": "Agenda Zaragoza",
+   "title": "Yo canto en familia a la Navidad",
+   "artists": [
+    "Yo canto en familia a la Navidad"
+   ],
+   "genres": [
+    "Navidad"
+   ],
+   "date": "2026-12-22",
+   "time": "17:30",
+   "venue": "CaixaForum Zaragoza",
+   "price": "4 €",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317749",
+   "img": "",
+   "first_seen": "2026-12-10",
+   "tags": []
+  },
+  {
    "id": "zgz-308306-306487",
    "src": "Agenda Zaragoza",
    "title": "El Lago de los Cisnes",
@@ -1600,6 +1574,25 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/308306",
    "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/el_lago_de_los_cisnesh.png",
    "first_seen": "2026-11-28",
+   "tags": []
+  },
+  {
+   "id": "zgz-317498-317256",
+   "src": "Agenda Zaragoza",
+   "title": "Con V De Voz",
+   "artists": [
+    "Con V De Voz"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "date": "2026-12-22",
+   "time": "20:00",
+   "venue": "Sala Rock and Blues",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317498",
+   "img": "",
+   "first_seen": "2026-12-10",
    "tags": []
   },
   {
@@ -1638,7 +1631,7 @@
     "Otros"
    ],
    "date": "2026-12-23",
-   "time": "11:00",
+   "time": "16:00",
    "venue": "CaixaForum Zaragoza",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
@@ -2298,6 +2291,25 @@
    "tags": []
   },
   {
+   "id": "zgz-317727-317585",
+   "src": "Agenda Zaragoza",
+   "title": "La aldea del sol",
+   "artists": [
+    "La aldea del sol"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "date": "2027-01-02",
+   "time": "11:00",
+   "venue": "CaixaForum Zaragoza",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
+   "img": "",
+   "first_seen": "2026-11-30",
+   "tags": []
+  },
+  {
    "id": "zgz-317565-317334",
    "src": "Agenda Zaragoza",
    "title": "Vermuticº Swing de Año Nuevo",
@@ -2314,25 +2326,6 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317565",
    "img": "",
    "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317727-317585",
-   "src": "Agenda Zaragoza",
-   "title": "La aldea del sol",
-   "artists": [
-    "La aldea del sol"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2027-01-02",
-   "time": "16:00",
-   "venue": "CaixaForum Zaragoza",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
-   "img": "",
-   "first_seen": "2026-11-30",
    "tags": []
   },
   {
@@ -2794,10 +2787,6 @@
    "tags": [],
    "also": [
     {
-     "src": "Auditorio de Zaragoza",
-     "url": "https://auditoriozaragoza.com/programacion/pancho-varona/"
-    },
-    {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/130423-pancho-varona"
     }
@@ -3100,6 +3089,10 @@
     {
      "src": "Taquilla",
      "url": "https://www.taquilla.com/entradas/funambulista"
+    },
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317614"
     }
    ]
   },
@@ -4291,7 +4284,13 @@
    "price": "",
    "url": "https://www.laganzua.net/conciertos/c-mari-zaragoza-1019329",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/c-mari-2027.jpg",
-   "first_seen": "2026-12-09"
+   "first_seen": "2026-12-09",
+   "also": [
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43567122-c-mari-at-oasis-club-teatro"
+    }
+   ]
   },
   {
    "id": "gz-1018137",
@@ -7884,13 +7883,7 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/315810",
    "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/albaneseh.png",
    "first_seen": "2026-11-28",
-   "tags": [],
-   "also": [
-    {
-     "src": "Auditorio de Zaragoza",
-     "url": "https://auditoriozaragoza.com/programacion/federico-albanese/"
-    }
-   ]
+   "tags": []
   },
   {
    "id": "au-14049",
