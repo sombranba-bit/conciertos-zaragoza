@@ -307,6 +307,11 @@
   "t": "2026-12-02",
   "v": 2
  },
+ "eseoscuroobjetodeldeseo": {
+  "img": null,
+  "t": "2026-12-11",
+  "v": 2
+ },
  "fedh": {
   "img": null,
   "t": "2026-11-30",
@@ -363,6 +368,11 @@
   "t": "2026-11-30",
   "v": 2
  },
+ "himnoalanoche": {
+  "img": null,
+  "t": "2026-12-11",
+  "v": 2
+ },
  "hogarextremeno": {
   "img": null,
   "t": "2026-11-30",
@@ -376,6 +386,11 @@
  "iberotango": {
   "img": null,
   "t": "2026-12-02",
+  "v": 2
+ },
+ "invitacionalviaje": {
+  "img": null,
+  "t": "2026-12-11",
   "v": 2
  },
  "jambass": {
@@ -809,6 +824,12 @@
  "toifelthal": {
   "img": null,
   "t": "2026-11-30",
+  "v": 2
+ },
+ "totaleclipse": {
+  "img": "https://cdn-images.dzcdn.net/images/artist/d7fb252b032690666f60062d6ed1163c/1000x1000-000000-80-0-0.jpg",
+  "link": "https://www.deezer.com/artist/426254",
+  "t": "2026-12-11",
   "v": 2
  },
  "tote": {
