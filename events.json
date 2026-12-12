@@ -1,34 +1,15 @@
 {
- "updated": "2026-12-11T23:56+00:00",
+ "updated": "2026-12-12T22:44+00:00",
  "sources": {
-  "Agenda Zaragoza": 116,
+  "Agenda Zaragoza": 115,
   "La Ganzúa": 89,
   "Auditorio de Zaragoza": 70,
   "Conciertos.Club": 176,
-  "Taquilla": 14,
-  "Fever": 34,
-  "Songkick": 73
+  "Taquilla": 15,
+  "Fever": 37,
+  "Songkick": 74
  },
  "events": [
-  {
-   "id": "zgz-317568-317340",
-   "src": "Agenda Zaragoza",
-   "title": "MoliSSesion",
-   "artists": [
-    "MoliSSesion"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-11",
-   "time": "20:00",
-   "venue": "",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317568",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
   {
    "id": "zgz-317820-317681",
    "src": "Agenda Zaragoza",
@@ -81,7 +62,7 @@
    "date": "2026-12-12",
    "time": "20:00",
    "venue": "Moliner 7 (Zaragoza)",
-   "price": "desde 10 €",
+   "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317573",
    "img": "",
    "first_seen": "2026-11-28",
@@ -109,7 +90,7 @@
    "date": "2026-12-12",
    "time": "20:00",
    "venue": "Sala López (Zaragoza)",
-   "price": "desde 25.45 €",
+   "price": "",
    "url": "https://conciertos.club/zaragoza/conciertos/119561-el-chojin",
    "img": "https://doc.conciertos.club/doc/c/2026/2026-9-25-concierto-de-el-chojin-en-bilbao-gira-balance-220261212.jpg",
    "first_seen": "2026-12-01"
@@ -143,6 +124,10 @@
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/114264-bunbury"
+    },
+    {
+     "src": "Taquilla",
+     "url": "https://www.taquilla.com/entradas/enrique-bunbury"
     },
     {
      "src": "Songkick",
@@ -1374,7 +1359,7 @@
     "Otros"
    ],
    "date": "2026-12-23",
-   "time": "11:00",
+   "time": "16:00",
    "venue": "CaixaForum Zaragoza",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
@@ -1767,25 +1752,6 @@
    "img": "",
    "first_seen": "2026-11-28",
    "tags": []
-  },
-  {
-   "id": "fv-788951-2026-12-27",
-   "src": "Fever",
-   "title": "Candlelight: Lo Mejor de Ludovico Einaudi",
-   "artists": [
-    "Candlelight: Lo Mejor de Ludovico Einaudi"
-   ],
-   "genres": [
-    "Candlelight"
-   ],
-   "tags": [],
-   "date": "2026-12-27",
-   "time": "20:00",
-   "venue": "Acuario de Zaragoza",
-   "price": "desde 24.5 €",
-   "url": "https://feverup.com/m/788951",
-   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/e03b23d8-1a9a-11f0-beec-c2689c0ee367.jpg",
-   "first_seen": "2026-12-02"
   },
   {
    "id": "fv-788949-2026-12-27",
@@ -2710,7 +2676,7 @@
    ],
    "date": "2027-01-16",
    "time": "21:00",
-   "venue": "Sala Multiusos Auditorio de Zaragoza",
+   "venue": "Sala Multiusos Auditorio De Zaragoza",
    "price": "desde 27.5 €",
    "url": "https://www.laganzua.net/conciertos/sho-hai-zaragoza-1018130",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/sho-hai-2026.jpg",
@@ -3305,6 +3271,25 @@
    ]
   },
   {
+   "id": "fv-609818-2027-01-30",
+   "src": "Fever",
+   "title": "Candlelight: El Señor de los Anillos",
+   "artists": [
+    "Candlelight: El Señor de los Anillos"
+   ],
+   "genres": [
+    "Candlelight"
+   ],
+   "tags": [],
+   "date": "2027-01-30",
+   "time": "18:00",
+   "venue": "Iglesia - Colegio Escuelas Pías",
+   "price": "desde 20 €",
+   "url": "https://feverup.com/m/609818",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/6e89eade-c92d-11f0-ab44-1e339e1eaa9a.jpg",
+   "first_seen": "2026-12-12"
+  },
+  {
    "id": "cc-119336",
    "src": "Conciertos.Club",
    "title": "Carmen 113",
@@ -3351,6 +3336,39 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "gz-1016647",
+   "src": "La Ganzúa",
+   "title": "Levitants",
+   "artists": [
+    "Levitants"
+   ],
+   "genres": [
+    "Rock",
+    "Metal y punk"
+   ],
+   "tags": [
+    "Dark Rock",
+    "Post Punk"
+   ],
+   "date": "2027-01-30",
+   "time": "21:00",
+   "venue": "Sala La Lata De Bombillas",
+   "price": "desde 17.6 €",
+   "url": "https://www.laganzua.net/conciertos/levitants-zaragoza-1016647",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/the-levitants-2026.jpg",
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/124139-levitants"
+    },
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43289857-levitants-at-la-lata-de-bombillas"
+    }
+   ]
+  },
+  {
    "id": "gz-1018904",
    "src": "La Ganzúa",
    "title": "Elyella",
@@ -3381,43 +3399,6 @@
     {
      "src": "Songkick",
      "url": "https://www.songkick.com/concerts/43466660-elyella-at-oasis-club-teatro"
-    }
-   ]
-  },
-  {
-   "id": "gz-1016647",
-   "src": "La Ganzúa",
-   "title": "Levitants",
-   "artists": [
-    "Levitants"
-   ],
-   "genres": [
-    "Rock",
-    "Metal y punk"
-   ],
-   "tags": [
-    "Dark Rock",
-    "Post Punk"
-   ],
-   "date": "2027-01-30",
-   "time": "21:00",
-   "venue": "Sala La Lata De Bombillas",
-   "price": "desde 17.6 €",
-   "url": "https://www.laganzua.net/conciertos/levitants-zaragoza-1016647",
-   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/the-levitants-2026.jpg",
-   "first_seen": "2026-11-28",
-   "also": [
-    {
-     "src": "Conciertos.Club",
-     "url": "https://conciertos.club/zaragoza/conciertos/124139-levitants"
-    },
-    {
-     "src": "Taquilla",
-     "url": "https://www.taquilla.com/entradas/the-levitants"
-    },
-    {
-     "src": "Songkick",
-     "url": "https://www.songkick.com/concerts/43289857-levitants-at-la-lata-de-bombillas"
     }
    ]
   },
@@ -3625,6 +3606,25 @@
    "first_seen": "2026-12-02"
   },
   {
+   "id": "fv-481765-2027-02-05",
+   "src": "Fever",
+   "title": "La Cena Criminal",
+   "artists": [
+    "La Cena Criminal"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-02-05",
+   "time": "20:00",
+   "venue": "Aura Restaurante",
+   "price": "desde 89.9 €",
+   "url": "https://feverup.com/m/481765",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/9b3716b6-a041-11f0-972a-6af48f4b5d8b.png",
+   "first_seen": "2026-12-12"
+  },
+  {
    "id": "gz-1018135",
    "src": "La Ganzúa",
    "title": "Tanxugueiras",
@@ -3657,6 +3657,10 @@
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/130498-tanxugueiras"
+    },
+    {
+     "src": "Taquilla",
+     "url": "https://www.taquilla.com/entradas/tanxugueiras"
     }
    ]
   },
@@ -5157,6 +5161,10 @@
     {
      "src": "Fever",
      "url": "https://feverup.com/m/796837"
+    },
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43571992-adam-cohen-at-auditorio-de-zaragoza"
     }
    ]
   },
@@ -5248,35 +5256,6 @@
    "first_seen": "2026-12-01"
   },
   {
-   "id": "gz-1017032",
-   "src": "La Ganzúa",
-   "title": "Metrika",
-   "artists": [
-    "Metrika"
-   ],
-   "genres": [
-    "Urbano y rap"
-   ],
-   "tags": [],
-   "date": "2027-02-27",
-   "time": "21:00",
-   "venue": "Sala Oasis",
-   "price": "desde 24 €",
-   "url": "https://www.laganzua.net/conciertos/metrika-zaragoza-1017032",
-   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/metrika-2027.jpg",
-   "first_seen": "2026-11-28",
-   "also": [
-    {
-     "src": "Conciertos.Club",
-     "url": "https://conciertos.club/zaragoza/conciertos/130358-metrika"
-    },
-    {
-     "src": "Songkick",
-     "url": "https://www.songkick.com/concerts/43408108-metrika-at-oasis-club-teatro"
-    }
-   ]
-  },
-  {
    "id": "gz-1018140",
    "src": "La Ganzúa",
    "title": "Rodrigo Cuevas",
@@ -5310,6 +5289,39 @@
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/123962-rodrigo-cuevas"
+    }
+   ]
+  },
+  {
+   "id": "gz-1017032",
+   "src": "La Ganzúa",
+   "title": "Metrika",
+   "artists": [
+    "Metrika"
+   ],
+   "genres": [
+    "Urbano y rap"
+   ],
+   "tags": [
+    "Urbana",
+    "Reguetón",
+    "Trap"
+   ],
+   "date": "2027-02-27",
+   "time": "21:00",
+   "venue": "Sala Oasis",
+   "price": "desde 24 €",
+   "url": "https://www.laganzua.net/conciertos/metrika-zaragoza-1017032",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/metrika-2027.jpg",
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130358-metrika"
+    },
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43408108-metrika-at-oasis-club-teatro"
     }
    ]
   },
@@ -5717,6 +5729,25 @@
    "url": "https://conciertos.club/zaragoza/conciertos/130482-mafalda-cardenal",
    "img": "https://doc.conciertos.club/doc/c/2027/mafaldacarde_20270306.jpg",
    "first_seen": "2026-12-01"
+  },
+  {
+   "id": "fv-481765-2027-03-06",
+   "src": "Fever",
+   "title": "La Cena Criminal",
+   "artists": [
+    "La Cena Criminal"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-03-06",
+   "time": "",
+   "venue": "Aura Restaurante",
+   "price": "desde 89.9 €",
+   "url": "https://feverup.com/m/481765",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/9b3716b6-a041-11f0-972a-6af48f4b5d8b.png",
+   "first_seen": "2026-12-12"
   },
   {
    "id": "au-14174",
@@ -6314,10 +6345,7 @@
    "genres": [
     "Urbano y rap"
    ],
-   "tags": [
-    "Urbana",
-    "HipHop Rap"
-   ],
+   "tags": [],
    "date": "2027-04-02",
    "time": "20:30",
    "venue": "Sala López",
@@ -7160,6 +7188,25 @@
    ]
   },
   {
+   "id": "fv-481765-2027-04-30",
+   "src": "Fever",
+   "title": "La Cena Criminal",
+   "artists": [
+    "La Cena Criminal"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-04-30",
+   "time": "",
+   "venue": "Aura Restaurante",
+   "price": "desde 89.9 €",
+   "url": "https://feverup.com/m/481765",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/9b3716b6-a041-11f0-972a-6af48f4b5d8b.png",
+   "first_seen": "2026-12-12"
+  },
+  {
    "id": "au-13825",
    "src": "Auditorio de Zaragoza",
    "title": "Diego Ramos. Homenaje A Julio Iglesias.",
@@ -7614,11 +7661,15 @@
    "date": "2027-05-22",
    "time": "20:00",
    "venue": "Sala Multiusos Auditorio De Zaragoza",
-   "price": "",
+   "price": "desde 49.5 €",
    "url": "https://www.laganzua.net/conciertos/stratovarius-zaragoza-1018537",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/stratovarius-2027g.jpg",
    "first_seen": "2026-11-28",
    "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/128825-mago-de-oz-obus-stratovarius"
+    },
     {
      "src": "Songkick",
      "url": "https://www.songkick.com/festivals/1034-rock/id/43540032-rock-festival-2027"
@@ -7636,20 +7687,18 @@
     "Rock",
     "Metal y punk"
    ],
-   "tags": [],
+   "tags": [
+    "Hard Rock",
+    "Metal",
+    "Heaqvy Metal"
+   ],
    "date": "2027-05-22",
    "time": "20:30",
-   "venue": "Sala Multiusos Auditorio de Zaragoza",
+   "venue": "Sala Multiusos Auditorio De Zaragoza",
    "price": "desde 49.5 €",
    "url": "https://www.laganzua.net/conciertos/mago-de-oz-stratovarius-obus-zaragoza-1017692",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/certamen-pop-rock-zaragoza-2027.jpg",
-   "first_seen": "2026-11-28",
-   "also": [
-    {
-     "src": "Conciertos.Club",
-     "url": "https://conciertos.club/zaragoza/conciertos/128825-mago-de-oz-obus-stratovarius"
-    }
-   ]
+   "first_seen": "2026-11-28"
   },
   {
    "id": "au-14070",
@@ -8351,11 +8400,7 @@
    "genres": [
     "Urbano y rap"
    ],
-   "tags": [
-    "Urbana",
-    "HipHop Rap",
-    "Trap"
-   ],
+   "tags": [],
    "date": "2027-11-12",
    "time": "22:00",
    "venue": "Sala Oasis",
