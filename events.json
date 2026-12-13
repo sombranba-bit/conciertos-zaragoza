@@ -1,286 +1,15 @@
 {
- "updated": "2026-12-12T22:44+00:00",
+ "updated": "2026-12-13T22:14+00:00",
  "sources": {
-  "Agenda Zaragoza": 115,
+  "Agenda Zaragoza": 103,
   "La Ganzúa": 89,
   "Auditorio de Zaragoza": 70,
-  "Conciertos.Club": 176,
-  "Taquilla": 15,
-  "Fever": 37,
-  "Songkick": 74
+  "Conciertos.Club": 172,
+  "Taquilla": 14,
+  "Fever": 33,
+  "Songkick": 72
  },
  "events": [
-  {
-   "id": "zgz-317820-317681",
-   "src": "Agenda Zaragoza",
-   "title": "Juako Malavirgen y Marcos Mas",
-   "artists": [
-    "Juako Malavirgen y Marcos Mas"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-12",
-   "time": "18:00",
-   "venue": "Belushi Club de Comedia",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317820",
-   "img": "",
-   "first_seen": "2026-12-01",
-   "tags": []
-  },
-  {
-   "id": "zgz-317817-317675",
-   "src": "Agenda Zaragoza",
-   "title": "Ruido",
-   "artists": [
-    "Ruido"
-   ],
-   "genres": [
-    "Rock",
-    "Pop"
-   ],
-   "date": "2026-12-12",
-   "time": "20:00",
-   "venue": "Sala El refugio del crápula.",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317817",
-   "img": "",
-   "first_seen": "2026-12-01",
-   "tags": []
-  },
-  {
-   "id": "zgz-317573-317345",
-   "src": "Agenda Zaragoza",
-   "title": "Semohe + banda",
-   "artists": [
-    "Semohe"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-12",
-   "time": "20:00",
-   "venue": "Moliner 7 (Zaragoza)",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317573",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": [],
-   "also": [
-    {
-     "src": "Conciertos.Club",
-     "url": "https://conciertos.club/zaragoza/conciertos/130467-semohe"
-    }
-   ]
-  },
-  {
-   "id": "cc-119561",
-   "src": "Conciertos.Club",
-   "title": "El Chojín",
-   "artists": [
-    "El Chojín"
-   ],
-   "genres": [
-    "Urbano y rap"
-   ],
-   "tags": [
-    "Hip-Hop"
-   ],
-   "date": "2026-12-12",
-   "time": "20:00",
-   "venue": "Sala López (Zaragoza)",
-   "price": "",
-   "url": "https://conciertos.club/zaragoza/conciertos/119561-el-chojin",
-   "img": "https://doc.conciertos.club/doc/c/2026/2026-9-25-concierto-de-el-chojin-en-bilbao-gira-balance-220261212.jpg",
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "gz-1014963",
-   "src": "La Ganzúa",
-   "title": "Bunbury",
-   "artists": [
-    "Bunbury"
-   ],
-   "genres": [
-    "Rock",
-    "Pop"
-   ],
-   "tags": [
-    "Pop Rock"
-   ],
-   "date": "2026-12-12",
-   "time": "20:30",
-   "venue": "Pabellón Príncipe Felipe",
-   "price": "desde 55 €",
-   "url": "https://www.laganzua.net/conciertos/bunbury-zaragoza-1014963",
-   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/bunbury-2026.jpg",
-   "first_seen": "2026-11-28",
-   "also": [
-    {
-     "src": "Agenda Zaragoza",
-     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/308165"
-    },
-    {
-     "src": "Conciertos.Club",
-     "url": "https://conciertos.club/zaragoza/conciertos/114264-bunbury"
-    },
-    {
-     "src": "Taquilla",
-     "url": "https://www.taquilla.com/entradas/enrique-bunbury"
-    },
-    {
-     "src": "Songkick",
-     "url": "https://www.songkick.com/concerts/43030538-bunbury-at-pabellon-principe-felipe"
-    }
-   ]
-  },
-  {
-   "id": "zgz-317587-317359",
-   "src": "Agenda Zaragoza",
-   "title": "Boltancheros",
-   "artists": [
-    "Boltancheros"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-12",
-   "time": "20:30",
-   "venue": "Sala La Campana Underground",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317587",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317582-317354",
-   "src": "Agenda Zaragoza",
-   "title": "Surströmming + Eli Lovis + Aethernus Fire",
-   "artists": [
-    "Surströmming",
-    "Eli Lovis",
-    "Aethernus Fire"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-12",
-   "time": "20:30",
-   "venue": "Sala Utopía",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317582",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "cc-116377",
-   "src": "Conciertos.Club",
-   "title": "Apartamentos Acapulco",
-   "artists": [
-    "Apartamentos Acapulco"
-   ],
-   "genres": [
-    "Rock",
-    "Pop",
-    "Indie"
-   ],
-   "tags": [
-    "Pop-rock/Indie"
-   ],
-   "date": "2026-12-12",
-   "time": "20:30",
-   "venue": "La Lata de Bombillas (Zaragoza)",
-   "price": "",
-   "url": "https://conciertos.club/zaragoza/conciertos/116377-apartamentos-acapulco",
-   "img": "https://conciertos.club/doc/a/2024/a_apartamentosacapulco.jpg",
-   "first_seen": "2026-12-01",
-   "also": [
-    {
-     "src": "Songkick",
-     "url": "https://www.songkick.com/concerts/43017135-apartamentos-acapulco-at-la-lata-de-bombillas"
-    }
-   ]
-  },
-  {
-   "id": "zgz-317821-317682",
-   "src": "Agenda Zaragoza",
-   "title": "Felipe Mateos",
-   "artists": [
-    "Felipe Mateos"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-12",
-   "time": "21:00",
-   "venue": "Belushi Club de Comedia",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317821",
-   "img": "",
-   "first_seen": "2026-12-01",
-   "tags": []
-  },
-  {
-   "id": "zgz-317535-317294",
-   "src": "Agenda Zaragoza",
-   "title": "Marcü + Direi",
-   "artists": [
-    "Marcü",
-    "Direi"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-12",
-   "time": "21:00",
-   "venue": "Sala Creedence",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317535",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317519-317278",
-   "src": "Agenda Zaragoza",
-   "title": "Días Alternos",
-   "artists": [
-    "Días Alternos"
-   ],
-   "genres": [
-    "Electrónica"
-   ],
-   "date": "2026-12-12",
-   "time": "21:00",
-   "venue": "Sala Zeta",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317519",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317509-317268",
-   "src": "Agenda Zaragoza",
-   "title": "FEDH",
-   "artists": [
-    "FEDH"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-12",
-   "time": "21:00",
-   "venue": "Sala La Ley Seca",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317509",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
   {
    "id": "zgz-317536-317295",
    "src": "Agenda Zaragoza",
@@ -322,25 +51,6 @@
     "src": "Deezer",
     "url": "https://www.deezer.com/artist/169342307"
    }
-  },
-  {
-   "id": "fv-781292-2026-12-13",
-   "src": "Fever",
-   "title": "Candlelight: Lo Mejor de Hans Zimmer",
-   "artists": [
-    "Candlelight: Lo Mejor de Hans Zimmer"
-   ],
-   "genres": [
-    "Candlelight"
-   ],
-   "tags": [],
-   "date": "2026-12-13",
-   "time": "18:30",
-   "venue": "Acuario de Zaragoza",
-   "price": "desde 22.5 €",
-   "url": "https://feverup.com/m/781292",
-   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/5c755a1c-0b29-11f0-827c-a2cfe8261701.jpg",
-   "first_seen": "2026-12-02"
   },
   {
    "id": "zgz-317723-317553",
@@ -402,7 +112,7 @@
    "date": "2026-12-13",
    "time": "19:30",
    "venue": "El Corazón Verde (Zaragoza)",
-   "price": "desde 12 €",
+   "price": "",
    "url": "https://conciertos.club/zaragoza/conciertos/130468-the-soulful-trio",
    "img": "https://doc.conciertos.club/doc/c/2026/thesoulfultr_20261213.jpg",
    "first_seen": "2026-12-01"
@@ -463,7 +173,7 @@
    "venue": "Auditorio de Zaragoza Princesa Leonor",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317256",
-   "img": "",
+   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -482,7 +192,7 @@
    "venue": "Auditorio de Zaragoza Princesa Leonor",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317259",
-   "img": "",
+   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
    "first_seen": "2026-11-28",
    "tags": []
   },
@@ -1188,6 +898,25 @@
    }
   },
   {
+   "id": "fv-781292-2026-12-20",
+   "src": "Fever",
+   "title": "Candlelight: Lo Mejor de Hans Zimmer",
+   "artists": [
+    "Candlelight: Lo Mejor de Hans Zimmer"
+   ],
+   "genres": [
+    "Candlelight"
+   ],
+   "tags": [],
+   "date": "2026-12-20",
+   "time": "22:00",
+   "venue": "Acuario de Zaragoza",
+   "price": "desde 22.5 €",
+   "url": "https://feverup.com/m/781292",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/5c755a1c-0b29-11f0-827c-a2cfe8261701.jpg",
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "fv-785612-2026-12-20",
    "src": "Fever",
    "title": "Candlelight: Clásicos Navideños",
@@ -1206,25 +935,6 @@
    "price": "desde 22 €",
    "url": "https://feverup.com/m/785612",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/52a3d270-3f95-11f0-8e93-ca060e10daed.jpg",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "fv-781292-2026-12-20",
-   "src": "Fever",
-   "title": "Candlelight: Lo Mejor de Hans Zimmer",
-   "artists": [
-    "Candlelight: Lo Mejor de Hans Zimmer"
-   ],
-   "genres": [
-    "Candlelight"
-   ],
-   "tags": [],
-   "date": "2026-12-20",
-   "time": "",
-   "venue": "Acuario de Zaragoza",
-   "price": "desde 22.5 €",
-   "url": "https://feverup.com/m/781292",
-   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/5c755a1c-0b29-11f0-827c-a2cfe8261701.jpg",
    "first_seen": "2026-12-02"
   },
   {
@@ -1359,7 +1069,7 @@
     "Otros"
    ],
    "date": "2026-12-23",
-   "time": "16:00",
+   "time": "11:00",
    "venue": "CaixaForum Zaragoza",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
@@ -1407,25 +1117,6 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317523",
    "img": "",
    "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317930-317801",
-   "src": "Agenda Zaragoza",
-   "title": "Ramiro Vergaz. White Bottom",
-   "artists": [
-    "Ramiro Vergaz"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-26",
-   "time": "12:00",
-   "venue": "Andador Ignacio Menaya Reinoso. Almozara",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317930",
-   "img": "",
-   "first_seen": "2026-12-04",
    "tags": []
   },
   {
@@ -1489,25 +1180,6 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
    "img": "",
    "first_seen": "2026-11-30",
-   "tags": []
-  },
-  {
-   "id": "zgz-317930-317837",
-   "src": "Agenda Zaragoza",
-   "title": "Ramiro Vergaz. White Bottom",
-   "artists": [
-    "Ramiro Vergaz"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-26",
-   "time": "17:30",
-   "venue": "Plaza del Castillo (Casetas)",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317930",
-   "img": "",
-   "first_seen": "2026-12-04",
    "tags": []
   },
   {
@@ -2000,6 +1672,25 @@
    "tags": []
   },
   {
+   "id": "zgz-317727-317585",
+   "src": "Agenda Zaragoza",
+   "title": "La aldea del sol",
+   "artists": [
+    "La aldea del sol"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "date": "2027-01-02",
+   "time": "11:00",
+   "venue": "CaixaForum Zaragoza",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
+   "img": "",
+   "first_seen": "2026-11-30",
+   "tags": []
+  },
+  {
    "id": "zgz-317565-317334",
    "src": "Agenda Zaragoza",
    "title": "Vermuticº Swing de Año Nuevo",
@@ -2016,25 +1707,6 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317565",
    "img": "",
    "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317727-317585",
-   "src": "Agenda Zaragoza",
-   "title": "La aldea del sol",
-   "artists": [
-    "La aldea del sol"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2027-01-02",
-   "time": "16:00",
-   "venue": "CaixaForum Zaragoza",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
-   "img": "",
-   "first_seen": "2026-11-30",
    "tags": []
   },
   {
@@ -2676,7 +2348,7 @@
    ],
    "date": "2027-01-16",
    "time": "21:00",
-   "venue": "Sala Multiusos Auditorio De Zaragoza",
+   "venue": "Sala Multiusos Auditorio de Zaragoza",
    "price": "desde 27.5 €",
    "url": "https://www.laganzua.net/conciertos/sho-hai-zaragoza-1018130",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/sho-hai-2026.jpg",
@@ -3284,7 +2956,7 @@
    "date": "2027-01-30",
    "time": "18:00",
    "venue": "Iglesia - Colegio Escuelas Pías",
-   "price": "desde 20 €",
+   "price": "desde 22 €",
    "url": "https://feverup.com/m/609818",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/6e89eade-c92d-11f0-ab44-1e339e1eaa9a.jpg",
    "first_seen": "2026-12-12"
@@ -3606,25 +3278,6 @@
    "first_seen": "2026-12-02"
   },
   {
-   "id": "fv-481765-2027-02-05",
-   "src": "Fever",
-   "title": "La Cena Criminal",
-   "artists": [
-    "La Cena Criminal"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "tags": [],
-   "date": "2027-02-05",
-   "time": "20:00",
-   "venue": "Aura Restaurante",
-   "price": "desde 89.9 €",
-   "url": "https://feverup.com/m/481765",
-   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/9b3716b6-a041-11f0-972a-6af48f4b5d8b.png",
-   "first_seen": "2026-12-12"
-  },
-  {
    "id": "gz-1018135",
    "src": "La Ganzúa",
    "title": "Tanxugueiras",
@@ -3809,6 +3462,36 @@
    ]
   },
   {
+   "id": "gz-1018443",
+   "src": "La Ganzúa",
+   "title": "Niños",
+   "artists": [
+    "Niños"
+   ],
+   "genres": [
+    "Rock",
+    "Pop"
+   ],
+   "tags": [],
+   "date": "2027-02-06",
+   "time": "21:00",
+   "venue": "Sala La Lata de Bombillas",
+   "price": "desde 16.5 €",
+   "url": "https://www.laganzua.net/conciertos/ninos-zaragoza-1018443",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/ninos-2027.jpg",
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Agenda Zaragoza",
+     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317629"
+    },
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43451635-ninos-bravos-at-la-lata-de-bombillas"
+    }
+   ]
+  },
+  {
    "id": "gz-1018136",
    "src": "La Ganzúa",
    "title": "Puño Dragón",
@@ -3841,39 +3524,6 @@
     {
      "src": "Songkick",
      "url": "https://www.songkick.com/concerts/43456048-puno-dragon-at-teatro-de-las-esquinas"
-    }
-   ]
-  },
-  {
-   "id": "gz-1018443",
-   "src": "La Ganzúa",
-   "title": "Niños",
-   "artists": [
-    "Niños"
-   ],
-   "genres": [
-    "Rock",
-    "Pop"
-   ],
-   "tags": [
-    "Pop Rock",
-    "Garaje Pop"
-   ],
-   "date": "2027-02-06",
-   "time": "21:00",
-   "venue": "Sala La Lata De Bombillas",
-   "price": "desde 16.5 €",
-   "url": "https://www.laganzua.net/conciertos/ninos-zaragoza-1018443",
-   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/ninos-2027.jpg",
-   "first_seen": "2026-11-28",
-   "also": [
-    {
-     "src": "Agenda Zaragoza",
-     "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317629"
-    },
-    {
-     "src": "Songkick",
-     "url": "https://www.songkick.com/concerts/43451635-ninos-bravos-at-la-lata-de-bombillas"
     }
    ]
   },
@@ -5149,18 +4799,18 @@
    "date": "2027-02-26",
    "time": "21:00",
    "venue": "Auditorio de Zaragoza",
-   "price": "desde 113 €",
+   "price": "desde 50 €",
    "url": "https://auditoriozaragoza.com/programacion/adam-cohen/",
-   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/b048db12-8117-4a74-a1d9-9ff51fe7b08c.png",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/eb81ddd6-e983-44c1-8b5a-4b46a3fa03af.png",
    "first_seen": "2026-12-11",
    "also": [
     {
      "src": "Fever",
-     "url": "https://feverup.com/m/796844"
+     "url": "https://feverup.com/m/796837"
     },
     {
      "src": "Fever",
-     "url": "https://feverup.com/m/796837"
+     "url": "https://feverup.com/m/796844"
     },
     {
      "src": "Songkick",
@@ -5434,10 +5084,7 @@
    "genres": [
     "Folk y autor"
    ],
-   "tags": [
-    "World Music",
-    "Mestizaje"
-   ],
+   "tags": [],
    "date": "2027-03-04",
    "time": "20:30",
    "venue": "Sala López",
@@ -5729,25 +5376,6 @@
    "url": "https://conciertos.club/zaragoza/conciertos/130482-mafalda-cardenal",
    "img": "https://doc.conciertos.club/doc/c/2027/mafaldacarde_20270306.jpg",
    "first_seen": "2026-12-01"
-  },
-  {
-   "id": "fv-481765-2027-03-06",
-   "src": "Fever",
-   "title": "La Cena Criminal",
-   "artists": [
-    "La Cena Criminal"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "tags": [],
-   "date": "2027-03-06",
-   "time": "",
-   "venue": "Aura Restaurante",
-   "price": "desde 89.9 €",
-   "url": "https://feverup.com/m/481765",
-   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/9b3716b6-a041-11f0-972a-6af48f4b5d8b.png",
-   "first_seen": "2026-12-12"
   },
   {
    "id": "au-14174",
@@ -6345,7 +5973,10 @@
    "genres": [
     "Urbano y rap"
    ],
-   "tags": [],
+   "tags": [
+    "Urbana",
+    "HipHop Rap"
+   ],
    "date": "2027-04-02",
    "time": "20:30",
    "venue": "Sala López",
@@ -7188,25 +6819,6 @@
    ]
   },
   {
-   "id": "fv-481765-2027-04-30",
-   "src": "Fever",
-   "title": "La Cena Criminal",
-   "artists": [
-    "La Cena Criminal"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "tags": [],
-   "date": "2027-04-30",
-   "time": "",
-   "venue": "Aura Restaurante",
-   "price": "desde 89.9 €",
-   "url": "https://feverup.com/m/481765",
-   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/9b3716b6-a041-11f0-972a-6af48f4b5d8b.png",
-   "first_seen": "2026-12-12"
-  },
-  {
    "id": "au-13825",
    "src": "Auditorio de Zaragoza",
    "title": "Diego Ramos. Homenaje A Julio Iglesias.",
@@ -7661,15 +7273,11 @@
    "date": "2027-05-22",
    "time": "20:00",
    "venue": "Sala Multiusos Auditorio De Zaragoza",
-   "price": "desde 49.5 €",
+   "price": "",
    "url": "https://www.laganzua.net/conciertos/stratovarius-zaragoza-1018537",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/stratovarius-2027g.jpg",
    "first_seen": "2026-11-28",
    "also": [
-    {
-     "src": "Conciertos.Club",
-     "url": "https://conciertos.club/zaragoza/conciertos/128825-mago-de-oz-obus-stratovarius"
-    },
     {
      "src": "Songkick",
      "url": "https://www.songkick.com/festivals/1034-rock/id/43540032-rock-festival-2027"
@@ -7687,18 +7295,20 @@
     "Rock",
     "Metal y punk"
    ],
-   "tags": [
-    "Hard Rock",
-    "Metal",
-    "Heaqvy Metal"
-   ],
+   "tags": [],
    "date": "2027-05-22",
    "time": "20:30",
-   "venue": "Sala Multiusos Auditorio De Zaragoza",
+   "venue": "Sala Multiusos Auditorio de Zaragoza",
    "price": "desde 49.5 €",
    "url": "https://www.laganzua.net/conciertos/mago-de-oz-stratovarius-obus-zaragoza-1017692",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/certamen-pop-rock-zaragoza-2027.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/128825-mago-de-oz-obus-stratovarius"
+    }
+   ]
   },
   {
    "id": "au-14070",
@@ -8400,7 +8010,11 @@
    "genres": [
     "Urbano y rap"
    ],
-   "tags": [],
+   "tags": [
+    "Urbana",
+    "HipHop Rap",
+    "Trap"
+   ],
    "date": "2027-11-12",
    "time": "22:00",
    "venue": "Sala Oasis",
@@ -8532,23 +8146,33 @@
    ]
   },
   {
-   "id": "sk-43570115",
-   "src": "Songkick",
-   "title": "Hans Zimmer",
+   "id": "gz-1019383",
+   "src": "La Ganzúa",
+   "title": "The World Of Hans Zimmer The Immersive Symphony",
    "artists": [
-    "Hans Zimmer"
+    "The World Of Hans Zimmer The Immersive Symphony"
    ],
    "genres": [
-    "Otros"
+    "Clásica",
+    "Folk y autor"
    ],
-   "tags": [],
+   "tags": [
+    "Música Clásica",
+    "Bandas Sonoras"
+   ],
    "date": "2028-05-12",
-   "time": "",
+   "time": "20:00",
    "venue": "Pabellón Príncipe Felipe",
-   "price": "",
-   "url": "https://www.songkick.com/concerts/43570115-hans-zimmer-at-pabellon-principe-felipe",
-   "img": "https://images.sk-static.com/images/media/profile_images/artists/251898/huge_avatar",
-   "first_seen": "2026-12-11"
+   "price": "desde 71.5 €",
+   "url": "https://www.laganzua.net/conciertos/the-world-of-hans-zimmer-the-immersive-symphony-zaragoza-1019383",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/the-world-of-hans-zimmer-2028.jpg",
+   "first_seen": "2026-12-11",
+   "also": [
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43570115-hans-zimmer-at-pabellon-principe-felipe"
+    }
+   ]
   }
  ]
 }
