@@ -1,35 +1,15 @@
 {
- "updated": "2026-12-15T02:38+00:00",
+ "updated": "2026-12-16T02:39+00:00",
  "sources": {
-  "Agenda Zaragoza": 102,
-  "La Ganzúa": 90,
-  "Auditorio de Zaragoza": 68,
+  "Agenda Zaragoza": 100,
+  "La Ganzúa": 93,
+  "Auditorio de Zaragoza": 69,
   "Conciertos.Club": 170,
-  "Taquilla": 15,
-  "Fever": 36,
-  "Songkick": 72
+  "Taquilla": 14,
+  "Fever": 34,
+  "Songkick": 75
  },
  "events": [
-  {
-   "id": "zgz-317256-316888",
-   "src": "Agenda Zaragoza",
-   "title": "Concierto de Navidad.",
-   "artists": [
-    "Navidad"
-   ],
-   "genres": [
-    "Clásica",
-    "Navidad"
-   ],
-   "date": "2026-12-15",
-   "time": "18:30",
-   "venue": "Auditorio de Zaragoza Princesa Leonor",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317256",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
   {
    "id": "zgz-317259-316891",
    "src": "Agenda Zaragoza",
@@ -350,7 +330,7 @@
     "Otros"
    ],
    "date": "2026-12-19",
-   "time": "16:00",
+   "time": "11:00",
    "venue": "CaixaForum Zaragoza",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
@@ -644,26 +624,6 @@
    "tags": []
   },
   {
-   "id": "zgz-317907-317771",
-   "src": "Agenda Zaragoza",
-   "title": "Flamencuras",
-   "artists": [
-    "Flamencuras"
-   ],
-   "genres": [
-    "Flamenco",
-    "Clásica"
-   ],
-   "date": "2026-12-19",
-   "time": "",
-   "venue": "Centro de Historias",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317907",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/gavarnie_ensemble_cartel_2_1.png",
-   "first_seen": "2026-12-04",
-   "tags": []
-  },
-  {
    "id": "zgz-317559-317329",
    "src": "Agenda Zaragoza",
    "title": "Vermú Solidario",
@@ -922,7 +882,7 @@
     "Otros"
    ],
    "date": "2026-12-23",
-   "time": "11:00",
+   "time": "16:00",
    "venue": "CaixaForum Zaragoza",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
@@ -2034,7 +1994,7 @@
    "date": "2027-01-10",
    "time": "21:00",
    "venue": "Hotel NH Collection Gran Hotel de Zaragoza",
-   "price": "desde 21.5 €",
+   "price": "desde 18 €",
    "url": "https://feverup.com/m/151500",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/53777c04-1157-11f0-bc63-0ee885ccc32f.jpg",
    "first_seen": "2026-12-02"
@@ -2175,10 +2135,6 @@
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/130365-carino"
-    },
-    {
-     "src": "Taquilla",
-     "url": "https://www.taquilla.com/entradas/carino"
     }
    ]
   },
@@ -2858,6 +2814,25 @@
    ]
   },
   {
+   "id": "au-14295",
+   "src": "Auditorio de Zaragoza",
+   "title": "Molan Los 90",
+   "artists": [
+    "Molan Los 90"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-01-30",
+   "time": "08:00",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/molan-los-90/",
+   "img": "",
+   "first_seen": "2026-12-16"
+  },
+  {
    "id": "fv-609818-2027-01-30",
    "src": "Fever",
    "title": "Candlelight: El Señor de los Anillos",
@@ -2871,7 +2846,7 @@
    "date": "2027-01-30",
    "time": "18:00",
    "venue": "Iglesia - Colegio Escuelas Pías",
-   "price": "desde 23.5 €",
+   "price": "desde 25.5 €",
    "url": "https://feverup.com/m/609818",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/6e89eade-c92d-11f0-ab44-1e339e1eaa9a.jpg",
    "first_seen": "2026-12-12"
@@ -3191,25 +3166,6 @@
    "url": "https://auditoriozaragoza.com/programacion/motown/",
    "img": "",
    "first_seen": "2026-12-02"
-  },
-  {
-   "id": "fv-481765-2027-02-05",
-   "src": "Fever",
-   "title": "La Cena Criminal",
-   "artists": [
-    "La Cena Criminal"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "tags": [],
-   "date": "2027-02-05",
-   "time": "20:00",
-   "venue": "Aura Restaurante",
-   "price": "desde 89.9 €",
-   "url": "https://feverup.com/m/481765",
-   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/9b3716b6-a041-11f0-972a-6af48f4b5d8b.png",
-   "first_seen": "2026-12-15"
   },
   {
    "id": "gz-1018135",
@@ -3580,6 +3536,25 @@
    "tags": []
   },
   {
+   "id": "sk-43577769",
+   "src": "Songkick",
+   "title": "Nadia Sheikh",
+   "artists": [
+    "Nadia Sheikh"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-02-07",
+   "time": "",
+   "venue": "Rock & Blues Café",
+   "price": "",
+   "url": "https://www.songkick.com/concerts/43577769-nadia-sheikh-at-rock-and-blues-cafe",
+   "img": "https://images.sk-static.com/images/media/profile_images/artists/8413963/huge_avatar",
+   "first_seen": "2026-12-16"
+  },
+  {
    "id": "au-13929",
    "src": "Auditorio de Zaragoza",
    "title": "La Guirlande",
@@ -3842,12 +3817,10 @@
     "Rock",
     "Indie"
    ],
-   "tags": [
-    "Indie Rock"
-   ],
+   "tags": [],
    "date": "2027-02-13",
    "time": "21:00",
-   "venue": "Teatro De Las Esquinas",
+   "venue": "Teatro de las Esquinas",
    "price": "desde 26.5 €",
    "url": "https://www.laganzua.net/conciertos/standstill-zaragoza-1018138",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/standstill-2027.jpg",
@@ -4949,7 +4922,7 @@
    "date": "2027-02-28",
    "time": "",
    "venue": "Hotel NH Collection Gran Hotel de Zaragoza",
-   "price": "desde 21.5 €",
+   "price": "desde 18 €",
    "url": "https://feverup.com/m/151500",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/53777c04-1157-11f0-bc63-0ee885ccc32f.jpg",
    "first_seen": "2026-12-02"
@@ -5067,10 +5040,16 @@
    "date": "2027-03-04",
    "time": "21:00",
    "venue": "Sala Oasis",
-   "price": "",
+   "price": "desde 28.4 €",
    "url": "https://www.laganzua.net/conciertos/diego-900-zaragoza-1019398",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/diego-900-2027.jpg",
-   "first_seen": "2026-12-15"
+   "first_seen": "2026-12-15",
+   "also": [
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43575259-diego-900-at-oasis-club-teatro"
+    }
+   ]
   },
   {
    "id": "sk-43474217",
@@ -5343,25 +5322,6 @@
    "first_seen": "2026-12-01"
   },
   {
-   "id": "fv-481765-2027-03-06",
-   "src": "Fever",
-   "title": "La Cena Criminal",
-   "artists": [
-    "La Cena Criminal"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "tags": [],
-   "date": "2027-03-06",
-   "time": "",
-   "venue": "Aura Restaurante",
-   "price": "desde 89.9 €",
-   "url": "https://feverup.com/m/481765",
-   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/9b3716b6-a041-11f0-972a-6af48f4b5d8b.png",
-   "first_seen": "2026-12-15"
-  },
-  {
    "id": "au-14174",
    "src": "Auditorio de Zaragoza",
    "title": "Orquesta Sinfónica Ciudad De Zaragoza",
@@ -5578,6 +5538,29 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "gz-1019419",
+   "src": "La Ganzúa",
+   "title": "Gilberto Santa Rosa",
+   "artists": [
+    "Gilberto Santa Rosa"
+   ],
+   "genres": [
+    "Latina"
+   ],
+   "tags": [
+    "Salsa",
+    "Bolero",
+    "Canción Melódica"
+   ],
+   "date": "2027-03-13",
+   "time": "21:00",
+   "venue": "Auditorio De Zaragoza - Sala Mozart",
+   "price": "",
+   "url": "https://www.laganzua.net/conciertos/gilberto-santa-rosa-zaragoza-1019419",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/gilberto-santa-rosa-2027.jpg",
+   "first_seen": "2026-12-16"
+  },
+  {
    "id": "cc-130516",
    "src": "Conciertos.Club",
    "title": "Itaca Band",
@@ -5721,15 +5704,16 @@
     "Pop",
     "Tributos"
    ],
-   "tags": [],
+   "tags": [
+    "Pop Rock"
+   ],
    "date": "2027-03-19",
    "time": "21:00",
-   "venue": "Sala Multiusos Auditorio de Zaragoza",
+   "venue": "Sala Multiusos Auditorio De Zaragoza",
    "price": "desde 38.5 €",
    "url": "https://www.laganzua.net/conciertos/siempre-heroes-tributo-a-heroes-del-silencio-zaragoza-1017855",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/siempre-heroes-2027.jpg",
-   "first_seen": "2026-11-28",
-   "also": []
+   "first_seen": "2026-11-28"
   },
   {
    "id": "cc-129099",
@@ -5826,12 +5810,10 @@
     "Rock",
     "Pop"
    ],
-   "tags": [
-    "Pop Rock"
-   ],
+   "tags": [],
    "date": "2027-03-20",
    "time": "20:30",
-   "venue": "Sala Multiusos Auditorio De Zaragoza",
+   "venue": "Sala Multiusos Auditorio de Zaragoza",
    "price": "desde 38.5 €",
    "url": "https://www.laganzua.net/conciertos/nacha-pop-ninos-del-brasil-hermanos-martinez-zaragoza-1019361",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/certamen-pop-rock-2027-zaragoza.jpg",
@@ -6297,6 +6279,25 @@
    "url": "https://conciertos.club/zaragoza/conciertos/123928-amor-liquido",
    "img": "https://conciertos.club/doc/a/2026/a_amorliquido.jpg",
    "first_seen": "2026-12-01"
+  },
+  {
+   "id": "fv-151500-2027-04-11",
+   "src": "Fever",
+   "title": "Candlelight: Coldplay & Imagine Dragons",
+   "artists": [
+    "Candlelight: Coldplay & Imagine Dragons"
+   ],
+   "genres": [
+    "Candlelight"
+   ],
+   "tags": [],
+   "date": "2027-04-11",
+   "time": "",
+   "venue": "Hotel NH Collection Gran Hotel de Zaragoza",
+   "price": "desde 18 €",
+   "url": "https://feverup.com/m/151500",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/53777c04-1157-11f0-bc63-0ee885ccc32f.jpg",
+   "first_seen": "2026-12-16"
   },
   {
    "id": "fv-119457-2027-04-11",
@@ -6802,25 +6803,6 @@
    ]
   },
   {
-   "id": "fv-481765-2027-04-30",
-   "src": "Fever",
-   "title": "La Cena Criminal",
-   "artists": [
-    "La Cena Criminal"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "tags": [],
-   "date": "2027-04-30",
-   "time": "",
-   "venue": "Aura Restaurante",
-   "price": "desde 89.9 €",
-   "url": "https://feverup.com/m/481765",
-   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/9b3716b6-a041-11f0-972a-6af48f4b5d8b.png",
-   "first_seen": "2026-12-15"
-  },
-  {
    "id": "au-13825",
    "src": "Auditorio de Zaragoza",
    "title": "Diego Ramos. Homenaje A Julio Iglesias.",
@@ -7081,6 +7063,30 @@
    "url": "https://conciertos.club/zaragoza/conciertos/130333-indigo",
    "img": "https://doc.conciertos.club/doc/c/2027/indigo_20270514.jpg",
    "first_seen": "2026-12-01"
+  },
+  {
+   "id": "gz-1019446",
+   "src": "La Ganzúa",
+   "title": "Muchachito Bombo Infierno",
+   "artists": [
+    "Muchachito Bombo Infierno"
+   ],
+   "genres": [
+    "Rock",
+    "Flamenco"
+   ],
+   "tags": [
+    "Mestizaje",
+    "Rock",
+    "Flamenco"
+   ],
+   "date": "2027-05-14",
+   "time": "22:00",
+   "venue": "Sala Oasis",
+   "price": "desde 27.5 €",
+   "url": "https://www.laganzua.net/conciertos/muchachito-bombo-infierno-zaragoza-1019446",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/muchachito-bombo-infierno-2027.jpg",
+   "first_seen": "2026-12-16"
   },
   {
    "id": "cc-125945",
@@ -7539,9 +7545,7 @@
     "Rock",
     "Pop"
    ],
-   "tags": [
-    "Pop Rock"
-   ],
+   "tags": [],
    "date": "2027-06-12",
    "time": "21:00",
    "venue": "Pabellón Príncipe Felipe",
@@ -7632,7 +7636,9 @@
     "Rock",
     "Pop"
    ],
-   "tags": [],
+   "tags": [
+    "Pop Rock"
+   ],
    "date": "2027-06-26",
    "time": "21:00",
    "venue": "Estadio Ibercaja",
@@ -7712,6 +7718,35 @@
    ]
   },
   {
+   "id": "gz-1019434",
+   "src": "La Ganzúa",
+   "title": "Vive Latino Festival 2027",
+   "artists": [
+    "Vive Latino Festival 2027"
+   ],
+   "genres": [
+    "Rock",
+    "Pop",
+    "Indie",
+    "Urbano y rap",
+    "Latina"
+   ],
+   "tags": [
+    "Pop Rock",
+    "Urbana",
+    "Latino",
+    "Indie Rock",
+    "Indie Pop"
+   ],
+   "date": "2027-09-03",
+   "time": "18:00",
+   "venue": "Explanada Del Recinto Expo",
+   "price": "",
+   "url": "https://www.laganzua.net/conciertos/vive-latino-festival-2027-zaragoza-1019434",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/vive-latino-2027-zaragoza.jpg",
+   "first_seen": "2026-12-16"
+  },
+  {
    "id": "gz-1016302",
    "src": "La Ganzúa",
    "title": "El Barrio",
@@ -7744,6 +7779,25 @@
      "url": "https://www.taquilla.com/entradas/el-barrio"
     }
    ]
+  },
+  {
+   "id": "sk-https://www.songkick.com/festivals/12951-vive-latino/id/43576909-vive-latino-2027",
+   "src": "Songkick",
+   "title": "Vive Latino 2027",
+   "artists": [
+    "Vive Latino 2027"
+   ],
+   "genres": [
+    "Latina"
+   ],
+   "tags": [],
+   "date": "2027-09-04",
+   "time": "",
+   "venue": "Explanada Del Recinto Expo",
+   "price": "",
+   "url": "https://www.songkick.com/festivals/12951-vive-latino/id/43576909-vive-latino-2027",
+   "img": "https://images.sk-static.com/images/media/profile_images/events/43576909/huge_avatar?series_id=12951",
+   "first_seen": "2026-12-16"
   },
   {
    "id": "gz-1017715",
@@ -8158,7 +8212,10 @@
     "Clásica",
     "Folk y autor"
    ],
-   "tags": [],
+   "tags": [
+    "Música Clásica",
+    "Bandas Sonoras"
+   ],
    "date": "2028-05-12",
    "time": "20:00",
    "venue": "Pabellón Príncipe Felipe",
