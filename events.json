@@ -1,161 +1,15 @@
 {
- "updated": "2026-12-20T12:51+00:00",
+ "updated": "2026-12-21T16:09+00:00",
  "sources": {
-  "Agenda Zaragoza": 83,
+  "Agenda Zaragoza": 80,
   "La Ganzúa": 92,
-  "Auditorio de Zaragoza": 72,
-  "Conciertos.Club": 163,
-  "Taquilla": null,
-  "Fever": 35,
+  "Auditorio de Zaragoza": 71,
+  "Conciertos.Club": 164,
+  "Taquilla": 15,
+  "Fever": 36,
   "Songkick": 80
  },
  "events": [
-  {
-   "id": "zgz-317559-317329",
-   "src": "Agenda Zaragoza",
-   "title": "Vermú Solidario",
-   "artists": [
-    "Vermú Solidario"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-20",
-   "time": "12:00",
-   "venue": "Sala Creedence",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317559",
-   "img": "",
-   "first_seen": "2026-12-04",
-   "tags": []
-  },
-  {
-   "id": "au-14215",
-   "src": "Auditorio de Zaragoza",
-   "title": "Orquesta Escuela: 10 años tocando y luchando",
-   "artists": [
-    "Orquesta Escuela"
-   ],
-   "genres": [
-    "Clásica"
-   ],
-   "tags": [],
-   "date": "2026-12-20",
-   "time": "12:00",
-   "venue": "Auditorio de Zaragoza",
-   "price": "",
-   "url": "https://auditoriozaragoza.com/programacion/orquesta-escuela-10-anos-tocando-y-luchando/",
-   "img": "",
-   "first_seen": "2026-12-17"
-  },
-  {
-   "id": "zgz-317576-317348",
-   "src": "Agenda Zaragoza",
-   "title": "Vaqueros Rotos",
-   "artists": [
-    "Vaqueros Rotos"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-20",
-   "time": "13:00",
-   "venue": "",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317576",
-   "img": "",
-   "first_seen": "2026-12-04",
-   "tags": []
-  },
-  {
-   "id": "zgz-317727-317557",
-   "src": "Agenda Zaragoza",
-   "title": "La aldea del sol",
-   "artists": [
-    "La aldea del sol"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-20",
-   "time": "16:00",
-   "venue": "CaixaForum Zaragoza",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
-   "img": "",
-   "first_seen": "2026-11-30",
-   "tags": []
-  },
-  {
-   "id": "fv-785612-2026-12-20",
-   "src": "Fever",
-   "title": "Candlelight: Clásicos Navideños",
-   "artists": [
-    "Candlelight: Clásicos Navideños"
-   ],
-   "genres": [
-    "Candlelight",
-    "Clásica",
-    "Navidad"
-   ],
-   "tags": [],
-   "date": "2026-12-20",
-   "time": "18:00",
-   "venue": "Acuario de Zaragoza",
-   "price": "desde 22 €",
-   "url": "https://feverup.com/m/785612",
-   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/52a3d270-3f95-11f0-8e93-ca060e10daed.jpg",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "zgz-317496-317254",
-   "src": "Agenda Zaragoza",
-   "title": "Red Cactus",
-   "artists": [
-    "Red Cactus"
-   ],
-   "genres": [
-    "Rock",
-    "Folk y autor"
-   ],
-   "date": "2026-12-20",
-   "time": "20:00",
-   "venue": "Sala Rock and Blues",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317496",
-   "img": "https://cdn-images.dzcdn.net/images/artist/04ad6977ffe3243ddba735850eaa94a6/1000x1000-000000-80-0-0.jpg",
-   "first_seen": "2026-12-02",
-   "tags": [],
-   "also": [
-    {
-     "src": "Conciertos.Club",
-     "url": "https://conciertos.club/zaragoza/conciertos/130307-red-cactus"
-    }
-   ],
-   "img_credit": {
-    "src": "Deezer",
-    "url": "https://www.deezer.com/artist/152789242"
-   }
-  },
-  {
-   "id": "fv-781292-2026-12-20",
-   "src": "Fever",
-   "title": "Candlelight: Lo Mejor de Hans Zimmer",
-   "artists": [
-    "Candlelight: Lo Mejor de Hans Zimmer"
-   ],
-   "genres": [
-    "Candlelight"
-   ],
-   "tags": [],
-   "date": "2026-12-20",
-   "time": "22:00",
-   "venue": "Acuario de Zaragoza",
-   "price": "desde 24 €",
-   "url": "https://feverup.com/m/781292",
-   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/5c755a1c-0b29-11f0-827c-a2cfe8261701.jpg",
-   "first_seen": "2026-12-02"
-  },
   {
    "id": "au-14126",
    "src": "Auditorio de Zaragoza",
@@ -288,7 +142,7 @@
     "Otros"
    ],
    "date": "2026-12-23",
-   "time": "16:00",
+   "time": "11:00",
    "venue": "CaixaForum Zaragoza",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
@@ -459,6 +313,27 @@
    "tags": []
   },
   {
+   "id": "fv-785612-2026-12-26",
+   "src": "Fever",
+   "title": "Candlelight: Clásicos Navideños",
+   "artists": [
+    "Candlelight: Clásicos Navideños"
+   ],
+   "genres": [
+    "Candlelight",
+    "Clásica",
+    "Navidad"
+   ],
+   "tags": [],
+   "date": "2026-12-26",
+   "time": "18:00",
+   "venue": "Acuario de Zaragoza",
+   "price": "desde 24 €",
+   "url": "https://feverup.com/m/785612",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/52a3d270-3f95-11f0-8e93-ca060e10daed.jpg",
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "au-14031",
    "src": "Auditorio de Zaragoza",
    "title": "Morricone Y 100 Años De Cine",
@@ -476,26 +351,6 @@
    "url": "https://auditoriozaragoza.com/programacion/morricone-y-100-anos-de-cine-3/",
    "img": "",
    "first_seen": "2026-12-17"
-  },
-  {
-   "id": "fv-781293-2026-12-26",
-   "src": "Fever",
-   "title": "Candlelight: Tributo a Michael Jackson",
-   "artists": [
-    "Candlelight: Tributo a Michael Jackson"
-   ],
-   "genres": [
-    "Candlelight",
-    "Tributos"
-   ],
-   "tags": [],
-   "date": "2026-12-26",
-   "time": "20:00",
-   "venue": "Acuario de Zaragoza",
-   "price": "desde 26.5 €",
-   "url": "https://feverup.com/m/781293",
-   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/73893830-1917-11f0-af90-de92939c34e1.jpg",
-   "first_seen": "2026-12-02"
   },
   {
    "id": "zgz-317512-317271",
@@ -538,27 +393,6 @@
    "img": "",
    "first_seen": "2026-11-28",
    "tags": []
-  },
-  {
-   "id": "fv-785612-2026-12-26",
-   "src": "Fever",
-   "title": "Candlelight: Clásicos Navideños",
-   "artists": [
-    "Candlelight: Clásicos Navideños"
-   ],
-   "genres": [
-    "Candlelight",
-    "Clásica",
-    "Navidad"
-   ],
-   "tags": [],
-   "date": "2026-12-26",
-   "time": "",
-   "venue": "Acuario de Zaragoza",
-   "price": "desde 22 €",
-   "url": "https://feverup.com/m/785612",
-   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/52a3d270-3f95-11f0-8e93-ca060e10daed.jpg",
-   "first_seen": "2026-12-02"
   },
   {
    "id": "sk-43418831",
@@ -768,6 +602,25 @@
      "url": "https://conciertos.club/zaragoza/conciertos/130424-concierto-de-navidad"
     }
    ]
+  },
+  {
+   "id": "zgz-318314-318230",
+   "src": "Agenda Zaragoza",
+   "title": "Musica y lecturas para una Navidad",
+   "artists": [
+    "Musica y lecturas para una Navidad"
+   ],
+   "genres": [
+    "Navidad"
+   ],
+   "date": "2026-12-29",
+   "time": "",
+   "venue": "Centro de Historias",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/318314",
+   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/image0-8.png",
+   "first_seen": "2026-12-21",
+   "tags": []
   },
   {
    "id": "zgz-317818-317678",
@@ -1327,6 +1180,25 @@
    "first_seen": "2026-12-17"
   },
   {
+   "id": "fv-474875-2027-01-10",
+   "src": "Fever",
+   "title": "The Jury Experience - Muerte por IA",
+   "artists": [
+    "The Jury Experience - Muerte por IA"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-01-10",
+   "time": "17:00",
+   "venue": "Sala Galve - Auditorio de Zaragoza",
+   "price": "desde 10.4 €",
+   "url": "https://feverup.com/m/474875",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/8d859624-90e0-11f1-a9d4-a233f6906938.jpg",
+   "first_seen": "2026-12-21"
+  },
+  {
    "id": "zgz-318132-318015",
    "src": "Agenda Zaragoza",
    "title": "Concierto: Viena en Año Nuevo",
@@ -1485,7 +1357,7 @@
    ],
    "date": "2027-01-15",
    "time": "20:30",
-   "venue": "Sala La Lata De Bombillas",
+   "venue": "Sala La Lata de Bombillas",
    "price": "desde 16.5 €",
    "url": "https://www.laganzua.net/conciertos/axolotes-mexicanos-zaragoza-1018577",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/axolotes-mexicanos-2026.jpg",
@@ -1661,6 +1533,10 @@
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/123948-los-enemigos"
+    },
+    {
+     "src": "Taquilla",
+     "url": "https://www.taquilla.com/entradas/los-enemigos"
     }
    ]
   },
@@ -1979,6 +1855,27 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "cc-134059",
+   "src": "Conciertos.Club",
+   "title": "Ainda Nao",
+   "artists": [
+    "Ainda Nao"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [
+    "Mestizaje/Fusión"
+   ],
+   "date": "2027-01-23",
+   "time": "21:00",
+   "venue": "Sala Z (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/134059-ainda-nao",
+   "img": "https://doc.conciertos.club/doc/c/2026/poster-1797859675.jpg",
+   "first_seen": "2026-12-21"
+  },
+  {
    "id": "gz-1018134",
    "src": "La Ganzúa",
    "title": "Rubén Pozo",
@@ -2010,6 +1907,10 @@
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/130495-ruben-pozo"
+    },
+    {
+     "src": "Taquilla",
+     "url": "https://www.taquilla.com/entradas/ruben-pozo"
     }
    ]
   },
@@ -2101,6 +2002,25 @@
    "url": "https://feverup.com/m/736799",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/73893830-1917-11f0-af90-de92939c34e1.jpg",
    "first_seen": "2026-12-20"
+  },
+  {
+   "id": "fv-345166-2027-01-24",
+   "src": "Fever",
+   "title": "Candlelight: Queen vs. ABBA",
+   "artists": [
+    "Candlelight: Queen vs. ABBA"
+   ],
+   "genres": [
+    "Candlelight"
+   ],
+   "tags": [],
+   "date": "2027-01-24",
+   "time": "21:00",
+   "venue": "Hotel NH Collection Gran Hotel de Zaragoza",
+   "price": "desde 20.5 €",
+   "url": "https://feverup.com/m/345166",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/f94fd216-1945-11f0-bf40-961efeb2b763.jpg",
+   "first_seen": "2026-12-21"
   },
   {
    "id": "cc-130321",
@@ -2447,6 +2367,25 @@
    "first_seen": "2026-12-17"
   },
   {
+   "id": "fv-831110-2027-01-31",
+   "src": "Fever",
+   "title": "Candlelight: Disney Journeys",
+   "artists": [
+    "Candlelight: Disney Journeys"
+   ],
+   "genres": [
+    "Candlelight"
+   ],
+   "tags": [],
+   "date": "2027-01-31",
+   "time": "16:30",
+   "venue": "Acuario de Zaragoza",
+   "price": "desde 22.5 €",
+   "url": "https://feverup.com/m/831110",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/c5dbbea2-2fff-4239-b559-a47c9d1b47cc.jpg",
+   "first_seen": "2026-12-21"
+  },
+  {
    "id": "au-14309",
    "src": "Auditorio de Zaragoza",
    "title": "Odisea. Film Symphony Orchestra",
@@ -2750,7 +2689,13 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317628",
    "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/iviv27sole1principal_web.png",
    "first_seen": "2026-11-28",
-   "tags": []
+   "tags": [],
+   "also": [
+    {
+     "src": "Taquilla",
+     "url": "https://www.taquilla.com/entradas/sole-gimenez"
+    }
+   ]
   },
   {
    "id": "gz-1017664",
@@ -3193,7 +3138,8 @@
     "ANTOÑITO MOLINA"
    ],
    "genres": [
-    "Otros"
+    "Rock",
+    "Pop"
    ],
    "date": "2027-02-13",
    "time": "20:00",
@@ -3202,7 +3148,13 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317637",
    "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/zg27molina1mozart_web.png",
    "first_seen": "2026-11-28",
-   "tags": []
+   "tags": [],
+   "also": [
+    {
+     "src": "Taquilla",
+     "url": "https://www.taquilla.com/entradas/antonito-molina"
+    }
+   ]
   },
   {
    "id": "cc-130400",
@@ -3821,32 +3773,42 @@
    "first_seen": "2026-12-01"
   },
   {
-   "id": "tq-belen-aguilera-2027-02-20",
-   "src": "Taquilla",
+   "id": "fv-831110-2027-02-20",
+   "src": "Fever",
+   "title": "Candlelight: Disney Journeys",
+   "artists": [
+    "Candlelight: Disney Journeys"
+   ],
+   "genres": [
+    "Candlelight"
+   ],
+   "tags": [],
+   "date": "2027-02-20",
+   "time": "",
+   "venue": "Acuario de Zaragoza",
+   "price": "desde 22.5 €",
+   "url": "https://feverup.com/m/831110",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/c5dbbea2-2fff-4239-b559-a47c9d1b47cc.jpg",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "sk-43468758",
+   "src": "Songkick",
    "title": "Belén Aguilera",
    "artists": [
     "Belén Aguilera"
    ],
    "genres": [
-    "Rock",
-    "Pop"
+    "Otros"
    ],
-   "tags": [
-    "Pop/Rock"
-   ],
+   "tags": [],
    "date": "2027-02-20",
    "time": "",
    "venue": "Auditorio de Zaragoza",
    "price": "",
-   "url": "https://www.taquilla.com/entradas/belen-aguilera",
-   "img": "https://cd1.taquilla.com/data/images/t/5d/belen-aguilera__330x275.webp",
-   "first_seen": "2026-12-02",
-   "also": [
-    {
-     "src": "Songkick",
-     "url": "https://www.songkick.com/concerts/43468758-belen-aguilera-at-auditorio-de-zaragoza"
-    }
-   ]
+   "url": "https://www.songkick.com/concerts/43468758-belen-aguilera-at-auditorio-de-zaragoza",
+   "img": "https://images.sk-static.com/images/media/profile_images/artists/9155339/huge_avatar",
+   "first_seen": "2026-12-21"
   },
   {
    "id": "au-14172",
@@ -4135,6 +4097,38 @@
    ]
   },
   {
+   "id": "gz-1015980",
+   "src": "La Ganzúa",
+   "title": "Ginebras",
+   "artists": [
+    "Ginebras"
+   ],
+   "genres": [
+    "Rock",
+    "Pop",
+    "Indie",
+    "Metal y punk"
+   ],
+   "tags": [],
+   "date": "2027-02-26",
+   "time": "21:00",
+   "venue": "Sala Oasis",
+   "price": "desde 27.5 €",
+   "url": "https://www.laganzua.net/conciertos/ginebras-zaragoza-1015980",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/ginebras-2027.jpg",
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/119663-ginebras"
+    },
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43198473-ginebras-at-oasis-club-teatro"
+    }
+   ]
+  },
+  {
    "id": "gz-1018175",
    "src": "La Ganzúa",
    "title": "D.valentino",
@@ -4164,42 +4158,6 @@
     {
      "src": "Auditorio de Zaragoza",
      "url": "https://auditoriozaragoza.com/programacion/d-valentino/"
-    }
-   ]
-  },
-  {
-   "id": "gz-1015980",
-   "src": "La Ganzúa",
-   "title": "Ginebras",
-   "artists": [
-    "Ginebras"
-   ],
-   "genres": [
-    "Rock",
-    "Pop",
-    "Indie",
-    "Metal y punk"
-   ],
-   "tags": [
-    "Punk Pop",
-    "Indie Pop",
-    "Indie Rock"
-   ],
-   "date": "2027-02-26",
-   "time": "21:00",
-   "venue": "Sala Oasis",
-   "price": "desde 27.5 €",
-   "url": "https://www.laganzua.net/conciertos/ginebras-zaragoza-1015980",
-   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/ginebras-2027.jpg",
-   "first_seen": "2026-11-28",
-   "also": [
-    {
-     "src": "Conciertos.Club",
-     "url": "https://conciertos.club/zaragoza/conciertos/119663-ginebras"
-    },
-    {
-     "src": "Songkick",
-     "url": "https://www.songkick.com/concerts/43198473-ginebras-at-oasis-club-teatro"
     }
    ]
   },
@@ -4334,13 +4292,10 @@
     "Electrónica",
     "Folk y autor"
    ],
-   "tags": [
-    "Folk",
-    "Electrónica"
-   ],
+   "tags": [],
    "date": "2027-02-27",
    "time": "21:00",
-   "venue": "Sala Multiusos Auditorio De Zaragoza",
+   "venue": "Sala Multiusos Auditorio de Zaragoza",
    "price": "desde 44 €",
    "url": "https://www.laganzua.net/conciertos/rodrigo-cuevas-zaragoza-1018140",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/rodrigo-cuevas-2026.jpg",
@@ -4502,7 +4457,10 @@
    "genres": [
     "Folk y autor"
    ],
-   "tags": [],
+   "tags": [
+    "World Music",
+    "Mestizaje"
+   ],
    "date": "2027-03-04",
    "time": "20:30",
    "venue": "Sala López",
@@ -4945,10 +4903,6 @@
    "img": "https://doc.conciertos.club/doc/c/2026/las-petunias-en-sala-lopez-zaragoza-202720270311.jpg",
    "first_seen": "2026-12-02",
    "also": [
-    {
-     "src": "Fever",
-     "url": "https://feverup.com/m/645834"
-    },
     {
      "src": "Songkick",
      "url": "https://www.songkick.com/concerts/43502886-las-petunias-at-sala-lopez"
@@ -5398,6 +5352,25 @@
    "url": "https://auditoriozaragoza.com/programacion/orquesta-sinfonica-reino-de-aragon-y-coro-sinfonico-amici-musicae/",
    "img": "",
    "first_seen": "2026-12-17"
+  },
+  {
+   "id": "fv-345166-2027-03-21",
+   "src": "Fever",
+   "title": "Candlelight: Queen vs. ABBA",
+   "artists": [
+    "Candlelight: Queen vs. ABBA"
+   ],
+   "genres": [
+    "Candlelight"
+   ],
+   "tags": [],
+   "date": "2027-03-21",
+   "time": "",
+   "venue": "Hotel NH Collection Gran Hotel de Zaragoza",
+   "price": "desde 20.5 €",
+   "url": "https://feverup.com/m/345166",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/f94fd216-1945-11f0-bf40-961efeb2b763.jpg",
+   "first_seen": "2026-12-21"
   },
   {
    "id": "gz-1018452",
@@ -6345,6 +6318,14 @@
    "first_seen": "2026-12-02",
    "also": [
     {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/134083-el-kanka"
+    },
+    {
+     "src": "Taquilla",
+     "url": "https://www.taquilla.com/entradas/el-kanka"
+    },
+    {
      "src": "Songkick",
      "url": "https://www.songkick.com/concerts/43541524-el-kanka-at-oasis-club-teatro"
     }
@@ -6507,6 +6488,10 @@
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/128249-siloe"
+    },
+    {
+     "src": "Taquilla",
+     "url": "https://www.taquilla.com/entradas/siloe"
     },
     {
      "src": "Songkick",
@@ -6775,9 +6760,7 @@
     "Pop",
     "Indie"
    ],
-   "tags": [
-    "Indie Pop"
-   ],
+   "tags": [],
    "date": "2027-05-21",
    "time": "22:00",
    "venue": "Sala Oasis",
@@ -7189,6 +7172,10 @@
      "url": "https://conciertos.club/zaragoza/conciertos/131586-ultraligera"
     },
     {
+     "src": "Taquilla",
+     "url": "https://www.taquilla.com/entradas/ultraligera"
+    },
+    {
      "src": "Fever",
      "url": "https://feverup.com/m/850845"
     },
@@ -7244,6 +7231,10 @@
      "url": "https://conciertos.club/zaragoza/conciertos/131091-alejandro-sanz"
     },
     {
+     "src": "Taquilla",
+     "url": "https://www.taquilla.com/entradas/alejandro-sanz"
+    },
+    {
      "src": "Songkick",
      "url": "https://www.songkick.com/concerts/43532840-alejandro-sanz-at-ibercaja-estadio"
     }
@@ -7269,7 +7260,13 @@
    "price": "desde 60 €",
    "url": "https://www.laganzua.net/conciertos/dani-martin-zaragoza-1018234",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/dani-martin-2027.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Taquilla",
+     "url": "https://www.taquilla.com/entradas/dani-martin"
+    }
+   ]
   },
   {
    "id": "gz-1017829",
@@ -7403,6 +7400,10 @@
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/120241-el-barrio"
+    },
+    {
+     "src": "Taquilla",
+     "url": "https://www.taquilla.com/entradas/el-barrio"
     }
    ]
   },
@@ -7757,7 +7758,11 @@
    "genres": [
     "Urbano y rap"
    ],
-   "tags": [],
+   "tags": [
+    "Urbana",
+    "HipHop Rap",
+    "Trap"
+   ],
    "date": "2027-11-12",
    "time": "22:00",
    "venue": "Sala Oasis",
@@ -7769,6 +7774,10 @@
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/127503-al-safir"
+    },
+    {
+     "src": "Taquilla",
+     "url": "https://www.taquilla.com/entradas/al-safir"
     },
     {
      "src": "Songkick",
@@ -7962,6 +7971,10 @@
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/the-world-of-hans-zimmer-2028.jpg",
    "first_seen": "2026-12-11",
    "also": [
+    {
+     "src": "Taquilla",
+     "url": "https://www.taquilla.com/entradas/the-world-of-hans-zimmer"
+    },
     {
      "src": "Songkick",
      "url": "https://www.songkick.com/concerts/43570115-hans-zimmer-at-pabellon-principe-felipe"
