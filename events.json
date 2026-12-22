@@ -1,54 +1,15 @@
 {
- "updated": "2026-12-21T16:09+00:00",
+ "updated": "2026-12-22T14:35+00:00",
  "sources": {
-  "Agenda Zaragoza": 80,
-  "La Ganzúa": 92,
-  "Auditorio de Zaragoza": 71,
-  "Conciertos.Club": 164,
-  "Taquilla": 15,
+  "Agenda Zaragoza": 85,
+  "La Ganzúa": null,
+  "Auditorio de Zaragoza": null,
+  "Conciertos.Club": 167,
+  "Taquilla": 14,
   "Fever": 36,
   "Songkick": 80
  },
  "events": [
-  {
-   "id": "au-14126",
-   "src": "Auditorio de Zaragoza",
-   "title": "Orquesta Laudistica Harmonia: Concierto De Navidad",
-   "artists": [
-    "Orquesta Laudistica Harmonia"
-   ],
-   "genres": [
-    "Clásica",
-    "Navidad"
-   ],
-   "tags": [],
-   "date": "2026-12-21",
-   "time": "19:00",
-   "venue": "Auditorio de Zaragoza",
-   "price": "",
-   "url": "https://auditoriozaragoza.com/programacion/orquesta-laudistica-harmonia-concierto-de-navidad/",
-   "img": "",
-   "first_seen": "2026-12-17"
-  },
-  {
-   "id": "au-14218",
-   "src": "Auditorio de Zaragoza",
-   "title": "CARMINA BURANA Amici Musicae",
-   "artists": [
-    "CARMINA BURANA Amici Musicae"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "tags": [],
-   "date": "2026-12-21",
-   "time": "20:00",
-   "venue": "Auditorio de Zaragoza",
-   "price": "",
-   "url": "https://auditoriozaragoza.com/programacion/carmina-burana-amici-musicae/",
-   "img": "",
-   "first_seen": "2026-12-03"
-  },
   {
    "id": "zgz-317749-317590",
    "src": "Agenda Zaragoza",
@@ -148,7 +109,8 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
    "img": "",
    "first_seen": "2026-11-30",
-   "tags": []
+   "tags": [],
+   "also": []
   },
   {
    "id": "zgz-317499-317257",
@@ -190,25 +152,6 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317523",
    "img": "",
    "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317727-317587",
-   "src": "Agenda Zaragoza",
-   "title": "La aldea del sol",
-   "artists": [
-    "La aldea del sol"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-26",
-   "time": "11:00",
-   "venue": "CaixaForum Zaragoza",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
-   "img": "",
-   "first_seen": "2026-11-30",
    "tags": []
   },
   {
@@ -273,6 +216,26 @@
    "img": "",
    "first_seen": "2026-11-28",
    "tags": []
+  },
+  {
+   "id": "zgz-317727-317587",
+   "src": "Agenda Zaragoza",
+   "title": "La aldea del sol",
+   "artists": [
+    "La aldea del sol"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "date": "2026-12-26",
+   "time": "16:00",
+   "venue": "CaixaForum Zaragoza",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
+   "img": "",
+   "first_seen": "2026-11-30",
+   "tags": [],
+   "also": []
   },
   {
    "id": "zgz-317930-317837",
@@ -606,9 +569,9 @@
   {
    "id": "zgz-318314-318230",
    "src": "Agenda Zaragoza",
-   "title": "Musica y lecturas para una Navidad",
+   "title": "Música y lecturas para una Navidad",
    "artists": [
-    "Musica y lecturas para una Navidad"
+    "Música y lecturas para una Navidad"
    ],
    "genres": [
     "Navidad"
@@ -798,7 +761,8 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
    "img": "",
    "first_seen": "2026-11-30",
-   "tags": []
+   "tags": [],
+   "also": []
   },
   {
    "id": "zgz-317565-317334",
@@ -973,7 +937,8 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317579",
    "img": "",
    "first_seen": "2026-11-28",
-   "tags": []
+   "tags": [],
+   "also": []
   },
   {
    "id": "zgz-317527-317286",
@@ -992,7 +957,8 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317527",
    "img": "",
    "first_seen": "2026-11-28",
-   "tags": []
+   "tags": [],
+   "also": []
   },
   {
    "id": "zgz-317606-317379",
@@ -1215,13 +1181,7 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/318132",
    "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/480dcd6d-24af-4355-8cad-c3e90183a13b.png",
    "first_seen": "2026-12-16",
-   "tags": [],
-   "also": [
-    {
-     "src": "Auditorio de Zaragoza",
-     "url": "https://auditoriozaragoza.com/programacion/viena-en-ano-nuevo/"
-    }
-   ]
+   "tags": []
   },
   {
    "id": "fv-319940-2027-01-10",
@@ -1237,7 +1197,7 @@
    "date": "2027-01-10",
    "time": "19:00",
    "venue": "Hotel NH Collection Gran Hotel de Zaragoza",
-   "price": "desde 20.5 €",
+   "price": "desde 21.5 €",
    "url": "https://feverup.com/m/319940",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/f5a8f292-d326-11ef-90c0-f633ea2c90e7.jpg",
    "first_seen": "2026-12-02"
@@ -1302,10 +1262,6 @@
    "first_seen": "2026-11-28",
    "tags": [],
    "also": [
-    {
-     "src": "Auditorio de Zaragoza",
-     "url": "https://auditoriozaragoza.com/programacion/pancho-varona/"
-    },
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/130423-pancho-varona"
@@ -2689,13 +2645,7 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317628",
    "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/iviv27sole1principal_web.png",
    "first_seen": "2026-11-28",
-   "tags": [],
-   "also": [
-    {
-     "src": "Taquilla",
-     "url": "https://www.taquilla.com/entradas/sole-gimenez"
-    }
-   ]
+   "tags": []
   },
   {
    "id": "gz-1017664",
@@ -3843,7 +3793,7 @@
    "date": "2027-02-21",
    "time": "",
    "venue": "Hotel NH Collection Gran Hotel de Zaragoza",
-   "price": "desde 20.5 €",
+   "price": "desde 21.5 €",
    "url": "https://feverup.com/m/319940",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/f5a8f292-d326-11ef-90c0-f633ea2c90e7.jpg",
    "first_seen": "2026-12-02"
@@ -5309,6 +5259,10 @@
     {
      "src": "Auditorio de Zaragoza",
      "url": "https://auditoriozaragoza.com/programacion/hermanos-martinez-ninos-del-brasil-nacha-pop-9o-certamen-pop-rock/"
+    },
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/134117-nacha-pop-hermanos-martinez-ninos-del-brasil"
     }
    ]
   },
@@ -6391,7 +6345,7 @@
    "venue": "Auditorio de Zaragoza",
    "price": "desde 33 €",
    "url": "https://auditoriozaragoza.com/programacion/la-banda-sabinera/",
-   "img": "",
+   "img": "https://conciertos.club/doc/c/2026/c_bandasabinera2705.jpg",
    "first_seen": "2026-12-16",
    "also": [
     {
@@ -6527,6 +6481,27 @@
      "url": "https://conciertos.club/zaragoza/conciertos/130640-sfdk"
     }
    ]
+  },
+  {
+   "id": "cc-134113",
+   "src": "Conciertos.Club",
+   "title": "Mala Reputación + Albertucho",
+   "artists": [
+    "Mala Reputación + Albertucho"
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "tags": [
+    "Rock and roll/Garage"
+   ],
+   "date": "2027-05-08",
+   "time": "21:00",
+   "venue": "Oasis Club Teatro (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/134113-mala-reputacion-albertucho",
+   "img": "https://conciertos.club/doc/c/2026/c_malareputacion2705.jpg",
+   "first_seen": "2026-12-22"
   },
   {
    "id": "au-14268",
@@ -7059,13 +7034,7 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/315810",
    "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/albaneseh.png",
    "first_seen": "2026-11-28",
-   "tags": [],
-   "also": [
-    {
-     "src": "Auditorio de Zaragoza",
-     "url": "https://auditoriozaragoza.com/programacion/federico-albanese/"
-    }
-   ]
+   "tags": []
   },
   {
    "id": "sk-43582154",
@@ -7142,6 +7111,27 @@
      "url": "https://conciertos.club/zaragoza/conciertos/128269-david-bisbal"
     }
    ]
+  },
+  {
+   "id": "cc-134115",
+   "src": "Conciertos.Club",
+   "title": "Dancing Abba",
+   "artists": [
+    "Dancing Abba"
+   ],
+   "genres": [
+    "Tributos"
+   ],
+   "tags": [
+    "Versiones/Tributos"
+   ],
+   "date": "2027-06-19",
+   "time": "20:30",
+   "venue": "Auditorio de Zaragoza - Sala Mozart (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/134115-dancing-abba",
+   "img": "https://conciertos.club/doc/c/2026/c_abba2706.jpg",
+   "first_seen": "2026-12-22"
   },
   {
    "id": "gz-1018600",
