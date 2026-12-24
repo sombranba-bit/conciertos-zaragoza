@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-23T14:21+00:00",
+ "updated": "2026-12-24T14:21+00:00",
  "sources": {
-  "Agenda Zaragoza": 80,
+  "Agenda Zaragoza": 79,
   "La Ganzúa": 92,
-  "Auditorio de Zaragoza": 7,
-  "Conciertos.Club": 166,
+  "Auditorio de Zaragoza": 71,
+  "Conciertos.Club": 167,
   "Taquilla": 15,
-  "Fever": 36,
-  "Songkick": 81
+  "Fever": 37,
+  "Songkick": 83
  },
  "events": [
   {
@@ -20,32 +20,13 @@
    "genres": [
     "Otros"
    ],
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "time": "11:00",
    "venue": "CaixaForum Zaragoza",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
    "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-26.png",
    "first_seen": "2026-11-30",
-   "tags": []
-  },
-  {
-   "id": "zgz-318401-318333",
-   "src": "Agenda Zaragoza",
-   "title": "Zaragoza Xmas Band",
-   "artists": [
-    "Zaragoza Xmas Band"
-   ],
-   "genres": [
-    "Navidad"
-   ],
-   "date": "2026-12-23",
-   "time": "20:00",
-   "venue": "Teatro de las Esquinas",
-   "price": "23 €",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/318401",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/cartelacordesydescuerdosh.png",
-   "first_seen": "2026-12-23",
    "tags": []
   },
   {
@@ -88,6 +69,25 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317523",
    "img": "",
    "first_seen": "2026-11-28",
+   "tags": []
+  },
+  {
+   "id": "zgz-317727-317587",
+   "src": "Agenda Zaragoza",
+   "title": "La aldea del sol",
+   "artists": [
+    "La aldea del sol"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "date": "2026-12-26",
+   "time": "11:00",
+   "venue": "CaixaForum Zaragoza",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
+   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-26.png",
+   "first_seen": "2026-11-30",
    "tags": []
   },
   {
@@ -154,25 +154,6 @@
    "tags": []
   },
   {
-   "id": "zgz-317727-317587",
-   "src": "Agenda Zaragoza",
-   "title": "La aldea del sol",
-   "artists": [
-    "La aldea del sol"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-26",
-   "time": "16:00",
-   "venue": "CaixaForum Zaragoza",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-26.png",
-   "first_seen": "2026-11-30",
-   "tags": []
-  },
-  {
    "id": "zgz-317930-317837",
    "src": "Agenda Zaragoza",
    "title": "Ramiro Vergaz. White Bottom",
@@ -230,6 +211,25 @@
    "url": "https://feverup.com/m/785612",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/52a3d270-3f95-11f0-8e93-ca060e10daed.jpg",
    "first_seen": "2026-12-02"
+  },
+  {
+   "id": "au-14031",
+   "src": "Auditorio de Zaragoza",
+   "title": "Morricone Y 100 Años De Cine",
+   "artists": [
+    "Morricone Y 100 Años De Cine"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2026-12-26",
+   "time": "19:30",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/morricone-y-100-anos-de-cine-3/",
+   "img": "",
+   "first_seen": "2026-12-24"
   },
   {
    "id": "zgz-317512-317271",
@@ -337,6 +337,25 @@
    "tags": []
   },
   {
+   "id": "au-13834",
+   "src": "Auditorio de Zaragoza",
+   "title": "Gran Concierto de Año Nuevo 2027 de Zaragoza",
+   "artists": [
+    "Año Nuevo 2027 de Zaragoza"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2026-12-27",
+   "time": "19:00",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/gran-concierto-de-ano-nuevo-2027-de-zaragoza/",
+   "img": "",
+   "first_seen": "2026-12-24"
+  },
+  {
    "id": "cc-123999",
    "src": "Conciertos.Club",
    "title": "Carlos Núñez",
@@ -397,6 +416,25 @@
    "first_seen": "2026-12-02"
   },
   {
+   "id": "au-14132",
+   "src": "Auditorio de Zaragoza",
+   "title": "Esenzia: 10 Años De Historia",
+   "artists": [
+    "Esenzia"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2026-12-28",
+   "time": "19:30",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/esenzia-10-anos-de-historia/",
+   "img": "",
+   "first_seen": "2026-12-24"
+  },
+  {
    "id": "zgz-317525-317284",
    "src": "Agenda Zaragoza",
    "title": "Yo Diablo",
@@ -420,25 +458,29 @@
    }
   },
   {
-   "id": "cc-130424",
-   "src": "Conciertos.Club",
-   "title": "Concierto de Navidad",
+   "id": "au-14043",
+   "src": "Auditorio de Zaragoza",
+   "title": "El Mesías: Concierto de Navidad",
    "artists": [
-    "Concierto de Navidad"
+    "El Mesías"
    ],
    "genres": [
-    "Clásica"
+    "Navidad"
    ],
-   "tags": [
-    "Clásica"
-   ],
+   "tags": [],
    "date": "2026-12-29",
    "time": "19:30",
-   "venue": "Auditorio de Zaragoza - Sala Mozart (Zaragoza)",
+   "venue": "Auditorio de Zaragoza",
    "price": "",
-   "url": "https://conciertos.club/zaragoza/conciertos/130424-concierto-de-navidad",
+   "url": "https://auditoriozaragoza.com/programacion/el-mesias-concierto-de-navidad/",
    "img": "https://doc.conciertos.club/doc/c/2026/elmesiasconc_20261229.jpg",
-   "first_seen": "2026-12-23"
+   "first_seen": "2026-12-23",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130424-concierto-de-navidad"
+    }
+   ]
   },
   {
    "id": "zgz-318314-318230",
@@ -498,6 +540,25 @@
    "img": "",
    "first_seen": "2026-11-28",
    "tags": []
+  },
+  {
+   "id": "au-14184",
+   "src": "Auditorio de Zaragoza",
+   "title": "Clásica Inmersiva",
+   "artists": [
+    "Clásica Inmersiva"
+   ],
+   "genres": [
+    "Clásica"
+   ],
+   "tags": [],
+   "date": "2026-12-30",
+   "time": "20:30",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/clasica-inmersiva/",
+   "img": "",
+   "first_seen": "2026-12-24"
   },
   {
    "id": "zgz-317502-317260",
@@ -695,6 +756,25 @@
    "first_seen": "2026-12-02"
   },
   {
+   "id": "au-14155",
+   "src": "Auditorio de Zaragoza",
+   "title": "El Primer Concierto Del Año",
+   "artists": [
+    "El Primer Concierto Del Año"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-01-03",
+   "time": "11:30",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/el-primer-concierto-del-ano-4/",
+   "img": "",
+   "first_seen": "2026-12-24"
+  },
+  {
    "id": "zgz-317819-317680",
    "src": "Agenda Zaragoza",
    "title": "Somardas Comedy. Especial Fin de Año",
@@ -832,6 +912,31 @@
    "tags": []
   },
   {
+   "id": "zgz-318404-318335",
+   "src": "Agenda Zaragoza",
+   "title": "+dMANÁ (Tributo a Maná)",
+   "artists": [
+    "+dMANÁ"
+   ],
+   "genres": [
+    "Tributos"
+   ],
+   "date": "2027-01-08",
+   "time": "21:00",
+   "venue": "Teatro de las Esquinas",
+   "price": "35 €",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/318404",
+   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/cartelokdmanah.png",
+   "first_seen": "2026-12-01",
+   "tags": [],
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/123997-dmana-tributo-a-mana"
+    }
+   ]
+  },
+  {
    "id": "zgz-317566-317335",
    "src": "Agenda Zaragoza",
    "title": "Party Goodfhader",
@@ -848,29 +953,7 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317566",
    "img": "",
    "first_seen": "2026-11-28",
-   "tags": [],
-   "also": []
-  },
-  {
-   "id": "cc-123997",
-   "src": "Conciertos.Club",
-   "title": "dMANÁ. Tributo a Maná",
-   "artists": [
-    "dMANÁ. Tributo a Maná"
-   ],
-   "genres": [
-    "Tributos"
-   ],
-   "tags": [
-    "Versiones/Tributos"
-   ],
-   "date": "2027-01-08",
-   "time": "21:00",
-   "venue": "Teatro de las Esquinas (Zaragoza)",
-   "price": "desde 32 €",
-   "url": "https://conciertos.club/zaragoza/conciertos/123997-dmana-tributo-a-mana",
-   "img": "https://doc.conciertos.club/doc/c/2027/amarescomb_20270108.jpg",
-   "first_seen": "2026-12-01"
+   "tags": []
   },
   {
    "id": "zgz-317567-317336",
@@ -980,6 +1063,25 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "au-14158",
+   "src": "Auditorio de Zaragoza",
+   "title": "Joven Orquesta y Coro de Bandas Sonoras",
+   "artists": [
+    "Joven Orquesta y Coro de Bandas Sonoras"
+   ],
+   "genres": [
+    "Clásica"
+   ],
+   "tags": [],
+   "date": "2027-01-10",
+   "time": "11:30",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/joven-orquesta-y-coro-de-bandas-sonoras-3/",
+   "img": "",
+   "first_seen": "2026-12-24"
+  },
+  {
    "id": "fv-474875-2027-01-10",
    "src": "Fever",
    "title": "The Jury Experience - Muerte por IA",
@@ -1015,7 +1117,13 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/318132",
    "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/480dcd6d-24af-4355-8cad-c3e90183a13b.png",
    "first_seen": "2026-12-16",
-   "tags": []
+   "tags": [],
+   "also": [
+    {
+     "src": "Auditorio de Zaragoza",
+     "url": "https://auditoriozaragoza.com/programacion/viena-en-ano-nuevo/"
+    }
+   ]
   },
   {
    "id": "fv-319940-2027-01-10",
@@ -1096,6 +1204,10 @@
    "first_seen": "2026-11-28",
    "tags": [],
    "also": [
+    {
+     "src": "Auditorio de Zaragoza",
+     "url": "https://auditoriozaragoza.com/programacion/pancho-varona/"
+    },
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/130423-pancho-varona"
@@ -1213,6 +1325,29 @@
    ]
   },
   {
+   "id": "au-13774",
+   "src": "Auditorio de Zaragoza",
+   "title": "Joven Orquesta Nacional de España (JONDE)",
+   "artists": [
+    "Joven Orquesta Nacional de España"
+   ],
+   "genres": [
+    "Clásica"
+   ],
+   "tags": [],
+   "date": "2027-01-16",
+   "time": "19:30",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/joven-orquesta-nacional-de-espana-jonde-2/",
+   "img": "https://cdn-images.dzcdn.net/images/artist/b143ce8fd11e8928e7f8c625b2769e8f/1000x1000-000000-80-0-0.jpg",
+   "first_seen": "2026-12-24",
+   "img_credit": {
+    "src": "Deezer",
+    "url": "https://www.deezer.com/artist/99265"
+   }
+  },
+  {
    "id": "cc-130472",
    "src": "Conciertos.Club",
    "title": "Bloodhunter + Death Legacy",
@@ -1259,6 +1394,10 @@
     {
      "src": "Agenda Zaragoza",
      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317610"
+    },
+    {
+     "src": "Auditorio de Zaragoza",
+     "url": "https://auditoriozaragoza.com/programacion/sho-hai/"
     },
     {
      "src": "Conciertos.Club",
@@ -1515,6 +1654,10 @@
      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317616"
     },
     {
+     "src": "Auditorio de Zaragoza",
+     "url": "https://auditoriozaragoza.com/programacion/luis-fercan-2/"
+    },
+    {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/130435-yerai-cortes"
     },
@@ -1719,6 +1862,48 @@
    ]
   },
   {
+   "id": "au-14162",
+   "src": "Auditorio de Zaragoza",
+   "title": "Biella Nuei",
+   "artists": [
+    "Biella Nuei"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-01-24",
+   "time": "11:30",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/biella-nuei/",
+   "img": "https://cdn-images.dzcdn.net/images/artist/677bc196d2d33787381e7dfef7783b24/1000x1000-000000-80-0-0.jpg",
+   "first_seen": "2026-12-24",
+   "img_credit": {
+    "src": "Deezer",
+    "url": "https://www.deezer.com/artist/356164"
+   }
+  },
+  {
+   "id": "au-13928",
+   "src": "Auditorio de Zaragoza",
+   "title": "Malwina Masternak & Gradus",
+   "artists": [
+    "Malwina Masternak & Gradus"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-01-24",
+   "time": "18:30",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/malwina-masternak-gradus/",
+   "img": "",
+   "first_seen": "2026-12-24"
+  },
+  {
    "id": "fv-736799-2027-01-24",
    "src": "Fever",
    "title": "Candlelight: Tributo a Michael Jackson",
@@ -1902,7 +2087,7 @@
    "date": "2027-01-30",
    "time": "18:00",
    "venue": "Iglesia - Colegio Escuelas Pías",
-   "price": "desde 27.5 €",
+   "price": "desde 28 €",
    "url": "https://feverup.com/m/609818",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/6e89eade-c92d-11f0-ab44-1e339e1eaa9a.jpg",
    "first_seen": "2026-12-12"
@@ -1928,29 +2113,6 @@
    "price": "desde 15.47 €",
    "url": "https://conciertos.club/zaragoza/conciertos/119336-carmen-113",
    "img": "https://doc.conciertos.club/doc/c/2027/carmen113_20270130.jpg",
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "cc-130483",
-   "src": "Conciertos.Club",
-   "title": "Molan los 90",
-   "artists": [
-    "Molan los 90"
-   ],
-   "genres": [
-    "Rock",
-    "Pop",
-    "Indie"
-   ],
-   "tags": [
-    "Pop-rock/Indie"
-   ],
-   "date": "2027-01-30",
-   "time": "20:00",
-   "venue": "Sala Multiusos del Auditorio (Zaragoza)",
-   "price": "desde 22 €",
-   "url": "https://conciertos.club/zaragoza/conciertos/130483-molan-los-90",
-   "img": "https://doc.conciertos.club/doc/c/2027/molanlos90_20270130.jpg",
    "first_seen": "2026-12-01"
   },
   {
@@ -2021,6 +2183,33 @@
    ]
   },
   {
+   "id": "au-14295",
+   "src": "Auditorio de Zaragoza",
+   "title": "Molan Los 90",
+   "artists": [
+    "Molan Los 90"
+   ],
+   "genres": [
+    "Rock",
+    "Pop",
+    "Indie"
+   ],
+   "tags": [],
+   "date": "2027-01-30",
+   "time": "21:00",
+   "venue": "Auditorio de Zaragoza",
+   "price": "desde 22 €",
+   "url": "https://auditoriozaragoza.com/programacion/molan-los-90/",
+   "img": "https://doc.conciertos.club/doc/c/2027/molanlos90_20270130.jpg",
+   "first_seen": "2026-12-01",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130483-molan-los-90"
+    }
+   ]
+  },
+  {
    "id": "cc-125950",
    "src": "Conciertos.Club",
    "title": "Synchronicity. Tributo a The Police",
@@ -2064,6 +2253,25 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "au-14165",
+   "src": "Auditorio de Zaragoza",
+   "title": "Orquesta Sinfónica Csma",
+   "artists": [
+    "Orquesta Sinfónica Csma"
+   ],
+   "genres": [
+    "Clásica"
+   ],
+   "tags": [],
+   "date": "2027-01-31",
+   "time": "11:30",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/orquesta-sinfonica-csma/",
+   "img": "",
+   "first_seen": "2026-12-24"
+  },
+  {
    "id": "fv-831110-2027-01-31",
    "src": "Fever",
    "title": "Candlelight: Disney Journeys",
@@ -2081,6 +2289,25 @@
    "url": "https://feverup.com/m/831110",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/c5dbbea2-2fff-4239-b559-a47c9d1b47cc.jpg",
    "first_seen": "2026-12-21"
+  },
+  {
+   "id": "au-14309",
+   "src": "Auditorio de Zaragoza",
+   "title": "Odisea. Film Symphony Orchestra",
+   "artists": [
+    "Odisea"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-01-31",
+   "time": "18:30",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/odisea-film-symphony-orchestra/",
+   "img": "",
+   "first_seen": "2026-12-24"
   },
   {
    "id": "gz-1017840",
@@ -2205,6 +2432,25 @@
    "tags": []
   },
   {
+   "id": "au-13912",
+   "src": "Auditorio de Zaragoza",
+   "title": "Motown",
+   "artists": [
+    "Motown"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-02-05",
+   "time": "20:00",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/motown/",
+   "img": "",
+   "first_seen": "2026-12-24"
+  },
+  {
    "id": "gz-1018135",
    "src": "La Ganzúa",
    "title": "Tanxugueiras",
@@ -2311,6 +2557,25 @@
    "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/ester_vallejo_web.png",
    "first_seen": "2026-11-28",
    "tags": []
+  },
+  {
+   "id": "au-13996",
+   "src": "Auditorio de Zaragoza",
+   "title": "BELQU Festival",
+   "artists": [
+    "BELQU Festival"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-02-06",
+   "time": "08:00",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/belqu-festival/",
+   "img": "",
+   "first_seen": "2026-12-24"
   },
   {
    "id": "zgz-317628-317401",
@@ -2506,6 +2771,25 @@
    ]
   },
   {
+   "id": "au-14166",
+   "src": "Auditorio de Zaragoza",
+   "title": "Solistas Y Coro Sinfónico Amici Musicae",
+   "artists": [
+    "Solistas Y Coro Sinfónico Amici Musicae"
+   ],
+   "genres": [
+    "Clásica"
+   ],
+   "tags": [],
+   "date": "2027-02-07",
+   "time": "11:30",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/solistas-y-coro-sinfonico-amici-musicae-2/",
+   "img": "",
+   "first_seen": "2026-12-24"
+  },
+  {
    "id": "zgz-317632-317405",
    "src": "Agenda Zaragoza",
    "title": "AMANCIO PRADA. Inverfest",
@@ -2544,6 +2828,25 @@
    "first_seen": "2026-12-16"
   },
   {
+   "id": "au-13929",
+   "src": "Auditorio de Zaragoza",
+   "title": "La Guirlande",
+   "artists": [
+    "La Guirlande"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-02-08",
+   "time": "19:30",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/beatriz-gimeno-2-2-2-2/",
+   "img": "",
+   "first_seen": "2026-12-24"
+  },
+  {
    "id": "cc-130431",
    "src": "Conciertos.Club",
    "title": "Filarmónica de Zaragoza",
@@ -2574,7 +2877,11 @@
    "genres": [
     "Urbano y rap"
    ],
-   "tags": [],
+   "tags": [
+    "Urbana",
+    "Trap",
+    "Reggaetón"
+   ],
    "date": "2027-02-10",
    "time": "21:00",
    "venue": "Sala Oasis",
@@ -2621,6 +2928,10 @@
     {
      "src": "Agenda Zaragoza",
      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317633"
+    },
+    {
+     "src": "Auditorio de Zaragoza",
+     "url": "https://auditoriozaragoza.com/programacion/luis-fercan-2-2/"
     },
     {
      "src": "Conciertos.Club",
@@ -2673,11 +2984,7 @@
     "Electrónica",
     "Jazz, blues y soul"
    ],
-   "tags": [
-    "Indie Rock",
-    "Future Funk",
-    "Electrónica"
-   ],
+   "tags": [],
    "date": "2027-02-12",
    "time": "22:00",
    "venue": "Sala Oasis",
@@ -2866,6 +3173,29 @@
    "first_seen": "2026-12-02"
   },
   {
+   "id": "au-14169",
+   "src": "Auditorio de Zaragoza",
+   "title": "Orquestra Filharmònica De La Universitat De València",
+   "artists": [
+    "Orquestra Filharmònica De La Universitat De València"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-02-14",
+   "time": "11:30",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/orquestra-filharmonica-de-la-universitat-de-valencia/",
+   "img": "https://cdn-images.dzcdn.net/images/artist/0cad1e92d86f019b64cbbb6153f92da1/1000x1000-000000-80-0-0.jpg",
+   "first_seen": "2026-12-24",
+   "img_credit": {
+    "src": "Deezer",
+    "url": "https://www.deezer.com/artist/4367768"
+   }
+  },
+  {
    "id": "au-14256",
    "src": "Auditorio de Zaragoza",
    "title": "Total eclipse",
@@ -2887,6 +3217,50 @@
     "src": "Deezer",
     "url": "https://www.deezer.com/artist/426254"
    }
+  },
+  {
+   "id": "au-14304",
+   "src": "Auditorio de Zaragoza",
+   "title": "Acordes Por La Eii",
+   "artists": [
+    "Acordes Por La Eii"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-02-18",
+   "time": "19:00",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/acordes-por-la-eii/",
+   "img": "",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "au-14330",
+   "src": "Auditorio de Zaragoza",
+   "title": "El Selu",
+   "artists": [
+    "El Selu"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-02-18",
+   "time": "20:30",
+   "venue": "Auditorio de Zaragoza",
+   "price": "desde 30 €",
+   "url": "https://auditoriozaragoza.com/programacion/el-selu/",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/6cf64fe9-357e-4a2d-a896-82acc21483d7.jpeg",
+   "first_seen": "2026-12-17",
+   "also": [
+    {
+     "src": "Fever",
+     "url": "https://feverup.com/m/873737"
+    }
+   ]
   },
   {
    "id": "fv-589876-2027-02-18",
@@ -2934,25 +3308,6 @@
      "url": "https://conciertos.club/zaragoza/conciertos/130484-rupatrupa"
     }
    ]
-  },
-  {
-   "id": "fv-873737-2027-02-18",
-   "src": "Fever",
-   "title": "EL SELU - ZARAGOZA 2027",
-   "artists": [
-    "EL SELU - ZARAGOZA 2027"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "tags": [],
-   "date": "2027-02-18",
-   "time": "21:00",
-   "venue": "Auditorio de Zaragoza",
-   "price": "desde 30 €",
-   "url": "https://feverup.com/m/873737",
-   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/6cf64fe9-357e-4a2d-a896-82acc21483d7.jpeg",
-   "first_seen": "2026-12-17"
   },
   {
    "id": "gz-1015792",
@@ -3376,6 +3731,25 @@
    "first_seen": "2026-12-21"
   },
   {
+   "id": "au-14172",
+   "src": "Auditorio de Zaragoza",
+   "title": "Orquesta Reino Aragón",
+   "artists": [
+    "Orquesta Reino Aragón"
+   ],
+   "genres": [
+    "Clásica"
+   ],
+   "tags": [],
+   "date": "2027-02-21",
+   "time": "11:30",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/orquesta-reino-aragon/",
+   "img": "",
+   "first_seen": "2026-12-24"
+  },
+  {
    "id": "fv-319940-2027-02-21",
    "src": "Fever",
    "title": "Candlelight: Queen vs. The Beatles",
@@ -3481,6 +3855,25 @@
    "url": "https://www.songkick.com/concerts/43582551-hesse-kassel-at-la-lata-de-bombillas",
    "img": "https://images.sk-static.com/images/media/profile_images/artists/10329166/huge_avatar",
    "first_seen": "2026-12-18"
+  },
+  {
+   "id": "au-13930",
+   "src": "Auditorio de Zaragoza",
+   "title": "Enchiriadis",
+   "artists": [
+    "Enchiriadis"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-02-24",
+   "time": "19:30",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/beatriz-gimeno-2-2-2-2-2/",
+   "img": "",
+   "first_seen": "2026-12-24"
   },
   {
    "id": "cc-130399",
@@ -3595,8 +3988,8 @@
    ]
   },
   {
-   "id": "cc-130429",
-   "src": "Conciertos.Club",
+   "id": "au-13975",
+   "src": "Auditorio de Zaragoza",
    "title": "Catherine Russell",
    "artists": [
     "Catherine Russell"
@@ -3604,17 +3997,19 @@
    "genres": [
     "Jazz, blues y soul"
    ],
-   "tags": [
-    "Jazz/Swing"
-   ],
+   "tags": [],
    "date": "2027-02-26",
    "time": "20:00",
-   "venue": "Auditorio de Zaragoza - Sala Mozart (Zaragoza)",
+   "venue": "Auditorio de Zaragoza",
    "price": "",
-   "url": "https://conciertos.club/zaragoza/conciertos/130429-catherine-russell",
+   "url": "https://auditoriozaragoza.com/programacion/catherine-russell/",
    "img": "https://doc.conciertos.club/doc/c/2027/catherinerus_20270226.jpg",
    "first_seen": "2026-12-23",
    "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130429-catherine-russell"
+    },
     {
      "src": "Songkick",
      "url": "https://www.songkick.com/concerts/43584726-catherine-russell-at-auditorium-de-zaragoza"
@@ -3647,6 +4042,10 @@
     {
      "src": "Agenda Zaragoza",
      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317644"
+    },
+    {
+     "src": "Auditorio de Zaragoza",
+     "url": "https://auditoriozaragoza.com/programacion/d-valentino/"
     }
    ]
   },
@@ -3683,6 +4082,39 @@
     {
      "src": "Songkick",
      "url": "https://www.songkick.com/concerts/43198473-ginebras-at-oasis-club-teatro"
+    }
+   ]
+  },
+  {
+   "id": "au-14276",
+   "src": "Auditorio de Zaragoza",
+   "title": "Adam Cohen",
+   "artists": [
+    "Adam Cohen"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-02-26",
+   "time": "21:00",
+   "venue": "Auditorio de Zaragoza",
+   "price": "desde 50 €",
+   "url": "https://auditoriozaragoza.com/programacion/adam-cohen/",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/eb81ddd6-e983-44c1-8b5a-4b46a3fa03af.png",
+   "first_seen": "2026-12-23",
+   "also": [
+    {
+     "src": "Fever",
+     "url": "https://feverup.com/m/796837"
+    },
+    {
+     "src": "Fever",
+     "url": "https://feverup.com/m/796844"
+    },
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43571992-adam-cohen-at-auditorio-de-zaragoza"
     }
    ]
   },
@@ -3753,35 +4185,6 @@
    "first_seen": "2026-12-01"
   },
   {
-   "id": "fv-796837-2027-02-26",
-   "src": "Fever",
-   "title": "ADAM COHEN “Everybody Knows Leonard Cohen” Zaragoza",
-   "artists": [
-    "ADAM COHEN “Everybody Knows Leonard Cohen” Zaragoza"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "tags": [],
-   "date": "2027-02-26",
-   "time": "21:00",
-   "venue": "Auditorio de Zaragoza",
-   "price": "desde 50 €",
-   "url": "https://feverup.com/m/796837",
-   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/eb81ddd6-e983-44c1-8b5a-4b46a3fa03af.png",
-   "first_seen": "2026-12-23",
-   "also": [
-    {
-     "src": "Fever",
-     "url": "https://feverup.com/m/796844"
-    },
-    {
-     "src": "Songkick",
-     "url": "https://www.songkick.com/concerts/43571992-adam-cohen-at-auditorio-de-zaragoza"
-    }
-   ]
-  },
-  {
    "id": "cc-129949",
    "src": "Conciertos.Club",
    "title": "Bihotza",
@@ -3830,6 +4233,10 @@
      "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317645"
     },
     {
+     "src": "Auditorio de Zaragoza",
+     "url": "https://auditoriozaragoza.com/programacion/rodrigo-cuevas/"
+    },
+    {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/123962-rodrigo-cuevas"
     }
@@ -3869,6 +4276,29 @@
    ]
   },
   {
+   "id": "au-14173",
+   "src": "Auditorio de Zaragoza",
+   "title": "Grupo Enigma",
+   "artists": [
+    "Grupo Enigma"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-02-28",
+   "time": "11:30",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/grupo-enigma-4/",
+   "img": "https://cdn-images.dzcdn.net/images/artist/3c829fde6623c3f83ad46e89cad96b57/1000x1000-000000-80-0-0.jpg",
+   "first_seen": "2026-12-24",
+   "img_credit": {
+    "src": "Deezer",
+    "url": "https://www.deezer.com/artist/469321"
+   }
+  },
+  {
    "id": "fv-151500-2027-02-28",
    "src": "Fever",
    "title": "Candlelight: Coldplay & Imagine Dragons",
@@ -3905,6 +4335,25 @@
    "url": "https://feverup.com/m/119457",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/5c755a1c-0b29-11f0-827c-a2cfe8261701.jpg",
    "first_seen": "2026-12-11"
+  },
+  {
+   "id": "au-14260",
+   "src": "Auditorio de Zaragoza",
+   "title": "Ese oscuro objeto del deseo",
+   "artists": [
+    "Ese oscuro objeto del deseo"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-03-01",
+   "time": "19:30",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/ese-oscuro-objeto-del-deseo/",
+   "img": "",
+   "first_seen": "2026-12-24"
   },
   {
    "id": "au-13784",
@@ -4105,8 +4554,8 @@
    "first_seen": "2026-12-01"
   },
   {
-   "id": "cc-130428",
-   "src": "Conciertos.Club",
+   "id": "au-14107",
+   "src": "Auditorio de Zaragoza",
    "title": "Puro Relajo",
    "artists": [
     "Puro Relajo"
@@ -4114,16 +4563,20 @@
    "genres": [
     "Folk y autor"
    ],
-   "tags": [
-    "World Music/Música Étnica"
-   ],
+   "tags": [],
    "date": "2027-03-06",
    "time": "19:30",
-   "venue": "Auditorio de Zaragoza - Sala Mozart (Zaragoza)",
+   "venue": "Auditorio de Zaragoza",
    "price": "",
-   "url": "https://conciertos.club/zaragoza/conciertos/130428-puro-relajo",
+   "url": "https://auditoriozaragoza.com/programacion/puro-relajo/",
    "img": "https://doc.conciertos.club/doc/c/2027/purorelajo_20270306.jpg",
-   "first_seen": "2026-12-23"
+   "first_seen": "2026-12-23",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130428-puro-relajo"
+    }
+   ]
   },
   {
    "id": "gz-1017898",
@@ -4259,6 +4712,25 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "au-14174",
+   "src": "Auditorio de Zaragoza",
+   "title": "Orquesta Sinfónica Ciudad De Zaragoza",
+   "artists": [
+    "Orquesta Sinfónica Ciudad De Zaragoza"
+   ],
+   "genres": [
+    "Clásica"
+   ],
+   "tags": [],
+   "date": "2027-03-07",
+   "time": "11:30",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/orquesta-sinfonica-ciudad-de-zaragoza-8/",
+   "img": "",
+   "first_seen": "2026-12-24"
+  },
+  {
    "id": "fv-642348-2027-03-07",
    "src": "Fever",
    "title": "Candlelight: La ley innata",
@@ -4296,6 +4768,25 @@
    "url": "https://feverup.com/m/736799",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/73893830-1917-11f0-af90-de92939c34e1.jpg",
    "first_seen": "2026-12-20"
+  },
+  {
+   "id": "au-13931",
+   "src": "Auditorio de Zaragoza",
+   "title": "Leo De María & Zornitsa Ilarionova",
+   "artists": [
+    "Leo De María & Zornitsa Ilarionova"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-03-10",
+   "time": "19:30",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/beatriz-gimeno-2-2-2-2-2-2/",
+   "img": "",
+   "first_seen": "2026-12-24"
   },
   {
    "id": "sk-43545974",
@@ -4366,6 +4857,27 @@
    "url": "https://conciertos.club/zaragoza/conciertos/127818-elliott-murphy",
    "img": "https://doc.conciertos.club/doc/c/2027/elliottmur_20270122.jpg",
    "first_seen": "2026-12-01"
+  },
+  {
+   "id": "cc-134236",
+   "src": "Conciertos.Club",
+   "title": "Los Rebeldes",
+   "artists": [
+    "Los Rebeldes"
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "tags": [
+    "Rock and roll/Garage"
+   ],
+   "date": "2027-03-11",
+   "time": "21:00",
+   "venue": "Oasis Club Teatro (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/134236-los-rebeldes",
+   "img": "https://doc.conciertos.club/doc/c/2026/poster-1798117312.jpg",
+   "first_seen": "2026-12-24"
   },
   {
    "id": "gz-1018283",
@@ -4530,6 +5042,25 @@
    ]
   },
   {
+   "id": "au-14176",
+   "src": "Auditorio de Zaragoza",
+   "title": "Banda Sinfónica del Conservatorio Superior de Música de Aragón",
+   "artists": [
+    "Banda Sinfónica del Conservatorio Superior de Música de Aragón"
+   ],
+   "genres": [
+    "Clásica"
+   ],
+   "tags": [],
+   "date": "2027-03-14",
+   "time": "11:30",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/banda-sinfonica-del-conservatorio-superior-de-musica-de-aragon/",
+   "img": "",
+   "first_seen": "2026-12-24"
+  },
+  {
    "id": "cc-125938",
    "src": "Conciertos.Club",
    "title": "Paula Koops",
@@ -4553,6 +5084,48 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "au-13787",
+   "src": "Auditorio de Zaragoza",
+   "title": "Al Ayre Español",
+   "artists": [
+    "Al Ayre Español"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-03-15",
+   "time": "19:30",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/al-ayre-espanol-8/",
+   "img": "https://cdn-images.dzcdn.net/images/artist/51dc403cfd512641eb037eb4ff1e30ae/1000x1000-000000-80-0-0.jpg",
+   "first_seen": "2026-12-24",
+   "img_credit": {
+    "src": "Deezer",
+    "url": "https://www.deezer.com/artist/76178"
+   }
+  },
+  {
+   "id": "au-13932",
+   "src": "Auditorio de Zaragoza",
+   "title": "Orquesta Sinfónica Universitaria De Zaragoza",
+   "artists": [
+    "Orquesta Sinfónica Universitaria De Zaragoza"
+   ],
+   "genres": [
+    "Clásica"
+   ],
+   "tags": [],
+   "date": "2027-03-17",
+   "time": "19:30",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/beatriz-gimeno-2-2-2-2-2-2-2/",
+   "img": "",
+   "first_seen": "2026-12-24"
+  },
+  {
    "id": "gz-1017855",
    "src": "La Ganzúa",
    "title": "Siempre Héroes",
@@ -4564,16 +5137,15 @@
     "Pop",
     "Tributos"
    ],
-   "tags": [
-    "Pop Rock"
-   ],
+   "tags": [],
    "date": "2027-03-19",
    "time": "21:00",
-   "venue": "Sala Multiusos Auditorio De Zaragoza",
+   "venue": "Sala Multiusos Auditorio de Zaragoza",
    "price": "desde 38.5 €",
    "url": "https://www.laganzua.net/conciertos/siempre-heroes-tributo-a-heroes-del-silencio-zaragoza-1017855",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/siempre-heroes-2027.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": []
   },
   {
    "id": "cc-129099",
@@ -4641,6 +5213,25 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "au-14114",
+   "src": "Auditorio de Zaragoza",
+   "title": "Dj Symphonic – New Edition",
+   "artists": [
+    "Dj Symphonic"
+   ],
+   "genres": [
+    "Electrónica"
+   ],
+   "tags": [],
+   "date": "2027-03-20",
+   "time": "19:30",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/dj-symphonic-new-edition/",
+   "img": "",
+   "first_seen": "2026-12-24"
+  },
+  {
    "id": "gz-1019361",
    "src": "La Ganzúa",
    "title": "Nacha Pop",
@@ -4662,6 +5253,10 @@
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/certamen-pop-rock-2027-zaragoza.jpg",
    "first_seen": "2026-12-02",
    "also": [
+    {
+     "src": "Auditorio de Zaragoza",
+     "url": "https://auditoriozaragoza.com/programacion/hermanos-martinez-ninos-del-brasil-nacha-pop-9o-certamen-pop-rock/"
+    },
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/134117-nacha-pop-hermanos-martinez-ninos-del-brasil"
@@ -4689,6 +5284,25 @@
    "url": "https://conciertos.club/zaragoza/conciertos/128581-sarria",
    "img": "https://conciertos.club/doc/a/2026/a_sarria.jpg",
    "first_seen": "2026-12-01"
+  },
+  {
+   "id": "au-14177",
+   "src": "Auditorio de Zaragoza",
+   "title": "Orquesta Sinfónica Reino de Aragón y Coro Sinfónico Amici Musicae",
+   "artists": [
+    "Orquesta Sinfónica Reino de Aragón y Coro Sinfónico Amici Musicae"
+   ],
+   "genres": [
+    "Clásica"
+   ],
+   "tags": [],
+   "date": "2027-03-21",
+   "time": "11:30",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/orquesta-sinfonica-reino-de-aragon-y-coro-sinfonico-amici-musicae/",
+   "img": "",
+   "first_seen": "2026-12-24"
   },
   {
    "id": "fv-345166-2027-03-21",
@@ -4847,6 +5461,25 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "au-14312",
+   "src": "Auditorio de Zaragoza",
+   "title": "La Música de las Galaxias. FILM SYMPHONY ORCHESTRA",
+   "artists": [
+    "La Música de las Galaxias"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-04-03",
+   "time": "19:00",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/la-musica-de-las-galaxias-film-symphony-orchestra/",
+   "img": "",
+   "first_seen": "2026-12-24"
+  },
+  {
    "id": "gz-1017974",
    "src": "La Ganzúa",
    "title": "Foyone",
@@ -4907,6 +5540,25 @@
    ]
   },
   {
+   "id": "sk-43591864",
+   "src": "Songkick",
+   "title": "Melon Diesel",
+   "artists": [
+    "Melon Diesel"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-04-03",
+   "time": "",
+   "venue": "Oasis Club Teatro",
+   "price": "",
+   "url": "https://www.songkick.com/concerts/43591864-melon-diesel-at-oasis-club-teatro",
+   "img": "https://images.sk-static.com/images/media/profile_images/artists/508343/huge_avatar",
+   "first_seen": "2026-12-24"
+  },
+  {
    "id": "sk-43488909",
    "src": "Songkick",
    "title": "MDA",
@@ -4947,12 +5599,10 @@
    "first_seen": "2026-12-01"
   },
   {
-   "id": "sk-43552319",
-   "src": "Songkick",
-   "title": "Gautier Capuçon",
+   "id": "au-13788",
+   "src": "Auditorio de Zaragoza",
+   "title": "Netherlands Philharmonic Orchestra",
    "artists": [
-    "Gautier Capuçon",
-    "Lorenzo Viotti",
     "Netherlands Philharmonic Orchestra"
    ],
    "genres": [
@@ -4960,12 +5610,41 @@
    ],
    "tags": [],
    "date": "2027-04-06",
-   "time": "",
+   "time": "19:30",
    "venue": "Auditorio de Zaragoza",
    "price": "",
-   "url": "https://www.songkick.com/concerts/43552319-gautier-capucon-at-auditorio-de-zaragoza",
+   "url": "https://auditoriozaragoza.com/programacion/netherlands-philharmonic-orchestra/",
    "img": "https://images.sk-static.com/images/media/profile_images/artists/2244020/huge_avatar",
-   "first_seen": "2026-12-23"
+   "first_seen": "2026-12-23",
+   "also": [
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43552319-gautier-capucon-at-auditorio-de-zaragoza"
+    }
+   ]
+  },
+  {
+   "id": "au-13933",
+   "src": "Auditorio de Zaragoza",
+   "title": "Arnau Tomás",
+   "artists": [
+    "Arnau Tomás"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-04-07",
+   "time": "18:30",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/beatriz-gimeno-2-2-2-2-2-2-2-2/",
+   "img": "https://cdn-images.dzcdn.net/images/artist/455a2400f2248ae2670587c57cfb32a1/1000x1000-000000-80-0-0.jpg",
+   "first_seen": "2026-12-24",
+   "img_credit": {
+    "src": "Deezer",
+    "url": "https://www.deezer.com/artist/7059913"
+   }
   },
   {
    "id": "cc-130477",
@@ -5016,6 +5695,31 @@
    "url": "https://conciertos.club/zaragoza/conciertos/125952-izaro",
    "img": "https://doc.conciertos.club/doc/c/2027/izaro_20270410.jpg",
    "first_seen": "2026-12-01"
+  },
+  {
+   "id": "au-13858",
+   "src": "Auditorio de Zaragoza",
+   "title": "Dire Straits: Homenaje Por Alchemy Project",
+   "artists": [
+    "Dire Straits"
+   ],
+   "genres": [
+    "Tributos"
+   ],
+   "tags": [],
+   "date": "2027-04-10",
+   "time": "20:30",
+   "venue": "Auditorio de Zaragoza",
+   "price": "desde 32 €",
+   "url": "https://auditoriozaragoza.com/programacion/dire-straits-homenaje-por-alchemy-project/",
+   "img": "https://conciertos.club/doc/a/2023/a_alchemyproject.jpg",
+   "first_seen": "2026-12-23",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/123961-alchemy-project-tributo-a-dire-straits"
+    }
+   ]
   },
   {
    "id": "gz-1018516",
@@ -5070,27 +5774,6 @@
    "url": "https://conciertos.club/zaragoza/conciertos/123928-amor-liquido",
    "img": "https://conciertos.club/doc/a/2026/a_amorliquido.jpg",
    "first_seen": "2026-12-01"
-  },
-  {
-   "id": "cc-123961",
-   "src": "Conciertos.Club",
-   "title": "Alchemy Project. Tributo a Dire Straits",
-   "artists": [
-    "Alchemy Project. Tributo a Dire Straits"
-   ],
-   "genres": [
-    "Tributos"
-   ],
-   "tags": [
-    "Versiones/Tributos"
-   ],
-   "date": "2027-04-10",
-   "time": "21:00",
-   "venue": "Auditorio de Zaragoza - Sala Mozart (Zaragoza)",
-   "price": "desde 32 €",
-   "url": "https://conciertos.club/zaragoza/conciertos/123961-alchemy-project-tributo-a-dire-straits",
-   "img": "https://conciertos.club/doc/a/2023/a_alchemyproject.jpg",
-   "first_seen": "2026-12-23"
   },
   {
    "id": "fv-151500-2027-04-11",
@@ -5259,6 +5942,48 @@
    "url": "https://conciertos.club/zaragoza/conciertos/128175-abbey-road-tributo-a-the-beatles",
    "img": "https://doc.conciertos.club/doc/c/2026/poster-1790767980.jpg",
    "first_seen": "2026-12-01"
+  },
+  {
+   "id": "au-13934",
+   "src": "Auditorio de Zaragoza",
+   "title": "Philharmonisches Streichquintett Berlin (Psb)",
+   "artists": [
+    "Philharmonisches Streichquintett Berlin"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-04-19",
+   "time": "19:30",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/beatriz-gimeno-2-2-2-2-2-2-2-2-2/",
+   "img": "",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "au-13791",
+   "src": "Auditorio de Zaragoza",
+   "title": "Berner Symphonieorchester",
+   "artists": [
+    "Berner Symphonieorchester"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-04-21",
+   "time": "19:30",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/berner-symphonieorchester/",
+   "img": "https://cdn-images.dzcdn.net/images/artist/d9654088e309c2308cf57d906c09c777/1000x1000-000000-80-0-0.jpg",
+   "first_seen": "2026-12-24",
+   "img_credit": {
+    "src": "Deezer",
+    "url": "https://www.deezer.com/artist/4778679"
+   }
   },
   {
    "id": "gz-1017181",
@@ -5487,6 +6212,44 @@
    "first_seen": "2026-12-02"
   },
   {
+   "id": "au-14265",
+   "src": "Auditorio de Zaragoza",
+   "title": "Himno a la noche",
+   "artists": [
+    "Himno a la noche"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-04-28",
+   "time": "19:30",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/himno-a-la-noche/",
+   "img": "",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "au-13935",
+   "src": "Auditorio de Zaragoza",
+   "title": "Juan Pardo & Larisa Tedtoeva",
+   "artists": [
+    "Juan Pardo & Larisa Tedtoeva"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-04-29",
+   "time": "19:30",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/beatriz-gimeno-2-2-2-2-2-2-2-2-2-2/",
+   "img": "",
+   "first_seen": "2026-12-24"
+  },
+  {
    "id": "gz-1017815",
    "src": "La Ganzúa",
    "title": "Nerve Agent",
@@ -5497,10 +6260,13 @@
     "Metal y punk",
     "Electrónica"
    ],
-   "tags": [],
+   "tags": [
+    "Electrónica",
+    "Punk"
+   ],
    "date": "2027-04-30",
    "time": "21:30",
-   "venue": "Sala La Casa del Loco",
+   "venue": "Sala La Casa Del Loco",
    "price": "desde 19.8 €",
    "url": "https://www.laganzua.net/conciertos/nerve-agent-zaragoza-1017815",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/nerve-agent-2026.jpg",
@@ -5528,7 +6294,10 @@
     "Pop",
     "Folk y autor"
    ],
-   "tags": [],
+   "tags": [
+    "Pop Rock",
+    "Música de Autor"
+   ],
    "date": "2027-04-30",
    "time": "22:00",
    "venue": "Sala Oasis",
@@ -5552,6 +6321,29 @@
    ]
   },
   {
+   "id": "au-13825",
+   "src": "Auditorio de Zaragoza",
+   "title": "Diego Ramos. Homenaje A Julio Iglesias.",
+   "artists": [
+    "Diego Ramos"
+   ],
+   "genres": [
+    "Tributos"
+   ],
+   "tags": [],
+   "date": "2027-05-01",
+   "time": "20:30",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/diego-ramos-homenaje-a-julio-iglesias/",
+   "img": "https://cdn-images.dzcdn.net/images/artist/d0fc0202e72d1982855e680d2da75371/1000x1000-000000-80-0-0.jpg",
+   "first_seen": "2026-12-24",
+   "img_credit": {
+    "src": "Deezer",
+    "url": "https://www.deezer.com/artist/370202842"
+   }
+  },
+  {
    "id": "cc-131741",
    "src": "Conciertos.Club",
    "title": "Estados de ánimo. Tributo a El Canto del Loco",
@@ -5573,8 +6365,8 @@
    "first_seen": "2026-12-01"
   },
   {
-   "id": "cc-122728",
-   "src": "Conciertos.Club",
+   "id": "au-13866",
+   "src": "Auditorio de Zaragoza",
    "title": "La Banda Sabinera",
    "artists": [
     "La Banda Sabinera"
@@ -5582,43 +6374,39 @@
    "genres": [
     "Tributos"
    ],
-   "tags": [
-    "Versiones/Tributos"
-   ],
+   "tags": [],
    "date": "2027-05-02",
    "time": "18:30",
-   "venue": "Auditorio de Zaragoza - Sala Mozart (Zaragoza)",
+   "venue": "Auditorio de Zaragoza",
    "price": "desde 33 €",
-   "url": "https://conciertos.club/zaragoza/conciertos/122728-la-banda-sabinera",
+   "url": "https://auditoriozaragoza.com/programacion/la-banda-sabinera/",
    "img": "https://conciertos.club/doc/c/2026/c_bandasabinera2705.jpg",
-   "first_seen": "2026-12-23"
-  },
-  {
-   "id": "cc-129244",
-   "src": "Conciertos.Club",
-   "title": "SFDK",
-   "artists": [
-    "SFDK"
-   ],
-   "genres": [
-    "Urbano y rap"
-   ],
-   "tags": [
-    "Hip-Hop"
-   ],
-   "date": "2027-05-07",
-   "time": "21:00",
-   "venue": "Auditorio de Zaragoza - Sala Multiusos (Zaragoza)",
-   "price": "",
-   "url": "https://conciertos.club/zaragoza/conciertos/129244-sfdk",
-   "img": "https://doc.conciertos.club/doc/c/2026/poster-1792789506.jpg",
    "first_seen": "2026-12-23",
    "also": [
     {
      "src": "Conciertos.Club",
-     "url": "https://conciertos.club/zaragoza/conciertos/130640-sfdk"
+     "url": "https://conciertos.club/zaragoza/conciertos/122728-la-banda-sabinera"
     }
    ]
+  },
+  {
+   "id": "au-13936",
+   "src": "Auditorio de Zaragoza",
+   "title": "Cuarteto Szymanowsk",
+   "artists": [
+    "Cuarteto Szymanowsk"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-05-05",
+   "time": "19:30",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/beatriz-gimeno-2-2-2-2-2-2-2-2-2-2-2/",
+   "img": "",
+   "first_seen": "2026-12-24"
   },
   {
    "id": "cc-131629",
@@ -5701,6 +6489,35 @@
    ]
   },
   {
+   "id": "au-14098",
+   "src": "Auditorio de Zaragoza",
+   "title": "Sfdk",
+   "artists": [
+    "Sfdk"
+   ],
+   "genres": [
+    "Urbano y rap"
+   ],
+   "tags": [],
+   "date": "2027-05-07",
+   "time": "22:00",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/sfdk/",
+   "img": "https://doc.conciertos.club/doc/c/2026/poster-1792789506.jpg",
+   "first_seen": "2026-12-23",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/129244-sfdk"
+    },
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130640-sfdk"
+    }
+   ]
+  },
+  {
    "id": "cc-134113",
    "src": "Conciertos.Club",
    "title": "Mala Reputación + Albertucho",
@@ -5720,6 +6537,25 @@
    "url": "https://conciertos.club/zaragoza/conciertos/134113-mala-reputacion-albertucho",
    "img": "https://conciertos.club/doc/c/2026/c_malareputacion2705.jpg",
    "first_seen": "2026-12-22"
+  },
+  {
+   "id": "au-14268",
+   "src": "Auditorio de Zaragoza",
+   "title": "Invitación al viaje",
+   "artists": [
+    "Invitación al viaje"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-05-10",
+   "time": "19:30",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/invitacion-al-viaje/",
+   "img": "",
+   "first_seen": "2026-12-24"
   },
   {
    "id": "cc-125942",
@@ -5859,6 +6695,25 @@
    ]
   },
   {
+   "id": "au-13794",
+   "src": "Auditorio de Zaragoza",
+   "title": "English Chamber Orchestra",
+   "artists": [
+    "English Chamber Orchestra"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-05-17",
+   "time": "19:30",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/english-chamber-orchestra/",
+   "img": "",
+   "first_seen": "2026-12-24"
+  },
+  {
    "id": "cc-130332",
    "src": "Conciertos.Club",
    "title": "The Maharajas",
@@ -5960,6 +6815,25 @@
    "first_seen": "2026-12-02"
   },
   {
+   "id": "au-14200",
+   "src": "Auditorio de Zaragoza",
+   "title": "Ópera: «La Traviata» de Verdi",
+   "artists": [
+    "Ópera"
+   ],
+   "genres": [
+    "Clásica"
+   ],
+   "tags": [],
+   "date": "2027-05-22",
+   "time": "19:00",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/opera-la-traviata-de-verdi/",
+   "img": "",
+   "first_seen": "2026-12-24"
+  },
+  {
    "id": "gz-1018537",
    "src": "La Ganzúa",
    "title": "Stratovarius",
@@ -6017,6 +6891,26 @@
    "first_seen": "2026-11-28"
   },
   {
+   "id": "au-14070",
+   "src": "Auditorio de Zaragoza",
+   "title": "Décimo Certamen Pop-Rock 90S",
+   "artists": [
+    "Décimo Certamen Pop-Rock 90S"
+   ],
+   "genres": [
+    "Rock",
+    "Pop"
+   ],
+   "tags": [],
+   "date": "2027-05-22",
+   "time": "20:30",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/decimo-certamen-pop-rock-90s/",
+   "img": "",
+   "first_seen": "2026-12-24"
+  },
+  {
    "id": "sk-43501686",
    "src": "Songkick",
    "title": "Cecilio G",
@@ -6034,6 +6928,25 @@
    "url": "https://www.songkick.com/concerts/43501686-cecilio-g-at-sala-lopez",
    "img": "https://images.sk-static.com/images/media/profile_images/artists/9339304/huge_avatar",
    "first_seen": "2026-12-02"
+  },
+  {
+   "id": "au-13797",
+   "src": "Auditorio de Zaragoza",
+   "title": "MusicAeterna",
+   "artists": [
+    "MusicAeterna"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-05-23",
+   "time": "19:30",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/musicaeterna-3/",
+   "img": "",
+   "first_seen": "2026-12-24"
   },
   {
    "id": "au-13937",
@@ -6117,25 +7030,29 @@
    "first_seen": "2026-12-01"
   },
   {
-   "id": "cc-130652",
-   "src": "Conciertos.Club",
-   "title": "Orquesta Nacional de España",
+   "id": "au-13938",
+   "src": "Auditorio de Zaragoza",
+   "title": "Ruben Lorenzo & Cuarteto De La Orquesta Nacional De España",
    "artists": [
-    "Orquesta Nacional de España"
+    "Ruben Lorenzo & Cuarteto De La Orquesta Nacional De España"
    ],
    "genres": [
     "Clásica"
    ],
-   "tags": [
-    "Clásica"
-   ],
+   "tags": [],
    "date": "2027-06-02",
    "time": "19:30",
-   "venue": "Auditorio de Zaragoza - Sala Luis Galve (Zaragoza)",
+   "venue": "Auditorio de Zaragoza",
    "price": "",
-   "url": "https://conciertos.club/zaragoza/conciertos/130652-orquesta-nacional-de-espana",
+   "url": "https://auditoriozaragoza.com/programacion/beatriz-gimeno-2-2-2-2-2-2-2-2-2-2-2-2-2/",
    "img": "https://conciertos.club/doc/a/2020/a_one.jpg",
-   "first_seen": "2026-12-23"
+   "first_seen": "2026-12-23",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130652-orquesta-nacional-de-espana"
+    }
+   ]
   },
   {
    "id": "zgz-315810-315303",
@@ -6154,7 +7071,13 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/315810",
    "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/albaneseh.png",
    "first_seen": "2026-11-28",
-   "tags": []
+   "tags": [],
+   "also": [
+    {
+     "src": "Auditorio de Zaragoza",
+     "url": "https://auditoriozaragoza.com/programacion/federico-albanese/"
+    }
+   ]
   },
   {
    "id": "sk-43582154",
@@ -6176,25 +7099,29 @@
    "first_seen": "2026-12-18"
   },
   {
-   "id": "cc-130651",
-   "src": "Conciertos.Club",
-   "title": "Estrella Morente",
+   "id": "au-14049",
+   "src": "Auditorio de Zaragoza",
+   "title": "Estrella Morente & El Amor Brujo",
    "artists": [
-    "Estrella Morente"
+    "Estrella Morente & El Amor Brujo"
    ],
    "genres": [
     "Flamenco"
    ],
-   "tags": [
-    "Flamenco/Copla"
-   ],
+   "tags": [],
    "date": "2027-06-12",
-   "time": "20:00",
-   "venue": "Auditorio de Zaragoza - Sala Mozart (Zaragoza)",
+   "time": "19:30",
+   "venue": "Auditorio de Zaragoza",
    "price": "",
-   "url": "https://conciertos.club/zaragoza/conciertos/130651-estrella-morente",
+   "url": "https://auditoriozaragoza.com/programacion/estrella-morente-el-amor-brujo/",
    "img": "https://conciertos.club/doc/a/2024/a_estrellamorente.jpg",
-   "first_seen": "2026-12-23"
+   "first_seen": "2026-12-23",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130651-estrella-morente"
+    }
+   ]
   },
   {
    "id": "gz-1017364",
@@ -6296,6 +7223,25 @@
    ]
   },
   {
+   "id": "au-13800",
+   "src": "Auditorio de Zaragoza",
+   "title": "Orquesta Sinfónica Reino de Aragón",
+   "artists": [
+    "Orquesta Sinfónica Reino de Aragón"
+   ],
+   "genres": [
+    "Clásica"
+   ],
+   "tags": [],
+   "date": "2027-06-22",
+   "time": "19:30",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/orquesta-sinfonica-reino-de-aragon/",
+   "img": "",
+   "first_seen": "2026-12-24"
+  },
+  {
    "id": "gz-1018418",
    "src": "La Ganzúa",
    "title": "Alejandro Sanz",
@@ -6384,6 +7330,31 @@
     {
      "src": "Conciertos.Club",
      "url": "https://conciertos.club/zaragoza/conciertos/128931-arde-bogota"
+    }
+   ]
+  },
+  {
+   "id": "fv-873745-2027-07-10",
+   "src": "Fever",
+   "title": "RELOAD: MARTÍN GARRIX ZARAGOZA 2027",
+   "artists": [
+    "RELOAD: MARTÍN GARRIX ZARAGOZA 2027"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-07-10",
+   "time": "19:00",
+   "venue": "Ibercaja Estadio",
+   "price": "desde 55 €",
+   "url": "https://feverup.com/m/873745",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/37b1dfc9-9265-4476-8486-bd8d75a2f9f7.png",
+   "first_seen": "2026-12-24",
+   "also": [
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/festivals/3819954-reload-martin-garrix-zaragoza-2027/id/43591845-reload-martn-garrix-zaragoza-2027-2027"
     }
    ]
   },
@@ -6499,27 +7470,6 @@
    ]
   },
   {
-   "id": "tq-la-la-love-you-2027-09-04",
-   "src": "Taquilla",
-   "title": "La La Love You",
-   "artists": [
-    "La La Love You"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "tags": [
-    "Otros estilos"
-   ],
-   "date": "2027-09-04",
-   "time": "",
-   "venue": "Parque del Agua Zaragoza",
-   "price": "",
-   "url": "https://www.taquilla.com/entradas/la-la-love-you",
-   "img": "https://cd1.taquilla.com/data/images/t/f3/la-la-love-you__330x275.jpeg",
-   "first_seen": "2026-12-18"
-  },
-  {
    "id": "tq-vetusta-morla-2027-09-04",
    "src": "Taquilla",
    "title": "Vetusta Morla",
@@ -6564,6 +7514,27 @@
    "first_seen": "2026-12-18"
   },
   {
+   "id": "tq-la-la-love-you-2027-09-04",
+   "src": "Taquilla",
+   "title": "La La Love You",
+   "artists": [
+    "La La Love You"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [
+    "Otros estilos"
+   ],
+   "date": "2027-09-04",
+   "time": "",
+   "venue": "Parque del Agua Zaragoza",
+   "price": "",
+   "url": "https://www.taquilla.com/entradas/la-la-love-you",
+   "img": "https://cd1.taquilla.com/data/images/t/f3/la-la-love-you__330x275.jpeg",
+   "first_seen": "2026-12-18"
+  },
+  {
    "id": "sk-43583917",
    "src": "Songkick",
    "title": "La Casa Azul",
@@ -6604,6 +7575,25 @@
    "url": "https://www.laganzua.net/conciertos/gotthard-zaragoza-1017715",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/gotthard-2027.jpg",
    "first_seen": "2026-11-28"
+  },
+  {
+   "id": "au-14028",
+   "src": "Auditorio de Zaragoza",
+   "title": "Zaragoza Rock Fest",
+   "artists": [
+    "Zaragoza Rock Fest"
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "tags": [],
+   "date": "2027-09-18",
+   "time": "20:00",
+   "venue": "Auditorio de Zaragoza",
+   "price": "",
+   "url": "https://auditoriozaragoza.com/programacion/zaragoza-rock-fest/",
+   "img": "",
+   "first_seen": "2026-12-24"
   },
   {
    "id": "cc-123947",
@@ -7035,7 +8025,10 @@
     "Clásica",
     "Folk y autor"
    ],
-   "tags": [],
+   "tags": [
+    "Música Clásica",
+    "Bandas Sonoras"
+   ],
    "date": "2028-05-12",
    "time": "20:00",
    "venue": "Pabellón Príncipe Felipe",
