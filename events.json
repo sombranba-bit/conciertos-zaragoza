@@ -1,34 +1,15 @@
 {
- "updated": "2026-12-24T14:21+00:00",
+ "updated": "2026-12-25T14:18+00:00",
  "sources": {
-  "Agenda Zaragoza": 79,
+  "Agenda Zaragoza": 78,
   "La Ganzúa": 92,
   "Auditorio de Zaragoza": 71,
-  "Conciertos.Club": 167,
+  "Conciertos.Club": 169,
   "Taquilla": 15,
   "Fever": 37,
   "Songkick": 83
  },
  "events": [
-  {
-   "id": "zgz-317727-317586",
-   "src": "Agenda Zaragoza",
-   "title": "La aldea del sol",
-   "artists": [
-    "La aldea del sol"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-24",
-   "time": "11:00",
-   "venue": "CaixaForum Zaragoza",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-26.png",
-   "first_seen": "2026-11-30",
-   "tags": []
-  },
   {
    "id": "zgz-317499-317257",
    "src": "Agenda Zaragoza",
@@ -69,25 +50,6 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317523",
    "img": "",
    "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317727-317587",
-   "src": "Agenda Zaragoza",
-   "title": "La aldea del sol",
-   "artists": [
-    "La aldea del sol"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-26",
-   "time": "11:00",
-   "venue": "CaixaForum Zaragoza",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-26.png",
-   "first_seen": "2026-11-30",
    "tags": []
   },
   {
@@ -151,6 +113,25 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317577",
    "img": "",
    "first_seen": "2026-11-28",
+   "tags": []
+  },
+  {
+   "id": "zgz-317727-317587",
+   "src": "Agenda Zaragoza",
+   "title": "La aldea del sol",
+   "artists": [
+    "La aldea del sol"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "date": "2026-12-26",
+   "time": "16:00",
+   "venue": "CaixaForum Zaragoza",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
+   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-26.png",
+   "first_seen": "2026-11-30",
    "tags": []
   },
   {
@@ -452,6 +433,12 @@
    "img": "https://cdn-images.dzcdn.net/images/artist/517aefdce96f1c296b81102296573e88/1000x1000-000000-80-0-0.jpg",
    "first_seen": "2026-11-28",
    "tags": [],
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/134324-yo-diablo"
+    }
+   ],
    "img_credit": {
     "src": "Deezer",
     "url": "https://www.deezer.com/artist/51618992"
@@ -2326,11 +2313,12 @@
    ],
    "date": "2027-01-31",
    "time": "20:00",
-   "venue": "Sala Multiusos Auditorio De Zaragoza",
+   "venue": "Sala Multiusos Auditorio de Zaragoza",
    "price": "desde 26 €",
    "url": "https://www.laganzua.net/conciertos/molan-los-90-festival-zaragoza-zaragoza-1017840",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/molan-los-90-zaragoza-2027.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": []
   },
   {
    "id": "gz-1017875",
@@ -2353,7 +2341,13 @@
    "price": "",
    "url": "https://www.laganzua.net/conciertos/young-fresh-fellows-zaragoza-1017875",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/young-fresh-fellows-2027.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/134274-the-young-fresh-fellows"
+    }
+   ]
   },
   {
    "id": "zgz-317619-317392",
@@ -2877,11 +2871,7 @@
    "genres": [
     "Urbano y rap"
    ],
-   "tags": [
-    "Urbana",
-    "Trap",
-    "Reggaetón"
-   ],
+   "tags": [],
    "date": "2027-02-10",
    "time": "21:00",
    "venue": "Sala Oasis",
@@ -2984,7 +2974,11 @@
     "Electrónica",
     "Jazz, blues y soul"
    ],
-   "tags": [],
+   "tags": [
+    "Indie Rock",
+    "Future Funk",
+    "Electrónica"
+   ],
    "date": "2027-02-12",
    "time": "22:00",
    "venue": "Sala Oasis",
@@ -3520,6 +3514,40 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "gz-1018482",
+   "src": "La Ganzúa",
+   "title": "Los Estanques",
+   "artists": [
+    "Los Estanques"
+   ],
+   "genres": [
+    "Rock",
+    "Jazz, blues y soul"
+   ],
+   "tags": [],
+   "date": "2027-02-20",
+   "time": "21:00",
+   "venue": "Sala Rock & Blues",
+   "price": "desde 18 €",
+   "url": "https://www.laganzua.net/conciertos/los-estanques-zaragoza-1018482",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/los-estanques-2027.jpg",
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130631-los-estanques"
+    },
+    {
+     "src": "Fever",
+     "url": "https://feverup.com/m/835509"
+    },
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43523886-los-estanques-at-rock-and-blues-cafe"
+    }
+   ]
+  },
+  {
    "id": "gz-1017155",
    "src": "La Ganzúa",
    "title": "Kase O",
@@ -3552,44 +3580,6 @@
     {
      "src": "Songkick",
      "url": "https://www.songkick.com/concerts/43436559-kaseo-at-pabellon-principe-felipe"
-    }
-   ]
-  },
-  {
-   "id": "gz-1018482",
-   "src": "La Ganzúa",
-   "title": "Los Estanques",
-   "artists": [
-    "Los Estanques"
-   ],
-   "genres": [
-    "Rock",
-    "Jazz, blues y soul"
-   ],
-   "tags": [
-    "Rock",
-    "Psicodelia",
-    "Progresivo"
-   ],
-   "date": "2027-02-20",
-   "time": "21:00",
-   "venue": "Sala Rock & Blues",
-   "price": "desde 18 €",
-   "url": "https://www.laganzua.net/conciertos/los-estanques-zaragoza-1018482",
-   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/los-estanques-2027.jpg",
-   "first_seen": "2026-11-28",
-   "also": [
-    {
-     "src": "Conciertos.Club",
-     "url": "https://conciertos.club/zaragoza/conciertos/130631-los-estanques"
-    },
-    {
-     "src": "Fever",
-     "url": "https://feverup.com/m/835509"
-    },
-    {
-     "src": "Songkick",
-     "url": "https://www.songkick.com/concerts/43523886-los-estanques-at-rock-and-blues-cafe"
     }
    ]
   },
@@ -4623,13 +4613,10 @@
     "Indie",
     "Metal y punk"
    ],
-   "tags": [
-    "Punk Pop",
-    "Indie Rock"
-   ],
+   "tags": [],
    "date": "2027-03-06",
    "time": "20:30",
-   "venue": "Sala La Lata De Bombillas",
+   "venue": "Sala La Lata de Bombillas",
    "price": "desde 17.61 €",
    "url": "https://www.laganzua.net/conciertos/anabel-lee-zaragoza-1017435",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/anabel-lee-2026.jpg",
@@ -5137,15 +5124,16 @@
     "Pop",
     "Tributos"
    ],
-   "tags": [],
+   "tags": [
+    "Pop Rock"
+   ],
    "date": "2027-03-19",
    "time": "21:00",
-   "venue": "Sala Multiusos Auditorio de Zaragoza",
+   "venue": "Sala Multiusos Auditorio De Zaragoza",
    "price": "desde 38.5 €",
    "url": "https://www.laganzua.net/conciertos/siempre-heroes-tributo-a-heroes-del-silencio-zaragoza-1017855",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/siempre-heroes-2027.jpg",
-   "first_seen": "2026-11-28",
-   "also": []
+   "first_seen": "2026-11-28"
   },
   {
    "id": "cc-129099",
@@ -7470,6 +7458,27 @@
    ]
   },
   {
+   "id": "tq-la-la-love-you-2027-09-04",
+   "src": "Taquilla",
+   "title": "La La Love You",
+   "artists": [
+    "La La Love You"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [
+    "Otros estilos"
+   ],
+   "date": "2027-09-04",
+   "time": "",
+   "venue": "Parque del Agua Zaragoza",
+   "price": "",
+   "url": "https://www.taquilla.com/entradas/la-la-love-you",
+   "img": "https://cd1.taquilla.com/data/images/t/f3/la-la-love-you__330x275.jpeg",
+   "first_seen": "2026-12-18"
+  },
+  {
    "id": "tq-vetusta-morla-2027-09-04",
    "src": "Taquilla",
    "title": "Vetusta Morla",
@@ -7511,27 +7520,6 @@
    "price": "",
    "url": "https://www.taquilla.com/entradas/enrique-bunbury",
    "img": "https://cd1.taquilla.com/data/images/t/ca/enrique-bunbury__330x275.webp",
-   "first_seen": "2026-12-18"
-  },
-  {
-   "id": "tq-la-la-love-you-2027-09-04",
-   "src": "Taquilla",
-   "title": "La La Love You",
-   "artists": [
-    "La La Love You"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "tags": [
-    "Otros estilos"
-   ],
-   "date": "2027-09-04",
-   "time": "",
-   "venue": "Parque del Agua Zaragoza",
-   "price": "",
-   "url": "https://www.taquilla.com/entradas/la-la-love-you",
-   "img": "https://cd1.taquilla.com/data/images/t/f3/la-la-love-you__330x275.jpeg",
    "first_seen": "2026-12-18"
   },
   {
