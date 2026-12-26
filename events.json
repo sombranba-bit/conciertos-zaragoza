@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T14:18+00:00",
+ "updated": "2026-12-26T13:42+00:00",
  "sources": {
-  "Agenda Zaragoza": 78,
+  "Agenda Zaragoza": 76,
   "La Ganzúa": 92,
   "Auditorio de Zaragoza": 71,
   "Conciertos.Club": 169,
@@ -10,48 +10,6 @@
   "Songkick": 83
  },
  "events": [
-  {
-   "id": "zgz-317499-317257",
-   "src": "Agenda Zaragoza",
-   "title": "El Practicante",
-   "artists": [
-    "El Practicante"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-25",
-   "time": "21:00",
-   "venue": "Sala Rock and Blues",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317499",
-   "img": "https://cdn-images.dzcdn.net/images/artist/a8be62c3af92877f8e469ff42427f059/1000x1000-000000-80-0-0.jpg",
-   "first_seen": "2026-11-28",
-   "tags": [],
-   "img_credit": {
-    "src": "Deezer",
-    "url": "https://www.deezer.com/artist/385291561"
-   }
-  },
-  {
-   "id": "zgz-317523-317282",
-   "src": "Agenda Zaragoza",
-   "title": "Jam del Zorro",
-   "artists": [
-    "Jam del Zorro"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-25",
-   "time": "21:00",
-   "venue": "Sala Zeta",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317523",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
   {
    "id": "zgz-317930-317801",
    "src": "Agenda Zaragoza",
@@ -1126,7 +1084,7 @@
    "date": "2027-01-10",
    "time": "19:00",
    "venue": "Hotel NH Collection Gran Hotel de Zaragoza",
-   "price": "desde 21.5 €",
+   "price": "desde 22.5 €",
    "url": "https://feverup.com/m/319940",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/f5a8f292-d326-11ef-90c0-f633ea2c90e7.jpg",
    "first_seen": "2026-12-02"
@@ -1462,7 +1420,7 @@
    "date": "2027-01-17",
    "time": "21:00",
    "venue": "Hotel NH Collection Gran Hotel de Zaragoza",
-   "price": "desde 19 €",
+   "price": "desde 20 €",
    "url": "https://feverup.com/m/642348",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/9d5a5d2a-4976-11f1-84bc-82f2e50db35b.jpg",
    "first_seen": "2026-12-02"
@@ -2103,39 +2061,6 @@
    "first_seen": "2026-12-01"
   },
   {
-   "id": "gz-1016647",
-   "src": "La Ganzúa",
-   "title": "Levitants",
-   "artists": [
-    "Levitants"
-   ],
-   "genres": [
-    "Rock",
-    "Metal y punk"
-   ],
-   "tags": [
-    "Dark Rock",
-    "Post Punk"
-   ],
-   "date": "2027-01-30",
-   "time": "21:00",
-   "venue": "Sala La Lata De Bombillas",
-   "price": "desde 17.6 €",
-   "url": "https://www.laganzua.net/conciertos/levitants-zaragoza-1016647",
-   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/the-levitants-2026.jpg",
-   "first_seen": "2026-11-28",
-   "also": [
-    {
-     "src": "Conciertos.Club",
-     "url": "https://conciertos.club/zaragoza/conciertos/124139-levitants"
-    },
-    {
-     "src": "Songkick",
-     "url": "https://www.songkick.com/concerts/43289857-levitants-at-la-lata-de-bombillas"
-    }
-   ]
-  },
-  {
    "id": "gz-1018904",
    "src": "La Ganzúa",
    "title": "Elyella",
@@ -2166,6 +2091,39 @@
     {
      "src": "Songkick",
      "url": "https://www.songkick.com/concerts/43466660-elyella-at-oasis-club-teatro"
+    }
+   ]
+  },
+  {
+   "id": "gz-1016647",
+   "src": "La Ganzúa",
+   "title": "Levitants",
+   "artists": [
+    "Levitants"
+   ],
+   "genres": [
+    "Rock",
+    "Metal y punk"
+   ],
+   "tags": [
+    "Dark Rock",
+    "Post Punk"
+   ],
+   "date": "2027-01-30",
+   "time": "21:00",
+   "venue": "Sala La Lata De Bombillas",
+   "price": "desde 17.6 €",
+   "url": "https://www.laganzua.net/conciertos/levitants-zaragoza-1016647",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/the-levitants-2026.jpg",
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/124139-levitants"
+    },
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43289857-levitants-at-la-lata-de-bombillas"
     }
    ]
   },
@@ -2313,12 +2271,11 @@
    ],
    "date": "2027-01-31",
    "time": "20:00",
-   "venue": "Sala Multiusos Auditorio de Zaragoza",
+   "venue": "Sala Multiusos Auditorio De Zaragoza",
    "price": "desde 26 €",
    "url": "https://www.laganzua.net/conciertos/molan-los-90-festival-zaragoza-zaragoza-1017840",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/molan-los-90-zaragoza-2027.jpg",
-   "first_seen": "2026-11-28",
-   "also": []
+   "first_seen": "2026-11-28"
   },
   {
    "id": "gz-1017875",
@@ -2871,7 +2828,11 @@
    "genres": [
     "Urbano y rap"
    ],
-   "tags": [],
+   "tags": [
+    "Urbana",
+    "Trap",
+    "Reggaetón"
+   ],
    "date": "2027-02-10",
    "time": "21:00",
    "venue": "Sala Oasis",
@@ -3514,40 +3475,6 @@
    "first_seen": "2026-12-01"
   },
   {
-   "id": "gz-1018482",
-   "src": "La Ganzúa",
-   "title": "Los Estanques",
-   "artists": [
-    "Los Estanques"
-   ],
-   "genres": [
-    "Rock",
-    "Jazz, blues y soul"
-   ],
-   "tags": [],
-   "date": "2027-02-20",
-   "time": "21:00",
-   "venue": "Sala Rock & Blues",
-   "price": "desde 18 €",
-   "url": "https://www.laganzua.net/conciertos/los-estanques-zaragoza-1018482",
-   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/los-estanques-2027.jpg",
-   "first_seen": "2026-11-28",
-   "also": [
-    {
-     "src": "Conciertos.Club",
-     "url": "https://conciertos.club/zaragoza/conciertos/130631-los-estanques"
-    },
-    {
-     "src": "Fever",
-     "url": "https://feverup.com/m/835509"
-    },
-    {
-     "src": "Songkick",
-     "url": "https://www.songkick.com/concerts/43523886-los-estanques-at-rock-and-blues-cafe"
-    }
-   ]
-  },
-  {
    "id": "gz-1017155",
    "src": "La Ganzúa",
    "title": "Kase O",
@@ -3580,6 +3507,44 @@
     {
      "src": "Songkick",
      "url": "https://www.songkick.com/concerts/43436559-kaseo-at-pabellon-principe-felipe"
+    }
+   ]
+  },
+  {
+   "id": "gz-1018482",
+   "src": "La Ganzúa",
+   "title": "Los Estanques",
+   "artists": [
+    "Los Estanques"
+   ],
+   "genres": [
+    "Rock",
+    "Jazz, blues y soul"
+   ],
+   "tags": [
+    "Rock",
+    "Psicodelia",
+    "Progresivo"
+   ],
+   "date": "2027-02-20",
+   "time": "21:00",
+   "venue": "Sala Rock & Blues",
+   "price": "desde 18 €",
+   "url": "https://www.laganzua.net/conciertos/los-estanques-zaragoza-1018482",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/los-estanques-2027.jpg",
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/130631-los-estanques"
+    },
+    {
+     "src": "Fever",
+     "url": "https://feverup.com/m/835509"
+    },
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43523886-los-estanques-at-rock-and-blues-cafe"
     }
    ]
   },
@@ -3753,7 +3718,7 @@
    "date": "2027-02-21",
    "time": "",
    "venue": "Hotel NH Collection Gran Hotel de Zaragoza",
-   "price": "desde 21.5 €",
+   "price": "desde 22.5 €",
    "url": "https://feverup.com/m/319940",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/f5a8f292-d326-11ef-90c0-f633ea2c90e7.jpg",
    "first_seen": "2026-12-02"
@@ -3772,7 +3737,7 @@
    "date": "2027-02-21",
    "time": "",
    "venue": "Hotel NH Collection Gran Hotel de Zaragoza",
-   "price": "desde 19 €",
+   "price": "desde 20 €",
    "url": "https://feverup.com/m/642348",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/9d5a5d2a-4976-11f1-84bc-82f2e50db35b.jpg",
    "first_seen": "2026-12-02"
@@ -4613,10 +4578,13 @@
     "Indie",
     "Metal y punk"
    ],
-   "tags": [],
+   "tags": [
+    "Punk Pop",
+    "Indie Rock"
+   ],
    "date": "2027-03-06",
    "time": "20:30",
-   "venue": "Sala La Lata de Bombillas",
+   "venue": "Sala La Lata De Bombillas",
    "price": "desde 17.61 €",
    "url": "https://www.laganzua.net/conciertos/anabel-lee-zaragoza-1017435",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/anabel-lee-2026.jpg",
@@ -4731,7 +4699,7 @@
    "date": "2027-03-07",
    "time": "",
    "venue": "Hotel NH Collection Gran Hotel de Zaragoza",
-   "price": "desde 19 €",
+   "price": "desde 20 €",
    "url": "https://feverup.com/m/642348",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/9d5a5d2a-4976-11f1-84bc-82f2e50db35b.jpg",
    "first_seen": "2026-12-02"
@@ -5321,11 +5289,7 @@
    "genres": [
     "Urbano y rap"
    ],
-   "tags": [
-    "HipHop Rap",
-    "Urbana",
-    "Varios"
-   ],
+   "tags": [],
    "date": "2027-03-31",
    "time": "21:00",
    "venue": "Sala Oasis",
@@ -6839,15 +6803,11 @@
    "date": "2027-05-22",
    "time": "20:00",
    "venue": "Sala Multiusos Auditorio De Zaragoza",
-   "price": "desde 49.5 €",
+   "price": "",
    "url": "https://www.laganzua.net/conciertos/stratovarius-zaragoza-1018537",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/stratovarius-2027g.jpg",
    "first_seen": "2026-11-28",
    "also": [
-    {
-     "src": "Conciertos.Club",
-     "url": "https://conciertos.club/zaragoza/conciertos/128825-mago-de-oz-obus-stratovarius"
-    },
     {
      "src": "Songkick",
      "url": "https://www.songkick.com/festivals/1034-rock/id/43540032-rock-festival-2027"
@@ -6865,18 +6825,20 @@
     "Rock",
     "Metal y punk"
    ],
-   "tags": [
-    "Hard Rock",
-    "Metal",
-    "Heaqvy Metal"
-   ],
+   "tags": [],
    "date": "2027-05-22",
    "time": "20:30",
-   "venue": "Sala Multiusos Auditorio De Zaragoza",
+   "venue": "Sala Multiusos Auditorio de Zaragoza",
    "price": "desde 49.5 €",
    "url": "https://www.laganzua.net/conciertos/mago-de-oz-stratovarius-obus-zaragoza-1017692",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/certamen-pop-rock-zaragoza-2027.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/128825-mago-de-oz-obus-stratovarius"
+    }
+   ]
   },
   {
    "id": "au-14070",
@@ -7176,10 +7138,7 @@
     "Indie",
     "Metal y punk"
    ],
-   "tags": [
-    "Indie Rock",
-    "Post Punk"
-   ],
+   "tags": [],
    "date": "2027-06-19",
    "time": "21:00",
    "venue": "Pabellón Príncipe Felipe",
