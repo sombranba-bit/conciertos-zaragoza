@@ -1,78 +1,15 @@
 {
- "updated": "2026-12-26T13:42+00:00",
+ "updated": "2026-12-27T13:58+00:00",
  "sources": {
-  "Agenda Zaragoza": 76,
+  "Agenda Zaragoza": 69,
   "La Ganzúa": 92,
-  "Auditorio de Zaragoza": 71,
-  "Conciertos.Club": 169,
+  "Auditorio de Zaragoza": 70,
+  "Conciertos.Club": 168,
   "Taquilla": 15,
   "Fever": 37,
-  "Songkick": 83
+  "Songkick": 81
  },
  "events": [
-  {
-   "id": "zgz-317930-317801",
-   "src": "Agenda Zaragoza",
-   "title": "Ramiro Vergaz. White Bottom",
-   "artists": [
-    "Ramiro Vergaz"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-26",
-   "time": "12:00",
-   "venue": "Andador Ignacio Menaya Reinoso. Almozara",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317930",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
-   "first_seen": "2026-12-15",
-   "tags": []
-  },
-  {
-   "id": "zgz-317500-317258",
-   "src": "Agenda Zaragoza",
-   "title": "Callese Señora",
-   "artists": [
-    "Callese Señora"
-   ],
-   "genres": [
-    "Tributos"
-   ],
-   "date": "2026-12-26",
-   "time": "12:30",
-   "venue": "Sala Rock and Blues",
-   "price": "desde 14 €",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317500",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": [],
-   "also": [
-    {
-     "src": "Conciertos.Club",
-     "url": "https://conciertos.club/zaragoza/conciertos/124002-callese-senora-tributo-a-siniestro-total"
-    }
-   ]
-  },
-  {
-   "id": "zgz-317577-317349",
-   "src": "Agenda Zaragoza",
-   "title": "Vertical",
-   "artists": [
-    "Vertical"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-26",
-   "time": "13:00",
-   "venue": "",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317577",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
   {
    "id": "zgz-317727-317587",
    "src": "Agenda Zaragoza",
@@ -83,159 +20,14 @@
    "genres": [
     "Otros"
    ],
-   "date": "2026-12-26",
-   "time": "16:00",
+   "date": "2026-12-27",
+   "time": "11:00",
    "venue": "CaixaForum Zaragoza",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
    "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-26.png",
    "first_seen": "2026-11-30",
    "tags": []
-  },
-  {
-   "id": "zgz-317930-317837",
-   "src": "Agenda Zaragoza",
-   "title": "Ramiro Vergaz. White Bottom",
-   "artists": [
-    "Ramiro Vergaz"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-26",
-   "time": "17:30",
-   "venue": "Plaza del Castillo (Casetas)",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317930",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027-1.png",
-   "first_seen": "2026-12-15",
-   "tags": []
-  },
-  {
-   "id": "zgz-317560-317330",
-   "src": "Agenda Zaragoza",
-   "title": "32 Aniversario. Nico X + Santi Almusic",
-   "artists": [
-    "32 Aniversario"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-26",
-   "time": "18:00",
-   "venue": "Sala Creedence",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317560",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "fv-785612-2026-12-26",
-   "src": "Fever",
-   "title": "Candlelight: Clásicos Navideños",
-   "artists": [
-    "Candlelight: Clásicos Navideños"
-   ],
-   "genres": [
-    "Candlelight",
-    "Clásica",
-    "Navidad"
-   ],
-   "tags": [],
-   "date": "2026-12-26",
-   "time": "18:00",
-   "venue": "Acuario de Zaragoza",
-   "price": "desde 24 €",
-   "url": "https://feverup.com/m/785612",
-   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/52a3d270-3f95-11f0-8e93-ca060e10daed.jpg",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "au-14031",
-   "src": "Auditorio de Zaragoza",
-   "title": "Morricone Y 100 Años De Cine",
-   "artists": [
-    "Morricone Y 100 Años De Cine"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "tags": [],
-   "date": "2026-12-26",
-   "time": "19:30",
-   "venue": "Auditorio de Zaragoza",
-   "price": "",
-   "url": "https://auditoriozaragoza.com/programacion/morricone-y-100-anos-de-cine-3/",
-   "img": "",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "id": "zgz-317512-317271",
-   "src": "Agenda Zaragoza",
-   "title": "La Séptima Farola",
-   "artists": [
-    "La Séptima Farola"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-26",
-   "time": "21:00",
-   "venue": "Sala La Ley Seca",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317512",
-   "img": "https://cdn-images.dzcdn.net/images/artist/d728dea86a6cde694048e2becb8fdab9/1000x1000-000000-80-0-0.jpg",
-   "first_seen": "2026-11-28",
-   "tags": [],
-   "img_credit": {
-    "src": "Deezer",
-    "url": "https://www.deezer.com/artist/209269587"
-   }
-  },
-  {
-   "id": "zgz-317524-317283",
-   "src": "Agenda Zaragoza",
-   "title": "Edu Mecanismo",
-   "artists": [
-    "Edu Mecanismo"
-   ],
-   "genres": [
-    "Electrónica"
-   ],
-   "date": "2026-12-26",
-   "time": "23:00",
-   "venue": "Sala Zeta",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317524",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "sk-43418831",
-   "src": "Songkick",
-   "title": "Múltipla",
-   "artists": [
-    "Múltipla"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "tags": [],
-   "date": "2026-12-26",
-   "time": "",
-   "venue": "La Lata de Bombillas",
-   "price": "",
-   "url": "https://www.songkick.com/concerts/43418831-multipla-at-la-lata-de-bombillas",
-   "img": "https://images.sk-static.com/images/media/profile_images/artists/10308440/huge_avatar",
-   "first_seen": "2026-12-02",
-   "also": [
-    {
-     "src": "Songkick",
-     "url": "https://www.songkick.com/concerts/43544165-multipla-at-la-lata-de-bombillas"
-    }
-   ]
   },
   {
    "id": "zgz-317578-317350",
@@ -333,26 +125,6 @@
    "img": "",
    "first_seen": "2026-11-28",
    "tags": []
-  },
-  {
-   "id": "fv-788949-2026-12-27",
-   "src": "Fever",
-   "title": "Candlelight: Tributo a Phil Collins",
-   "artists": [
-    "Candlelight: Tributo a Phil Collins"
-   ],
-   "genres": [
-    "Candlelight",
-    "Tributos"
-   ],
-   "tags": [],
-   "date": "2026-12-27",
-   "time": "22:00",
-   "venue": "Acuario de Zaragoza",
-   "price": "desde 26.5 €",
-   "url": "https://feverup.com/m/788949",
-   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/b4f0a438-08f5-11f1-9e4e-862fd8ee10a6.jpg",
-   "first_seen": "2026-12-02"
   },
   {
    "id": "au-14132",
@@ -1040,7 +812,7 @@
    "date": "2027-01-10",
    "time": "17:00",
    "venue": "Sala Galve - Auditorio de Zaragoza",
-   "price": "desde 9.6 €",
+   "price": "desde 12.8 €",
    "url": "https://feverup.com/m/474875",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/8d859624-90e0-11f1-a9d4-a233f6906938.jpg",
    "first_seen": "2026-12-21"
@@ -1084,7 +856,7 @@
    "date": "2027-01-10",
    "time": "19:00",
    "venue": "Hotel NH Collection Gran Hotel de Zaragoza",
-   "price": "desde 22.5 €",
+   "price": "desde 24.5 €",
    "url": "https://feverup.com/m/319940",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/f5a8f292-d326-11ef-90c0-f633ea2c90e7.jpg",
    "first_seen": "2026-12-02"
@@ -2061,6 +1833,39 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "gz-1016647",
+   "src": "La Ganzúa",
+   "title": "Levitants",
+   "artists": [
+    "Levitants"
+   ],
+   "genres": [
+    "Rock",
+    "Metal y punk"
+   ],
+   "tags": [
+    "Dark Rock",
+    "Post Punk"
+   ],
+   "date": "2027-01-30",
+   "time": "21:00",
+   "venue": "Sala La Lata de Bombillas",
+   "price": "desde 17.6 €",
+   "url": "https://www.laganzua.net/conciertos/levitants-zaragoza-1016647",
+   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/the-levitants-2026.jpg",
+   "first_seen": "2026-11-28",
+   "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/124139-levitants"
+    },
+    {
+     "src": "Songkick",
+     "url": "https://www.songkick.com/concerts/43289857-levitants-at-la-lata-de-bombillas"
+    }
+   ]
+  },
+  {
    "id": "gz-1018904",
    "src": "La Ganzúa",
    "title": "Elyella",
@@ -2091,39 +1896,6 @@
     {
      "src": "Songkick",
      "url": "https://www.songkick.com/concerts/43466660-elyella-at-oasis-club-teatro"
-    }
-   ]
-  },
-  {
-   "id": "gz-1016647",
-   "src": "La Ganzúa",
-   "title": "Levitants",
-   "artists": [
-    "Levitants"
-   ],
-   "genres": [
-    "Rock",
-    "Metal y punk"
-   ],
-   "tags": [
-    "Dark Rock",
-    "Post Punk"
-   ],
-   "date": "2027-01-30",
-   "time": "21:00",
-   "venue": "Sala La Lata De Bombillas",
-   "price": "desde 17.6 €",
-   "url": "https://www.laganzua.net/conciertos/levitants-zaragoza-1016647",
-   "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/the-levitants-2026.jpg",
-   "first_seen": "2026-11-28",
-   "also": [
-    {
-     "src": "Conciertos.Club",
-     "url": "https://conciertos.club/zaragoza/conciertos/124139-levitants"
-    },
-    {
-     "src": "Songkick",
-     "url": "https://www.songkick.com/concerts/43289857-levitants-at-la-lata-de-bombillas"
     }
    ]
   },
@@ -2417,7 +2189,7 @@
    ],
    "date": "2027-02-05",
    "time": "21:00",
-   "venue": "Teatro De Las Esquinas",
+   "venue": "Teatro de las Esquinas",
    "price": "desde 26.5 €",
    "url": "https://www.laganzua.net/conciertos/tanxugueiras-zaragoza-1018135",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/tanxugueiras-2026.jpg",
@@ -3151,6 +2923,25 @@
    }
   },
   {
+   "id": "fv-395252-2027-02-14",
+   "src": "Fever",
+   "title": "Candlelight: Especial Día de San Valentín",
+   "artists": [
+    "Candlelight: Especial Día de San Valentín"
+   ],
+   "genres": [
+    "Candlelight"
+   ],
+   "tags": [],
+   "date": "2027-02-14",
+   "time": "19:00",
+   "venue": "Hotel NH Collection Gran Hotel de Zaragoza",
+   "price": "desde 18 €",
+   "url": "https://feverup.com/m/395252",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/d39afaa4-f1ea-11f0-9f3e-424d61552d33.jpg",
+   "first_seen": "2026-12-27"
+  },
+  {
    "id": "au-14256",
    "src": "Auditorio de Zaragoza",
    "title": "Total eclipse",
@@ -3309,10 +3100,7 @@
     "Pop",
     "Folk y autor"
    ],
-   "tags": [
-    "Pop Rock",
-    "Música de Autor"
-   ],
+   "tags": [],
    "date": "2027-02-19",
    "time": "20:00",
    "venue": "Sala López",
@@ -3718,7 +3506,7 @@
    "date": "2027-02-21",
    "time": "",
    "venue": "Hotel NH Collection Gran Hotel de Zaragoza",
-   "price": "desde 22.5 €",
+   "price": "desde 24.5 €",
    "url": "https://feverup.com/m/319940",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/f5a8f292-d326-11ef-90c0-f633ea2c90e7.jpg",
    "first_seen": "2026-12-02"
@@ -5259,6 +5047,25 @@
    "url": "https://auditoriozaragoza.com/programacion/orquesta-sinfonica-reino-de-aragon-y-coro-sinfonico-amici-musicae/",
    "img": "",
    "first_seen": "2026-12-24"
+  },
+  {
+   "id": "fv-118313-2027-03-21",
+   "src": "Fever",
+   "title": "Candlelight: Las Cuatro Estaciones de Vivaldi",
+   "artists": [
+    "Candlelight: Las Cuatro Estaciones de Vivaldi"
+   ],
+   "genres": [
+    "Candlelight"
+   ],
+   "tags": [],
+   "date": "2027-03-21",
+   "time": "19:00",
+   "venue": "Hotel NH Collection Gran Hotel de Zaragoza",
+   "price": "desde 21 €",
+   "url": "https://feverup.com/m/118313",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/7c807528-1ab3-11f0-9eff-324ba1e3eb01.jpg",
+   "first_seen": "2026-12-27"
   },
   {
    "id": "fv-345166-2027-03-21",
@@ -6803,11 +6610,15 @@
    "date": "2027-05-22",
    "time": "20:00",
    "venue": "Sala Multiusos Auditorio De Zaragoza",
-   "price": "",
+   "price": "desde 49.5 €",
    "url": "https://www.laganzua.net/conciertos/stratovarius-zaragoza-1018537",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/stratovarius-2027g.jpg",
    "first_seen": "2026-11-28",
    "also": [
+    {
+     "src": "Conciertos.Club",
+     "url": "https://conciertos.club/zaragoza/conciertos/128825-mago-de-oz-obus-stratovarius"
+    },
     {
      "src": "Songkick",
      "url": "https://www.songkick.com/festivals/1034-rock/id/43540032-rock-festival-2027"
@@ -6825,20 +6636,18 @@
     "Rock",
     "Metal y punk"
    ],
-   "tags": [],
+   "tags": [
+    "Hard Rock",
+    "Metal",
+    "Heaqvy Metal"
+   ],
    "date": "2027-05-22",
    "time": "20:30",
-   "venue": "Sala Multiusos Auditorio de Zaragoza",
+   "venue": "Sala Multiusos Auditorio De Zaragoza",
    "price": "desde 49.5 €",
    "url": "https://www.laganzua.net/conciertos/mago-de-oz-stratovarius-obus-zaragoza-1017692",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/certamen-pop-rock-zaragoza-2027.jpg",
-   "first_seen": "2026-11-28",
-   "also": [
-    {
-     "src": "Conciertos.Club",
-     "url": "https://conciertos.club/zaragoza/conciertos/128825-mago-de-oz-obus-stratovarius"
-    }
-   ]
+   "first_seen": "2026-11-28"
   },
   {
    "id": "au-14070",
@@ -7138,7 +6947,10 @@
     "Indie",
     "Metal y punk"
    ],
-   "tags": [],
+   "tags": [
+    "Indie Rock",
+    "Post Punk"
+   ],
    "date": "2027-06-19",
    "time": "21:00",
    "venue": "Pabellón Príncipe Felipe",
