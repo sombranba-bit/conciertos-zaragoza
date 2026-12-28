@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-27T13:58+00:00",
+ "updated": "2026-12-28T17:15+00:00",
  "sources": {
-  "Agenda Zaragoza": 69,
+  "Agenda Zaragoza": 72,
   "La Ganzúa": 92,
-  "Auditorio de Zaragoza": 70,
-  "Conciertos.Club": 168,
+  "Auditorio de Zaragoza": 69,
+  "Conciertos.Club": 167,
   "Taquilla": 15,
   "Fever": 37,
   "Songkick": 81
@@ -20,110 +20,13 @@
    "genres": [
     "Otros"
    ],
-   "date": "2026-12-27",
-   "time": "11:00",
+   "date": "2026-12-28",
+   "time": "16:00",
    "venue": "CaixaForum Zaragoza",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
    "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-26.png",
    "first_seen": "2026-11-30",
-   "tags": []
-  },
-  {
-   "id": "zgz-317578-317350",
-   "src": "Agenda Zaragoza",
-   "title": "Songs Shane Song",
-   "artists": [
-    "Songs Shane Song"
-   ],
-   "genres": [
-    "Tributos"
-   ],
-   "date": "2026-12-27",
-   "time": "13:00",
-   "venue": "",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317578",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317819-317679",
-   "src": "Agenda Zaragoza",
-   "title": "Somardas Comedy. Especial Fin de Año",
-   "artists": [
-    "Somardas Comedy"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-27",
-   "time": "19:00",
-   "venue": "Sala El refugio del crápula.",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317819",
-   "img": "",
-   "first_seen": "2026-12-01",
-   "tags": []
-  },
-  {
-   "id": "au-13834",
-   "src": "Auditorio de Zaragoza",
-   "title": "Gran Concierto de Año Nuevo 2027 de Zaragoza",
-   "artists": [
-    "Año Nuevo 2027 de Zaragoza"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "tags": [],
-   "date": "2026-12-27",
-   "time": "19:00",
-   "venue": "Auditorio de Zaragoza",
-   "price": "",
-   "url": "https://auditoriozaragoza.com/programacion/gran-concierto-de-ano-nuevo-2027-de-zaragoza/",
-   "img": "",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "id": "cc-123999",
-   "src": "Conciertos.Club",
-   "title": "Carlos Núñez",
-   "artists": [
-    "Carlos Núñez"
-   ],
-   "genres": [
-    "Folk y autor"
-   ],
-   "tags": [
-    "Folk"
-   ],
-   "date": "2026-12-27",
-   "time": "19:30",
-   "venue": "Teatro de las Esquinas (Zaragoza)",
-   "price": "desde 25 €",
-   "url": "https://conciertos.club/zaragoza/conciertos/123999-carlos-nunez",
-   "img": "https://conciertos.club/doc/a/2017/a_carlosnunez.jpg",
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "zgz-317501-317259",
-   "src": "Agenda Zaragoza",
-   "title": "Jazz & Jam Vol Vii",
-   "artists": [
-    "Jazz & Jam Vol Vii"
-   ],
-   "genres": [
-    "Jazz, blues y soul"
-   ],
-   "date": "2026-12-27",
-   "time": "20:00",
-   "venue": "Sala Rock and Blues",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317501",
-   "img": "",
-   "first_seen": "2026-11-28",
    "tags": []
   },
   {
@@ -378,6 +281,25 @@
    "tags": []
   },
   {
+   "id": "zgz-317727-317585",
+   "src": "Agenda Zaragoza",
+   "title": "La aldea del sol",
+   "artists": [
+    "La aldea del sol"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "date": "2027-01-02",
+   "time": "11:00",
+   "venue": "CaixaForum Zaragoza",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
+   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-26.png",
+   "first_seen": "2026-11-30",
+   "tags": []
+  },
+  {
    "id": "zgz-317565-317334",
    "src": "Agenda Zaragoza",
    "title": "Vermuticº Swing de Año Nuevo",
@@ -394,25 +316,6 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317565",
    "img": "",
    "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317727-317585",
-   "src": "Agenda Zaragoza",
-   "title": "La aldea del sol",
-   "artists": [
-    "La aldea del sol"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2027-01-02",
-   "time": "16:00",
-   "venue": "CaixaForum Zaragoza",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-26.png",
-   "first_seen": "2026-11-30",
    "tags": []
   },
   {
@@ -759,6 +662,25 @@
    ]
   },
   {
+   "id": "zgz-318427-318358",
+   "src": "Agenda Zaragoza",
+   "title": "Derivas. Tributo a Héroes del Silencio",
+   "artists": [
+    "Derivas"
+   ],
+   "genres": [
+    "Tributos"
+   ],
+   "date": "2027-01-09",
+   "time": "21:00",
+   "venue": "Teatro de las Esquinas",
+   "price": "22 €",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/318427",
+   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/derivash.png",
+   "first_seen": "2026-12-28",
+   "tags": []
+  },
+  {
    "id": "cc-130366",
    "src": "Conciertos.Club",
    "title": "Non Servium",
@@ -816,6 +738,25 @@
    "url": "https://feverup.com/m/474875",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/8d859624-90e0-11f1-a9d4-a233f6906938.jpg",
    "first_seen": "2026-12-21"
+  },
+  {
+   "id": "zgz-318428-318359",
+   "src": "Agenda Zaragoza",
+   "title": "Edu Soto. Más vale solo que ciento volando - Revolution",
+   "artists": [
+    "Edu Soto"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "date": "2027-01-10",
+   "time": "18:30",
+   "venue": "Teatro de las Esquinas",
+   "price": "23 €",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/318428",
+   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/edu_soto.png",
+   "first_seen": "2026-12-28",
+   "tags": []
   },
   {
    "id": "zgz-318132-318015",
@@ -901,6 +842,44 @@
    "url": "https://feverup.com/m/151500",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/53777c04-1157-11f0-bc63-0ee885ccc32f.jpg",
    "first_seen": "2026-12-02"
+  },
+  {
+   "id": "zgz-318430-318361",
+   "src": "Agenda Zaragoza",
+   "title": "Noticiero (de nosoloviernes) Live show",
+   "artists": [
+    "Noticiero"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "date": "2027-01-14",
+   "time": "20:00",
+   "venue": "Teatro de las Esquinas",
+   "price": "20 €",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/318430",
+   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/noticieroh.png",
+   "first_seen": "2026-12-28",
+   "tags": []
+  },
+  {
+   "id": "zgz-318431-318364",
+   "src": "Agenda Zaragoza",
+   "title": "Violinísticas. La revolución musical",
+   "artists": [
+    "Violinísticas"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "date": "2027-01-15",
+   "time": "19:00",
+   "venue": "Teatro de las Esquinas",
+   "price": "16 €",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/318431",
+   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/violinisticasa4h.png",
+   "first_seen": "2026-12-28",
+   "tags": []
   },
   {
    "id": "zgz-317608-317381",
@@ -1372,7 +1351,7 @@
     },
     {
      "src": "Auditorio de Zaragoza",
-     "url": "https://auditoriozaragoza.com/programacion/luis-fercan-2/"
+     "url": "https://auditoriozaragoza.com/programacion/yerai-cortes/"
     },
     {
      "src": "Conciertos.Club",
@@ -1658,6 +1637,25 @@
    "url": "https://feverup.com/m/345166",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/f94fd216-1945-11f0-bf40-961efeb2b763.jpg",
    "first_seen": "2026-12-21"
+  },
+  {
+   "id": "zgz-318440-318373",
+   "src": "Agenda Zaragoza",
+   "title": "Veladas Ghibli Tributo",
+   "artists": [
+    "Veladas Ghibli Tributo"
+   ],
+   "genres": [
+    "Tributos"
+   ],
+   "date": "2027-01-28",
+   "time": "20:00",
+   "venue": "Teatro de las Esquinas",
+   "price": "28 €",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/318440",
+   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/veladash.png",
+   "first_seen": "2026-12-28",
+   "tags": []
   },
   {
    "id": "cc-130321",
@@ -2358,12 +2356,10 @@
     "Rock",
     "Indie"
    ],
-   "tags": [
-    "Indie Rock"
-   ],
+   "tags": [],
    "date": "2027-02-06",
    "time": "21:00",
-   "venue": "Teatro De Las Esquinas",
+   "venue": "Teatro de las Esquinas",
    "price": "desde 27.5 €",
    "url": "https://www.laganzua.net/conciertos/puno-dragon-zaragoza-1018136",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/puno-dragon-2026.jpg",
@@ -2750,6 +2746,25 @@
    "first_seen": "2026-12-23"
   },
   {
+   "id": "zgz-318411-318342",
+   "src": "Agenda Zaragoza",
+   "title": "Concierto Musethica. Música de cámara",
+   "artists": [
+    "Musethica"
+   ],
+   "genres": [
+    "Clásica"
+   ],
+   "date": "2027-02-13",
+   "time": "19:00",
+   "venue": "Auditorio de Zaragoza Princesa Leonor",
+   "price": "4 €",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/318411",
+   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/ffe0db61-6ac0-4370-8dbf-622b13cc30f0.png",
+   "first_seen": "2026-12-28",
+   "tags": []
+  },
+  {
    "id": "cc-130633",
    "src": "Conciertos.Club",
    "title": "Streamer + Redshark",
@@ -3100,7 +3115,10 @@
     "Pop",
     "Folk y autor"
    ],
-   "tags": [],
+   "tags": [
+    "Pop Rock",
+    "Música de Autor"
+   ],
    "date": "2027-02-19",
    "time": "20:00",
    "venue": "Sala López",
@@ -5096,7 +5114,11 @@
    "genres": [
     "Urbano y rap"
    ],
-   "tags": [],
+   "tags": [
+    "HipHop Rap",
+    "Urbana",
+    "Varios"
+   ],
    "date": "2027-03-31",
    "time": "21:00",
    "venue": "Sala Oasis",
@@ -6947,10 +6969,7 @@
     "Indie",
     "Metal y punk"
    ],
-   "tags": [
-    "Indie Rock",
-    "Post Punk"
-   ],
+   "tags": [],
    "date": "2027-06-19",
    "time": "21:00",
    "venue": "Pabellón Príncipe Felipe",
