@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-28T17:15+00:00",
+ "updated": "2026-12-29T15:27+00:00",
  "sources": {
-  "Agenda Zaragoza": 72,
+  "Agenda Zaragoza": 71,
   "La Ganzúa": 92,
-  "Auditorio de Zaragoza": 69,
-  "Conciertos.Club": 167,
+  "Auditorio de Zaragoza": 68,
+  "Conciertos.Club": 166,
   "Taquilla": 15,
-  "Fever": 37,
+  "Fever": 36,
   "Songkick": 81
  },
  "events": [
@@ -20,62 +20,14 @@
    "genres": [
     "Otros"
    ],
-   "date": "2026-12-28",
-   "time": "16:00",
+   "date": "2026-12-29",
+   "time": "11:00",
    "venue": "CaixaForum Zaragoza",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
    "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-26.png",
    "first_seen": "2026-11-30",
    "tags": []
-  },
-  {
-   "id": "au-14132",
-   "src": "Auditorio de Zaragoza",
-   "title": "Esenzia: 10 Años De Historia",
-   "artists": [
-    "Esenzia"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "tags": [],
-   "date": "2026-12-28",
-   "time": "19:30",
-   "venue": "Auditorio de Zaragoza",
-   "price": "",
-   "url": "https://auditoriozaragoza.com/programacion/esenzia-10-anos-de-historia/",
-   "img": "",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "id": "zgz-317525-317284",
-   "src": "Agenda Zaragoza",
-   "title": "Yo Diablo",
-   "artists": [
-    "Yo Diablo"
-   ],
-   "genres": [
-    "Electrónica"
-   ],
-   "date": "2026-12-28",
-   "time": "20:30",
-   "venue": "Sala Zeta",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317525",
-   "img": "https://cdn-images.dzcdn.net/images/artist/517aefdce96f1c296b81102296573e88/1000x1000-000000-80-0-0.jpg",
-   "first_seen": "2026-11-28",
-   "tags": [],
-   "also": [
-    {
-     "src": "Conciertos.Club",
-     "url": "https://conciertos.club/zaragoza/conciertos/134324-yo-diablo"
-    }
-   ],
-   "img_credit": {
-    "src": "Deezer",
-    "url": "https://www.deezer.com/artist/51618992"
-   }
   },
   {
    "id": "au-14043",
@@ -281,25 +233,6 @@
    "tags": []
   },
   {
-   "id": "zgz-317727-317585",
-   "src": "Agenda Zaragoza",
-   "title": "La aldea del sol",
-   "artists": [
-    "La aldea del sol"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2027-01-02",
-   "time": "11:00",
-   "venue": "CaixaForum Zaragoza",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-26.png",
-   "first_seen": "2026-11-30",
-   "tags": []
-  },
-  {
    "id": "zgz-317565-317334",
    "src": "Agenda Zaragoza",
    "title": "Vermuticº Swing de Año Nuevo",
@@ -316,6 +249,25 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317565",
    "img": "",
    "first_seen": "2026-11-28",
+   "tags": []
+  },
+  {
+   "id": "zgz-317727-317585",
+   "src": "Agenda Zaragoza",
+   "title": "La aldea del sol",
+   "artists": [
+    "La aldea del sol"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "date": "2027-01-02",
+   "time": "16:00",
+   "venue": "CaixaForum Zaragoza",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
+   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-26.png",
+   "first_seen": "2026-11-30",
    "tags": []
   },
   {
@@ -1514,7 +1466,7 @@
    ],
    "date": "2027-01-23",
    "time": "22:00",
-   "venue": "Sala La Lata De Bombillas",
+   "venue": "Sala La Lata de Bombillas",
    "price": "desde 22 €",
    "url": "https://www.laganzua.net/conciertos/ruben-pozo-zaragoza-1018134",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/ruben-pozo-2026.jpg",
@@ -1847,7 +1799,7 @@
    ],
    "date": "2027-01-30",
    "time": "21:00",
-   "venue": "Sala La Lata de Bombillas",
+   "venue": "Sala La Lata De Bombillas",
    "price": "desde 17.6 €",
    "url": "https://www.laganzua.net/conciertos/levitants-zaragoza-1016647",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/the-levitants-2026.jpg",
@@ -2187,7 +2139,7 @@
    ],
    "date": "2027-02-05",
    "time": "21:00",
-   "venue": "Teatro de las Esquinas",
+   "venue": "Teatro De Las Esquinas",
    "price": "desde 26.5 €",
    "url": "https://www.laganzua.net/conciertos/tanxugueiras-zaragoza-1018135",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/tanxugueiras-2026.jpg",
@@ -2356,10 +2308,12 @@
     "Rock",
     "Indie"
    ],
-   "tags": [],
+   "tags": [
+    "Indie Rock"
+   ],
    "date": "2027-02-06",
    "time": "21:00",
-   "venue": "Teatro de las Esquinas",
+   "venue": "Teatro De Las Esquinas",
    "price": "desde 27.5 €",
    "url": "https://www.laganzua.net/conciertos/puno-dragon-zaragoza-1018136",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/puno-dragon-2026.jpg",
@@ -3012,16 +2966,10 @@
    "date": "2027-02-18",
    "time": "20:30",
    "venue": "Auditorio de Zaragoza",
-   "price": "desde 30 €",
+   "price": "",
    "url": "https://auditoriozaragoza.com/programacion/el-selu/",
-   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/6cf64fe9-357e-4a2d-a896-82acc21483d7.jpeg",
-   "first_seen": "2026-12-17",
-   "also": [
-    {
-     "src": "Fever",
-     "url": "https://feverup.com/m/873737"
-    }
-   ]
+   "img": "",
+   "first_seen": "2026-12-17"
   },
   {
    "id": "fv-589876-2027-02-18",
@@ -3081,10 +3029,7 @@
     "Pop",
     "Indie"
    ],
-   "tags": [
-    "Power Pop",
-    "Indie Pop"
-   ],
+   "tags": [],
    "date": "2027-02-18",
    "time": "22:00",
    "venue": "Sala Oasis",
@@ -3115,10 +3060,7 @@
     "Pop",
     "Folk y autor"
    ],
-   "tags": [
-    "Pop Rock",
-    "Música de Autor"
-   ],
+   "tags": [],
    "date": "2027-02-19",
    "time": "20:00",
    "venue": "Sala López",
@@ -5004,12 +4946,10 @@
     "Rock",
     "Pop"
    ],
-   "tags": [
-    "Pop Rock"
-   ],
+   "tags": [],
    "date": "2027-03-20",
    "time": "20:30",
-   "venue": "Sala Multiusos Auditorio De Zaragoza",
+   "venue": "Sala Multiusos Auditorio de Zaragoza",
    "price": "desde 38.5 €",
    "url": "https://www.laganzua.net/conciertos/nacha-pop-ninos-del-brasil-hermanos-martinez-zaragoza-1019361",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/certamen-pop-rock-2027-zaragoza.jpg",
@@ -6969,7 +6909,10 @@
     "Indie",
     "Metal y punk"
    ],
-   "tags": [],
+   "tags": [
+    "Indie Rock",
+    "Post Punk"
+   ],
    "date": "2027-06-19",
    "time": "21:00",
    "venue": "Pabellón Príncipe Felipe",
@@ -7248,27 +7191,6 @@
    ]
   },
   {
-   "id": "tq-la-la-love-you-2027-09-04",
-   "src": "Taquilla",
-   "title": "La La Love You",
-   "artists": [
-    "La La Love You"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "tags": [
-    "Otros estilos"
-   ],
-   "date": "2027-09-04",
-   "time": "",
-   "venue": "Parque del Agua Zaragoza",
-   "price": "",
-   "url": "https://www.taquilla.com/entradas/la-la-love-you",
-   "img": "https://cd1.taquilla.com/data/images/t/f3/la-la-love-you__330x275.jpeg",
-   "first_seen": "2026-12-18"
-  },
-  {
    "id": "tq-vetusta-morla-2027-09-04",
    "src": "Taquilla",
    "title": "Vetusta Morla",
@@ -7310,6 +7232,27 @@
    "price": "",
    "url": "https://www.taquilla.com/entradas/enrique-bunbury",
    "img": "https://cd1.taquilla.com/data/images/t/ca/enrique-bunbury__330x275.webp",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "tq-la-la-love-you-2027-09-04",
+   "src": "Taquilla",
+   "title": "La La Love You",
+   "artists": [
+    "La La Love You"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [
+    "Otros estilos"
+   ],
+   "date": "2027-09-04",
+   "time": "",
+   "venue": "Parque del Agua Zaragoza",
+   "price": "",
+   "url": "https://www.taquilla.com/entradas/la-la-love-you",
+   "img": "https://cd1.taquilla.com/data/images/t/f3/la-la-love-you__330x275.jpeg",
    "first_seen": "2026-12-18"
   },
   {
