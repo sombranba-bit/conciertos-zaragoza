@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-29T15:27+00:00",
+ "updated": "2026-12-30T14:43+00:00",
  "sources": {
-  "Agenda Zaragoza": 71,
+  "Agenda Zaragoza": 70,
   "La Ganzúa": 92,
-  "Auditorio de Zaragoza": 68,
-  "Conciertos.Club": 166,
+  "Auditorio de Zaragoza": 67,
+  "Conciertos.Club": 165,
   "Taquilla": 15,
   "Fever": 36,
-  "Songkick": 81
+  "Songkick": 82
  },
  "events": [
   {
@@ -20,57 +20,13 @@
    "genres": [
     "Otros"
    ],
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "time": "11:00",
    "venue": "CaixaForum Zaragoza",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
    "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-26.png",
    "first_seen": "2026-11-30",
-   "tags": []
-  },
-  {
-   "id": "au-14043",
-   "src": "Auditorio de Zaragoza",
-   "title": "El Mesías: Concierto de Navidad",
-   "artists": [
-    "El Mesías"
-   ],
-   "genres": [
-    "Navidad"
-   ],
-   "tags": [],
-   "date": "2026-12-29",
-   "time": "19:30",
-   "venue": "Auditorio de Zaragoza",
-   "price": "",
-   "url": "https://auditoriozaragoza.com/programacion/el-mesias-concierto-de-navidad/",
-   "img": "https://doc.conciertos.club/doc/c/2026/elmesiasconc_20261229.jpg",
-   "first_seen": "2026-12-23",
-   "also": [
-    {
-     "src": "Conciertos.Club",
-     "url": "https://conciertos.club/zaragoza/conciertos/130424-concierto-de-navidad"
-    }
-   ]
-  },
-  {
-   "id": "zgz-318314-318230",
-   "src": "Agenda Zaragoza",
-   "title": "Música y lecturas para una Navidad",
-   "artists": [
-    "Música y lecturas para una Navidad"
-   ],
-   "genres": [
-    "Navidad"
-   ],
-   "date": "2026-12-29",
-   "time": "",
-   "venue": "Centro de Historias",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/318314",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/image0-8.png",
-   "first_seen": "2026-12-21",
    "tags": []
   },
   {
@@ -297,7 +253,8 @@
     "The Roadhouse"
    ],
    "genres": [
-    "Otros"
+    "Rock",
+    "Jazz, blues y soul"
    ],
    "date": "2027-01-02",
    "time": "21:00",
@@ -406,6 +363,25 @@
     "src": "Deezer",
     "url": "https://www.deezer.com/artist/151551472"
    }
+  },
+  {
+   "id": "sk-43596081",
+   "src": "Songkick",
+   "title": "Nokono",
+   "artists": [
+    "Nokono"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "tags": [],
+   "date": "2027-01-03",
+   "time": "",
+   "venue": "Pottoka",
+   "price": "",
+   "url": "https://www.songkick.com/concerts/43596081-nokono-at-pottoka",
+   "img": "https://images.sk-static.com/images/media/profile_images/artists/10349016/huge_avatar",
+   "first_seen": "2026-12-30"
   },
   {
    "id": "zgz-317579-317351",
@@ -749,7 +725,7 @@
    "date": "2027-01-10",
    "time": "19:00",
    "venue": "Hotel NH Collection Gran Hotel de Zaragoza",
-   "price": "desde 24.5 €",
+   "price": "desde 26.5 €",
    "url": "https://feverup.com/m/319940",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/f5a8f292-d326-11ef-90c0-f633ea2c90e7.jpg",
    "first_seen": "2026-12-02"
@@ -1165,7 +1141,7 @@
    ],
    "date": "2027-01-22",
    "time": "21:00",
-   "venue": "Teatro De Las Esquinas",
+   "venue": "Teatro de las Esquinas",
    "price": "desde 27.5 €",
    "url": "https://www.laganzua.net/conciertos/funambulista-zaragoza-1018131",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/funambulista-2026.jpg",
@@ -1466,7 +1442,7 @@
    ],
    "date": "2027-01-23",
    "time": "22:00",
-   "venue": "Sala La Lata de Bombillas",
+   "venue": "Sala La Lata De Bombillas",
    "price": "desde 22 €",
    "url": "https://www.laganzua.net/conciertos/ruben-pozo-zaragoza-1018134",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/ruben-pozo-2026.jpg",
@@ -1939,25 +1915,6 @@
    "first_seen": "2026-12-24"
   },
   {
-   "id": "fv-831110-2027-01-31",
-   "src": "Fever",
-   "title": "Candlelight: Disney Journeys",
-   "artists": [
-    "Candlelight: Disney Journeys"
-   ],
-   "genres": [
-    "Candlelight"
-   ],
-   "tags": [],
-   "date": "2027-01-31",
-   "time": "16:30",
-   "venue": "Acuario de Zaragoza",
-   "price": "desde 22.5 €",
-   "url": "https://feverup.com/m/831110",
-   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/c5dbbea2-2fff-4239-b559-a47c9d1b47cc.jpg",
-   "first_seen": "2026-12-21"
-  },
-  {
    "id": "au-14309",
    "src": "Auditorio de Zaragoza",
    "title": "Odisea. Film Symphony Orchestra",
@@ -1975,6 +1932,25 @@
    "url": "https://auditoriozaragoza.com/programacion/odisea-film-symphony-orchestra/",
    "img": "",
    "first_seen": "2026-12-24"
+  },
+  {
+   "id": "fv-831110-2027-01-31",
+   "src": "Fever",
+   "title": "Candlelight: Disney Journeys",
+   "artists": [
+    "Candlelight: Disney Journeys"
+   ],
+   "genres": [
+    "Candlelight"
+   ],
+   "tags": [],
+   "date": "2027-01-31",
+   "time": "18:30",
+   "venue": "Acuario de Zaragoza",
+   "price": "desde 24 €",
+   "url": "https://feverup.com/m/831110",
+   "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/c5dbbea2-2fff-4239-b559-a47c9d1b47cc.jpg",
+   "first_seen": "2026-12-21"
   },
   {
    "id": "gz-1017840",
@@ -2308,12 +2284,10 @@
     "Rock",
     "Indie"
    ],
-   "tags": [
-    "Indie Rock"
-   ],
+   "tags": [],
    "date": "2027-02-06",
    "time": "21:00",
-   "venue": "Teatro De Las Esquinas",
+   "venue": "Teatro de las Esquinas",
    "price": "desde 27.5 €",
    "url": "https://www.laganzua.net/conciertos/puno-dragon-zaragoza-1018136",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/puno-dragon-2026.jpg",
@@ -3029,7 +3003,10 @@
     "Pop",
     "Indie"
    ],
-   "tags": [],
+   "tags": [
+    "Power Pop",
+    "Indie Pop"
+   ],
    "date": "2027-02-18",
    "time": "22:00",
    "venue": "Sala Oasis",
@@ -3060,7 +3037,10 @@
     "Pop",
     "Folk y autor"
    ],
-   "tags": [],
+   "tags": [
+    "Pop Rock",
+    "Música de Autor"
+   ],
    "date": "2027-02-19",
    "time": "20:00",
    "venue": "Sala López",
@@ -3409,7 +3389,7 @@
    "date": "2027-02-20",
    "time": "",
    "venue": "Acuario de Zaragoza",
-   "price": "desde 22.5 €",
+   "price": "desde 24 €",
    "url": "https://feverup.com/m/831110",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/c5dbbea2-2fff-4239-b559-a47c9d1b47cc.jpg",
    "first_seen": "2026-12-21"
@@ -3466,7 +3446,7 @@
    "date": "2027-02-21",
    "time": "",
    "venue": "Hotel NH Collection Gran Hotel de Zaragoza",
-   "price": "desde 24.5 €",
+   "price": "desde 26.5 €",
    "url": "https://feverup.com/m/319940",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/f5a8f292-d326-11ef-90c0-f633ea2c90e7.jpg",
    "first_seen": "2026-12-02"
@@ -4946,10 +4926,12 @@
     "Rock",
     "Pop"
    ],
-   "tags": [],
+   "tags": [
+    "Pop Rock"
+   ],
    "date": "2027-03-20",
    "time": "20:30",
-   "venue": "Sala Multiusos Auditorio de Zaragoza",
+   "venue": "Sala Multiusos Auditorio De Zaragoza",
    "price": "desde 38.5 €",
    "url": "https://www.laganzua.net/conciertos/nacha-pop-ninos-del-brasil-hermanos-martinez-zaragoza-1019361",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/certamen-pop-rock-2027-zaragoza.jpg",
@@ -6855,9 +6837,7 @@
     "Rock",
     "Pop"
    ],
-   "tags": [
-    "Pop Rock"
-   ],
+   "tags": [],
    "date": "2027-06-12",
    "time": "21:00",
    "venue": "Pabellón Príncipe Felipe",
