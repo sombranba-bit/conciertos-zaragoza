@@ -1,116 +1,15 @@
 {
- "updated": "2026-12-30T14:43+00:00",
+ "updated": "2026-12-31T14:55+00:00",
  "sources": {
-  "Agenda Zaragoza": 70,
+  "Agenda Zaragoza": 67,
   "La Ganzúa": 92,
-  "Auditorio de Zaragoza": 67,
+  "Auditorio de Zaragoza": 66,
   "Conciertos.Club": 165,
   "Taquilla": 15,
   "Fever": 36,
   "Songkick": 82
  },
  "events": [
-  {
-   "id": "zgz-317727-317587",
-   "src": "Agenda Zaragoza",
-   "title": "La aldea del sol",
-   "artists": [
-    "La aldea del sol"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-30",
-   "time": "11:00",
-   "venue": "CaixaForum Zaragoza",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-26.png",
-   "first_seen": "2026-11-30",
-   "tags": []
-  },
-  {
-   "id": "zgz-317818-317678",
-   "src": "Agenda Zaragoza",
-   "title": "Somardas Open Mic de Comedia",
-   "artists": [
-    "Somardas Open Mic de Comedia"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-30",
-   "time": "20:00",
-   "venue": "Sala El refugio del crápula.",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317818",
-   "img": "",
-   "first_seen": "2026-12-01",
-   "tags": []
-  },
-  {
-   "id": "zgz-317561-317331",
-   "src": "Agenda Zaragoza",
-   "title": "Capitán Elefante + Amaalvuelo + manolOn DJ + invitados",
-   "artists": [
-    "Capitán Elefante",
-    "Amaalvuelo",
-    "manolOn DJ"
-   ],
-   "genres": [
-    "Electrónica"
-   ],
-   "date": "2026-12-30",
-   "time": "20:00",
-   "venue": "Sala Creedence",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317561",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "au-14184",
-   "src": "Auditorio de Zaragoza",
-   "title": "Clásica Inmersiva",
-   "artists": [
-    "Clásica Inmersiva"
-   ],
-   "genres": [
-    "Clásica"
-   ],
-   "tags": [],
-   "date": "2026-12-30",
-   "time": "20:30",
-   "venue": "Auditorio de Zaragoza",
-   "price": "",
-   "url": "https://auditoriozaragoza.com/programacion/clasica-inmersiva/",
-   "img": "",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "id": "zgz-317502-317260",
-   "src": "Agenda Zaragoza",
-   "title": "Nice Fellas",
-   "artists": [
-    "Nice Fellas"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-30",
-   "time": "21:00",
-   "venue": "Sala Rock and Blues",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317502",
-   "img": "https://cdn-images.dzcdn.net/images/artist/34a6d8f409ecf1b2f7077feb531fd603/1000x1000-000000-80-0-0.jpg",
-   "first_seen": "2026-11-28",
-   "tags": [],
-   "img_credit": {
-    "src": "Deezer",
-    "url": "https://www.deezer.com/artist/68350152"
-   }
-  },
   {
    "id": "zgz-317526-317285",
    "src": "Agenda Zaragoza",
@@ -147,6 +46,25 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317563",
    "img": "",
    "first_seen": "2026-11-28",
+   "tags": []
+  },
+  {
+   "id": "zgz-317727-317587",
+   "src": "Agenda Zaragoza",
+   "title": "La aldea del sol",
+   "artists": [
+    "La aldea del sol"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "date": "2026-12-31",
+   "time": "16:00",
+   "venue": "CaixaForum Zaragoza",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
+   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-26.png",
+   "first_seen": "2026-11-30",
    "tags": []
   },
   {
@@ -189,6 +107,25 @@
    "tags": []
   },
   {
+   "id": "zgz-317727-317585",
+   "src": "Agenda Zaragoza",
+   "title": "La aldea del sol",
+   "artists": [
+    "La aldea del sol"
+   ],
+   "genres": [
+    "Otros"
+   ],
+   "date": "2027-01-02",
+   "time": "11:00",
+   "venue": "CaixaForum Zaragoza",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
+   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-26.png",
+   "first_seen": "2026-11-30",
+   "tags": []
+  },
+  {
    "id": "zgz-317565-317334",
    "src": "Agenda Zaragoza",
    "title": "Vermuticº Swing de Año Nuevo",
@@ -205,25 +142,6 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317565",
    "img": "",
    "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317727-317585",
-   "src": "Agenda Zaragoza",
-   "title": "La aldea del sol",
-   "artists": [
-    "La aldea del sol"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2027-01-02",
-   "time": "16:00",
-   "venue": "CaixaForum Zaragoza",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-26.png",
-   "first_seen": "2026-11-30",
    "tags": []
   },
   {
@@ -318,7 +236,7 @@
    "venue": "Sala El refugio del crápula.",
    "price": "",
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317819",
-   "img": "",
+   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-30.png",
    "first_seen": "2026-12-01",
    "tags": []
   },
@@ -1141,7 +1059,7 @@
    ],
    "date": "2027-01-22",
    "time": "21:00",
-   "venue": "Teatro de las Esquinas",
+   "venue": "Teatro De Las Esquinas",
    "price": "desde 27.5 €",
    "url": "https://www.laganzua.net/conciertos/funambulista-zaragoza-1018131",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/funambulista-2026.jpg",
@@ -1969,11 +1887,12 @@
    ],
    "date": "2027-01-31",
    "time": "20:00",
-   "venue": "Sala Multiusos Auditorio De Zaragoza",
+   "venue": "Sala Multiusos Auditorio de Zaragoza",
    "price": "desde 26 €",
    "url": "https://www.laganzua.net/conciertos/molan-los-90-festival-zaragoza-zaragoza-1017840",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/molan-los-90-zaragoza-2027.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": []
   },
   {
    "id": "gz-1017875",
@@ -2115,7 +2034,7 @@
    ],
    "date": "2027-02-05",
    "time": "21:00",
-   "venue": "Teatro De Las Esquinas",
+   "venue": "Teatro de las Esquinas",
    "price": "desde 26.5 €",
    "url": "https://www.laganzua.net/conciertos/tanxugueiras-zaragoza-1018135",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/tanxugueiras-2026.jpg",
@@ -2284,10 +2203,12 @@
     "Rock",
     "Indie"
    ],
-   "tags": [],
+   "tags": [
+    "Indie Rock"
+   ],
    "date": "2027-02-06",
    "time": "21:00",
-   "venue": "Teatro de las Esquinas",
+   "venue": "Teatro De Las Esquinas",
    "price": "desde 27.5 €",
    "url": "https://www.laganzua.net/conciertos/puno-dragon-zaragoza-1018136",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/puno-dragon-2026.jpg",
@@ -2559,14 +2480,10 @@
     "Pop",
     "Flamenco"
    ],
-   "tags": [
-    "Pop Rock",
-    "Rumba",
-    "Flamenco Rock"
-   ],
+   "tags": [],
    "date": "2027-02-12",
    "time": "20:00",
-   "venue": "Auditorio De Zaragoza - Sala Mozart",
+   "venue": "Auditorio de Zaragoza - Sala Mozart",
    "price": "desde 28 €",
    "url": "https://www.laganzua.net/conciertos/kiko-veneno-zaragoza-1018137",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/kiko-veneno-2026.jpg",
@@ -6837,7 +6754,9 @@
     "Rock",
     "Pop"
    ],
-   "tags": [],
+   "tags": [
+    "Pop Rock"
+   ],
    "date": "2027-06-12",
    "time": "21:00",
    "venue": "Pabellón Príncipe Felipe",
@@ -6953,9 +6872,7 @@
     "Rock",
     "Pop"
    ],
-   "tags": [
-    "Pop Rock"
-   ],
+   "tags": [],
    "date": "2027-06-26",
    "time": "21:00",
    "venue": "Estadio Ibercaja",
