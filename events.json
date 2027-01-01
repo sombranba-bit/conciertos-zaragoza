@@ -1,92 +1,15 @@
 {
- "updated": "2026-12-31T14:55+00:00",
+ "updated": "2027-01-01T15:24+00:00",
  "sources": {
-  "Agenda Zaragoza": 67,
+  "Agenda Zaragoza": 64,
   "La Ganzúa": 92,
-  "Auditorio de Zaragoza": 66,
-  "Conciertos.Club": 165,
+  "Auditorio de Zaragoza": 62,
+  "Conciertos.Club": 166,
   "Taquilla": 15,
   "Fever": 36,
   "Songkick": 82
  },
  "events": [
-  {
-   "id": "zgz-317526-317285",
-   "src": "Agenda Zaragoza",
-   "title": "Happy New Year Fest",
-   "artists": [
-    "Happy New Year Fest"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-31",
-   "time": "01:00",
-   "venue": "Sala Zeta",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317526",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317563-317332",
-   "src": "Agenda Zaragoza",
-   "title": "Tardeo VI Edición Campanadas Clandestinas",
-   "artists": [
-    "Tardeo VI Edición Campanadas Clandestinas"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-31",
-   "time": "16:00",
-   "venue": "Sala Creedence",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317563",
-   "img": "",
-   "first_seen": "2026-11-28",
-   "tags": []
-  },
-  {
-   "id": "zgz-317727-317587",
-   "src": "Agenda Zaragoza",
-   "title": "La aldea del sol",
-   "artists": [
-    "La aldea del sol"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "date": "2026-12-31",
-   "time": "16:00",
-   "venue": "CaixaForum Zaragoza",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/navidad2026_2027v-26.png",
-   "first_seen": "2026-11-30",
-   "tags": []
-  },
-  {
-   "id": "zgz-317895-317759",
-   "src": "Agenda Zaragoza",
-   "title": "Nochevieja Kroma en Zaragoza",
-   "artists": [
-    "Nochevieja Kroma"
-   ],
-   "genres": [
-    "Pop",
-    "Latina"
-   ],
-   "date": "2026-12-31",
-   "time": "",
-   "venue": "Sala López",
-   "price": "",
-   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317895",
-   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/eb2ec786-04c4-4af9-9478-853a0ad2dcc7.jpeg",
-   "first_seen": "2026-12-09",
-   "tags": []
-  },
   {
    "id": "zgz-317564-317333",
    "src": "Agenda Zaragoza",
@@ -104,6 +27,26 @@
    "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317564",
    "img": "",
    "first_seen": "2026-11-28",
+   "tags": []
+  },
+  {
+   "id": "zgz-317895-317759",
+   "src": "Agenda Zaragoza",
+   "title": "Nochevieja Kroma en Zaragoza",
+   "artists": [
+    "Nochevieja Kroma"
+   ],
+   "genres": [
+    "Pop",
+    "Latina"
+   ],
+   "date": "2027-01-01",
+   "time": "",
+   "venue": "Sala López",
+   "price": "",
+   "url": "https://www.zaragoza.es/sede/servicio/cultura/evento/317895",
+   "img": "https://www.zaragoza.es/cont/paginas/actividades/imagen/eb2ec786-04c4-4af9-9478-853a0ad2dcc7.jpeg",
+   "first_seen": "2026-12-09",
    "tags": []
   },
   {
@@ -643,7 +586,7 @@
    "date": "2027-01-10",
    "time": "19:00",
    "venue": "Hotel NH Collection Gran Hotel de Zaragoza",
-   "price": "desde 26.5 €",
+   "price": "desde 28.5 €",
    "url": "https://feverup.com/m/319940",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/f5a8f292-d326-11ef-90c0-f633ea2c90e7.jpg",
    "first_seen": "2026-12-02"
@@ -867,29 +810,6 @@
    ]
   },
   {
-   "id": "au-13774",
-   "src": "Auditorio de Zaragoza",
-   "title": "Joven Orquesta Nacional de España (JONDE)",
-   "artists": [
-    "Joven Orquesta Nacional de España"
-   ],
-   "genres": [
-    "Clásica"
-   ],
-   "tags": [],
-   "date": "2027-01-16",
-   "time": "19:30",
-   "venue": "Auditorio de Zaragoza",
-   "price": "",
-   "url": "https://auditoriozaragoza.com/programacion/joven-orquesta-nacional-de-espana-jonde-2/",
-   "img": "https://cdn-images.dzcdn.net/images/artist/b143ce8fd11e8928e7f8c625b2769e8f/1000x1000-000000-80-0-0.jpg",
-   "first_seen": "2026-12-24",
-   "img_credit": {
-    "src": "Deezer",
-    "url": "https://www.deezer.com/artist/99265"
-   }
-  },
-  {
    "id": "cc-130472",
    "src": "Conciertos.Club",
    "title": "Bloodhunter + Death Legacy",
@@ -927,7 +847,7 @@
    ],
    "date": "2027-01-16",
    "time": "21:00",
-   "venue": "Sala Multiusos Auditorio De Zaragoza",
+   "venue": "Sala Multiusos Auditorio de Zaragoza",
    "price": "desde 27.5 €",
    "url": "https://www.laganzua.net/conciertos/sho-hai-zaragoza-1018130",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/sho-hai-2026.jpg",
@@ -1654,6 +1574,28 @@
    "first_seen": "2026-12-12"
   },
   {
+   "id": "cc-134803",
+   "src": "Conciertos.Club",
+   "title": "Saratoga",
+   "artists": [
+    "Saratoga"
+   ],
+   "genres": [
+    "Rock",
+    "Metal y punk"
+   ],
+   "tags": [
+    "Metal/Rock duro"
+   ],
+   "date": "2027-01-30",
+   "time": "19:30",
+   "venue": "Centro Cívico Delicias (Zaragoza)",
+   "price": "",
+   "url": "https://conciertos.club/zaragoza/conciertos/134803-saratoga",
+   "img": "https://doc.conciertos.club/doc/c/2027/saratoga_20270130.jpg",
+   "first_seen": "2027-01-01"
+  },
+  {
    "id": "cc-119336",
    "src": "Conciertos.Club",
    "title": "Carmen 113",
@@ -1887,12 +1829,11 @@
    ],
    "date": "2027-01-31",
    "time": "20:00",
-   "venue": "Sala Multiusos Auditorio de Zaragoza",
+   "venue": "Sala Multiusos Auditorio De Zaragoza",
    "price": "desde 26 €",
    "url": "https://www.laganzua.net/conciertos/molan-los-90-festival-zaragoza-zaragoza-1017840",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/molan-los-90-zaragoza-2027.jpg",
-   "first_seen": "2026-11-28",
-   "also": []
+   "first_seen": "2026-11-28"
   },
   {
    "id": "gz-1017875",
@@ -2034,7 +1975,7 @@
    ],
    "date": "2027-02-05",
    "time": "21:00",
-   "venue": "Teatro de las Esquinas",
+   "venue": "Teatro De Las Esquinas",
    "price": "desde 26.5 €",
    "url": "https://www.laganzua.net/conciertos/tanxugueiras-zaragoza-1018135",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/tanxugueiras-2026.jpg",
@@ -2480,10 +2421,14 @@
     "Pop",
     "Flamenco"
    ],
-   "tags": [],
+   "tags": [
+    "Pop Rock",
+    "Rumba",
+    "Flamenco Rock"
+   ],
    "date": "2027-02-12",
    "time": "20:00",
-   "venue": "Auditorio de Zaragoza - Sala Mozart",
+   "venue": "Auditorio De Zaragoza - Sala Mozart",
    "price": "desde 28 €",
    "url": "https://www.laganzua.net/conciertos/kiko-veneno-zaragoza-1018137",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/kiko-veneno-2026.jpg",
@@ -3363,7 +3308,7 @@
    "date": "2027-02-21",
    "time": "",
    "venue": "Hotel NH Collection Gran Hotel de Zaragoza",
-   "price": "desde 26.5 €",
+   "price": "desde 28.5 €",
    "url": "https://feverup.com/m/319940",
    "img": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/f5a8f292-d326-11ef-90c0-f633ea2c90e7.jpg",
    "first_seen": "2026-12-02"
@@ -3816,13 +3761,10 @@
     "Electrónica",
     "Folk y autor"
    ],
-   "tags": [
-    "Folk",
-    "Electrónica"
-   ],
+   "tags": [],
    "date": "2027-02-27",
    "time": "21:00",
-   "venue": "Sala Multiusos Auditorio De Zaragoza",
+   "venue": "Sala Multiusos Auditorio de Zaragoza",
    "price": "desde 44 €",
    "url": "https://www.laganzua.net/conciertos/rodrigo-cuevas-zaragoza-1018140",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/rodrigo-cuevas-2026.jpg",
@@ -3954,25 +3896,6 @@
    "url": "https://auditoriozaragoza.com/programacion/ese-oscuro-objeto-del-deseo/",
    "img": "",
    "first_seen": "2026-12-24"
-  },
-  {
-   "id": "au-13784",
-   "src": "Auditorio de Zaragoza",
-   "title": "Orquesta Sinfónica de Amberes",
-   "artists": [
-    "Orquesta Sinfónica de Amberes"
-   ],
-   "genres": [
-    "Clásica"
-   ],
-   "tags": [],
-   "date": "2027-03-03",
-   "time": "19:30",
-   "venue": "Auditorio de Zaragoza",
-   "price": "",
-   "url": "https://auditoriozaragoza.com/programacion/orquesta-sinfonica-de-amberes-2/",
-   "img": "",
-   "first_seen": "2026-12-17"
   },
   {
    "id": "gz-1016571",
@@ -5219,10 +5142,12 @@
    "first_seen": "2026-12-01"
   },
   {
-   "id": "au-13788",
-   "src": "Auditorio de Zaragoza",
-   "title": "Netherlands Philharmonic Orchestra",
+   "id": "sk-43552319",
+   "src": "Songkick",
+   "title": "Gautier Capuçon",
    "artists": [
+    "Gautier Capuçon",
+    "Lorenzo Viotti",
     "Netherlands Philharmonic Orchestra"
    ],
    "genres": [
@@ -5230,18 +5155,12 @@
    ],
    "tags": [],
    "date": "2027-04-06",
-   "time": "19:30",
+   "time": "",
    "venue": "Auditorio de Zaragoza",
    "price": "",
-   "url": "https://auditoriozaragoza.com/programacion/netherlands-philharmonic-orchestra/",
+   "url": "https://www.songkick.com/concerts/43552319-gautier-capucon-at-auditorio-de-zaragoza",
    "img": "https://images.sk-static.com/images/media/profile_images/artists/2244020/huge_avatar",
-   "first_seen": "2026-12-23",
-   "also": [
-    {
-     "src": "Songkick",
-     "url": "https://www.songkick.com/concerts/43552319-gautier-capucon-at-auditorio-de-zaragoza"
-    }
-   ]
+   "first_seen": "2027-01-01"
   },
   {
    "id": "au-13933",
@@ -6550,25 +6469,6 @@
    "first_seen": "2026-12-02"
   },
   {
-   "id": "au-13797",
-   "src": "Auditorio de Zaragoza",
-   "title": "MusicAeterna",
-   "artists": [
-    "MusicAeterna"
-   ],
-   "genres": [
-    "Otros"
-   ],
-   "tags": [],
-   "date": "2027-05-23",
-   "time": "19:30",
-   "venue": "Auditorio de Zaragoza",
-   "price": "",
-   "url": "https://auditoriozaragoza.com/programacion/musicaeterna-3/",
-   "img": "",
-   "first_seen": "2026-12-24"
-  },
-  {
    "id": "au-13937",
    "src": "Auditorio de Zaragoza",
    "title": "Iberotango",
@@ -6872,7 +6772,9 @@
     "Rock",
     "Pop"
    ],
-   "tags": [],
+   "tags": [
+    "Pop Rock"
+   ],
    "date": "2027-06-26",
    "time": "21:00",
    "venue": "Estadio Ibercaja",
@@ -6906,9 +6808,7 @@
     "Rock",
     "Pop"
    ],
-   "tags": [
-    "Pop Rock"
-   ],
+   "tags": [],
    "date": "2027-07-02",
    "time": "22:00",
    "venue": "Estadio Ibercaja",
@@ -7182,17 +7082,15 @@
     "Rock",
     "Metal y punk"
    ],
-   "tags": [
-    "Hard Rock",
-    "Metal"
-   ],
+   "tags": [],
    "date": "2027-09-18",
    "time": "20:00",
-   "venue": "Sala Multiusos Auditorio De Zaragoza",
+   "venue": "Sala Multiusos Auditorio de Zaragoza",
    "price": "desde 49.5 €",
    "url": "https://www.laganzua.net/conciertos/gotthard-zaragoza-1017715",
    "img": "https://www.laganzua.net/conciertosbdnew/fotosnoticias/gotthard-2027.jpg",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "also": []
   },
   {
    "id": "au-14028",
